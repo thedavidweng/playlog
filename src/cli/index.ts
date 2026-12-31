@@ -222,8 +222,8 @@ async function main(): Promise<void> {
           ),
           await runOptionalSync(
             'switch',
-            Boolean(process.env.NINTENDO_PARENTAL_SESSION_TOKEN),
-            'NINTENDO_PARENTAL_SESSION_TOKEN unset',
+            Boolean(process.env.NINTENDO_ACCOUNTS_JSON),
+            'NINTENDO_ACCOUNTS_JSON unset',
             () => syncSwitch(DATA_DIR),
           ),
           await runOptionalSync(
