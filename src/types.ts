@@ -3,9 +3,17 @@ export const PLATFORMS = [
   'epic',
   'gog',
   'xbox',
-  'nintendo-switch',
   'playstation',
-  'retro',
+  'nintendo-switch',
+  'psp',
+  'ps1',
+  'ps2',
+  'ps3',
+  'ps4',
+  'ps5',
+  'n64',
+  'wii',
+  'wii-u',
   'amazon-games',
   'amazon-luna',
   'ea',
@@ -48,6 +56,7 @@ export interface SourceCopy {
   ownership: Ownership
   externalId?: string
   storeUrl?: string
+  coverUrl?: string
   playtimeMinutes?: number
   lastPlayedAt?: string
   acquiredAt?: string
@@ -57,7 +66,7 @@ export interface SourceCopy {
 }
 
 export interface SourceSnapshot {
-  source: Platform | 'local-archive' | 'xbox-gamepass'
+  source: Platform | 'local-archive' | 'xbox-gamepass' | 'retroachievements'
   syncedAt: string
   syncMode: SyncMode
   items: SourceCopy[]

@@ -1,7 +1,7 @@
 import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
-import type { PlayStatus, SourceCopy, SourceSnapshot } from '../types'
+import type { Platform, PlayStatus, SourceCopy, SourceSnapshot } from '../types'
 
 interface RaCompletionEntry {
   GameID: number
@@ -37,6 +37,21 @@ export function mapRaAwardToStatus(kind?: string | null): PlayStatus | undefined
   return COMPLETED_AWARDS.has(kind) ? 'completed' : undefined
 }
 
+function mapRaConsoleToPlatform(consoleName?: string): Platform {
+  const c = (consoleName ?? '').toLowerCase()
+  if (c.includes('playstation portable') || c === 'psp') return 'psp'
+  if (c.includes('playstation 2') || c === 'ps2') return 'ps2'
+  if (c.includes('playstation 3') || c === 'ps3') return 'ps3'
+  if (c.includes('playstation 4') || c === 'ps4') return 'ps4'
+  if (c.includes('playstation 5') || c === 'ps5') return 'ps5'
+  if (c.includes('playstation') || c === 'ps1' || c === 'psx') return 'ps1'
+  if (c.includes('nintendo 64') || c === 'n64') return 'n64'
+  if (c.includes('wii u')) return 'wii-u'
+  if (c.includes('wii')) return 'wii'
+  if (c.includes('switch')) return 'nintendo-switch'
+  return 'other'
+}
+
 export async function syncRetroAchievements(dataDir: string): Promise<void> {
   const apiKey = process.env.RETROACHIEVEMENTS_API_KEY
   const username = process.env.RETROACHIEVEMENTS_USERNAME
@@ -59,7 +74,7 @@ export async function syncRetroAchievements(dataDir: string): Promise<void> {
     const id = String(entry.GameID)
     const copy: SourceCopy = {
       title: entry.Title.trim(),
-      platform: 'retro',
+      platform: mapRaConsoleToPlatform(entry.ConsoleName),
       account: entry.ConsoleName || 'RetroAchievements',
       ownership: 'owned',
       externalId: id,
@@ -102,7 +117,7 @@ export async function syncRetroAchievements(dataDir: string): Promise<void> {
 
       const copy: SourceCopy = {
         title: entry.Title.trim(),
-        platform: 'retro',
+        platform: mapRaConsoleToPlatform(entry.ConsoleName),
         account: entry.ConsoleName || 'RetroAchievements',
         ownership: 'owned',
         externalId: id,
@@ -124,7 +139,7 @@ export async function syncRetroAchievements(dataDir: string): Promise<void> {
   )
 
   const snapshot: SourceSnapshot = {
-    source: 'retro',
+    source: 'retroachievements',
     syncedAt: new Date().toISOString(),
     syncMode: 'ci',
     items,

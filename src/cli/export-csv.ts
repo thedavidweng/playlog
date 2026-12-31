@@ -27,14 +27,35 @@ const IB_STATUS: Record<PlayStatus, string> = {
   wishlist: 'Wishlist',
 }
 
+const CONSOLE_ARCHIVE_PLATFORMS = new Set<Platform>([
+  'nintendo-switch',
+  'psp',
+  'ps1',
+  'ps2',
+  'ps3',
+  'ps4',
+  'ps5',
+  'n64',
+  'wii',
+  'wii-u',
+])
+
 const PLATFORM_EXPORT_NAME: Record<Platform, string> = {
   steam: 'PC (Steam)',
   epic: 'PC (Epic)',
   gog: 'PC (GOG)',
   xbox: 'Xbox',
-  'nintendo-switch': 'Nintendo Switch',
   playstation: 'PlayStation',
-  retro: 'Retro',
+  'nintendo-switch': 'Nintendo Switch',
+  psp: 'PSP',
+  ps1: 'PlayStation 1',
+  ps2: 'PlayStation 2',
+  ps3: 'PlayStation 3',
+  ps4: 'PlayStation 4',
+  ps5: 'PlayStation 5',
+  n64: 'Nintendo 64',
+  wii: 'Wii',
+  'wii-u': 'Wii U',
   'amazon-games': 'PC (Amazon Games)',
   'amazon-luna': 'Amazon Luna',
   ea: 'PC (EA)',
@@ -54,9 +75,7 @@ function csvCell(value: string | number | undefined): string {
 function filterGamesByScope(games: CatalogGame[], scope: CsvScope): CatalogGame[] {
   if (scope === 'all') return games
   if (scope === 'switch-retro') {
-    return games.filter(
-      (g) => g.platforms.includes('nintendo-switch') || g.platforms.includes('retro'),
-    )
+    return games.filter((g) => g.platforms.some((p) => CONSOLE_ARCHIVE_PLATFORMS.has(p)))
   }
   return games.filter(
     (g) =>
@@ -141,7 +160,7 @@ export function renderGamesCsv(
             },
           ]
     for (const c of copies) {
-      if (scope === 'switch-retro' && c.platform !== 'nintendo-switch' && c.platform !== 'retro') {
+      if (scope === 'switch-retro' && !CONSOLE_ARCHIVE_PLATFORMS.has(c.platform)) {
         continue
       }
       const hours =

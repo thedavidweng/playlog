@@ -22,6 +22,7 @@ interface LunaWidget {
 interface LunaPresentationData {
   gameId?: string
   title?: string
+  imagePortrait?: string
 }
 
 interface LunaPageResponse {
@@ -120,6 +121,7 @@ export async function syncLuna(dataDir: string): Promise<void> {
       if (extId) copy.externalId = extId
       const storeUrl = resolveLunaStoreUrl(tile.actions)
       if (storeUrl) copy.storeUrl = storeUrl
+      if (pd.imagePortrait?.startsWith('https://')) copy.coverUrl = pd.imagePortrait
       byNorm.set(norm, copy)
     }
   }

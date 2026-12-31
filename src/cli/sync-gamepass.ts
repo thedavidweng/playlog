@@ -14,11 +14,31 @@ interface SiglEntry {
   id?: string
 }
 
+interface DisplayCatalogImage {
+  ImagePurpose?: string
+  Uri?: string
+  Width?: number
+  Height?: number
+}
+
 interface DisplayCatalogProduct {
   ProductId?: string
   LocalizedProperties?: Array<{
     ProductTitle?: string
+    Images?: DisplayCatalogImage[]
   }>
+}
+
+function pickXboxPosterUrl(images?: DisplayCatalogImage[]): string | undefined {
+  if (!images || images.length === 0) return undefined
+  const purposes = ['Poster', 'BrandedKeyArt', 'BoxArt']
+  for (const purpose of purposes) {
+    const match = images.find((img) => img.ImagePurpose === purpose && img.Uri)
+    if (match?.Uri) {
+      return match.Uri.startsWith('//') ? `https:${match.Uri}` : match.Uri
+    }
+  }
+  return undefined
 }
 
 interface DisplayCatalogResponse {
@@ -77,8 +97,10 @@ export async function syncGamePass(dataDir: string): Promise<void> {
   const byNorm = new Map<string, SourceCopy>()
   for (const product of products) {
     const pid = product.ProductId
-    const rawTitle = product.LocalizedProperties?.[0]?.ProductTitle
+    const loc = product.LocalizedProperties?.[0]
+    const rawTitle = loc?.ProductTitle
     if (!pid || !rawTitle) continue
+    const coverUrl = pickXboxPosterUrl(loc?.Images)
     const title = cleanTitle(rawTitle)
     const norm = normalizeKey(title)
     if (!norm) continue
@@ -100,7 +122,7 @@ export async function syncGamePass(dataDir: string): Promise<void> {
       continue
     }
 
-    byNorm.set(norm, {
+    const copy: SourceCopy = {
       title,
       platform: 'xbox',
       account: 'Xbox Game Pass',
@@ -108,7 +130,9 @@ export async function syncGamePass(dataDir: string): Promise<void> {
       externalId: pid,
       storeUrl: xboxGamePassStoreUrl(pid),
       note,
-    })
+    }
+    if (coverUrl) copy.coverUrl = coverUrl
+    byNorm.set(norm, copy)
   }
 
   const items = [...byNorm.values()].sort((a, b) => a.title.localeCompare(b.title))

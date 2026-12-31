@@ -1,6 +1,6 @@
 {
   "source": "amazon-luna",
-  "syncedAt": "2026-12-31T22:45:54.002Z",
+  "syncedAt": "2026-12-31T22:57:41.196Z",
   "syncMode": "ci",
   "items": [
     {
@@ -10,7 +10,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.8ba8b2d2-c6f8-4621-8d98-25f886e40a57",
-      "storeUrl": "https://luna.amazon.com/game/007-first-light/B0HV5P4F86"
+      "storeUrl": "https://luna.amazon.com/game/007-first-light/B0HV5P4F86",
+      "coverUrl": "https://m.media-amazon.com/images/I/81+rQQ0IM2L.png"
     },
     {
       "title": "A Quiet Place: The Road Ahead",
@@ -19,7 +20,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.184b049a-27f4-491a-bfa8-ba5e1c45f5df",
-      "storeUrl": "https://luna.amazon.com/game/a-quiet-place-the-road-ahead/B0HN8HNG2Z"
+      "storeUrl": "https://luna.amazon.com/game/a-quiet-place-the-road-ahead/B0HN8HNG2Z",
+      "coverUrl": "https://m.media-amazon.com/images/I/91HktbJ6F1L.png"
     },
     {
       "title": "Adventure Time: Pirates of the Enchiridion",
@@ -28,7 +30,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.e5b58e49-e7b8-4b38-ba1a-c583cc63c6ab",
-      "storeUrl": "https://luna.amazon.com/game/adventure-time-pirates-of-the-enchiridion/B09HRDYHLJ"
+      "storeUrl": "https://luna.amazon.com/game/adventure-time-pirates-of-the-enchiridion/B09HRDYHLJ",
+      "coverUrl": "https://m.media-amazon.com/images/I/81wR0gJcL9L.png"
     },
     {
       "title": "Alan Wake 2",
@@ -37,7 +40,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.2b77fdb6-bfbe-43dc-b1f1-8a264660ed0f",
-      "storeUrl": "https://luna.amazon.com/game/alan-wake-2/B0GFWDM8NP"
+      "storeUrl": "https://luna.amazon.com/game/alan-wake-2/B0GFWDM8NP",
+      "coverUrl": "https://m.media-amazon.com/images/I/913iT9TMOBL.png"
     },
     {
       "title": "Alan Wake Remastered",
@@ -46,7 +50,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.f93facc8-8374-4a54-89ad-51a569084b62",
-      "storeUrl": "https://luna.amazon.com/game/alan-wake-remastered/B0CW6K4NX6"
+      "storeUrl": "https://luna.amazon.com/game/alan-wake-remastered/B0CW6K4NX6",
+      "coverUrl": "https://m.media-amazon.com/images/I/91U5TwvwNYL.png"
     },
     {
       "title": "Angry Birds Flock Party",
@@ -55,7 +60,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.b3eab288-9d8d-4c8a-a1fa-475722cb4ceb",
-      "storeUrl": "https://luna.amazon.com/game/angry-birds-flock-party/B0FLBQL3RQ"
+      "storeUrl": "https://luna.amazon.com/game/angry-birds-flock-party/B0FLBQL3RQ",
+      "coverUrl": "https://m.media-amazon.com/images/I/81fhp-5KkhL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Arcade Paradise",
@@ -64,7 +70,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.7b0f979a-49e8-47e0-acc2-82d6004dff71",
-      "storeUrl": "https://luna.amazon.com/game/arcade-paradise/B0BHTXNH92"
+      "storeUrl": "https://luna.amazon.com/game/arcade-paradise/B0BHTXNH92",
+      "coverUrl": "https://m.media-amazon.com/images/I/91CfP9NfxqL.png"
     },
     {
       "title": "Are You Smarter Than A 5th Grader",
@@ -73,7 +80,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.9d15aa65-fd12-44b1-95ea-d52e66b47638",
-      "storeUrl": "https://luna.amazon.com/game/are-you-smarter-than-a-5th-grader/B0DW7Y8X4N"
+      "storeUrl": "https://luna.amazon.com/game/are-you-smarter-than-a-5th-grader/B0DW7Y8X4N",
+      "coverUrl": "https://m.media-amazon.com/images/I/8119RWzvsxL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Assassin's Creed Mirage",
@@ -82,7 +90,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.4e5eeb4c-071a-4f49-bc30-14d6f113c90d",
-      "storeUrl": "https://luna.amazon.com/game/assassins-creed-mirage/B0CK43NDNR"
+      "storeUrl": "https://luna.amazon.com/game/assassins-creed-mirage/B0CK43NDNR",
+      "coverUrl": "https://m.media-amazon.com/images/I/9177x67pYlL.png"
     },
     {
       "title": "Assassin's Creed Valhalla",
@@ -91,7 +100,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.9e5530f0-0c75-40c4-a8ea-4d78b2352c20",
-      "storeUrl": "https://luna.amazon.com/game/assassins-creed-valhalla/B08N3ZPQRB"
+      "storeUrl": "https://luna.amazon.com/game/assassins-creed-valhalla/B08N3ZPQRB",
+      "coverUrl": "https://m.media-amazon.com/images/I/91m6uYpgeyL.png"
     },
     {
       "title": "Avatar: Frontiers of Pandora",
@@ -100,7 +110,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.d1e97028-33af-4612-8e1a-da4107a1e3db",
-      "storeUrl": "https://luna.amazon.com/game/avatar-frontiers-of-pandora/B0CPB9QQBN"
+      "storeUrl": "https://luna.amazon.com/game/avatar-frontiers-of-pandora/B0CPB9QQBN",
+      "coverUrl": "https://m.media-amazon.com/images/I/91KTmzGITQL.png"
     },
     {
       "title": "Azul",
@@ -109,7 +120,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.3c2697c3-9e9c-47ff-9132-00d28f18443a",
-      "storeUrl": "https://luna.amazon.com/game/azul/B0HTCRC4N8"
+      "storeUrl": "https://luna.amazon.com/game/azul/B0HTCRC4N8",
+      "coverUrl": "https://m.media-amazon.com/images/I/91gyVFBazCL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Batman Caped Crusader - Chronicles",
@@ -118,7 +130,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.3953a21c-919f-4467-9aed-744caa3c1242",
-      "storeUrl": "https://luna.amazon.com/game/batman-caped-crusader-chronicles/B0H4Y4MWQ9"
+      "storeUrl": "https://luna.amazon.com/game/batman-caped-crusader-chronicles/B0H4Y4MWQ9",
+      "coverUrl": "https://m.media-amazon.com/images/I/91yyTMj6XVL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Big Helmet Heroes",
@@ -127,7 +140,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.d3142545-2a7f-4952-9745-7fba88575f69",
-      "storeUrl": "https://luna.amazon.com/game/big-helmet-heroes/B0DX4GC7N8"
+      "storeUrl": "https://luna.amazon.com/game/big-helmet-heroes/B0DX4GC7N8",
+      "coverUrl": "https://m.media-amazon.com/images/I/917CRZ-OUPL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Bluey: The Videogame",
@@ -136,7 +150,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.588cc88e-de1f-427b-97ba-7b2e42846894",
-      "storeUrl": "https://luna.amazon.com/game/bluey-the-videogame/B0HDV6M9DT"
+      "storeUrl": "https://luna.amazon.com/game/bluey-the-videogame/B0HDV6M9DT",
+      "coverUrl": "https://m.media-amazon.com/images/I/81ZbWbXhV4L.png"
     },
     {
       "title": "Bonkies",
@@ -145,7 +160,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.dfd5a0c3-eb16-442d-911e-86d860fb47f1",
-      "storeUrl": "https://luna.amazon.com/game/bonkies/B0FQGLTVHP"
+      "storeUrl": "https://luna.amazon.com/game/bonkies/B0FQGLTVHP",
+      "coverUrl": "https://m.media-amazon.com/images/I/81t3E0iatgL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Bowling Mayhem",
@@ -154,7 +170,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.c73c4cc3-e1dd-4c5b-a219-24440affa961",
-      "storeUrl": "https://luna.amazon.com/game/bowling-mayhem/B0HJKLQ9FR"
+      "storeUrl": "https://luna.amazon.com/game/bowling-mayhem/B0HJKLQ9FR",
+      "coverUrl": "https://m.media-amazon.com/images/I/91REKA6plcL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Bullship!",
@@ -163,7 +180,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.b5427bdd-b954-439a-95eb-10aecaa5344b",
-      "storeUrl": "https://luna.amazon.com/game/bullship/B0FLWWVTB2"
+      "storeUrl": "https://luna.amazon.com/game/bullship/B0FLWWVTB2",
+      "coverUrl": "https://m.media-amazon.com/images/I/815ioEkbFLL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "CATAN",
@@ -172,7 +190,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.98546faf-6a24-46df-abf7-15bd4cb8d4a9",
-      "storeUrl": "https://luna.amazon.com/game/catan/B0HTCQCLM4"
+      "storeUrl": "https://luna.amazon.com/game/catan/B0HTCQCLM4",
+      "coverUrl": "https://m.media-amazon.com/images/I/91npBoRZtWL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Clue",
@@ -181,7 +200,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.e68e1746-3073-4d4a-88b8-b3639091151d",
-      "storeUrl": "https://luna.amazon.com/game/clue/B0F97WWW2Q"
+      "storeUrl": "https://luna.amazon.com/game/clue/B0F97WWW2Q",
+      "coverUrl": "https://m.media-amazon.com/images/I/81q10vSZ5YL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Control Ultimate Edition",
@@ -190,7 +210,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.ddfd40ed-c852-4bc3-b2a1-954568ade94f",
-      "storeUrl": "https://luna.amazon.com/game/control-ultimate-edition/B09QRFS597"
+      "storeUrl": "https://luna.amazon.com/game/control-ultimate-edition/B09QRFS597",
+      "coverUrl": "https://m.media-amazon.com/images/I/91J7MMjIFTL.png"
     },
     {
       "title": "Courtroom Chaos - Starring Arnold Schwarzenegger",
@@ -199,7 +220,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.8bbe3624-90c6-4cd6-8135-dd651d3dbc69",
-      "storeUrl": "https://luna.amazon.com/game/courtroom-chaos-starring-arnold-schwarzenegger/B0GWC1XP24"
+      "storeUrl": "https://luna.amazon.com/game/courtroom-chaos-starring-arnold-schwarzenegger/B0GWC1XP24",
+      "coverUrl": "https://m.media-amazon.com/images/I/91hnt7iEuIL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Courtroom Chaos - Starring Snoop Dogg",
@@ -208,7 +230,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.d374f28f-05a4-4ee7-b265-beb9fd517bc4",
-      "storeUrl": "https://luna.amazon.com/game/courtroom-chaos-starring-snoop-dogg/B0FR8SP73R"
+      "storeUrl": "https://luna.amazon.com/game/courtroom-chaos-starring-snoop-dogg/B0FR8SP73R",
+      "coverUrl": "https://m.media-amazon.com/images/I/91PR3aRYG0L._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Cranium Planet",
@@ -217,7 +240,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.1ef477e1-534f-4099-8433-74db6d8db697",
-      "storeUrl": "https://luna.amazon.com/game/cranium-planet/B0HJJRZXG5"
+      "storeUrl": "https://luna.amazon.com/game/cranium-planet/B0HJJRZXG5",
+      "coverUrl": "https://m.media-amazon.com/images/I/91c95IgvMKL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Crisis Line: London",
@@ -226,7 +250,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.41653ff9-0134-4457-ae35-3e610481d8b8",
-      "storeUrl": "https://luna.amazon.com/game/crisis-line-london/B0HVC1CY3Q"
+      "storeUrl": "https://luna.amazon.com/game/crisis-line-london/B0HVC1CY3Q",
+      "coverUrl": "https://m.media-amazon.com/images/I/91wcouvQGoL.png"
     },
     {
       "title": "Disney Epic Mickey: Rebrushed",
@@ -235,7 +260,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.a2fd55c8-8008-4c42-96f9-a063d350e4d9",
-      "storeUrl": "https://luna.amazon.com/game/disney-epic-mickey-rebrushed/B0HPLXB8Z9"
+      "storeUrl": "https://luna.amazon.com/game/disney-epic-mickey-rebrushed/B0HPLXB8Z9",
+      "coverUrl": "https://m.media-amazon.com/images/I/81SDCjKXuYL.png"
     },
     {
       "title": "Dispatch",
@@ -244,7 +270,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.3c0d99f8-7be7-44dd-9642-cd93c6b14c54",
-      "storeUrl": "https://luna.amazon.com/game/dispatch/B0H6GQJMBN"
+      "storeUrl": "https://luna.amazon.com/game/dispatch/B0H6GQJMBN",
+      "coverUrl": "https://m.media-amazon.com/images/I/81zinZVoMVL.png"
     },
     {
       "title": "Dog Man: Bark in Action",
@@ -253,7 +280,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.7c245291-c878-4240-9041-a8a5e127c2fd",
-      "storeUrl": "https://luna.amazon.com/game/dog-man-bark-in-action/B0HTCM8NJP"
+      "storeUrl": "https://luna.amazon.com/game/dog-man-bark-in-action/B0HTCM8NJP",
+      "coverUrl": "https://m.media-amazon.com/images/I/91TJwFk6NCL.png"
     },
     {
       "title": "Draw & Guess",
@@ -262,7 +290,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.5338176c-b4fa-4b7d-a92c-c4c7b029da17",
-      "storeUrl": "https://luna.amazon.com/game/draw--guess/B0CW7B4R8P"
+      "storeUrl": "https://luna.amazon.com/game/draw--guess/B0CW7B4R8P",
+      "coverUrl": "https://m.media-amazon.com/images/I/91QFSFgvDlL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Dunk Dunk",
@@ -271,7 +300,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.1fa65659-cee9-4366-b96b-b7542a86ec5a",
-      "storeUrl": "https://luna.amazon.com/game/dunk-dunk/B0FGLQBP7C"
+      "storeUrl": "https://luna.amazon.com/game/dunk-dunk/B0FGLQBP7C",
+      "coverUrl": "https://m.media-amazon.com/images/I/81SL8GciQuL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "EA SPORTS Madden NFL 27",
@@ -280,7 +310,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.a42fca92-df8d-4fd9-b9ad-66ab85196a6f",
-      "storeUrl": "https://luna.amazon.com/game/ea-sports-madden-nfl-27/B0HQ5JBS3K"
+      "storeUrl": "https://luna.amazon.com/game/ea-sports-madden-nfl-27/B0HQ5JBS3K",
+      "coverUrl": "https://m.media-amazon.com/images/I/912fy-HAprL.png"
     },
     {
       "title": "Exploding Kittens 2",
@@ -289,7 +320,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.6f606fc1-fc20-4fe5-a119-a2a257268f29",
-      "storeUrl": "https://luna.amazon.com/game/exploding-kittens-2/B0D1HXZH9T"
+      "storeUrl": "https://luna.amazon.com/game/exploding-kittens-2/B0D1HXZH9T",
+      "coverUrl": "https://m.media-amazon.com/images/I/81VR5DYndcL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Fallout 4: Game of the Year Edition",
@@ -298,7 +330,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.114ff301-61c3-4acf-b1c8-e2755d75840c",
-      "storeUrl": "https://luna.amazon.com/game/fallout-4-game-of-the-year-edition/B0G2254WF6"
+      "storeUrl": "https://luna.amazon.com/game/fallout-4-game-of-the-year-edition/B0G2254WF6",
+      "coverUrl": "https://m.media-amazon.com/images/I/91FCMbTDXiL.png"
     },
     {
       "title": "Flappy Golf Party",
@@ -307,7 +340,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.530e1940-8170-49ce-83ea-d3d25d50ac05",
-      "storeUrl": "https://luna.amazon.com/game/flappy-golf-party/B0CTHQFNRZ"
+      "storeUrl": "https://luna.amazon.com/game/flappy-golf-party/B0CTHQFNRZ",
+      "coverUrl": "https://m.media-amazon.com/images/I/81iDD9OyvSL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Fortnite",
@@ -316,7 +350,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.090330b3-1fe1-49a8-99e7-8b24f5f55227",
-      "storeUrl": "https://luna.amazon.com/game/fortnite"
+      "storeUrl": "https://luna.amazon.com/game/fortnite",
+      "coverUrl": "https://m.media-amazon.com/images/I/91eAQBXXgiL.png"
     },
     {
       "title": "Fortnite Battle Royale",
@@ -325,7 +360,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.6a64a0e0-814b-4208-a176-86120b103ad1",
-      "storeUrl": "https://luna.amazon.com/game/fortnite-battle-royale/B0CXG1X89Z"
+      "storeUrl": "https://luna.amazon.com/game/fortnite-battle-royale/B0CXG1X89Z",
+      "coverUrl": "https://m.media-amazon.com/images/I/91PbJvJBfOL.png"
     },
     {
       "title": "Fortnite Festival",
@@ -334,7 +370,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.bb073cf5-90f0-4b3c-8362-f6b2d89b2af1",
-      "storeUrl": "https://luna.amazon.com/game/fortnite-festival/B0CLKBMYPV"
+      "storeUrl": "https://luna.amazon.com/game/fortnite-festival/B0CLKBMYPV",
+      "coverUrl": "https://m.media-amazon.com/images/I/912VnN+GFKL.png"
     },
     {
       "title": "Fortnite Save the World",
@@ -343,7 +380,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.54511a5f-3754-4f1c-a460-a47e613d6e60",
-      "storeUrl": "https://luna.amazon.com/game/fortnite-save-the-world/B0GFW2CQHT"
+      "storeUrl": "https://luna.amazon.com/game/fortnite-save-the-world/B0GFW2CQHT",
+      "coverUrl": "https://m.media-amazon.com/images/I/91DOmeTASwL.png"
     },
     {
       "title": "Garfield Kart 2 - All You Can Drift",
@@ -352,7 +390,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.059a7b0e-6d40-4984-9da5-7b9e9b8086a5",
-      "storeUrl": "https://luna.amazon.com/game/garfield-kart-2-all-you-can-drift/B0FPTM87HH"
+      "storeUrl": "https://luna.amazon.com/game/garfield-kart-2-all-you-can-drift/B0FPTM87HH",
+      "coverUrl": "https://m.media-amazon.com/images/I/91ukaCylHsL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Goat Simulator 3",
@@ -361,7 +400,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.ccb31fce-9f8d-4dc9-9e82-c03b16d92968",
-      "storeUrl": "https://luna.amazon.com/game/goat-simulator-3/B0G4SQ18L7"
+      "storeUrl": "https://luna.amazon.com/game/goat-simulator-3/B0G4SQ18L7",
+      "coverUrl": "https://m.media-amazon.com/images/I/91m8vbILLdL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Golf With Your Friends",
@@ -370,7 +410,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.df0e4fb3-96e6-4464-94c8-7d432576ecb0",
-      "storeUrl": "https://luna.amazon.com/game/golf-with-your-friends/B0G76WLCNR"
+      "storeUrl": "https://luna.amazon.com/game/golf-with-your-friends/B0G76WLCNR",
+      "coverUrl": "https://m.media-amazon.com/images/I/91EbxMigS+L._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Hogwarts Legacy",
@@ -379,7 +420,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.9b5d2e6f-0824-4e41-a481-def995e5098a",
-      "storeUrl": "https://luna.amazon.com/game/hogwarts-legacy/B0FVWBCF89"
+      "storeUrl": "https://luna.amazon.com/game/hogwarts-legacy/B0FVWBCF89",
+      "coverUrl": "https://m.media-amazon.com/images/I/9187sFiVXVL.png"
     },
     {
       "title": "Human Fall Flat",
@@ -388,7 +430,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.691f5a7e-2c4b-4353-994b-24fd2df62703",
-      "storeUrl": "https://luna.amazon.com/game/human-fall-flat/B0F1ZNQLHD"
+      "storeUrl": "https://luna.amazon.com/game/human-fall-flat/B0F1ZNQLHD",
+      "coverUrl": "https://m.media-amazon.com/images/I/817D7MPRbwL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Indiana Jones and the Great Circle",
@@ -397,7 +440,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.56b9de62-9128-4f94-a617-4ec0af20132f",
-      "storeUrl": "https://luna.amazon.com/game/indiana-jones-and-the-great-circle/B0CZK9YXW6"
+      "storeUrl": "https://luna.amazon.com/game/indiana-jones-and-the-great-circle/B0CZK9YXW6",
+      "coverUrl": "https://m.media-amazon.com/images/I/91PLw852gwL.png"
     },
     {
       "title": "INVERSUS",
@@ -406,7 +450,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.8e2aec0e-c3c8-4640-9dc1-b4a4cd13d901",
-      "storeUrl": "https://luna.amazon.com/game/inversus/B0CW17DHZ8"
+      "storeUrl": "https://luna.amazon.com/game/inversus/B0CW17DHZ8",
+      "coverUrl": "https://m.media-amazon.com/images/I/71MgQhQZnRL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "It's Quiz Time: Guinness World Records Edition",
@@ -415,7 +460,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.070c0e90-8390-4442-b6d3-fa14984c3159",
-      "storeUrl": "https://luna.amazon.com/game/its-quiz-time-guinness-world-records-edition/B0HH148Q4Z"
+      "storeUrl": "https://luna.amazon.com/game/its-quiz-time-guinness-world-records-edition/B0HH148Q4Z",
+      "coverUrl": "https://m.media-amazon.com/images/I/91Mz2om6BhL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Just Shapes & Beats",
@@ -424,7 +470,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.5f4adf5e-4f00-495b-9701-5895e440826d",
-      "storeUrl": "https://luna.amazon.com/game/just-shapes--beats/B0GFWFBYGZ"
+      "storeUrl": "https://luna.amazon.com/game/just-shapes--beats/B0GFWFBYGZ",
+      "coverUrl": "https://m.media-amazon.com/images/I/81hyKycqeyL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "King of Tokyo",
@@ -433,7 +480,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.b85b162b-d847-4426-ac54-fce148c7b615",
-      "storeUrl": "https://luna.amazon.com/game/king-of-tokyo/B0HGZS8YNP"
+      "storeUrl": "https://luna.amazon.com/game/king-of-tokyo/B0HGZS8YNP",
+      "coverUrl": "https://m.media-amazon.com/images/I/91tOYds8EIL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Kingdom Come: Deliverance II",
@@ -442,7 +490,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.5a471db7-90c8-4e15-a2b3-a94d5319257c",
-      "storeUrl": "https://luna.amazon.com/game/kingdom-come-deliverance-ii/B0FSTD4YHR"
+      "storeUrl": "https://luna.amazon.com/game/kingdom-come-deliverance-ii/B0FSTD4YHR",
+      "coverUrl": "https://m.media-amazon.com/images/I/91Su4o2hJZL.png"
     },
     {
       "title": "Kingdomino",
@@ -451,7 +500,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.47a3c580-8ff5-42d9-85cd-ade28138cf51",
-      "storeUrl": "https://luna.amazon.com/game/kingdomino/B0HMJMGD9L"
+      "storeUrl": "https://luna.amazon.com/game/kingdomino/B0HMJMGD9L",
+      "coverUrl": "https://m.media-amazon.com/images/I/91mOLRaYURL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Lara Croft and the Temple of Osiris",
@@ -460,7 +510,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.4c66d7f6-7e55-4875-84a2-0b4cbe4982a7",
-      "storeUrl": "https://luna.amazon.com/game/lara-croft-and-the-temple-of-osiris/B0GFVRPZZN"
+      "storeUrl": "https://luna.amazon.com/game/lara-croft-and-the-temple-of-osiris/B0GFVRPZZN",
+      "coverUrl": "https://m.media-amazon.com/images/I/91Zir3wpCDL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "LEGO Fortnite Brick Life",
@@ -469,7 +520,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.88aced8c-ed02-4ebc-8815-45cb18038303",
-      "storeUrl": "https://luna.amazon.com/game/lego-fortnite-brick-life/B0DBPKQ68Y"
+      "storeUrl": "https://luna.amazon.com/game/lego-fortnite-brick-life/B0DBPKQ68Y",
+      "coverUrl": "https://m.media-amazon.com/images/I/91FsetUiTtL.png"
     },
     {
       "title": "LEGO Fortnite Odyssey",
@@ -478,7 +530,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.b021d9aa-0d9b-40f2-9dd2-b5cfd38a1515",
-      "storeUrl": "https://luna.amazon.com/game/lego-fortnite-odyssey/B0CM951F5D"
+      "storeUrl": "https://luna.amazon.com/game/lego-fortnite-odyssey/B0CM951F5D",
+      "coverUrl": "https://m.media-amazon.com/images/I/91YjsJymBsL.png"
     },
     {
       "title": "LEGO Star Wars: The Skywalker Saga",
@@ -487,7 +540,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.8fa4f982-dc45-4b72-89b9-31dbce3aea25",
-      "storeUrl": "https://luna.amazon.com/game/lego-star-wars-the-skywalker-saga/B0HTCVC48K"
+      "storeUrl": "https://luna.amazon.com/game/lego-star-wars-the-skywalker-saga/B0HTCVC48K",
+      "coverUrl": "https://m.media-amazon.com/images/I/81MKVvepVkL.png"
     },
     {
       "title": "Lovers in a Dangerous Spacetime",
@@ -496,7 +550,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.fd67e507-5438-4477-9e92-120496efce5e",
-      "storeUrl": "https://luna.amazon.com/game/lovers-in-a-dangerous-spacetime/B0FS9P9RPR"
+      "storeUrl": "https://luna.amazon.com/game/lovers-in-a-dangerous-spacetime/B0FS9P9RPR",
+      "coverUrl": "https://m.media-amazon.com/images/I/8119rdIS59L._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Marbles On Stream",
@@ -505,7 +560,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.df7a7c1a-5c9c-467e-9e39-1dc93c2628aa",
-      "storeUrl": "https://luna.amazon.com/game/marbles-on-stream/B0HPX7NT7F"
+      "storeUrl": "https://luna.amazon.com/game/marbles-on-stream/B0HPX7NT7F",
+      "coverUrl": "https://m.media-amazon.com/images/I/91UT7DEK9cL.png"
     },
     {
       "title": "Marvel's Guardians of the Galaxy",
@@ -514,7 +570,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.0d09ced9-b9f2-4c73-82c2-f4b22b053684",
-      "storeUrl": "https://luna.amazon.com/game/marvels-guardians-of-the-galaxy/B0GZJ4DT33"
+      "storeUrl": "https://luna.amazon.com/game/marvels-guardians-of-the-galaxy/B0GZJ4DT33",
+      "coverUrl": "https://m.media-amazon.com/images/I/919hM5kQLCL.png"
     },
     {
       "title": "Masters of the Universe: Legends Unite",
@@ -523,7 +580,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.fa6737de-3536-4472-9a95-9ffce7f6b667",
-      "storeUrl": "https://luna.amazon.com/game/masters-of-the-universe-legends-unite/B0GSSC24F7"
+      "storeUrl": "https://luna.amazon.com/game/masters-of-the-universe-legends-unite/B0GSSC24F7",
+      "coverUrl": "https://m.media-amazon.com/images/I/91LHvAxhBSL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Mixtape",
@@ -532,7 +590,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.bbb1f75c-d8b4-4165-ade3-38c091805769",
-      "storeUrl": "https://luna.amazon.com/game/mixtape/B0HPMC5MJX"
+      "storeUrl": "https://luna.amazon.com/game/mixtape/B0HPMC5MJX",
+      "coverUrl": "https://m.media-amazon.com/images/I/91xr3LEUJQL.png"
     },
     {
       "title": "MOUSE: P.I. For Hire",
@@ -541,7 +600,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.8f1c74e9-ed88-46d8-a923-2c0f036eeb4e",
-      "storeUrl": "https://luna.amazon.com/game/mouse-pi-for-hire/B0HTCSHWGM"
+      "storeUrl": "https://luna.amazon.com/game/mouse-pi-for-hire/B0HTCSHWGM",
+      "coverUrl": "https://m.media-amazon.com/images/I/91exL8KZGlL.png"
     },
     {
       "title": "NBA THE RUN",
@@ -550,7 +610,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.d8cc7428-f2ef-4f49-bc0c-addf334c7547",
-      "storeUrl": "https://luna.amazon.com/game/nba-the-run/B0HQ5N3DWK"
+      "storeUrl": "https://luna.amazon.com/game/nba-the-run/B0HQ5N3DWK",
+      "coverUrl": "https://m.media-amazon.com/images/I/91KENrzYk8L.png"
     },
     {
       "title": "One Hand Clapping",
@@ -559,7 +620,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.23a2ac5c-be02-4058-92b0-b198a18ecb57",
-      "storeUrl": "https://luna.amazon.com/game/one-hand-clapping/B0FP7L1PVM"
+      "storeUrl": "https://luna.amazon.com/game/one-hand-clapping/B0FP7L1PVM",
+      "coverUrl": "https://m.media-amazon.com/images/I/81r6fC6TjnL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Pink Panther: Diamond Heist",
@@ -568,7 +630,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.0052f580-1a9b-4387-b6cd-526e1e0a0d33",
-      "storeUrl": "https://luna.amazon.com/game/pink-panther-diamond-heist/B0HMTLMVN7"
+      "storeUrl": "https://luna.amazon.com/game/pink-panther-diamond-heist/B0HMTLMVN7",
+      "coverUrl": "https://m.media-amazon.com/images/I/81oe+Drb+7L._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Police Simulator: Patrol Officers",
@@ -577,7 +640,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.2c9a964d-5270-4285-93fe-8106774e8474",
-      "storeUrl": "https://luna.amazon.com/game/police-simulator-patrol-officers/B0HPVN613X"
+      "storeUrl": "https://luna.amazon.com/game/police-simulator-patrol-officers/B0HPVN613X",
+      "coverUrl": "https://m.media-amazon.com/images/I/91zgC6SI9UL.png"
     },
     {
       "title": "Scattergories Weekly",
@@ -586,7 +650,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.7854d5c8-e14f-4683-a755-33bed28d4179",
-      "storeUrl": "https://luna.amazon.com/game/scattergories-weekly/B0FQP5TXPK"
+      "storeUrl": "https://luna.amazon.com/game/scattergories-weekly/B0FQP5TXPK",
+      "coverUrl": "https://m.media-amazon.com/images/I/81iZoHBSQuL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Ship of Fools",
@@ -595,7 +660,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.6bea9088-5858-43b0-b9f1-ee715c8f4ef8",
-      "storeUrl": "https://luna.amazon.com/game/ship-of-fools/B0G76G81X5"
+      "storeUrl": "https://luna.amazon.com/game/ship-of-fools/B0G76G81X5",
+      "coverUrl": "https://m.media-amazon.com/images/I/91jOwsR-qkL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Smurfs Kart",
@@ -604,7 +670,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.2858bbc1-d9eb-451f-85f6-5cbef6003cc2",
-      "storeUrl": "https://luna.amazon.com/game/smurfs-kart/B0CWPYQDJ5"
+      "storeUrl": "https://luna.amazon.com/game/smurfs-kart/B0CWPYQDJ5",
+      "coverUrl": "https://m.media-amazon.com/images/I/81WF1XCBqEL.png"
     },
     {
       "title": "Sonic Mania Plus",
@@ -613,7 +680,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.1d5d7573-07ef-44a8-a83e-6185f80c7065",
-      "storeUrl": "https://luna.amazon.com/game/sonic-mania-plus/B08F9XDX1M"
+      "storeUrl": "https://luna.amazon.com/game/sonic-mania-plus/B08F9XDX1M",
+      "coverUrl": "https://m.media-amazon.com/images/I/81iH37m5+YL.png"
     },
     {
       "title": "SONIC X SHADOW GENERATIONS",
@@ -622,7 +690,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.91338a7f-29a1-462e-95f0-72b46ceff340",
-      "storeUrl": "https://luna.amazon.com/game/sonic-x-shadow-generations/B0HLNB1ZCJ"
+      "storeUrl": "https://luna.amazon.com/game/sonic-x-shadow-generations/B0HLNB1ZCJ",
+      "coverUrl": "https://m.media-amazon.com/images/I/91H6xRdQotL.png"
     },
     {
       "title": "Space Metal Mania",
@@ -631,7 +700,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.9f655d50-2da5-4cea-9576-644418991d59",
-      "storeUrl": "https://luna.amazon.com/game/space-metal-mania/B0HD25WSB6"
+      "storeUrl": "https://luna.amazon.com/game/space-metal-mania/B0HD25WSB6",
+      "coverUrl": "https://m.media-amazon.com/images/I/911vCpbnH1L.png"
     },
     {
       "title": "Spacelines from the Far Out",
@@ -640,7 +710,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.31074481-2609-474d-bf94-40f66cebd56c",
-      "storeUrl": "https://luna.amazon.com/game/spacelines-from-the-far-out/B0F8MHRW82"
+      "storeUrl": "https://luna.amazon.com/game/spacelines-from-the-far-out/B0F8MHRW82",
+      "coverUrl": "https://m.media-amazon.com/images/I/91DFqjj21jL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Star Wars Outlaws",
@@ -649,7 +720,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.88ee6982-9d5c-4389-8453-95c08d9a8f52",
-      "storeUrl": "https://luna.amazon.com/game/star-wars-outlaws/B0DDMXR2WZ"
+      "storeUrl": "https://luna.amazon.com/game/star-wars-outlaws/B0DDMXR2WZ",
+      "coverUrl": "https://m.media-amazon.com/images/I/91oEHgdVWiL.png"
     },
     {
       "title": "STAR WARS: Galactic Racer",
@@ -658,7 +730,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.bef8572c-d814-4c91-b8e7-980d5c84ad16",
-      "storeUrl": "https://luna.amazon.com/game/star-wars-galactic-racer/B0HLN4GG5K"
+      "storeUrl": "https://luna.amazon.com/game/star-wars-galactic-racer/B0HLN4GG5K",
+      "coverUrl": "https://m.media-amazon.com/images/I/81wxZcCl3dL.png"
     },
     {
       "title": "Stunt Kite Party",
@@ -667,7 +740,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.520b208c-c7ed-4020-83d3-1e01ae3771f2",
-      "storeUrl": "https://luna.amazon.com/game/stunt-kite-party/B0FH4PSPZW"
+      "storeUrl": "https://luna.amazon.com/game/stunt-kite-party/B0FH4PSPZW",
+      "coverUrl": "https://m.media-amazon.com/images/I/91OV4M0X3fL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Sushi Go Party!",
@@ -676,7 +750,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.1a30953d-d625-4b0c-9a86-3f0fe99a59f9",
-      "storeUrl": "https://luna.amazon.com/game/sushi-go-party/B0HS5Q6ZR5"
+      "storeUrl": "https://luna.amazon.com/game/sushi-go-party/B0HS5Q6ZR5",
+      "coverUrl": "https://m.media-amazon.com/images/I/81B0YSekx6L._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Taboo - Official Party Game",
@@ -685,7 +760,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.4bc60990-1a32-43a2-942a-17851d4c8a91",
-      "storeUrl": "https://luna.amazon.com/game/taboo-official-party-game/B0FLBKSJTJ"
+      "storeUrl": "https://luna.amazon.com/game/taboo-official-party-game/B0FLBKSJTJ",
+      "coverUrl": "https://m.media-amazon.com/images/I/81wePojh38L._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Tetris Effect: Connected Party Edition",
@@ -694,7 +770,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.ef2114bb-6c6e-4270-8e88-92fed01ef5ba",
-      "storeUrl": "https://luna.amazon.com/game/tetris-effect-connected-party-edition/B0FP26PXGD"
+      "storeUrl": "https://luna.amazon.com/game/tetris-effect-connected-party-edition/B0FP26PXGD",
+      "coverUrl": "https://m.media-amazon.com/images/I/91lR13xUy9L._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "The Game of Life 2",
@@ -703,7 +780,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.6424060a-9d72-4e86-8997-f151264a29ee",
-      "storeUrl": "https://luna.amazon.com/game/the-game-of-life-2/B0GFVWKZT8"
+      "storeUrl": "https://luna.amazon.com/game/the-game-of-life-2/B0GFVWKZT8",
+      "coverUrl": "https://m.media-amazon.com/images/I/81Kw6Bi0rML._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "The Man with the Bag - Naughty or Nice",
@@ -712,7 +790,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.3c638bf3-9fc6-4e79-ad3a-f8fa7857b23b",
-      "storeUrl": "https://luna.amazon.com/game/the-man-with-the-bag-naughty-or-nice/B0HMTP59GQ"
+      "storeUrl": "https://luna.amazon.com/game/the-man-with-the-bag-naughty-or-nice/B0HMTP59GQ",
+      "coverUrl": "https://m.media-amazon.com/images/I/9142BxVqSjL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "The Smurfs - Village Party",
@@ -721,7 +800,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.e5c24fd3-db29-47f2-9056-53344edc3ed9",
-      "storeUrl": "https://luna.amazon.com/game/the-smurfs-village-party/B0D7XHG4RN"
+      "storeUrl": "https://luna.amazon.com/game/the-smurfs-village-party/B0D7XHG4RN",
+      "coverUrl": "https://m.media-amazon.com/images/I/91y3Nc7ARwL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Ticket to Ride",
@@ -730,7 +810,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.0618d83e-266c-4578-af49-edb9fcbe8cce",
-      "storeUrl": "https://luna.amazon.com/game/ticket-to-ride/B0CW183PV8"
+      "storeUrl": "https://luna.amazon.com/game/ticket-to-ride/B0CW183PV8",
+      "coverUrl": "https://m.media-amazon.com/images/I/91S0pgrrqjL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Tricky Towers",
@@ -739,7 +820,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.e05f6eea-f052-4621-9063-798bb4f354de",
-      "storeUrl": "https://luna.amazon.com/game/tricky-towers/B0GD8Y2KP4"
+      "storeUrl": "https://luna.amazon.com/game/tricky-towers/B0GD8Y2KP4",
+      "coverUrl": "https://m.media-amazon.com/images/I/81qrCbTvKdL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Tumblestone",
@@ -748,7 +830,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.44682dc8-0654-4772-b17c-683f33b9da2d",
-      "storeUrl": "https://luna.amazon.com/game/tumblestone/B0921SH32J"
+      "storeUrl": "https://luna.amazon.com/game/tumblestone/B0921SH32J",
+      "coverUrl": "https://m.media-amazon.com/images/I/91L6P+txV1L._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Ultimate Chicken Horse",
@@ -757,7 +840,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.89bd113b-184c-4aae-b012-5b17d74cd1a1",
-      "storeUrl": "https://luna.amazon.com/game/ultimate-chicken-horse/B0FQP8NM5T"
+      "storeUrl": "https://luna.amazon.com/game/ultimate-chicken-horse/B0FQP8NM5T",
+      "coverUrl": "https://m.media-amazon.com/images/I/81anT+MsPwL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Warhammer 40,000: Space Marine 2",
@@ -766,7 +850,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.53d2e47a-ff65-4568-867a-969f30cae9cd",
-      "storeUrl": "https://luna.amazon.com/game/warhammer-40000-space-marine-2/B0HTCV3TN7"
+      "storeUrl": "https://luna.amazon.com/game/warhammer-40000-space-marine-2/B0HTCV3TN7",
+      "coverUrl": "https://m.media-amazon.com/images/I/91Tm7-Cuv9L.png"
     },
     {
       "title": "What Do You Meme? The Party Video Game",
@@ -775,7 +860,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.03b3ef00-de27-4bde-886c-ef5c81af7eb7",
-      "storeUrl": "https://luna.amazon.com/game/what-do-you-meme-the-party-video-game/B0HW9L6B1J"
+      "storeUrl": "https://luna.amazon.com/game/what-do-you-meme-the-party-video-game/B0HW9L6B1J",
+      "coverUrl": "https://m.media-amazon.com/images/I/81oZRaT5+zL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Who Wants to Be a Millionaire?",
@@ -784,7 +870,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.05da8997-43ba-4869-9554-d23a52bc9736",
-      "storeUrl": "https://luna.amazon.com/game/who-wants-to-be-a-millionaire/B0FLWXDWVM"
+      "storeUrl": "https://luna.amazon.com/game/who-wants-to-be-a-millionaire/B0FLWXDWVM",
+      "coverUrl": "https://m.media-amazon.com/images/I/81ARXiu-0IL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
       "title": "Wobbly Life",
@@ -793,7 +880,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.ebdf5090-f9a4-47d2-ab45-8ffbc17aa4fe",
-      "storeUrl": "https://luna.amazon.com/game/wobbly-life/B0G87D74S2"
+      "storeUrl": "https://luna.amazon.com/game/wobbly-life/B0G87D74S2",
+      "coverUrl": "https://m.media-amazon.com/images/I/81BcVksC2nL.png"
     },
     {
       "title": "Worms W.M.D",
@@ -802,7 +890,8 @@
       "ownership": "subscription",
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.4845a109-b308-43ce-80cc-52480dac57d3",
-      "storeUrl": "https://luna.amazon.com/game/worms-wmd/B0GD9723R4"
+      "storeUrl": "https://luna.amazon.com/game/worms-wmd/B0GD9723R4",
+      "coverUrl": "https://m.media-amazon.com/images/I/81IHmqh6HKL._PIGameNightGameLogo,BottomRight,0,0_.png"
     }
   ]
 }
