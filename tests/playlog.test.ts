@@ -1,0 +1,133 @@
+import { describe, expect, test } from 'bun:test'
+import { mkdtemp, rm } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+
+import { buildCatalog } from '../src/lib/catalog'
+import { scanTextForPii, scrubNote } from '../src/lib/pii'
+import {
+  extractDateFromTitle,
+  extractGameCandidateFromVideoTitle,
+  stripEdition,
+  toSlug,
+} from '../src/lib/slug'
+import { validateDataDir } from '../src/lib/validate'
+
+describe('slug and title parsing', () => {
+  test('strips edition suffixes and normalizes slugs', () => {
+    expect(stripEdition('Banishers: Ghosts of New Eden - Complete Edition')).toBe(
+      'Banishers: Ghosts of New Eden',
+    )
+    expect(toSlug("Marvel's Guardians of the Galaxy")).toBe('marvels-guardians-of-the-galaxy')
+  })
+
+  test('extracts game candidate and date from ChannelGWD video titles', () => {
+    expect(extractDateFromTitle('Donkey Kong Bananza Pt. 7 2026-11-19')).toBe('2026-11-19')
+    expect(extractGameCandidateFromVideoTitle('Donkey Kong Bananza Pt. 7 2026-11-19')).toBe(
+      'Donkey Kong Bananza',
+    )
+    expect(
+      extractGameCandidateFromVideoTitle('Call of Duty: Modern Warfare 4 DMZ 2026-12-21'),
+    ).toBe('Call of Duty: Modern Warfare 4')
+  })
+})
+
+describe('PII scanner', () => {
+  test('flags emails, order IDs, and family-share handles while allowing prices and titles', () => {
+    expect(scanTextForPii('test.json', 'user@example.com').map((v) => v.rule)).toContain('email')
+    expect(scanTextForPii('test.json', '訂單 1033566857').map((v) => v.rule)).toContain('order-id')
+    expect(
+      scanTextForPii('test.json', '家庭共享「山洞」，共享者 FooBar').map((v) => v.rule),
+    ).toContain('family-share-private')
+    expect(scanTextForPii('test.json', 'Borderlands 3 CN¥54.50 Steam-CN')).toEqual([])
+  })
+
+  test('scrubs sensitive fragments from notes', () => {
+    const cleaned = scrubNote('訂單 1033566857, user@example.com, 家庭共享「山洞」')
+    expect(cleaned).not.toContain('1033566857')
+    expect(cleaned).not.toContain('user@example.com')
+    expect(cleaned).not.toContain('山洞')
+  })
+})
+
+describe('catalog assembly and validation', () => {
+  test('deduplicates cross-platform copies and links YouTube recordings', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'playlog-test-'))
+    try {
+      await Bun.write(
+        join(dir, 'sources/steam.json'),
+        JSON.stringify({
+          source: 'steam',
+          syncedAt: '2026-12-31T00:00:00Z',
+          syncMode: 'ci',
+          items: [
+            {
+              title: 'Hades',
+              platform: 'steam',
+              account: 'Steam-CN',
+              ownership: 'owned',
+              externalId: '1145360',
+              playtimeMinutes: 120,
+            },
+          ],
+        }),
+      )
+      await Bun.write(
+        join(dir, 'sources/epic.json'),
+        JSON.stringify({
+          source: 'epic',
+          syncedAt: '2026-12-31T00:00:00Z',
+          syncMode: 'local-cli',
+          items: [
+            {
+              title: 'Hades - Complete Edition',
+              platform: 'epic',
+              account: 'David-Main',
+              ownership: 'free_claim',
+            },
+          ],
+        }),
+      )
+      await Bun.write(
+        join(dir, 'sources/youtube-gwd.json'),
+        JSON.stringify({
+          channelHandle: '@ChannelGWD',
+          channelId: 'UCWbqCQfRhgs9BGisiivpLsw',
+          channelTitle: 'Gaming with David',
+          syncedAt: '2026-12-31T00:00:00Z',
+          playlists: [
+            {
+              id: 'PL1',
+              title: 'Hades',
+              url: 'https://youtube.com/playlist?list=PL1',
+              videoIds: ['vid1'],
+            },
+          ],
+          videos: [
+            {
+              id: 'vid1',
+              title: 'Hades Pt. 1 2026-12-20',
+              url: 'https://www.youtube.com/watch?v=vid1',
+              kind: 'video',
+              durationSec: 3600,
+              recordedDate: '2026-12-20',
+              playlistIds: ['PL1'],
+            },
+          ],
+        }),
+      )
+
+      const validation = await validateDataDir(dir)
+      expect(validation.errors).toEqual([])
+
+      const { catalog } = await buildCatalog(dir)
+      expect(catalog.games).toHaveLength(1)
+      expect(catalog.games[0].copies).toHaveLength(2)
+      expect(catalog.games[0].primaryOwnership).toBe('owned')
+      expect(catalog.games[0].recordings).toHaveLength(1)
+      expect(catalog.games[0].steamAppId).toBe(1145360)
+    } finally {
+      await rm(dir, { recursive: true, force: true })
+    }
+  })
+})

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Playlog — Game Library &amp; Recordings</title>
+    <meta
+      name="description"
+      content="Personal game library, playtime tracker, and @ChannelGWD gameplay recording archive."
+    />
+    <link rel="stylesheet" href="/src/web/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="#overview" data-nav="overview">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">playlog</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <button type="button" class="nav-btn" data-tab="overview" aria-current="page">
+            Overview
+          </button>
+          <button type="button" class="nav-btn" data-tab="library">Library</button>
+          <button type="button" class="nav-btn" data-tab="recordings">Recordings</button>
+          <button type="button" class="nav-btn" data-tab="sources">Sources</button>
+        </nav>
+        <div class="topbar-actions">
+          <a
+            class="channel-link"
+            href="https://www.youtube.com/@ChannelGWD"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            @ChannelGWD
+          </a>
+          <button
+            type="button"
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="Switch color theme"
+            title="Switch color theme"
+          >
+            Theme
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="container main-content" aria-live="polite">
+      <div class="loading-state">Loading game library…</div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span id="footer-meta">File-first game catalog</span>
+        <div class="footer-links">
+          <a href="https://www.youtube.com/@ChannelGWD" target="_blank" rel="noopener noreferrer">
+            YouTube @ChannelGWD
+          </a>
+          <a
+            href="https://github.com/thedavidweng/playlog"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub Repository
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="game-dialog" class="game-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell" id="dialog-content"></div>
+    </dialog>
+
+    <script type="module" src="/src/web/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+[tools]
+bun = "1.5"
+hk = "2"
+"github:jdx/arbitre" = "3"
+zizmor = "1"
+
+[hooks]
+postinstall = "hk install --mise"
+
+[tasks.check]
+run = "bun run check"
+
+[tasks.validate-data]
+run = "bun run validate:data"
+
+[tasks.test]
+run = "bun test"
+
+[tasks.build]
+run = "bun run build"
+
+[tasks.sync-steam]
+run = "bun run src/cli/index.ts sync steam"
+
+[tasks.sync-youtube]
+run = "bun run src/cli/index.ts sync youtube"
+
+[tasks.sync-metadata]
+run = "bun run src/cli/index.ts sync metadata"
+
+[tasks.lint-workflows]
+run = """
+arbitre --profile default .github/workflows/*.yml
+zizmor --no-online-audits .github/workflows
+"""
+
+[tasks.conventions]
+run = "bash scripts/check-conventions.sh ."
+
+[tasks.gate]
+run = ["mise run check ::: validate-data ::: test ::: build ::: lint-workflows ::: conventions"]

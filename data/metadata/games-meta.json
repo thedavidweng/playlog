@@ -1,0 +1,295 @@
+{
+  "updatedAt": "2026-12-31T08:47:14.320Z",
+  "games": {
+    "a-way-out": {
+      "steamAppId": 1222700,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222700/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222700/header.jpg"
+    },
+    "ace-combat-7-skies-unknown": {
+      "steamAppId": 502500,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502500/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/502500/header.jpg"
+    },
+    "ace-combat-8-wings-of-theve": {
+      "steamAppId": 2288340,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2288340/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2288340/header.jpg"
+    },
+    "another-crabs-treasure": {
+      "steamAppId": 1887840,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/header.jpg"
+    },
+    "assassins-creed-mirage": {
+      "steamAppId": 3035570,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035570/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035570/header.jpg"
+    },
+    "avatar-frontiers-of-pandora": {
+      "steamAppId": 2840770,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840770/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840770/header.jpg"
+    },
+    "battlebit-remastered": {
+      "steamAppId": 671860,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/671860/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/671860/header.jpg"
+    },
+    "battlefield-3": {
+      "steamAppId": 1238820,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238820/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238820/header.jpg"
+    },
+    "battlefield-redsec": {
+      "steamAppId": 3028330,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3028330/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3028330/header.jpg"
+    },
+    "battlefield-v": {
+      "steamAppId": 1238810,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238810/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238810/header.jpg"
+    },
+    "beat-saber": {
+      "steamAppId": 620980,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620980/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620980/header.jpg"
+    },
+    "call-of-duty-black-ops-6": {
+      "steamAppId": 4384550,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4384550/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4384550/header.jpg"
+    },
+    "call-of-duty-black-ops-7": {
+      "steamAppId": 3606480,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3606480/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3606480/header.jpg"
+    },
+    "call-of-duty-black-ops-cold-war": {
+      "steamAppId": 1985810,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1985810/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1985810/header.jpg"
+    },
+    "call-of-duty-infinite-warfare": {
+      "steamAppId": 292730,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292730/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292730/header.jpg"
+    },
+    "call-of-duty-modern-warfare-4": {
+      "steamAppId": 4435490,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/header.jpg"
+    },
+    "call-of-duty-modern-warfare-iii": {
+      "steamAppId": 3595270,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3595270/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3595270/header.jpg"
+    },
+    "call-of-duty-wwii": {
+      "steamAppId": 476600,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/476600/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/476600/header.jpg"
+    },
+    "cooking-clash": {
+      "steamAppId": 3399680,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3399680/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3399680/header.jpg"
+    },
+    "destroy-all-humans": {
+      "steamAppId": 803330,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/803330/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/803330/header.jpg"
+    },
+    "dispatch": {
+      "steamAppId": 2592160,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2592160/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg"
+    },
+    "dungeons-of-eternity": {
+      "steamAppId": 3189340,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3189340/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3189340/header.jpg"
+    },
+    "dynasty-warriors-origins": {
+      "steamAppId": 2384580,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2384580/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2384580/header.jpg"
+    },
+    "eleven-table-tennis": {
+      "steamAppId": 488310,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/488310/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/488310/header.jpg"
+    },
+    "elven-assassin": {
+      "steamAppId": 503770,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/503770/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/503770/header.jpg"
+    },
+    "grid-legends": {
+      "steamAppId": 1307710,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307710/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307710/header.jpg"
+    },
+    "halo-campaign-evolved": {
+      "steamAppId": 2806050,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2806050/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2806050/header.jpg"
+    },
+    "halo-reach": {
+      "steamAppId": 1064220,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1064220/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1064220/header.jpg"
+    },
+    "hellblade-senuas-sacrifice": {
+      "steamAppId": 414340,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/414340/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/414340/header.jpg"
+    },
+    "hi-fi-rush": {
+      "steamAppId": 1817230,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/header.jpg"
+    },
+    "human-fall-flat-vr": {
+      "steamAppId": 2777220,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2777220/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2777220/header.jpg"
+    },
+    "it-takes-two": {
+      "steamAppId": 1426210,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg"
+    },
+    "job-simulator": {
+      "steamAppId": 448280,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448280/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448280/header.jpg"
+    },
+    "like-a-dragon-gaiden-the-man-who-erased-his-name": {
+      "steamAppId": 2375550,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2375550/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2375550/header.jpg"
+    },
+    "like-a-dragon-infinite-wealth": {
+      "steamAppId": 2072450,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/header.jpg"
+    },
+    "love-is-all-around": {
+      "steamAppId": 2322560,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322560/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322560/header.jpg"
+    },
+    "marvels-guardians-of-the-galaxy": {
+      "steamAppId": 1088850,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/header.jpg"
+    },
+    "minecraft-dungeons": {
+      "steamAppId": 1672970,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672970/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672970/header.jpg"
+    },
+    "mixtape": {
+      "steamAppId": 2582320,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/header.jpg"
+    },
+    "need-for-speed-heat": {
+      "steamAppId": 1222680,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/header.jpg"
+    },
+    "overcooked": {
+      "steamAppId": 448510,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/header.jpg"
+    },
+    "pistol-whip": {
+      "steamAppId": 1079800,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1079800/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1079800/header.jpg"
+    },
+    "red-dead-redemption": {
+      "steamAppId": 2668510,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2668510/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg"
+    },
+    "red-dead-redemption-2": {
+      "steamAppId": 1174180,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg"
+    },
+    "red-matter": {
+      "steamAppId": 966680,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/966680/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/966680/header.jpg"
+    },
+    "red-matter-2": {
+      "steamAppId": 2081470,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2081470/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2081470/header.jpg"
+    },
+    "sifu": {
+      "steamAppId": 2138710,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg"
+    },
+    "split-fiction": {
+      "steamAppId": 2001120,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg"
+    },
+    "star-wars-battlefront": {
+      "steamAppId": 1237980,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237980/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237980/header.jpg"
+    },
+    "star-wars-battlefront-ii": {
+      "steamAppId": 1237950,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237950/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237950/header.jpg"
+    },
+    "the-house-of-the-dead-remake": {
+      "steamAppId": 1694600,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1694600/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1694600/header.jpg"
+    },
+    "the-lord-of-the-rings-gollum": {
+      "steamAppId": 1265780,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1265780/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1265780/header.jpg"
+    },
+    "the-werecleaner": {
+      "steamAppId": 2795000,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2795000/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2795000/header.jpg"
+    },
+    "titanfall-2": {
+      "steamAppId": 1237970,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/header.jpg"
+    },
+    "ultimate-chicken-horse": {
+      "steamAppId": 386940,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/386940/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/386940/header.jpg"
+    },
+    "vampire-survivors": {
+      "steamAppId": 1794680,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg"
+    },
+    "wolfenstein-the-new-order": {
+      "steamAppId": 201810,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201810/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201810/header.jpg"
+    },
+    "zenless-zone-zero": {
+      "steamAppId": 4162040,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4162040/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4162040/header.jpg"
+    }
+  }
+}
