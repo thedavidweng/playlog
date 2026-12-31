@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import { buildCatalog } from '../lib/catalog'
 import { validateDataDir } from '../lib/validate'
 import type { Ownership, SyncMode } from '../types'
+import { type CsvFormat, type CsvScope, exportCsv } from './export-csv'
 import { importSource } from './import-source'
 import { migrateNotionExport } from './migrate-notion'
 import { syncAmazon } from './sync-amazon'
@@ -56,6 +57,24 @@ async function main(): Promise<void> {
       const { catalog, unmatchedVideos } = await buildCatalog(DATA_DIR)
       await mkdir(join(ROOT, 'public/data'), { recursive: true })
       await Bun.write(OUT_CATALOG, `${JSON.stringify(catalog)}\n`)
+      await exportCsv(
+        DATA_DIR,
+        'backloggd',
+        join(ROOT, 'public/data/playlog-backloggd.csv'),
+        'core',
+      )
+      await exportCsv(
+        DATA_DIR,
+        'infinite-backlog',
+        join(ROOT, 'public/data/playlog-infinite-backlog.csv'),
+        'core',
+      )
+      await exportCsv(
+        DATA_DIR,
+        'infinite-backlog',
+        join(ROOT, 'public/data/playlog-switch-retro.csv'),
+        'switch-retro',
+      )
       console.log(
         `built catalog: ${catalog.summary.uniqueGames} games (${catalog.summary.totalCopies} copies), ` +
           `${catalog.summary.matchedRecordings}/${catalog.summary.totalRecordings} videos linked ` +
@@ -230,6 +249,18 @@ async function main(): Promise<void> {
         getFlag(rest, '--account'),
         (getFlag(rest, '--ownership') as Ownership | undefined) ?? 'owned',
       )
+      return
+    }
+    case 'export-csv': {
+      const format = ((getFlag(allArgs, '--format') ?? sub) || 'backloggd') as CsvFormat
+      if (!['backloggd', 'infinite-backlog', 'howlongtobeat'].includes(format)) {
+        throw new Error(
+          'Usage: playlog export-csv [--format backloggd|infinite-backlog|howlongtobeat] [--scope core|switch-retro|all] [--out path.csv]',
+        )
+      }
+      const scope = (getFlag(allArgs, '--scope') ?? 'core') as CsvScope
+      const outPath = getFlag(allArgs, '--out') ?? join(ROOT, `public/data/playlog-${format}.csv`)
+      await exportCsv(DATA_DIR, format, outPath, scope)
       return
     }
     case 'migrate-notion': {

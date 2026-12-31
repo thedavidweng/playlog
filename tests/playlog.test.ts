@@ -3,6 +3,7 @@ import { mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
+import { renderGamesCsv } from '../src/cli/export-csv'
 import { mapRaAwardToStatus } from '../src/cli/sync-retroachievements'
 import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
@@ -268,5 +269,58 @@ describe('bilingual title display', () => {
         'zh',
       ),
     ).toBe('哈迪斯')
+  })
+})
+
+describe('CSV backup exports', () => {
+  test('renders Backloggd and Infinite Backlog CSV formats with scope filtering', () => {
+    const games = [
+      {
+        slug: 'hades',
+        title: 'Hades',
+        titleEn: 'Hades',
+        titleZh: '哈迪斯',
+        platforms: ['nintendo-switch', 'steam'] as const,
+        copies: [
+          {
+            title: 'Hades',
+            platform: 'nintendo-switch' as const,
+            account: 'Switch-JP',
+            ownership: 'physical' as const,
+          },
+          {
+            title: 'Hades',
+            platform: 'steam' as const,
+            account: 'Steam-CN',
+            ownership: 'owned' as const,
+            playtimeMinutes: 120,
+          },
+        ],
+        primaryOwnership: 'physical' as const,
+        status: 'completed' as const,
+        tags: [],
+        playtimeMinutes: 120,
+        genres: [],
+        recordings: [],
+        playlists: [],
+        recordingDurationSec: 0,
+      },
+    ]
+
+    const backloggd = renderGamesCsv(
+      games as unknown as Parameters<typeof renderGamesCsv>[0],
+      'backloggd',
+      'core',
+    )
+    expect(backloggd).toContain('Name,Platform,Status,Rating,Review,Hours,LastPlayed')
+    expect(backloggd).toContain('Hades,Nintendo Switch; PC (Steam),Played,,,2.0,')
+
+    const switchOnly = renderGamesCsv(
+      games as unknown as Parameters<typeof renderGamesCsv>[0],
+      'infinite-backlog',
+      'switch-retro',
+    )
+    expect(switchOnly).toContain('Hades,哈迪斯,Nintendo Switch,Switch-JP,physical,Completed')
+    expect(switchOnly).not.toContain('Steam-CN')
   })
 })

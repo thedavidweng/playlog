@@ -3,5 +3,5 @@
 .claude/skills
 node_modules/
 dist/
-public/data/catalog.json
+public/data/
 *.log
