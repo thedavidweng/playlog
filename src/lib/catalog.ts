@@ -231,14 +231,28 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
   }
 
   for (const copy of allCopies) {
-    const expandedTargets = bundleExpansionIndex.get(normalizeKey(cleanTitle(copy.title)))
+    const cleanNorm = normalizeKey(cleanTitle(copy.title))
+    const expandedTargets = bundleExpansionIndex.get(cleanNorm)
     if (expandedTargets && expandedTargets.length > 0) {
       for (const targetTitle of expandedTargets) {
         const acc = ensureGame(targetTitle)
-        acc.copies.push({
-          ...copy,
-          note: copy.note ? `${copy.note} (via ${copy.title})` : `Via ${copy.title}`,
-        })
+        const isSelf = normalizeKey(targetTitle) === cleanNorm
+        acc.copies.push(
+          isSelf
+            ? copy
+            : {
+                ...copy,
+                note: copy.note ? `${copy.note} (via ${copy.title})` : `Via ${copy.title}`,
+              },
+        )
+        if (
+          isSelf &&
+          copy.platform === 'steam' &&
+          copy.externalId &&
+          /^\d+$/.test(copy.externalId)
+        ) {
+          acc.steamAppId ??= Number(copy.externalId)
+        }
       }
       continue
     }

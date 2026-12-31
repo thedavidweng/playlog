@@ -19,3 +19,57 @@ games:
     title: "A Summer in the Northeast of China"
     titleEn: "A Summer in the Northeast of China"
     titleZh: "东北之夏"
+  astral-chain:
+    manualCopies:
+      - title: "Astral Chain"
+        platform: nintendo-switch
+        account: Switch-Physical
+        ownership: physical
+  kirby-star-allies:
+    manualCopies:
+      - title: "Kirby Star Allies"
+        platform: nintendo-switch
+        account: Switch-Physical
+        ownership: physical
+  luigis-mansion-3:
+    manualCopies:
+      - title: "Luigi's Mansion 3"
+        platform: nintendo-switch
+        account: Switch-Physical
+        ownership: physical
+  super-mario-galaxy:
+    manualCopies:
+      - title: "Super Mario Galaxy"
+        platform: nintendo-switch
+        account: Switch-Physical
+        ownership: physical
+  super-mario-galaxy-2:
+    manualCopies:
+      - title: "Super Mario Galaxy 2"
+        platform: nintendo-switch
+        account: Switch-Physical
+        ownership: physical
+  dragon-quest-xi-echoes-of-an-elusive-age:
+    manualCopies:
+      - title: "Dragon Quest XI: Echoes of an Elusive Age"
+        platform: nintendo-switch
+        account: Switch-Physical
+        ownership: physical
+  jojos-bizarre-adventure-all-star-battle-r:
+    manualCopies:
+      - title: "JoJo's Bizarre Adventure: All-Star Battle R"
+        platform: nintendo-switch
+        account: Switch-Physical
+        ownership: physical
+  super-mario-bros-wonder:
+    manualCopies:
+      - title: "Super Mario Bros. Wonder"
+        platform: nintendo-switch
+        account: Switch-Physical
+        ownership: physical
+  mario-party-superstars:
+    manualCopies:
+      - title: "Mario Party Superstars"
+        platform: nintendo-switch
+        account: Switch-Physical
+        ownership: physical
