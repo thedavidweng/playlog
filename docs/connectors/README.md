@@ -14,8 +14,9 @@ All major platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.y
 | GOG | GOG Galaxy OAuth + `embed.gog.com` | `data/sources/gog.json` | `GOG_REFRESH_TOKEN` | Auto-rotated & written back to `bws` |
 | Amazon Games | `imLinguin/nile` (`mise` prebuilt) | `data/sources/amazon-luna.json` | `AMAZON_NILE_USER_JSON` | Auto-rotated & written back to `bws` |
 | Nintendo Switch playtime | `pynintendoparental` (`uvx`) | `data/sources/nintendo-switch.json` | `NINTENDO_PARENTAL_SESSION_TOKEN` | Long-lived session token |
+| RetroAchievements | Official RetroAchievements Web API | `data/sources/retro.json` | `RETROACHIEVEMENTS_API_KEY`, `RETROACHIEVEMENTS_USERNAME` | Static |
 | YouTube `@ChannelGWD` | Official YouTube Data API v3 | `data/sources/youtube-gwd.json` | `YOUTUBE_API_KEY` | Static |
-| Non-Steam cover metadata | Steam Store public search | `data/metadata/games-meta.json` | None | None |
+| Non-Steam cover metadata | Steam Store + SteamGridDB v2 | `data/metadata/games-meta.json` | `STEAMGRIDDB_API_KEY` (optional) | Static |
 | Switch 5-region eShop / EA / Ubisoft | Local browser / manual import | `data/sources/*.json` | Human logins in `bw` only | On-demand |
 
 ## BWS & GitHub Actions Setup
@@ -49,6 +50,8 @@ Run each bootstrap once on your workstation and save the output into BWS project
   Sign in at `playstation.com`, open `https://ca.account.sony.com/api/v1/ssocookie`, and save `{"npsso":"<64-char-token>"}` as `PSN_AUTH_JSON` (first sync automatically exchanges it for a refresh token and updates `bws`).
 - **Nintendo Switch playtime** (`NINTENDO_PARENTAL_SESSION_TOKEN`):
   Generate a Nintendo Account `session_token` via `uvx --with pynintendoparental python3` interactive login and save it to `NINTENDO_PARENTAL_SESSION_TOKEN`.
+- **RetroAchievements** (`RETROACHIEVEMENTS_API_KEY`, `RETROACHIEVEMENTS_USERNAME`): copy your Web API Key from <https://retroachievements.org/settings> and store your public username alongside it.
+- **SteamGridDB** (`STEAMGRIDDB_API_KEY`): copy your API key from <https://www.steamgriddb.com/profile/preferences/api> for 600×900 vertical covers on non-Steam titles.
 - **Xbox** (`OPENXBL_API_KEY`): sign in at <https://xbl.io/> and copy the free API key.
 - **Steam Web API** (`STEAM_API_KEY`, `STEAM_ACCOUNT_MAP_JSON`) & **YouTube** (`YOUTUBE_API_KEY`): see [steam.md](steam.md) and [youtube.md](youtube.md).
 

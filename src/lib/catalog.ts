@@ -433,6 +433,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       lastPlayedAt = maxDate(lastPlayedAt, c.lastPlayedAt)
       acquiredAt = minDate(acquiredAt, c.acquiredAt)
       if (c.statusHint === 'playing') statusHint = 'playing'
+      else if (c.statusHint === 'completed' && statusHint !== 'playing') statusHint = 'completed'
     }
 
     const recordings = [...acc.recordings].sort((a, b) =>

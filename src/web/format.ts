@@ -7,6 +7,7 @@ export const PLATFORM_LABELS: Record<Platform, string> = {
   xbox: 'Xbox',
   'nintendo-switch': 'Switch',
   playstation: 'PlayStation',
+  retro: 'Retro',
   'amazon-luna': 'Luna',
   ea: 'EA',
   ubisoft: 'Ubisoft',

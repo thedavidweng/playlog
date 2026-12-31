@@ -11,6 +11,7 @@ import { syncEpic } from './sync-epic'
 import { authGog, syncGog } from './sync-gog'
 import { syncMetadata } from './sync-metadata'
 import { syncPsn } from './sync-psn'
+import { syncRetroAchievements } from './sync-retroachievements'
 import { syncSteam } from './sync-steam'
 import { authSteamFamily, syncSteamFamily } from './sync-steam-family'
 import { syncSwitch } from './sync-switch'
@@ -123,6 +124,7 @@ async function main(): Promise<void> {
         gog: () => syncGog(DATA_DIR),
         amazon: () => syncAmazon(DATA_DIR),
         switch: () => syncSwitch(DATA_DIR),
+        retroachievements: () => syncRetroAchievements(DATA_DIR),
         youtube: () => syncYouTube(DATA_DIR, getFlag(rest, '--from-raw')),
         metadata: () => syncMetadata(DATA_DIR, Number(getFlag(rest, '--limit') ?? 60)),
       }
@@ -181,6 +183,14 @@ async function main(): Promise<void> {
             Boolean(process.env.NINTENDO_PARENTAL_SESSION_TOKEN),
             'NINTENDO_PARENTAL_SESSION_TOKEN unset',
             () => syncSwitch(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'retroachievements',
+            Boolean(
+              process.env.RETROACHIEVEMENTS_API_KEY && process.env.RETROACHIEVEMENTS_USERNAME,
+            ),
+            'RETROACHIEVEMENTS_API_KEY or RETROACHIEVEMENTS_USERNAME unset',
+            () => syncRetroAchievements(DATA_DIR),
           ),
           await runOptionalSync(
             'youtube',
