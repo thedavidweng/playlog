@@ -13,12 +13,15 @@ interface GogTokenResponse {
   refresh_token: string
 }
 
-interface GogOwnedResponse {
-  owned?: number[]
+interface GogFilteredProduct {
+  id?: number
+  title?: string
+  isGame?: boolean
 }
 
-interface GogGameDetails {
-  title?: string
+interface GogFilteredProductsResponse {
+  totalPages?: number
+  products?: GogFilteredProduct[]
 }
 
 export async function syncGog(dataDir: string): Promise<void> {
@@ -41,11 +44,24 @@ export async function syncGog(dataDir: string): Promise<void> {
   }
 
   const headers = { Authorization: `Bearer ${tokens.access_token}` }
-  const ownedRes = await fetch('https://embed.gog.com/user/data/games', { headers })
-  if (!ownedRes.ok) {
-    throw new Error(`GOG owned games fetch failed: ${ownedRes.status}`)
+  const products: GogFilteredProduct[] = []
+  let page = 1
+  let totalPages = 1
+  while (page <= totalPages) {
+    const res = await fetch(
+      `https://embed.gog.com/account/getFilteredProducts?mediaType=1&page=${page}`,
+      { headers },
+    )
+    if (!res.ok) {
+      throw new Error(`GOG library page ${page} fetch failed: ${res.status}`)
+    }
+    const data = (await res.json()) as GogFilteredProductsResponse
+    totalPages = Math.max(1, data.totalPages ?? 1)
+    for (const product of data.products ?? []) {
+      if (product.isGame !== false) products.push(product)
+    }
+    page += 1
   }
-  const ownedIds = ((await ownedRes.json()) as GogOwnedResponse).owned ?? []
 
   const outPath = join(dataDir, 'sources/gog.json')
   const existing: SourceCopy[] = (await Bun.file(outPath).exists())
@@ -59,25 +75,22 @@ export async function syncGog(dataDir: string): Promise<void> {
     else withoutId.push(item)
   }
 
-  let newlyFetched = 0
+  let newlyAdded = 0
   const synced: SourceCopy[] = []
+  const seenIds = new Set<string>()
   const seenTitles = new Set<string>()
 
-  for (const rawId of ownedIds) {
-    const id = String(rawId)
+  for (const product of products) {
+    const id = product.id !== undefined ? String(product.id) : ''
+    const title = product.title?.trim() ?? ''
+    if (!id || !title || seenIds.has(id)) continue
+    seenIds.add(id)
     const prev = byId.get(id)
     if (prev) {
-      synced.push(prev)
-      seenTitles.add(prev.title.toLowerCase())
+      synced.push({ ...prev, title })
+      seenTitles.add(title.toLowerCase())
       continue
     }
-    const detailRes = await fetch(`https://embed.gog.com/account/gameDetails/${id}.json`, {
-      headers,
-    })
-    if (!detailRes.ok) continue
-    const details = (await detailRes.json()) as GogGameDetails
-    const title = details.title?.trim()
-    if (!title) continue
     const matchedLegacy = withoutId.find((i) => i.title.toLowerCase() === title.toLowerCase())
     const copy: SourceCopy = {
       title,
@@ -91,8 +104,7 @@ export async function syncGog(dataDir: string): Promise<void> {
     if (matchedLegacy?.price) copy.price = matchedLegacy.price
     synced.push(copy)
     seenTitles.add(title.toLowerCase())
-    newlyFetched += 1
-    await Bun.sleep(100)
+    newlyAdded += 1
   }
 
   const keptLegacy = withoutId.filter((i) => !seenTitles.has(i.title.toLowerCase()))
@@ -111,7 +123,7 @@ export async function syncGog(dataDir: string): Promise<void> {
   await mkdir(join(dataDir, 'sources'), { recursive: true })
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
   console.log(
-    `synced gog: ${ownedIds.length} owned IDs (${newlyFetched} details fetched, total ${merged.length})`,
+    `synced gog: ${synced.length} games across ${totalPages} page(s) (${newlyAdded} new, total ${merged.length})`,
   )
 }
 
