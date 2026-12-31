@@ -798,11 +798,28 @@ select {
 }
 
 .dialog-title {
-  margin: 0 0 8px;
+  margin: 0 0 4px;
   font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.2;
+}
+
+.dialog-subtitle {
+  margin: 0 0 10px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.table-subtitle {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.pill-muted {
+  opacity: 0.75;
+  border-style: dashed;
 }
 
 .dialog-stats {

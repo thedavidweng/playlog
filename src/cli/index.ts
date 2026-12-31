@@ -194,8 +194,12 @@ async function main(): Promise<void> {
           ),
           await runOptionalSync(
             'youtube',
-            Boolean(process.env.YOUTUBE_API_KEY),
-            'YOUTUBE_API_KEY unset',
+            Boolean(
+              process.env.YOUTUBE_OAUTH_JSON ||
+              process.env.YOUTUBE_API_KEY ||
+              (process.env.YUTU_CREDENTIAL && process.env.YUTU_CACHE_TOKEN),
+            ),
+            'YOUTUBE_OAUTH_JSON and YOUTUBE_API_KEY unset',
             () => syncYouTube(DATA_DIR),
           ),
           await runOptionalSync('metadata', true, '', () =>

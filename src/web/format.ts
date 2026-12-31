@@ -1,43 +1,12 @@
-import type { Ownership, Platform, PlayStatus } from '../types'
+import type { Lang } from './i18n'
+import { UI_COPY } from './i18n'
 
-export const PLATFORM_LABELS: Record<Platform, string> = {
-  steam: 'Steam',
-  epic: 'Epic',
-  gog: 'GOG',
-  xbox: 'Xbox',
-  'nintendo-switch': 'Switch',
-  playstation: 'PlayStation',
-  retro: 'Retro',
-  'amazon-luna': 'Luna',
-  ea: 'EA',
-  ubisoft: 'Ubisoft',
-  other: 'Other',
-}
-
-export const OWNERSHIP_LABELS: Record<Ownership, string> = {
-  owned: 'Owned',
-  physical: 'Physical',
-  game_key_card: 'Game-Key Card',
-  free_claim: 'Free Claim',
-  family_shared: 'Family Shared',
-  subscription: 'Subscription',
-  recorded_only: 'Recorded',
-}
-
-export const STATUS_LABELS: Record<PlayStatus, string> = {
-  playing: 'Playing',
-  completed: 'Completed',
-  backlog: 'Backlog',
-  shelved: 'Shelved',
-  dropped: 'Dropped',
-  wishlist: 'Wishlist',
-}
-
-export function formatHours(minutes: number): string {
-  if (minutes <= 0) return '0 h'
+export function formatHours(minutes: number, lang: Lang = 'en'): string {
+  const unit = UI_COPY[lang].hoursUnit
+  if (minutes <= 0) return `0 ${unit}`
   const hours = minutes / 60
-  if (hours < 10) return `${hours.toFixed(1)} h`
-  return `${Math.round(hours).toLocaleString()} h`
+  if (hours < 10) return `${hours.toFixed(1)} ${unit}`
+  return `${Math.round(hours).toLocaleString()} ${unit}`
 }
 
 export function formatDurationSec(seconds?: number): string {
@@ -51,10 +20,11 @@ export function formatDurationSec(seconds?: number): string {
   return `${m}:${String(s).padStart(2, '0')}`
 }
 
-export function formatTotalRecordingHours(seconds: number): string {
+export function formatTotalRecordingHours(seconds: number, lang: Lang = 'en'): string {
+  const unit = UI_COPY[lang].hoursUnit
   const hours = seconds / 3600
-  if (hours < 10) return `${hours.toFixed(1)} h`
-  return `${Math.round(hours).toLocaleString()} h`
+  if (hours < 10) return `${hours.toFixed(1)} ${unit}`
+  return `${Math.round(hours).toLocaleString()} ${unit}`
 }
 
 export function formatShortDate(iso?: string): string {

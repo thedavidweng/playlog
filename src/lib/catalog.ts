@@ -332,6 +332,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
           title: video.title,
           url: video.url,
           kind: video.kind,
+          privacyStatus: video.privacyStatus,
           durationSec: video.durationSec,
           date,
           playlistTitles: plTitles,
@@ -359,6 +360,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
             gameTitle: targetAcc.title,
             title: video.title,
             url: video.url,
+            privacyStatus: video.privacyStatus,
             durationSec: video.durationSec,
           })
         }
@@ -460,6 +462,8 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
     games.push({
       slug: acc.slug,
       title: curatedEntry?.title ?? acc.title,
+      titleEn: curatedEntry?.titleEn ?? meta?.titleEn,
+      titleZh: curatedEntry?.titleZh ?? meta?.titleZh,
       platforms,
       copies: acc.copies.sort((a, b) =>
         `${a.platform}:${a.account}`.localeCompare(`${b.platform}:${b.account}`),
@@ -501,6 +505,16 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
     return a.title.localeCompare(b.title)
   })
 
+  const gameLookup = new Map(games.map((g) => [g.slug, g]))
+  for (const item of activity) {
+    if (!item.slug) continue
+    const g = gameLookup.get(item.slug)
+    if (!g) continue
+    item.gameTitle = g.title
+    item.gameTitleEn = g.titleEn
+    item.gameTitleZh = g.titleZh
+  }
+
   activity.sort((a, b) => b.date.localeCompare(a.date))
 
   const catalog: Catalog = {
@@ -526,7 +540,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
     },
     sources: sourceSummaries,
     games,
-    activity: activity.slice(0, 250),
+    activity,
     unmatchedVideoCount: unmatchedVideos.length,
   }
 

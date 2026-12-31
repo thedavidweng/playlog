@@ -8,7 +8,7 @@ const EDITION_PATTERNS: RegExp[] = [
 const VIDEO_DATE_RE = /\b(20\d{2}-\d{2}-\d{2})\b/
 const VIDEO_PART_RE = /\s+(?:pt\.?\s*\d+|part\s*\d+|ep\.?\s*\d+|#\d+).*$/i
 const VIDEO_MODE_SUFFIX_RE =
-  /\s+(?:demo|beta|open beta|playtest|trial|dmz|campaign|co-?op|multiplayer|zombies|warzone|xbox|ios|clips?|edited|raw|vod|stream|livestream|live|highlights?|trailer|benchmark|test|\+)$/i
+  /\s+(?:demo|beta|open beta|playtest|trial|dmz|campaign|co-?op|multiplayer|(?<!vs\.\s)zombies|warzone|xbox|ios|clips?|edited|raw|vod|stream|livestream|live|highlights?|trailer|benchmark|test|\+)$/i
 const PLAYLIST_SUFFIX_RE = /\s*[—–-]\s*(?:clips?|edited|highlights?|vods?|streams?|full)$/i
 
 export function cleanTitle(raw: string): string {

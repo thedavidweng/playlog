@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark light" />
     <title>Playlog — Game Library &amp; Recordings</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta
       name="description"
       content="Personal game library, playtime tracker, and @ChannelGWD gameplay recording archive."
@@ -18,7 +19,7 @@
           <span class="brand-mark" aria-hidden="true"></span>
           <span class="brand-name">playlog</span>
         </a>
-        <nav class="nav" aria-label="Primary">
+        <nav class="nav" id="primary-nav" aria-label="Primary navigation">
           <button type="button" class="nav-btn" data-tab="overview" aria-current="page">
             Overview
           </button>
@@ -35,6 +36,15 @@
           >
             @ChannelGWD
           </a>
+          <button
+            type="button"
+            class="icon-btn"
+            id="lang-toggle"
+            aria-label="Switch language to Chinese"
+            title="Switch language to Chinese"
+          >
+            中文
+          </button>
           <button
             type="button"
             class="icon-btn"
@@ -60,6 +70,7 @@
             YouTube @ChannelGWD
           </a>
           <a
+            id="footer-repo-link"
             href="https://github.com/thedavidweng/playlog"
             target="_blank"
             rel="noopener noreferrer"
