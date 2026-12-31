@@ -1,145 +1,280 @@
 {
   "source": "ea",
-  "syncedAt": "2026-12-31T08:45:52.620Z",
-  "syncMode": "notion-migration",
+  "syncedAt": "2026-12-31T23:42:16.867554Z",
+  "syncMode": "local-browser",
   "items": [
     {
       "title": "Apex Legends",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
+      "externalId": "Origin.OFR.50.0002694",
       "acquiredAt": "2019-02-07",
-      "note": "EA 订单历史 $0，免费游戏。EA ID TheMarcusPierce。"
+      "playtimeMinutes": 7,
+      "lastPlayedAt": "2025-11-13"
     },
     {
       "title": "Battlefield 1",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "owned",
-      "acquiredAt": "2018-02-11",
-      "price": "$925.00",
-      "note": "EA 订单历史，Battlefield 1 and Titanfall 2 Ultimate Edition Bundle，页面显示 $925.00，币种符号未明，EA 唯一一笔付费游戏订单。EA ID TheMarcusPierce。"
+      "externalId": "Origin.OFR.50.0000557",
+      "acquiredAt": "2018-02-12",
+      "playtimeMinutes": 3256,
+      "price": "$925.00"
+    },
+    {
+      "title": "Battlefield 2042",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "subscription",
+      "externalId": "Origin.OFR.50.0004491",
+      "acquiredAt": "2023-12-19"
+    },
+    {
+      "title": "Battlefield 3 Limited Edition",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "subscription",
+      "externalId": "DR:224766400",
+      "acquiredAt": "2023-12-19",
+      "playtimeMinutes": 291,
+      "lastPlayedAt": "2023-12-19"
+    },
+    {
+      "title": "Battlefield 4",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "subscription",
+      "externalId": "OFB-EAST:109552316",
+      "acquiredAt": "2023-12-19",
+      "playtimeMinutes": 144
+    },
+    {
+      "title": "Battlefield Hardline Ultimate Edition",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "subscription",
+      "externalId": "Origin.OFR.50.0000846",
+      "acquiredAt": "2023-12-19"
+    },
+    {
+      "title": "Battlefield V",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0004662",
+      "acquiredAt": "2021-08-04",
+      "playtimeMinutes": 38,
+      "lastPlayedAt": "2023-12-19"
     },
     {
       "title": "Dead Space",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
-      "acquiredAt": "2018-02-13",
-      "note": "EA 订单历史 $0。EA ID TheMarcusPierce。"
+      "externalId": "OFB-EAST:109547519",
+      "acquiredAt": "2018-02-14"
+    },
+    {
+      "title": "Dead Space 2",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "OFB-EAST:55619",
+      "acquiredAt": "2022-05-12"
+    },
+    {
+      "title": "Dragon Age: Inquisition",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0001131",
+      "acquiredAt": "2023-04-07"
     },
     {
       "title": "Dungeon Keeper",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
-      "acquiredAt": "2016-10-06",
-      "note": "EA 订单历史 $0，页面中文名地城守護者。EA ID TheMarcusPierce。"
+      "externalId": "DR:231813000",
+      "acquiredAt": "2016-10-07"
     },
     {
-      "title": "Mass Effect 2",
+      "title": "GRID Legends",
       "platform": "ea",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "acquiredAt": "2017-01-15",
-      "note": "EA 订单历史 $0。另有 Mass Effect 2 和 Mass Effect 3 DLC 同捆包。EA ID TheMarcusPierce。"
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0004676",
+      "acquiredAt": "2022-07-13"
+    },
+    {
+      "title": "Madden NFL 22",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0004851",
+      "acquiredAt": "2022-03-06"
+    },
+    {
+      "title": "Mass Effect 2 (2010)",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0005262",
+      "acquiredAt": "2023-05-10"
+    },
+    {
+      "title": "Mass Effect Legendary Edition",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0005033",
+      "acquiredAt": "2022-07-13"
     },
     {
       "title": "Medal of Honor Pacific Assault",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
-      "acquiredAt": "2017-05-20",
-      "note": "EA 订单历史 $0。EA ID TheMarcusPierce。"
+      "externalId": "Origin.OFR.50.0000357",
+      "acquiredAt": "2017-05-21"
+    },
+    {
+      "title": "Need for Speed Heat",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0003426",
+      "acquiredAt": "2022-07-13"
+    },
+    {
+      "title": "Need for Speed Hot Pursuit Remastered",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0004030",
+      "acquiredAt": "2021-12-02",
+      "playtimeMinutes": 356,
+      "lastPlayedAt": "2022-03-31"
     },
     {
       "title": "Need for Speed Most Wanted",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
+      "externalId": "OFB-EAST:52699",
       "acquiredAt": "2016-03-11",
-      "note": "EA 订单历史 $0。EA ID TheMarcusPierce。"
+      "playtimeMinutes": 581,
+      "lastPlayedAt": "2022-02-07"
     },
     {
       "title": "Nox",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
-      "acquiredAt": "2016-06-13",
-      "note": "EA 订单历史 $0。EA ID TheMarcusPierce。"
+      "externalId": "DR:235663500",
+      "acquiredAt": "2016-06-13"
     },
     {
       "title": "Peggle",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
-      "acquiredAt": "2018-05-02",
-      "note": "EA 订单历史 $0。EA ID TheMarcusPierce。"
+      "externalId": "Origin.OFR.50.0000461",
+      "acquiredAt": "2018-05-02"
     },
     {
       "title": "Plants vs. Zombies Game of the Year Edition",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
+      "externalId": "OFB-EAST:48217",
       "acquiredAt": "2017-12-14",
-      "note": "EA 订单历史 $0。EA ID TheMarcusPierce。"
+      "playtimeMinutes": 458,
+      "lastPlayedAt": "2023-02-13"
+    },
+    {
+      "title": "Plants vs. Zombies: Battle for Neighborville",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0004873",
+      "acquiredAt": "2022-04-02"
+    },
+    {
+      "title": "STAR WARS Jedi: Fallen Order",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0004852",
+      "acquiredAt": "2022-01-05"
+    },
+    {
+      "title": "STAR WARS: Squadrons",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "Origin.OFR.50.0003112",
+      "acquiredAt": "2021-10-06"
     },
     {
       "title": "SteamWorld Dig",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
-      "acquiredAt": "2017-09-10",
-      "note": "EA 订单历史 $0。EA ID TheMarcusPierce。"
+      "externalId": "Origin.OFR.50.0002355",
+      "acquiredAt": "2017-09-10"
     },
     {
       "title": "Syberia II",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
-      "acquiredAt": "2017-03-23",
-      "note": "EA 订单历史 $0。EA ID TheMarcusPierce。"
+      "externalId": "Origin.OFR.50.0001959",
+      "acquiredAt": "2017-03-18"
     },
     {
       "title": "Syndicate (1993)",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
-      "acquiredAt": "2021-08-08",
-      "note": "EA 订单历史 $0，2021-08-08 和 2021-08-12 三合一订单各出现一次。EA ID TheMarcusPierce。"
+      "externalId": "OFB-EAST:60531",
+      "acquiredAt": "2021-08-08"
     },
     {
       "title": "The Sims 4",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "free_claim",
-      "acquiredAt": "2019-05-21",
-      "note": "EA 订单历史 $0 免费领取，现为免费游戏。另有 Backyard Stuff 和 Romantic Garden Stuff 两个 DLC 包订单。EA ID TheMarcusPierce。"
+      "externalId": "OFB-EAST:109552299",
+      "acquiredAt": "2019-05-22"
     },
     {
-      "title": "Titanfall 2",
+      "title": "Titanfall 2 Deluxe Edition",
       "platform": "ea",
-      "account": "MarcusPierce",
+      "account": "TheMarcusPierce",
       "ownership": "owned",
-      "acquiredAt": "2018-02-11",
-      "price": "$925.00",
-      "note": "EA 订单历史，Battlefield 1 and Titanfall 2 Ultimate Edition Bundle，页面显示 $925.00，币种符号未明。EA ID TheMarcusPierce。"
+      "externalId": "Origin.OFR.50.0001455",
+      "acquiredAt": "2018-02-12",
+      "playtimeMinutes": 1581,
+      "lastPlayedAt": "2023-12-18"
     },
     {
-      "title": "Ultima Underworld II",
+      "title": "Ultima Underworld 1",
       "platform": "ea",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "acquiredAt": "2021-08-12",
-      "note": "EA 订单历史 $0，三合一订单。EA ID TheMarcusPierce。"
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "DR:235664900",
+      "acquiredAt": "2021-08-12"
     },
     {
-      "title": "Ultima Underworld",
+      "title": "Ultima Underworld 2",
       "platform": "ea",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "acquiredAt": "2021-08-12",
-      "note": "EA 订单历史 $0，三合一订单。EA ID TheMarcusPierce。"
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "DR:235665000",
+      "acquiredAt": "2021-08-12"
     }
   ]
 }

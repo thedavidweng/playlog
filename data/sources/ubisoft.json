@@ -1,25 +1,210 @@
 {
   "source": "ubisoft",
-  "syncedAt": "2026-12-31T08:45:52.620Z",
-  "syncMode": "notion-migration",
+  "syncedAt": "2026-12-31T23:41:17.631Z",
+  "syncMode": "ci",
   "items": [
     {
-      "title": "Assassin's Creed Odyssey Gold Edition",
+      "title": "Assassin's Creed Brotherhood",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "acquiredAt": "2022-05-24",
-      "price": "CN¥54.50",
-      "note": "Ubisoft Store 購買記錄，PC 數字版，CN¥54.50，Completed。Ubisoft 用戶名 TheMarcusPierce，地區 China，"
+      "externalId": "50f97655-c930-40fd-82c7-fb33fd024fec"
     },
     {
-      "title": "Tom Clancy's The Division 2 Standard Edition",
+      "title": "Assassin's Creed III",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "acquiredAt": "2020-02-12",
-      "price": "US$2.99",
-      "note": "Ubisoft Store 購買記錄，US$2.99，Completed。Ubisoft 用戶名 TheMarcusPierce，地區 China，"
+      "externalId": "4a1562a4-c4d2-4bc5-a85e-f3db588b0072"
+    },
+    {
+      "title": "Assassin's Creed III Remastered",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "cef8b16c-9250-45e8-8867-09f8b6f13489"
+    },
+    {
+      "title": "Assassin's Creed IV Black Flag",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "c8b3f1c6-a246-4ffe-a837-a49d6bb0ce52"
+    },
+    {
+      "title": "Assassin's Creed Mirage",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "1d5e4680-e410-432c-af6d-c50d7024ddd0"
+    },
+    {
+      "title": "Assassin's Creed Origins",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "bfd34091-6af6-4029-873b-ba7e036464fa"
+    },
+    {
+      "title": "Assassin's Creed Revelations",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "6f7367d5-031e-4a09-b12b-0c74817ef636"
+    },
+    {
+      "title": "Assassin's Creed Syndicate",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "9676c860-e256-4d60-b39a-26d114b125c3"
+    },
+    {
+      "title": "Assassin's Creed The Rebel Collection",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "eeb9886c-8b9d-4177-8a58-36c0fb3d6398"
+    },
+    {
+      "title": "Assassin's Creed Unity",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "6678eff0-1293-4f87-8c8c-06a4ca646068"
+    },
+    {
+      "title": "Assassin's Creed Valhalla",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "c4f15d67-1300-4e9e-bbe3-12e11a148e81"
+    },
+    {
+      "title": "Avatar: Frontiers of Pandora",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "18558d9c-a673-4197-a3dd-a2773d3236a8"
+    },
+    {
+      "title": "Far Cry 3 Blood Dragon",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "4bd0476b-acec-446d-b526-23a0209101ca"
+    },
+    {
+      "title": "For Honor",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "882ad5b5-f549-44a1-a434-c465d22fe4bf"
+    },
+    {
+      "title": "Ghost Recon Breakpoint",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "e5af8b3f-a867-4ed4-8804-229b50c9bb1f"
+    },
+    {
+      "title": "Ghost Recon Wildlands",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "429a8e76-f469-4b2e-9d74-c1b35ee0ddad"
+    },
+    {
+      "title": "Just Dance",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "1da01a17-3bc7-4b5d-aedd-70a0915089b0"
+    },
+    {
+      "title": "Just Dance 2022",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "041c03fa-1735-4ea7-b5fc-c16546d092ca"
+    },
+    {
+      "title": "Rainbow Six Extraction",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "c836bbda-7c0c-4b82-b0c2-b751b1843630"
+    },
+    {
+      "title": "Star Wars Outlaws - Free Demo",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "89280f66-895a-4d16-9cde-5e780b49f229"
+    },
+    {
+      "title": "Steep",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "a20f75db-9175-4df6-b1b3-ba42e291166c"
+    },
+    {
+      "title": "The Crew",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "ee2ed4a6-4d8c-4d20-8777-c6355c21666f"
+    },
+    {
+      "title": "Tom Clancy's Rainbow Six Siege",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "0d2ae42d-4c27-4cb7-af6c-2099062302bb"
+    },
+    {
+      "title": "Tom Clancy's The Division",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "6edd234a-abff-4e90-9aab-b9b9c6e49ff7"
+    },
+    {
+      "title": "Trials Rising",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "362c7c19-4792-4876-9cf9-2bc13f5e3746"
+    },
+    {
+      "title": "UNO",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "560554cc-10a7-462e-b87f-8aa3515cc344"
+    },
+    {
+      "title": "WATCH_DOGS",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "c8237ba1-f3a7-4a93-acb6-a23044c4f0cf"
+    },
+    {
+      "title": "WATCH_DOGS 2",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "8c8d9b22-498c-45e6-80da-7cd22787c9b3"
+    },
+    {
+      "title": "XDefiant",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "e3014688-25dd-4a03-ae5a-82e80eb5053c"
     }
   ]
 }
