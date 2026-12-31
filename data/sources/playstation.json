@@ -1,0 +1,87 @@
+{
+  "source": "playstation",
+  "syncedAt": "2026-12-31T10:13:36.429Z",
+  "syncMode": "ci",
+  "items": [
+    {
+      "title": "Ghost of Tsushima",
+      "platform": "playstation",
+      "account": "PSN-Main",
+      "ownership": "subscription",
+      "externalId": "PPSA05033_00",
+      "playtimeMinutes": 188,
+      "lastPlayedAt": "2024-02-11",
+      "acquiredAt": "2024-02-11"
+    },
+    {
+      "title": "Spotify",
+      "platform": "playstation",
+      "account": "PSN-Main",
+      "ownership": "owned",
+      "externalId": "PPSA05688_00",
+      "playtimeMinutes": 55,
+      "lastPlayedAt": "2025-01-01",
+      "acquiredAt": "2025-01-01"
+    },
+    {
+      "title": "Twitch",
+      "platform": "playstation",
+      "account": "PSN-Main",
+      "ownership": "owned",
+      "externalId": "PPSA01667_00",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2024-02-11",
+      "acquiredAt": "2024-02-11"
+    },
+    {
+      "title": "Unspottable",
+      "platform": "playstation",
+      "account": "PSN-Main",
+      "ownership": "owned",
+      "externalId": "CUSA27631_00",
+      "playtimeMinutes": 20,
+      "lastPlayedAt": "2025-01-01",
+      "acquiredAt": "2025-01-01"
+    },
+    {
+      "title": "YouTube",
+      "platform": "playstation",
+      "account": "PSN-Main",
+      "ownership": "owned",
+      "externalId": "PPSA01652_00",
+      "playtimeMinutes": 268,
+      "lastPlayedAt": "2025-01-01",
+      "acquiredAt": "2024-12-21"
+    },
+    {
+      "title": "グランツーリスモ７",
+      "platform": "playstation",
+      "account": "PSN-Main",
+      "ownership": "owned",
+      "externalId": "PPSA01318_00",
+      "playtimeMinutes": 41,
+      "lastPlayedAt": "2025-01-20",
+      "acquiredAt": "2025-01-01"
+    },
+    {
+      "title": "ホグワーツ・レガシー",
+      "platform": "playstation",
+      "account": "PSN-Main",
+      "ownership": "owned",
+      "externalId": "PPSA01593_00",
+      "playtimeMinutes": 70,
+      "lastPlayedAt": "2023-12-23",
+      "acquiredAt": "2023-12-23"
+    },
+    {
+      "title": "黒神話：悟空",
+      "platform": "playstation",
+      "account": "PSN-Main",
+      "ownership": "owned",
+      "externalId": "PPSA23226_00",
+      "playtimeMinutes": 188,
+      "lastPlayedAt": "2024-12-21",
+      "acquiredAt": "2024-09-30"
+    }
+  ]
+}

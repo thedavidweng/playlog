@@ -1,10 +1,14 @@
 {
-  "updatedAt": "2026-12-31T09:41:05.011Z",
+  "updatedAt": "2026-12-31T10:14:07.188Z",
   "games": {
     "a-way-out": {
       "steamAppId": 1222700,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222700/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222700/header.jpg"
+    },
+    "ace-combat-6": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/dddf3c81432b66702eb9aa3404e99fc5.png",
+      "releaseYear": 2007
     },
     "ace-combat-6-fires-of-liberation": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/dddf3c81432b66702eb9aa3404e99fc5.png",
@@ -20,6 +24,11 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2288340/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2288340/header.jpg"
     },
+    "alice-madness-returns": {
+      "steamAppId": 19680,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/19680/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/19680/header.jpg"
+    },
     "angry-birds-flock-party": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a654ee305bc41e098906b48bf7596a1c.png",
       "releaseYear": 2009
@@ -28,6 +37,25 @@
       "steamAppId": 1887840,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/header.jpg"
+    },
+    "arc-raiders-server-slam": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/676f7c781f1fffbdf22e2593b6a9e72f.png",
+      "releaseYear": 2022
+    },
+    "asphalt-8-airborne": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/1872e4656907fd944d624bc033901842.png"
+    },
+    "asphalt-xtreme": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/44231a91f82e4ca47526137784bd6392.png"
+    },
+    "assassins-creed-ii": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/30a53d130bbe822d676ababadbd3fffd.png",
+      "releaseYear": 2009
+    },
+    "assassins-creed-iv-black-flag": {
+      "steamAppId": 242050,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242050/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/242050/header.jpg"
     },
     "assassins-creed-liberation-remastered": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f418f47169fcf490f634d7cc325dd68e.png",
@@ -38,6 +66,11 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035570/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3035570/header.jpg"
     },
+    "assassins-creed-rogue": {
+      "steamAppId": 311560,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311560/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311560/header.jpg"
+    },
     "avatar-frontiers-of-pandora": {
       "steamAppId": 2840770,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840770/library_600x900.jpg",
@@ -47,6 +80,11 @@
       "steamAppId": 671860,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/671860/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/671860/header.jpg"
+    },
+    "battlefield-1": {
+      "steamAppId": 1238840,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238840/header.jpg"
     },
     "battlefield-3": {
       "steamAppId": 1238820,
@@ -90,6 +128,10 @@
       "steamAppId": 1985810,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1985810/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1985810/header.jpg"
+    },
+    "call-of-duty-black-ops-cold-war-xbox-series-x-s": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2c3dd8064e75cdf11bc22399ec427e08.png",
+      "releaseYear": 2020
     },
     "call-of-duty-infinite-warfare": {
       "steamAppId": 292730,
@@ -180,9 +222,18 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/503770/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/503770/header.jpg"
     },
+    "forager": {
+      "steamAppId": 751780,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/751780/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/751780/header.jpg"
+    },
     "fortnite": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/6c4d541fc68d426aa028bc05f38164d1.png",
       "releaseYear": 2017
+    },
+    "genshin-impact": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/17ac85cc7b94b7e29577acb5f9b38aa7.png",
+      "releaseYear": 2020
     },
     "ghost-of-tsushima": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/3e1a813196d7bfc007bedb02c7956842.png",
@@ -337,6 +388,11 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/header.jpg"
     },
+    "overcooked-2": {
+      "steamAppId": 728880,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728880/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728880/header.jpg"
+    },
     "party-animals": {
       "steamAppId": 1260320,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260320/library_600x900.jpg",
@@ -429,6 +485,10 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg"
     },
+    "spotify": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/bde1da07ce950a5092229e1cc652a1f0.png",
+      "releaseYear": 2008
+    },
     "star-wars-battlefront": {
       "steamAppId": 1237980,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237980/library_600x900.jpg",
@@ -490,10 +550,29 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379390/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379390/header.jpg"
     },
+    "trials-rising": {
+      "steamAppId": 641080,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/641080/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/641080/header.jpg"
+    },
+    "twitch": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/dbb0a6b8890a55f1e841d2aeedd85e95.png",
+      "releaseYear": 2011
+    },
     "ultimate-chicken-horse": {
       "steamAppId": 386940,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/386940/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/386940/header.jpg"
+    },
+    "unpacking": {
+      "steamAppId": 1135690,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135690/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135690/header.jpg"
+    },
+    "unspottable": {
+      "steamAppId": 1243960,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1243960/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1243960/header.jpg"
     },
     "vampire-survivors": {
       "steamAppId": 1794680,
@@ -509,9 +588,17 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201810/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201810/header.jpg"
     },
+    "xdefiant": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/70bb005c4acef5fc8195ca2c9644109a.png",
+      "releaseYear": 2024
+    },
     "yakuza-0": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/03435e70b2d275b16191f12f3b41df2f.png",
       "releaseYear": 2015
+    },
+    "youtube": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/890fd539b8e011d882413198ad295ff5.png",
+      "releaseYear": 2017
     },
     "zenless-zone-zero": {
       "steamAppId": 4162040,
