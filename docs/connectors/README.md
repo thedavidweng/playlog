@@ -1,40 +1,60 @@
 # Connector Runbooks
 
-Every data source in `data/sources/` belongs to one of three tiers so both CI and local agents know how to refresh it without guessing.
+All major platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](../../.github/workflows/sync.yml) using mature upstream CLIs and SDKs, with rotated OAuth tokens written back automatically to a dedicated Bitwarden Secrets Manager (`bws`) project (`Games`).
 
 ## Connector Matrix
 
-| Source | Tier | File | Auth Store | Refresh Command |
+| Source | Upstream Engine | File | BWS Key (`Games` project) | Token Rotation |
 | --- | --- | --- | --- | --- |
-| Steam owned & recent playtime | Tier A (CI daily) | `data/sources/steam.json` | `bws` (`Games`) or public profile | `bun run cli sync steam` |
-| Xbox recent play history | Tier A (CI daily) | `data/sources/xbox.json` | `bws` (`Games`, `OPENXBL_API_KEY`) | `bun run cli sync xbox` |
-| YouTube `@ChannelGWD` | Tier A (CI daily) | `data/sources/youtube-gwd.json` | `bws` (`Games`) | `bun run cli sync youtube` |
-| Non-Steam cover metadata | Tier A (CI daily) | `data/metadata/games-meta.json` | Public Steam Store search | `bun run cli sync metadata` |
-| Steam Family Sharing | Tier B (Local) | `data/sources/steam.json` (`family_shared`) | `bw` / `steamguard-cli` | `bun run cli import steam-family <file>` |
-| Epic Games Store | Tier B (Local CLI) | `data/sources/epic.json` | `bw` + `legendary` | `bun run cli import epic <file> --account <name> --mode local-cli` |
-| GOG | Tier B / C (Local) | `data/sources/gog.json` | `bw` + `ego-browser` | `bun run cli import gog <file> --account David-Main` |
-| Nintendo Switch (5 regions) | Tier C (Local browser) | `data/sources/nintendo-switch.json` | `bw` + `ego-browser` | `bun run cli import nintendo-switch <file> --account Switch-<REGION>` |
-| Xbox | Tier C (Local browser) | `data/sources/xbox.json` | `bw` + `ego-browser` | `bun run cli import xbox <file> --account David-Main` |
-| Amazon Luna | Tier C (Local browser) | `data/sources/amazon-luna.json` | `bw` + `ego-browser` | `bun run cli import amazon-luna <file> --account Luna-Main` |
-| EA / Ubisoft / PlayStation | Tier C (Local browser) | `data/sources/<platform>.json` | `bw` + `ego-browser` | `bun run cli import <platform> <file> --account <name>` |
+| Steam owned & recent | Official Steam Web API + public profile | `data/sources/steam.json` | `STEAM_API_KEY`, `STEAM_ACCOUNT_MAP_JSON` | Static |
+| Steam Family Sharing | `steam-session` (`IFamilyGroupsService`) | `data/sources/steam.json` (`family_shared`) | `STEAM_FAMILY_REFRESH_TOKEN` | Auto-renewed & written back to `bws` |
+| Xbox recent play | OpenXBL (`xbl.io`) | `data/sources/xbox.json` | `OPENXBL_API_KEY` | Static |
+| PlayStation (PSN) | `psn-api` (`getUserPlayedGames`) | `data/sources/playstation.json` | `PSN_AUTH_JSON` | Auto-rotated to `bws` (~60d NPSSO re-seed) |
+| Epic Games Store | `legendary-gl` (`uvx`) | `data/sources/epic.json` | `EPIC_LEGENDARY_ACCOUNTS_JSON` | Auto-rotated & written back to `bws` |
+| GOG | GOG Galaxy OAuth + `embed.gog.com` | `data/sources/gog.json` | `GOG_REFRESH_TOKEN` | Auto-rotated & written back to `bws` |
+| Amazon Games | `imLinguin/nile` (`mise` prebuilt) | `data/sources/amazon-luna.json` | `AMAZON_NILE_USER_JSON` | Auto-rotated & written back to `bws` |
+| Nintendo Switch playtime | `pynintendoparental` (`uvx`) | `data/sources/nintendo-switch.json` | `NINTENDO_PARENTAL_SESSION_TOKEN` | Long-lived session token |
+| YouTube `@ChannelGWD` | Official YouTube Data API v3 | `data/sources/youtube-gwd.json` | `YOUTUBE_API_KEY` | Static |
+| Non-Steam cover metadata | Steam Store public search | `data/metadata/games-meta.json` | None | None |
+| Switch 5-region eShop / EA / Ubisoft | Local browser / manual import | `data/sources/*.json` | Human logins in `bw` only | On-demand |
 
-## Secret Provisioning (`bws` vs `bw`)
+## BWS & GitHub Actions Setup
 
 Follow `thedavidweng/home` (`docs/agents/environment.md`):
 
-- **`bws` (Secrets Manager)** holds all machine-consumed keys in a dedicated `Games` project, exposed to GitHub Actions through a single read-only machine account (`games-ci`):
-  - `STEAM_API_KEY`: Steam Web API key (optional if only using public profile recent-played sync via `STEAM_PUBLIC_PROFILES_JSON`).
-  - `STEAM_ACCOUNT_MAP_JSON`: JSON map from public account label to SteamID64, for example `{"Steam-CN":"7656119...","Steam-US":"7656119..."}`.
-  - `OPENXBL_API_KEY`: OpenXBL API key for automated Xbox `titleHistory` (`lastPlayedAt`) sync.
-  - `YOUTUBE_API_KEY`: read-only YouTube Data API v3 key restricted to YouTube Data API v3.
-- **GitHub Repository Secrets / Variables**:
-  - Secret `BWS_ACCESS_TOKEN`: token for the read-only `games-ci` machine account (scoped only to the `Games` project).
-  - Variable `BWS_PROJECT_ID` (optional): BWS `Games` project UUID if the token can see more than one project.
-- **`bw` (Bitwarden Vault)** holds human website logins used by `ego-browser`. Automation and CI never read `bw`.
+1. Create a dedicated BWS project named **`Games`** (isolated from `Personal` and `Recovery`).
+2. Create a dedicated BWS machine account **`games-ci`** with **Can read, write** on **`Games` only** (write is required solely to persist rotated OAuth refresh tokens back to `Games`).
+3. Store **`BWS_ACCESS_TOKEN`** as a GitHub Actions Repository Secret on `thedavidweng/playlog`, and optionally set Repository Variable **`BWS_PROJECT_ID`** to the `Games` project UUID.
+4. Keep human website passwords strictly in the Bitwarden vault (`bw`). Automation never reads `bw`.
 
-## Runbooks
+## One-Time Token Bootstrap Commands
 
-- [Steam (API + Public Profile + Family Sharing)](steam.md)
+Run each bootstrap once on your workstation and save the output into BWS project **`Games`**:
+
+- **Steam Family** (`STEAM_FAMILY_REFRESH_TOKEN`):
+  ```sh
+  bun run cli auth steam-family
+  ```
+- **GOG** (`GOG_REFRESH_TOKEN`):
+  ```sh
+  bun run cli auth gog
+  # After signing in, pass the ?code=... value:
+  bun run cli auth gog <CODE>
+  ```
+- **Epic Games** (`EPIC_LEGENDARY_ACCOUNTS_JSON`):
+  Authenticate each account with `LEGENDARY_CONFIG_PATH=/tmp/epic-1 uvx --from legendary-gl legendary auth`, then combine each `user.json` into `{"David-Main": {...}, "MarcusPierce": {...}}` and remove `/tmp/epic-*`.
+- **Amazon Games** (`AMAZON_NILE_USER_JSON`):
+  Run `NILE_CONFIG_PATH=/tmp/nile mise x 'github:imLinguin/nile[bin=nile]@1.2.0' -- nile auth`, store `/tmp/nile/user.json`, and remove `/tmp/nile`.
+- **PlayStation** (`PSN_AUTH_JSON`):
+  Sign in at `playstation.com`, open `https://ca.account.sony.com/api/v1/ssocookie`, and save `{"npsso":"<64-char-token>"}` as `PSN_AUTH_JSON` (first sync automatically exchanges it for a refresh token and updates `bws`).
+- **Nintendo Switch playtime** (`NINTENDO_PARENTAL_SESSION_TOKEN`):
+  Generate a Nintendo Account `session_token` via `uvx --with pynintendoparental python3` interactive login and save it to `NINTENDO_PARENTAL_SESSION_TOKEN`.
+- **Xbox** (`OPENXBL_API_KEY`): sign in at <https://xbl.io/> and copy the free API key.
+- **Steam Web API** (`STEAM_API_KEY`, `STEAM_ACCOUNT_MAP_JSON`) & **YouTube** (`YOUTUBE_API_KEY`): see [steam.md](steam.md) and [youtube.md](youtube.md).
+
+## Detailed Runbooks
+
+- [Steam (API + Family Sharing + Public Profile)](steam.md)
 - [Xbox (OpenXBL + Public Profile)](xbox.md)
 - [YouTube @ChannelGWD](youtube.md)
-- [Local CLI & Browser Imports (Epic, GOG, Switch, Xbox, Luna, EA, Ubisoft, PS)](local-browser.md)
+- [Local CLI & Browser Fallback Imports (Switch eShop / EA / Ubisoft)](local-browser.md)

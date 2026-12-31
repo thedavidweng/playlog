@@ -6,8 +6,14 @@ import { validateDataDir } from '../lib/validate'
 import type { Ownership, SyncMode } from '../types'
 import { importSource } from './import-source'
 import { migrateNotionExport } from './migrate-notion'
+import { syncAmazon } from './sync-amazon'
+import { syncEpic } from './sync-epic'
+import { authGog, syncGog } from './sync-gog'
 import { syncMetadata } from './sync-metadata'
+import { syncPsn } from './sync-psn'
 import { syncSteam } from './sync-steam'
+import { authSteamFamily, syncSteamFamily } from './sync-steam-family'
+import { syncSwitch } from './sync-switch'
 import { syncXbox } from './sync-xbox'
 import { syncYouTube } from './sync-youtube'
 
@@ -19,6 +25,25 @@ function getFlag(args: string[], name: string): string | undefined {
   const idx = args.indexOf(name)
   if (idx === -1) return undefined
   return args[idx + 1]
+}
+
+async function runOptionalSync(
+  name: string,
+  enabled: boolean,
+  reason: string,
+  fn: () => Promise<void>,
+): Promise<boolean> {
+  if (!enabled) {
+    console.log(`skipping ${name} sync (${reason})`)
+    return true
+  }
+  try {
+    await fn()
+    return true
+  } catch (err) {
+    console.error(`ERROR syncing ${name}:`, err instanceof Error ? err.message : String(err))
+    return false
+  }
 }
 
 async function main(): Promise<void> {
@@ -78,40 +103,104 @@ async function main(): Promise<void> {
       }
       return
     }
-    case 'sync': {
-      if (sub === 'youtube') {
-        await syncYouTube(DATA_DIR, getFlag(rest, '--from-raw'))
-      } else if (sub === 'steam') {
-        await syncSteam(DATA_DIR)
-      } else if (sub === 'xbox') {
-        await syncXbox(DATA_DIR)
-      } else if (sub === 'metadata') {
-        const limit = Number(getFlag(rest, '--limit') ?? 60)
-        await syncMetadata(DATA_DIR, limit)
-      } else if (sub === 'all') {
-        if (process.env.STEAM_ACCOUNT_MAP_JSON || process.env.STEAM_PUBLIC_PROFILES_JSON) {
-          await syncSteam(DATA_DIR)
-        } else {
-          console.log('skipping steam sync (STEAM_ACCOUNT_MAP_JSON unset)')
-        }
-        if (process.env.OPENXBL_API_KEY) {
-          await syncXbox(DATA_DIR)
-        } else {
-          console.log('skipping xbox sync (OPENXBL_API_KEY unset)')
-        }
-        if (process.env.YOUTUBE_API_KEY) {
-          await syncYouTube(DATA_DIR)
-        } else {
-          console.log('skipping youtube sync (YOUTUBE_API_KEY unset)')
-        }
-        const limit = Number(getFlag(rest, '--limit') ?? 30)
-        await syncMetadata(DATA_DIR, limit)
+    case 'auth': {
+      if (sub === 'steam-family') {
+        await authSteamFamily()
+      } else if (sub === 'gog') {
+        await authGog(rest[0])
       } else {
-        throw new Error(
-          `Unknown sync target '${sub ?? ''}'. Expected: all | steam | xbox | youtube | metadata`,
-        )
+        throw new Error(`Unknown auth target '${sub ?? ''}'. Expected: steam-family | gog`)
       }
       return
+    }
+    case 'sync': {
+      const targets: Record<string, () => Promise<void>> = {
+        steam: () => syncSteam(DATA_DIR),
+        'steam-family': () => syncSteamFamily(DATA_DIR),
+        xbox: () => syncXbox(DATA_DIR),
+        psn: () => syncPsn(DATA_DIR),
+        epic: () => syncEpic(DATA_DIR),
+        gog: () => syncGog(DATA_DIR),
+        amazon: () => syncAmazon(DATA_DIR),
+        switch: () => syncSwitch(DATA_DIR),
+        youtube: () => syncYouTube(DATA_DIR, getFlag(rest, '--from-raw')),
+        metadata: () => syncMetadata(DATA_DIR, Number(getFlag(rest, '--limit') ?? 60)),
+      }
+
+      if (sub && targets[sub]) {
+        await targets[sub]()
+        return
+      }
+
+      if (sub === 'all') {
+        const results = [
+          await runOptionalSync(
+            'steam',
+            Boolean(process.env.STEAM_ACCOUNT_MAP_JSON || process.env.STEAM_PUBLIC_PROFILES_JSON),
+            'STEAM_ACCOUNT_MAP_JSON unset',
+            () => syncSteam(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'steam-family',
+            Boolean(process.env.STEAM_FAMILY_REFRESH_TOKEN),
+            'STEAM_FAMILY_REFRESH_TOKEN unset',
+            () => syncSteamFamily(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'xbox',
+            Boolean(process.env.OPENXBL_API_KEY),
+            'OPENXBL_API_KEY unset',
+            () => syncXbox(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'psn',
+            Boolean(process.env.PSN_AUTH_JSON),
+            'PSN_AUTH_JSON unset',
+            () => syncPsn(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'epic',
+            Boolean(process.env.EPIC_LEGENDARY_ACCOUNTS_JSON),
+            'EPIC_LEGENDARY_ACCOUNTS_JSON unset',
+            () => syncEpic(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'gog',
+            Boolean(process.env.GOG_REFRESH_TOKEN),
+            'GOG_REFRESH_TOKEN unset',
+            () => syncGog(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'amazon',
+            Boolean(process.env.AMAZON_NILE_USER_JSON),
+            'AMAZON_NILE_USER_JSON unset',
+            () => syncAmazon(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'switch',
+            Boolean(process.env.NINTENDO_PARENTAL_SESSION_TOKEN),
+            'NINTENDO_PARENTAL_SESSION_TOKEN unset',
+            () => syncSwitch(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'youtube',
+            Boolean(process.env.YOUTUBE_API_KEY),
+            'YOUTUBE_API_KEY unset',
+            () => syncYouTube(DATA_DIR),
+          ),
+          await runOptionalSync('metadata', true, '', () =>
+            syncMetadata(DATA_DIR, Number(getFlag(rest, '--limit') ?? 30)),
+          ),
+        ]
+        if (results.some((ok) => !ok)) {
+          process.exitCode = 1
+        }
+        return
+      }
+
+      throw new Error(
+        `Unknown sync target '${sub ?? ''}'. Expected: all | ${Object.keys(targets).join(' | ')}`,
+      )
     }
     case 'import': {
       if (!sub || !rest[0]) {
@@ -136,7 +225,7 @@ async function main(): Promise<void> {
     }
     default: {
       console.error(
-        'Commands: build | validate | unmatched [--json] | sync <steam|youtube|metadata> | import <source> <file> | migrate-notion <file>',
+        'Commands: build | validate | unmatched [--json] | auth <steam-family|gog> | sync <all|steam|steam-family|xbox|psn|epic|gog|amazon|switch|youtube|metadata> | import <source> <file> | migrate-notion <file>',
       )
       process.exit(1)
     }
