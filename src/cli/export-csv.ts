@@ -60,6 +60,8 @@ const PLATFORM_EXPORT_NAME: Record<Platform, string> = {
   'amazon-luna': 'Amazon Luna',
   ea: 'PC (EA)',
   ubisoft: 'PC (Ubisoft)',
+  'meta-quest': 'Meta Quest',
+  ios: 'iOS',
   other: 'PC / Other',
 }
 

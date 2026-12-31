@@ -14,6 +14,7 @@ import { syncEpic } from './sync-epic'
 import { syncGamePass } from './sync-gamepass'
 import { authGog, syncGog } from './sync-gog'
 import { syncLuna } from './sync-luna'
+import { syncMeta } from './sync-meta'
 import { syncMetadata } from './sync-metadata'
 import { syncPsn } from './sync-psn'
 import { syncRetroAchievements } from './sync-retroachievements'
@@ -151,6 +152,7 @@ async function main(): Promise<void> {
         luna: () => syncLuna(DATA_DIR),
         ea: () => syncEa(DATA_DIR),
         ubisoft: () => syncUbisoft(DATA_DIR),
+        meta: () => syncMeta(DATA_DIR),
         switch: () => syncSwitch(DATA_DIR),
         retroachievements: () => syncRetroAchievements(DATA_DIR),
         youtube: () => syncYouTube(DATA_DIR, getFlag(rest, '--from-raw')),
@@ -219,6 +221,12 @@ async function main(): Promise<void> {
             Boolean(process.env.UBISOFT_AUTH_JSON),
             'UBISOFT_AUTH_JSON unset',
             () => syncUbisoft(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'meta',
+            Boolean(process.env.META_OCULUS_TOKEN),
+            'META_OCULUS_TOKEN unset',
+            () => syncMeta(DATA_DIR),
           ),
           await runOptionalSync(
             'switch',
