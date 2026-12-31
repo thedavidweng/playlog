@@ -5,6 +5,7 @@ export const PLATFORMS = [
   'xbox',
   'nintendo-switch',
   'playstation',
+  'retro',
   'amazon-luna',
   'ea',
   'ubisoft',

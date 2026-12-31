@@ -3,6 +3,7 @@ import { mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
+import { mapRaAwardToStatus } from '../src/cli/sync-retroachievements'
 import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { parseIsoDurationSeconds } from '../src/lib/bws'
 import { buildCatalog } from '../src/lib/catalog'
@@ -50,6 +51,12 @@ describe('slug and title parsing', () => {
     expect(parseIsoDurationSeconds('PT228H56M33S')).toBe(228 * 3600 + 56 * 60 + 33)
     expect(parseIsoDurationSeconds('PT45M')).toBe(2700)
     expect(parseIsoDurationSeconds('invalid')).toBeUndefined()
+  })
+
+  test('maps RetroAchievements awards to completed status', () => {
+    expect(mapRaAwardToStatus('beaten-hardcore')).toBe('completed')
+    expect(mapRaAwardToStatus('mastered')).toBe('completed')
+    expect(mapRaAwardToStatus(null)).toBeUndefined()
   })
 })
 
