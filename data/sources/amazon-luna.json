@@ -955,8 +955,7 @@
       "title": "Dispatch",
       "platform": "amazon-luna",
       "account": "Luna-Main",
-      "ownership": "subscription",
-      "statusHint": "playing"
+      "ownership": "subscription"
     },
     {
       "title": "DOOM + DOOM II",
@@ -1070,8 +1069,7 @@
       "title": "Dungeons & Dragons: Neverwinter",
       "platform": "amazon-luna",
       "account": "Luna-Main",
-      "ownership": "subscription",
-      "statusHint": "playing"
+      "ownership": "subscription"
     },
     {
       "title": "EA SPORTS College Football 26",
@@ -1083,8 +1081,7 @@
       "title": "EA SPORTS FC 26",
       "platform": "amazon-luna",
       "account": "Luna-Main",
-      "ownership": "subscription",
-      "statusHint": "playing"
+      "ownership": "subscription"
     },
     {
       "title": "Eastern Exorcist",
@@ -1852,8 +1849,7 @@
       "title": "Indiana Jones and the Great Circle",
       "platform": "amazon-luna",
       "account": "Luna-Main",
-      "ownership": "subscription",
-      "statusHint": "playing"
+      "ownership": "subscription"
     },
     {
       "title": "Indiana Jones and the Last Crusade",
@@ -1949,8 +1945,7 @@
       "title": "Kingdom Come: Deliverance II",
       "platform": "amazon-luna",
       "account": "Luna-Main",
-      "ownership": "subscription",
-      "statusHint": "playing"
+      "ownership": "subscription"
     },
     {
       "title": "KinnikuNeko: SUPER MUSCLE CAT",
@@ -2022,8 +2017,7 @@
       "title": "LEGO Party!",
       "platform": "amazon-luna",
       "account": "Luna-Main",
-      "ownership": "subscription",
-      "statusHint": "playing"
+      "ownership": "subscription"
     },
     {
       "title": "LEGO STAR WARS III - The Clone Wars",
@@ -2347,8 +2341,7 @@
       "title": "Mixtape",
       "platform": "amazon-luna",
       "account": "Luna-Main",
-      "ownership": "subscription",
-      "statusHint": "playing"
+      "ownership": "subscription"
     },
     {
       "title": "Monkey Island 2 Special Edition: LeChuck's Revenge",
@@ -4220,8 +4213,7 @@
       "title": "Ultimate Chicken Horse",
       "platform": "amazon-luna",
       "account": "Luna-Main",
-      "ownership": "subscription",
-      "statusHint": "playing"
+      "ownership": "subscription"
     },
     {
       "title": "Unmemory",

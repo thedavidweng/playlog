@@ -1,13 +1,27 @@
 {
   "source": "xbox",
-  "syncedAt": "2026-12-31T08:45:52.620Z",
-  "syncMode": "notion-migration",
+  "syncedAt": "2026-12-31T09:08:40.474Z",
+  "syncMode": "local-browser",
   "items": [
+    {
+      "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "platform": "xbox",
+      "account": "David-Main",
+      "ownership": "subscription",
+      "lastPlayedAt": "2026-09-30"
+    },
     {
       "title": "Asphalt Legends",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
+    },
+    {
+      "title": "Avatar: Frontiers of Pandora™",
+      "platform": "xbox",
+      "account": "David-Main",
+      "ownership": "subscription",
+      "lastPlayedAt": "2026-10-04"
     },
     {
       "title": "Battlefield™",
@@ -19,7 +33,8 @@
       "title": "Call of Duty®",
       "platform": "xbox",
       "account": "David-Main",
-      "ownership": "owned"
+      "ownership": "owned",
+      "lastPlayedAt": "2026-12-21"
     },
     {
       "title": "Call of Duty®: Black Ops Cold War - Xbox Series X|S",
@@ -44,6 +59,13 @@
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
+    },
+    {
+      "title": "Call of Duty®: WWII",
+      "platform": "xbox",
+      "account": "David-Main",
+      "ownership": "subscription",
+      "lastPlayedAt": "2026-10-21"
     },
     {
       "title": "Costume Quest",
@@ -112,6 +134,13 @@
       "ownership": "owned"
     },
     {
+      "title": "Grand Theft Auto Online (Xbox Series X|S)",
+      "platform": "xbox",
+      "account": "David-Main",
+      "ownership": "subscription",
+      "lastPlayedAt": "2026-12-10"
+    },
+    {
       "title": "Halo Infinite",
       "platform": "xbox",
       "account": "David-Main",
@@ -142,6 +171,13 @@
       "ownership": "owned"
     },
     {
+      "title": "L.A. Noire",
+      "platform": "xbox",
+      "account": "David-Main",
+      "ownership": "subscription",
+      "lastPlayedAt": "2026-12-16"
+    },
+    {
       "title": "Life is Strange 2 - Episode 1",
       "platform": "xbox",
       "account": "David-Main",
@@ -157,7 +193,15 @@
       "title": "Marvel Rivals",
       "platform": "xbox",
       "account": "David-Main",
-      "ownership": "owned"
+      "ownership": "owned",
+      "lastPlayedAt": "2026-09-30"
+    },
+    {
+      "title": "Marvel's Guardians of the Galaxy",
+      "platform": "xbox",
+      "account": "David-Main",
+      "ownership": "subscription",
+      "lastPlayedAt": "2026-12-17"
     },
     {
       "title": "Metaball",
@@ -170,6 +214,13 @@
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
+    },
+    {
+      "title": "Minecraft Dungeons",
+      "platform": "xbox",
+      "account": "David-Main",
+      "ownership": "subscription",
+      "lastPlayedAt": "2026-09-15"
     },
     {
       "title": "Minecraft Legends",
@@ -197,12 +248,6 @@
     },
     {
       "title": "Red Dead Redemption 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "owned"
-    },
-    {
-      "title": "Red Dead Redemption",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
@@ -367,7 +412,8 @@
       "title": "Zenless Zone Zero",
       "platform": "xbox",
       "account": "David-Main",
-      "ownership": "owned"
+      "ownership": "owned",
+      "lastPlayedAt": "2026-12-13"
     }
   ]
 }

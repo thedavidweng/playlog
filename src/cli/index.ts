@@ -8,6 +8,7 @@ import { importSource } from './import-source'
 import { migrateNotionExport } from './migrate-notion'
 import { syncMetadata } from './sync-metadata'
 import { syncSteam } from './sync-steam'
+import { syncXbox } from './sync-xbox'
 import { syncYouTube } from './sync-youtube'
 
 const ROOT = process.cwd()
@@ -82,14 +83,21 @@ async function main(): Promise<void> {
         await syncYouTube(DATA_DIR, getFlag(rest, '--from-raw'))
       } else if (sub === 'steam') {
         await syncSteam(DATA_DIR)
+      } else if (sub === 'xbox') {
+        await syncXbox(DATA_DIR)
       } else if (sub === 'metadata') {
         const limit = Number(getFlag(rest, '--limit') ?? 60)
         await syncMetadata(DATA_DIR, limit)
       } else if (sub === 'all') {
-        if (process.env.STEAM_API_KEY && process.env.STEAM_ACCOUNT_MAP_JSON) {
+        if (process.env.STEAM_ACCOUNT_MAP_JSON || process.env.STEAM_PUBLIC_PROFILES_JSON) {
           await syncSteam(DATA_DIR)
         } else {
-          console.log('skipping steam sync (STEAM_API_KEY or STEAM_ACCOUNT_MAP_JSON unset)')
+          console.log('skipping steam sync (STEAM_ACCOUNT_MAP_JSON unset)')
+        }
+        if (process.env.OPENXBL_API_KEY) {
+          await syncXbox(DATA_DIR)
+        } else {
+          console.log('skipping xbox sync (OPENXBL_API_KEY unset)')
         }
         if (process.env.YOUTUBE_API_KEY) {
           await syncYouTube(DATA_DIR)
@@ -100,7 +108,7 @@ async function main(): Promise<void> {
         await syncMetadata(DATA_DIR, limit)
       } else {
         throw new Error(
-          `Unknown sync target '${sub ?? ''}'. Expected: all | steam | youtube | metadata`,
+          `Unknown sync target '${sub ?? ''}'. Expected: all | steam | xbox | youtube | metadata`,
         )
       }
       return
