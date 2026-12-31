@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:06:12.186Z",
+  "updatedAt": "2026-12-31T23:43:18.487Z",
   "games": {
     "007-first-light": {
       "titleEn": "007 First Light"
@@ -2441,10 +2441,11 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1938090/23af6cf41e2d09620caa07700a4cb3288dbcbaa8/header.jpg?t=1797617946"
     },
     "call-of-duty-4-modern-warfare": {
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/b3049ee4f30b41fa9f41d88a0068f65c.png",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7940/library_600x900_2x.jpg?t=1780962383",
       "releaseYear": 2007,
       "titleEn": "Call of Duty 4: Modern Warfare",
-      "titleZh": "使命召唤4：现代战争"
+      "titleZh": "使命召唤4：现代战争",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7940/header.jpg?t=1780962383"
     },
     "call-of-duty-4-modern-warfare-2007": {
       "titleEn": "Call of Duty 4: Modern Warfare (2007)",
