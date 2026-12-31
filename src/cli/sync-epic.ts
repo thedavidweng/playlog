@@ -19,6 +19,7 @@ import json, sys
 from legendary.core import LegendaryCore
 
 core = LegendaryCore()
+core.egs.request_timeout = 60.0
 if not core.login():
     sys.stderr.write("legendary login failed\\n")
     sys.exit(1)
