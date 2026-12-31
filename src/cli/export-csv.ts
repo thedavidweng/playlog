@@ -35,6 +35,7 @@ const PLATFORM_EXPORT_NAME: Record<Platform, string> = {
   'nintendo-switch': 'Nintendo Switch',
   playstation: 'PlayStation',
   retro: 'Retro',
+  'amazon-games': 'PC (Amazon Games)',
   'amazon-luna': 'Amazon Luna',
   ea: 'PC (EA)',
   ubisoft: 'PC (Ubisoft)',
