@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:02:29.047Z",
+  "updatedAt": "2026-12-31T17:21:44.800Z",
   "games": {
     "007-first-light": {
       "titleEn": "007 First Light"
@@ -1634,13 +1634,15 @@
       "titleEn": "Blacksad: Under the Skin",
       "steamAppId": 1003890,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1003890/library_600x900_2x.jpg?t=1757945890",
-      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1003890/1cea226b988c3d9c773e5d62084882389aef6ac7/header.jpg?t=1757945890"
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1003890/1cea226b988c3d9c773e5d62084882389aef6ac7/header.jpg?t=1757945890",
+      "titleZh": "黑猫侦探：深入本质"
     },
     "blade-of-darkness": {
       "titleEn": "Blade of Darkness",
       "steamAppId": 1710170,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1710170/library_600x900_2x.jpg?t=1728485112",
-      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1710170/header.jpg?t=1728485112"
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1710170/header.jpg?t=1728485112",
+      "titleZh": "黑暗之刃"
     },
     "blade-of-light": {
       "titleEn": "Blade of Light",
@@ -1742,7 +1744,8 @@
       "titleEn": "Bō: Path of the Teal Lotus",
       "steamAppId": 1614440,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1614440/library_600x900_2x.jpg?t=1797497303",
-      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1614440/6b85d1972956dc6e4efd1b1b4974803305ecc158/header.jpg?t=1797497303"
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1614440/6b85d1972956dc6e4efd1b1b4974803305ecc158/header.jpg?t=1797497303",
+      "titleZh": "波与月夜之青莲"
     },
     "boku-no-natsuyasumi-2": {
       "titleEn": "Boku no Natsuyasumi 2",
@@ -2349,7 +2352,8 @@
       "titleEn": "Chasm: The Rift",
       "steamAppId": 2061230,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2061230/library_600x900_2x.jpg?t=1793094198",
-      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2061230/header.jpg?t=1793094198"
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2061230/header.jpg?t=1793094198",
+      "titleZh": "Chasm: The Rift | 深渊：地狱裂谷"
     },
     "chernobyl-commando": {
       "titleEn": "Chernobyl Commando",
@@ -2822,7 +2826,8 @@
       "titleEn": "Creepy Tale",
       "steamAppId": 1224020,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1224020/library_600x900_2x.jpg?t=1781012283",
-      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1224020/12a618143e868671ee43277cbf6290b95d770aa6/header.jpg?t=1781012283"
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1224020/12a618143e868671ee43277cbf6290b95d770aa6/header.jpg?t=1781012283",
+      "titleZh": "惊悚故事"
     },
     "crime-boss-rockay-city": {
       "titleEn": "Crime Boss: Rockay City"
@@ -3120,10 +3125,16 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1374840/header.jpg?t=1796163146"
     },
     "dark-envoy": {
-      "titleEn": "Dark Envoy"
+      "titleEn": "Dark Envoy",
+      "steamAppId": 945770,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945770/68bb023663cf16920e100f47eb4e0407520c5e2d/library_capsule_2x.jpg?t=1790101126",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/945770/108eb549382750b09a6e0cb4d62ae3b05f258e1e/header.jpg?t=1790101126"
     },
     "dark-sky": {
-      "titleEn": "Dark Sky"
+      "titleEn": "Dark Sky",
+      "steamAppId": 1454960,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1454960/library_600x900_2x.jpg?t=1739222311",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1454960/header.jpg?t=1739222311"
     },
     "dark-souls-iii": {
       "titleEn": "DARK SOULS III",
@@ -3132,10 +3143,18 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/header.jpg?t=1748630784"
     },
     "dark-sun-shattered-lands": {
-      "titleEn": "Dark Sun: Shattered Lands"
+      "titleEn": "Dark Sun: Shattered Lands",
+      "steamAppId": 1904600,
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/97815cb302c2a984aac3af1ee8f68e8d.png",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904600/header.jpg?t=1793791518",
+      "releaseYear": 1993
     },
     "dark-sun-wake-of-the-ravager": {
-      "titleEn": "Dark Sun: Wake of the Ravager"
+      "titleEn": "Dark Sun: Wake of the Ravager",
+      "steamAppId": 1904601,
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/b837783b87485d1e63ce5b76ef59206d.png",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904601/header.jpg?t=1793791492",
+      "releaseYear": 1994
     },
     "darkend": {
       "titleEn": "DarkEnd",
@@ -3200,7 +3219,9 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/331790/header.jpg?t=1447364772"
     },
     "dauntless": {
-      "titleEn": "Dauntless"
+      "titleEn": "Dauntless",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/31e0c59f84dab4f1eb04ab2c47f8f0d2.png",
+      "releaseYear": 2019
     },
     "dave-the-diver": {
       "titleEn": "DAVE THE DIVER",
@@ -3221,7 +3242,10 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/300/header.jpg?t=1763407002"
     },
     "daymare-1998": {
-      "titleEn": "Daymare: 1998"
+      "titleEn": "Daymare: 1998",
+      "steamAppId": 842100,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/842100/library_600x900_2x.jpg?t=1777303655",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/842100/header.jpg?t=1777303655"
     },
     "days-gone": {
       "titleEn": "Days Gone",
@@ -3294,7 +3318,10 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/438030/header.jpg?t=1454448826"
     },
     "deadlight-directors-cut": {
-      "titleEn": "Deadlight: Director's Cut"
+      "titleEn": "Deadlight: Director's Cut",
+      "steamAppId": 423950,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/423950/library_600x900_2x.jpg?t=1570451401",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/423950/header.jpg?t=1570451401"
     },
     "deadlock": {
       "titleEn": "Deadlock",
@@ -3312,7 +3339,10 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/740080/header.jpg?t=1739540868"
     },
     "deadshot": {
-      "titleEn": "Deadshot"
+      "titleEn": "Deadshot",
+      "steamAppId": 2484180,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2484180/library_600x900_2x.jpg?t=1789750382",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2484180/header.jpg?t=1789750382"
     },
     "deadtime-defenders": {
       "titleEn": "Deadtime Defenders"
@@ -3346,13 +3376,20 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1166290/header.jpg?t=1794482696"
     },
     "death-and-taxes-demo": {
-      "titleEn": "Death and Taxes Demo"
+      "titleEn": "Death and Taxes Demo",
+      "steamAppId": 1166300,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1166300/library_600x900_2x.jpg?t=1727614195",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1166300/header.jpg?t=1727614195"
     },
     "death-coming": {
       "titleEn": "Death Coming"
     },
     "death-knights-of-krynn": {
-      "titleEn": "Death Knights of Krynn"
+      "titleEn": "Death Knights of Krynn",
+      "steamAppId": 1904621,
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/9a71856c84dab19ca9f753a4216cd2d2.png",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1904621/header.jpg?t=1793791553",
+      "releaseYear": 1991
     },
     "death-penalty-beginning": {
       "titleEn": "Death Penalty: Beginning",
@@ -3366,7 +3403,10 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252610/header.jpg?t=1795211899"
     },
     "death-squared": {
-      "titleEn": "Death Squared"
+      "titleEn": "Death Squared",
+      "steamAppId": 471810,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/471810/library_600x900_2x.jpg?t=1747120614",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/471810/header.jpg?t=1747120614"
     },
     "death-stranding": {
       "titleEn": "Death Stranding",
@@ -3382,7 +3422,10 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg?t=1793287496"
     },
     "deathkeep": {
-      "titleEn": "DeathKeep"
+      "titleEn": "DeathKeep",
+      "steamAppId": 2350540,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2350540/library_600x900_2x.jpg?t=1793791597",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2350540/header.jpg?t=1793791597"
     },
     "deathloop": {
       "titleEn": "DEATHLOOP",
@@ -3415,7 +3458,10 @@
       "titleZh": "深红房间：逆转"
     },
     "deep-sky-derelicts": {
-      "titleEn": "Deep Sky Derelicts"
+      "titleEn": "Deep Sky Derelicts",
+      "steamAppId": 698640,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/698640/library_600x900_2x.jpg?t=1765383822",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/698640/header.jpg?t=1765383822"
     },
     "defend-the-rook": {
       "titleEn": "Defend the Rook"
@@ -3430,7 +3476,9 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534010/6370b2d68c5614170ac27e23c623e99b23cecabb/header.jpg?t=1789671621"
     },
     "deiland": {
-      "titleEn": "Deiland"
+      "titleEn": "Deiland",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/1ae1ba92665a52e442dc608840988930.png",
+      "releaseYear": 2018
     },
     "dekiru-koisenshi": {
       "titleEn": "Dekiru! Koisenshi",
@@ -3444,7 +3492,10 @@
       "titleZh": "送达月球之后：火星"
     },
     "delores-a-thimbleweed-park-mini-adventure": {
-      "titleEn": "Delores: A Thimbleweed Park Mini-Adventure"
+      "titleEn": "Delores: A Thimbleweed Park Mini-Adventure",
+      "steamAppId": 1305720,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1305720/library_600x900_2x.jpg?t=1667234896",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1305720/header.jpg?t=1667234896"
     },
     "delta-force": {
       "titleEn": "Delta Force",
@@ -3465,7 +3516,9 @@
     },
     "deltarune-chapter-1-and-2": {
       "titleEn": "DELTARUNE Chapter 1&2",
-      "titleZh": "心跳文学部"
+      "titleZh": "心跳文学部",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/fc9ac81ac7d41fb2919d7b2fcadba328.png",
+      "releaseYear": 2021
     },
     "demon-hunter-2-new-chapter-ce": {
       "titleEn": "Demon Hunter 2: New Chapter"
@@ -3524,7 +3577,10 @@
     },
     "desperados-iii-demo": {
       "titleEn": "Desperados III Demo",
-      "titleZh": "亡命之徒3"
+      "titleZh": "亡命之徒3",
+      "steamAppId": 1297140,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1297140/library_600x900_2x.jpg?t=1592325171",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1297140/header.jpg?t=1592325171"
     },
     "despicable-me-minion-rush": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/4b98dd1e8cee57dcacc85a16c369e2c4.png",
@@ -3558,7 +3614,10 @@
       "titleZh": "毁灭全人类！"
     },
     "destroy-all-humans-demo": {
-      "titleEn": "Destroy All Humans! Demo"
+      "titleEn": "Destroy All Humans! Demo",
+      "steamAppId": 1297100,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1297100/library_600x900_2x.jpg?t=1664962103",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1297100/header.jpg?t=1664962103"
     },
     "detective-agency-gray-tie-ce": {
       "titleEn": "Detective Agency: Gray Tie"
@@ -3583,7 +3642,9 @@
     },
     "deus-ex": {
       "titleEn": "Deus Ex",
-      "titleZh": "杀出重围"
+      "titleZh": "杀出重围",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/ca20e1d8e1d19a92fbfc28f0b467dd5b.png",
+      "releaseYear": 2000
     },
     "deus-ex-2-invisible-war": {
       "titleEn": "Deus Ex 2: Invisible War",
