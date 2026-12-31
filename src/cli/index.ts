@@ -106,7 +106,7 @@ async function main(): Promise<void> {
     }
     case 'auth': {
       if (sub === 'steam-family') {
-        await authSteamFamily()
+        await authSteamFamily(getFlag(rest, '--bw-item'))
       } else if (sub === 'gog') {
         await authGog(rest[0])
       } else {
