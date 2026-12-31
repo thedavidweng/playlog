@@ -106,6 +106,7 @@ export interface CuratedGamesFile {
 
 export interface AliasesFile {
   titleMerges: Record<string, string>
+  bundleExpansions?: Record<string, string[]>
   playlistToGame: Record<string, string | null>
   videoPrefixToGame: Record<string, string | null>
   videoIdToGame: Record<string, string | null>
@@ -148,6 +149,7 @@ export interface CatalogRecording {
   url: string
   kind: 'video' | 'stream'
   privacyStatus?: 'public' | 'unlisted'
+  recordedPlatform?: Platform
   durationSec?: number
   date?: string
   playlistTitles: string[]
@@ -197,6 +199,7 @@ export interface CatalogActivityItem {
   title: string
   url?: string
   privacyStatus?: 'public' | 'unlisted'
+  recordedPlatform?: Platform
   durationSec?: number
   note?: string
   rating?: number

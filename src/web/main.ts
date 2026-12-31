@@ -36,6 +36,7 @@ interface AppState {
   query: string
   platform: Platform | 'all'
   ownership: Ownership | 'all'
+  account: string
   status: PlayStatus | 'all'
   sort: SortKey
   limit: number
@@ -50,6 +51,7 @@ const state: AppState = {
   query: '',
   platform: 'all',
   ownership: 'all',
+  account: 'all',
   status: 'all',
   sort: 'featured',
   limit: 60,
@@ -167,20 +169,31 @@ function posterCardMarkup(game: CatalogGame): string {
     game.status === 'playing' || game.status === 'completed'
       ? `<span class="poster-status">${escapeHtml(statuses[game.status])}</span>`
       : ''
+  const matchedCopy =
+    state.platform !== 'all'
+      ? game.copies.find(
+          (c) =>
+            c.platform === state.platform &&
+            (state.ownership === 'all' || c.ownership === state.ownership),
+        )
+      : game.copies[0]
+  const formatTag = matchedCopy
+    ? `${platforms[matchedCopy.platform]} · ${ownerships[matchedCopy.ownership]}`
+    : game.platforms.length > 0
+      ? `${platforms[game.platforms[0]]} · ${ownerships[game.primaryOwnership]}`
+      : ownerships[game.primaryOwnership]
   const leftMeta =
-    game.playtimeMinutes > 0
-      ? formatHours(game.playtimeMinutes, state.lang)
-      : game.platforms.length > 0
-        ? platforms[game.platforms[0]]
-        : ownerships[game.primaryOwnership]
+    game.playtimeMinutes > 0 ? formatHours(game.playtimeMinutes, state.lang) : formatTag
   const rightMeta =
     game.rating !== undefined
       ? `${game.rating.toFixed(1)} / 5`
-      : game.lastRecordedAt
-        ? game.lastRecordedAt
-        : game.copies.length > 1
-          ? copy.copiesCount(game.copies.length)
-          : ownerships[game.primaryOwnership]
+      : game.playtimeMinutes > 0
+        ? formatTag
+        : game.lastRecordedAt
+          ? game.lastRecordedAt
+          : game.copies.length > 1
+            ? copy.copiesCount(game.copies.length)
+            : ownerships[game.primaryOwnership]
 
   return `<button type="button" class="poster-card" data-open-game="${escapeHtml(game.slug)}">
     <div class="poster-media">
@@ -355,9 +368,24 @@ function getFilteredGames(cat: Catalog): CatalogGame[] {
   const filtered = cat.games.filter((g) => {
     if (state.scope === 'core' && !isCoreGame(g)) return false
     if (state.scope === 'recorded' && g.recordings.length === 0) return false
-    if (state.platform !== 'all' && !g.platforms.includes(state.platform)) return false
-    if (state.ownership !== 'all' && !g.copies.some((c) => c.ownership === state.ownership)) {
-      if (!(state.ownership === 'recorded_only' && g.primaryOwnership === 'recorded_only')) {
+    if (state.platform !== 'all' || state.ownership !== 'all' || state.account !== 'all') {
+      const copyMatched = g.copies.some(
+        (c) =>
+          (state.platform === 'all' || c.platform === state.platform) &&
+          (state.ownership === 'all' || c.ownership === state.ownership) &&
+          (state.account === 'all' || c.account === state.account),
+      )
+      const recordedOnlyMatched =
+        state.account === 'all' &&
+        (state.ownership === 'all' || state.ownership === 'recorded_only') &&
+        g.primaryOwnership === 'recorded_only' &&
+        (state.platform === 'all' || g.platforms.includes(state.platform))
+      const recordedPlatformMatched =
+        state.account === 'all' &&
+        state.ownership === 'all' &&
+        state.platform !== 'all' &&
+        g.platforms.includes(state.platform)
+      if (!copyMatched && !recordedOnlyMatched && !recordedPlatformMatched) {
         return false
       }
     }
@@ -441,7 +469,25 @@ function renderLibraryResults(cat: Catalog): string {
                         <strong>${escapeHtml(title)}</strong>
                         ${altTitle ? `<div class="table-subtitle">${escapeHtml(altTitle)}</div>` : ''}
                       </td>
-                      <td><div class="pill-list">${g.platforms.map((p) => `<span class="pill">${escapeHtml(platforms[p])}</span>`).join('') || `<span class="pill">${escapeHtml(copy.videoPlatformFallback)}</span>`}</div></td>
+                      <td><div class="pill-list">${
+                        g.copies.length > 0
+                          ? Array.from(
+                              new Set(
+                                g.copies.map(
+                                  (c) => `${platforms[c.platform]} · ${ownerships[c.ownership]}`,
+                                ),
+                              ),
+                            )
+                              .map((label) => `<span class="pill">${escapeHtml(label)}</span>`)
+                              .join('')
+                          : g.platforms
+                              .map(
+                                (p) =>
+                                  `<span class="pill">${escapeHtml(`${platforms[p]} · ${ownerships.recorded_only}`)}</span>`,
+                              )
+                              .join('') ||
+                            `<span class="pill">${escapeHtml(copy.videoPlatformFallback)}</span>`
+                      }</div></td>
                       <td>${escapeHtml(accounts.join(', ') || copy.recordedAccountFallback)}</td>
                       <td>${escapeHtml(ownerships[g.primaryOwnership])}</td>
                       <td class="tabular">${g.playtimeMinutes > 0 ? escapeHtml(formatHours(g.playtimeMinutes, state.lang)) : '—'}</td>
@@ -490,6 +536,24 @@ function renderLibrary(cat: Catalog): string {
     )
     .join('')
 
+  const accountCounts = new Map<string, number>()
+  for (const g of cat.games) {
+    const seen = new Set<string>()
+    for (const c of g.copies) {
+      if (state.platform !== 'all' && c.platform !== state.platform) continue
+      if (seen.has(c.account)) continue
+      seen.add(c.account)
+      accountCounts.set(c.account, (accountCounts.get(c.account) ?? 0) + 1)
+    }
+  }
+  const accountOptions = [...accountCounts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(
+      ([acc, count]) =>
+        `<option value="${escapeHtml(acc)}" ${state.account === acc ? 'selected' : ''}>${escapeHtml(acc)} (${count})</option>`,
+    )
+    .join('')
+
   const statusOptions = (Object.keys(statuses) as PlayStatus[])
     .map(
       (s) =>
@@ -512,6 +576,10 @@ function renderLibrary(cat: Catalog): string {
       <select id="filter-ownership" class="filter-select" aria-label="${escapeHtml(copy.filterOwnershipAria)}">
         <option value="all">${escapeHtml(copy.allOwnership)}</option>
         ${ownershipOptions}
+      </select>
+      <select id="filter-account" class="filter-select" aria-label="${escapeHtml(copy.filterAccountAria)}">
+        <option value="all">${escapeHtml(copy.allAccounts)}</option>
+        ${accountOptions}
       </select>
       <select id="filter-status" class="filter-select" aria-label="${escapeHtml(copy.filterStatusAria)}">
         <option value="all">${escapeHtml(copy.allStatuses)}</option>
@@ -559,6 +627,9 @@ function renderRecordingsResults(cat: Catalog): string {
           ${rows
             .map((r) => {
               const gameTitle = displayActivityGameTitle(r, state.lang)
+              const platBadge = r.recordedPlatform
+                ? ` <span class="pill">${escapeHtml(PLATFORM_LABELS[state.lang][r.recordedPlatform])}</span>`
+                : ''
               const unlistedBadge =
                 r.privacyStatus === 'unlisted'
                   ? ` <span class="pill pill-muted">${escapeHtml(copy.unlisted)}</span>`
@@ -567,7 +638,7 @@ function renderRecordingsResults(cat: Catalog): string {
                 <span class="diary-date tabular">${escapeHtml(r.date)}</span>
                 <div class="diary-main">
                   ${r.slug ? `<button type="button" class="rank-btn diary-game" data-open-game="${escapeHtml(r.slug)}">${escapeHtml(gameTitle)}</button>` : `<span class="diary-game">${escapeHtml(gameTitle)}</span>`}
-                  <span class="diary-sub">${escapeHtml(r.title)}${r.durationSec ? ` (${formatDurationSec(r.durationSec)})` : ''}${unlistedBadge}</span>
+                  <span class="diary-sub">${escapeHtml(r.title)}${r.durationSec ? ` (${formatDurationSec(r.durationSec)})` : ''}${platBadge}${unlistedBadge}</span>
                 </div>
                 ${r.url ? `<a class="diary-action" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.watch)}</a>` : ''}
               </div>`
@@ -710,6 +781,9 @@ function renderGameDialogContent(game: CatalogGame): void {
       ? `<div class="diary-list">
           ${game.recordings
             .map((r) => {
+              const platBadge = r.recordedPlatform
+                ? ` <span class="pill">${escapeHtml(platforms[r.recordedPlatform])}</span>`
+                : ''
               const unlistedBadge =
                 r.privacyStatus === 'unlisted'
                   ? ` <span class="pill pill-muted">${escapeHtml(copy.unlisted)}</span>`
@@ -718,7 +792,7 @@ function renderGameDialogContent(game: CatalogGame): void {
                 <span class="diary-date tabular">${escapeHtml(r.date ?? '—')}</span>
                 <div class="diary-main">
                   <span class="diary-game">${escapeHtml(r.title)}</span>
-                  <span class="diary-sub tabular">${escapeHtml(formatDurationSec(r.durationSec) || r.kind)}${unlistedBadge}</span>
+                  <span class="diary-sub tabular">${escapeHtml(formatDurationSec(r.durationSec) || r.kind)}${platBadge}${unlistedBadge}</span>
                 </div>
                 <a class="diary-action" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.watch)}</a>
               </div>`
@@ -900,11 +974,17 @@ function wireViewHandlers(): void {
 
   appEl.querySelector<HTMLSelectElement>('#filter-platform')?.addEventListener('change', (e) => {
     state.platform = (e.target as HTMLSelectElement).value as Platform | 'all'
+    state.account = 'all'
     state.limit = 60
-    updateLibraryResults()
+    render()
   })
   appEl.querySelector<HTMLSelectElement>('#filter-ownership')?.addEventListener('change', (e) => {
     state.ownership = (e.target as HTMLSelectElement).value as Ownership | 'all'
+    state.limit = 60
+    updateLibraryResults()
+  })
+  appEl.querySelector<HTMLSelectElement>('#filter-account')?.addEventListener('change', (e) => {
+    state.account = (e.target as HTMLSelectElement).value
     state.limit = 60
     updateLibraryResults()
   })

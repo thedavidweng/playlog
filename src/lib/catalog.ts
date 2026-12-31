@@ -224,7 +224,23 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
     }
   }
 
+  const bundleExpansionIndex = new Map<string, string[]>()
+  for (const [bundleTitle, targets] of Object.entries(aliases.bundleExpansions ?? {})) {
+    bundleExpansionIndex.set(normalizeKey(bundleTitle), targets)
+  }
+
   for (const copy of allCopies) {
+    const expandedTargets = bundleExpansionIndex.get(normalizeKey(cleanTitle(copy.title)))
+    if (expandedTargets && expandedTargets.length > 0) {
+      for (const targetTitle of expandedTargets) {
+        const acc = ensureGame(targetTitle)
+        acc.copies.push({
+          ...copy,
+          note: copy.note ? `${copy.note} (via ${copy.title})` : `Via ${copy.title}`,
+        })
+      }
+      continue
+    }
     const acc = ensureGame(copy.title)
     acc.copies.push(copy)
     if (copy.platform === 'steam' && copy.externalId && /^\d+$/.test(copy.externalId)) {
@@ -327,12 +343,20 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
 
       if (targetAcc) {
         matchedRecordings += 1
+        const isSwitchClip =
+          video.durationSec !== undefined &&
+          video.durationSec > 0 &&
+          video.durationSec <= 35 &&
+          !/#twitch|#shorts/i.test(video.title) &&
+          (/\bclip\b/i.test(video.title) || /\b20\d{2}-\d{2}-\d{2}(?:\s+#\d+)?$/.test(video.title))
+        const recordedPlatform: Platform | undefined = isSwitchClip ? 'nintendo-switch' : undefined
         targetAcc.recordings.push({
           id: video.id,
           title: video.title,
           url: video.url,
           kind: video.kind,
           privacyStatus: video.privacyStatus,
+          recordedPlatform,
           durationSec: video.durationSec,
           date,
           playlistTitles: plTitles,
@@ -361,6 +385,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
             title: video.title,
             url: video.url,
             privacyStatus: video.privacyStatus,
+            recordedPlatform,
             durationSec: video.durationSec,
           })
         }
@@ -418,7 +443,12 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
     const curatedEntry = curated.games?.[acc.slug]
     const meta = metaCache.games?.[acc.slug]
     const steamAppId = acc.steamAppId ?? meta?.steamAppId
-    const platforms = Array.from(new Set(acc.copies.map((c) => c.platform))).sort()
+    const platforms = Array.from(
+      new Set([
+        ...acc.copies.map((c) => c.platform),
+        ...acc.recordings.map((r) => r.recordedPlatform).filter((p): p is Platform => Boolean(p)),
+      ]),
+    ).sort()
     for (const p of platforms) platformCounts[p] += 1
 
     const primaryOwnership =
