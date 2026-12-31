@@ -1,7 +1,7 @@
 {
   "source": "nintendo-switch",
-  "syncedAt": "2026-12-31T08:45:52.620Z",
-  "syncMode": "notion-migration",
+  "syncedAt": "2026-12-31T22:53:36.010Z",
+  "syncMode": "ci",
   "items": [
     {
       "title": "It Takes Two",
@@ -20,63 +20,83 @@
       "title": ".Cat Milk",
       "platform": "nintendo-switch",
       "account": "Switch-BR",
-      "ownership": "owned"
+      "ownership": "owned",
+      "externalId": "0100972015984000"
     },
     {
-      "title": "Assassin's Creed® The Rebel Collection",
+      "title": "Assassin's Creed The Rebel Collection",
       "platform": "nintendo-switch",
       "account": "Switch-BR",
-      "ownership": "owned"
-    },
-    {
-      "title": "Brotato Nintendo Switch™ 2 Edition",
-      "platform": "nintendo-switch",
-      "account": "Switch-BR",
-      "ownership": "free_claim",
-      "acquiredAt": "2026-08-29"
+      "ownership": "owned",
+      "externalId": "010044700deb0000"
     },
     {
       "title": "It Takes Two",
       "platform": "nintendo-switch",
       "account": "Switch-BR",
       "ownership": "free_claim",
+      "externalId": "0400d5302788c000",
       "acquiredAt": "2026-10-19"
     },
     {
-      "title": "Just Dance® 2021",
+      "title": "Just Dance",
       "platform": "nintendo-switch",
       "account": "Switch-BR",
-      "ownership": "owned"
+      "ownership": "owned",
+      "externalId": "0100bee017fc0000"
     },
     {
-      "title": "Overcooked! 2",
+      "title": "Nintendo Switch Sports",
       "platform": "nintendo-switch",
       "account": "Switch-BR",
-      "ownership": "owned"
+      "ownership": "physical",
+      "externalId": "0100d2f00d5c0000",
+      "playtimeMinutes": 138,
+      "lastPlayedAt": "2024-03-22"
+    },
+    {
+      "title": "Overcooked! Special Edition",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "owned",
+      "externalId": "01009b900401e000"
     },
     {
       "title": "Phoenix Wright: Ace Attorney Trilogy",
       "platform": "nintendo-switch",
       "account": "Switch-BR",
-      "ownership": "owned"
+      "ownership": "owned",
+      "externalId": "0100cb000a142000"
     },
     {
-      "title": "Resident Evil Revelations 2",
+      "title": "RESIDENT EVIL REVELATIONS",
       "platform": "nintendo-switch",
       "account": "Switch-BR",
-      "ownership": "owned"
+      "ownership": "owned",
+      "externalId": "0100643002136000"
+    },
+    {
+      "title": "Ring Fit Adventure",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "physical",
+      "externalId": "01002ff008c24000",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2022-10-05"
     },
     {
       "title": "Ritual: Crown of Horns",
       "platform": "nintendo-switch",
       "account": "Switch-BR",
-      "ownership": "owned"
+      "ownership": "owned",
+      "externalId": "010042500faba000"
     },
     {
       "title": "THE HOUSE OF THE DEAD: Remake",
       "platform": "nintendo-switch",
       "account": "Switch-BR",
       "ownership": "owned",
+      "externalId": "010088401495e000",
       "acquiredAt": "2026-09-19",
       "price": "R$11"
     },
