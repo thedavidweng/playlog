@@ -1,4555 +1,808 @@
 {
   "source": "amazon-luna",
-  "syncedAt": "2026-12-31T08:45:52.620Z",
-  "syncMode": "notion-migration",
+  "syncedAt": "2026-12-31T22:45:54.002Z",
+  "syncMode": "ci",
   "items": [
     {
       "title": "007 First Light",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.8ba8b2d2-c6f8-4621-8d98-25f886e40a57",
+      "storeUrl": "https://luna.amazon.com/game/007-first-light/B0HV5P4F86"
     },
     {
-      "title": "10 Second Ninja X",
+      "title": "A Quiet Place: The Road Ahead",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.184b049a-27f4-491a-bfa8-ba5e1c45f5df",
+      "storeUrl": "https://luna.amazon.com/game/a-quiet-place-the-road-ahead/B0HN8HNG2Z"
     },
     {
-      "title": "3 Count Bout",
+      "title": "Adventure Time: Pirates of the Enchiridion",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.e5b58e49-e7b8-4b38-ba1a-c583cc63c6ab",
+      "storeUrl": "https://luna.amazon.com/game/adventure-time-pirates-of-the-enchiridion/B09HRDYHLJ"
     },
     {
-      "title": "60 Minutes to Extinction: Escape Room",
+      "title": "Alan Wake 2",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.2b77fdb6-bfbe-43dc-b1f1-8a264660ed0f",
+      "storeUrl": "https://luna.amazon.com/game/alan-wake-2/B0GFWDM8NP"
     },
     {
-      "title": "8Doors: Arum's Afterlife Adventure",
+      "title": "Alan Wake Remastered",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.f93facc8-8374-4a54-89ad-51a569084b62",
+      "storeUrl": "https://luna.amazon.com/game/alan-wake-remastered/B0CW6K4NX6"
     },
     {
-      "title": "9 Years of Shadows",
+      "title": "Angry Birds Flock Party",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "A Plague Tale: Innocence",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "A Rat's Quest - The Way Back Home",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Abandon Ship",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Abandoned Planet",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Abriss: Build to Destroy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Absolute Tactics: Daughters of Mercy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Aces of the Luftwaffe - Squadron - Extended Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Across the Grooves",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Aerial_Knight's Never Yield",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Afterimage",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Agatha Knife",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Aground",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Airship: Kingdoms Adrift",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "AK-xolotl: Together",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Akka Arrh",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Al-Qadim: The Genie's Curse",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Alex Kidd in Miracle World DX",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Alien: Isolation",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Alpha Mission II",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ambition: A Minuet in Power",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Amnesia: Rebirth",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Amnesia: The Dark Descent",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Another Lost Phone: Laura's Story",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Another World – 20th Anniversary Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "APICO",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.b3eab288-9d8d-4c8a-a1fa-475722cb4ceb",
+      "storeUrl": "https://luna.amazon.com/game/angry-birds-flock-party/B0FLBQL3RQ"
     },
     {
       "title": "Arcade Paradise",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.7b0f979a-49e8-47e0-acc2-82d6004dff71",
+      "storeUrl": "https://luna.amazon.com/game/arcade-paradise/B0BHTXNH92"
     },
     {
-      "title": "Arcadegeddon",
+      "title": "Are You Smarter Than A 5th Grader",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Arcadia Fallen",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Are You Smarter Than A 5th Grader?",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Around The World: Travel To Brazil - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Art of Fighting 3",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "As Far As The Eye",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ashwalkers",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ashworld",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.9d15aa65-fd12-44b1-95ea-d52e66b47638",
+      "storeUrl": "https://luna.amazon.com/game/are-you-smarter-than-a-5th-grader/B0DW7Y8X4N"
     },
     {
       "title": "Assassin's Creed Mirage",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.4e5eeb4c-071a-4f49-bc30-14d6f113c90d",
+      "storeUrl": "https://luna.amazon.com/game/assassins-creed-mirage/B0CK43NDNR"
     },
     {
-      "title": "Assassin's Creed Origins",
+      "title": "Assassin's Creed Valhalla",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.9e5530f0-0c75-40c4-a8ea-4d78b2352c20",
+      "storeUrl": "https://luna.amazon.com/game/assassins-creed-valhalla/B08N3ZPQRB"
     },
     {
-      "title": "Asteroids: Recharged",
+      "title": "Avatar: Frontiers of Pandora",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.d1e97028-33af-4612-8e1a-da4107a1e3db",
+      "storeUrl": "https://luna.amazon.com/game/avatar-frontiers-of-pandora/B0CPB9QQBN"
     },
     {
-      "title": "Astrologaster",
+      "title": "Azul",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.3c2697c3-9e9c-47ff-9132-00d28f18443a",
+      "storeUrl": "https://luna.amazon.com/game/azul/B0HTCRC4N8"
     },
     {
-      "title": "Atari Mania",
+      "title": "Batman Caped Crusader - Chronicles",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.3953a21c-919f-4467-9aed-744caa3c1242",
+      "storeUrl": "https://luna.amazon.com/game/batman-caped-crusader-chronicles/B0H4Y4MWQ9"
     },
     {
-      "title": "ATOM RPG: Post-apocalyptic indie game + Supporter Pack",
+      "title": "Big Helmet Heroes",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.d3142545-2a7f-4952-9745-7fba88575f69",
+      "storeUrl": "https://luna.amazon.com/game/big-helmet-heroes/B0DX4GC7N8"
     },
     {
-      "title": "Autonauts",
+      "title": "Bluey: The Videogame",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.588cc88e-de1f-427b-97ba-7b2e42846894",
+      "storeUrl": "https://luna.amazon.com/game/bluey-the-videogame/B0HDV6M9DT"
     },
     {
-      "title": "BAFL - Brakes Are For Losers",
+      "title": "Bonkies",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.dfd5a0c3-eb16-442d-911e-86d860fb47f1",
+      "storeUrl": "https://luna.amazon.com/game/bonkies/B0FQGLTVHP"
     },
     {
-      "title": "Baldur's Gate II: Enhanced Edition",
+      "title": "Bowling Mayhem",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.c73c4cc3-e1dd-4c5b-a219-24440affa961",
+      "storeUrl": "https://luna.amazon.com/game/bowling-mayhem/B0HJKLQ9FR"
     },
     {
-      "title": "Baldur's Gate II: Enhanced Edition",
+      "title": "Bullship!",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.b5427bdd-b954-439a-95eb-10aecaa5344b",
+      "storeUrl": "https://luna.amazon.com/game/bullship/B0FLWWVTB2"
     },
     {
-      "title": "Baldur's Gate: Enhanced Edition",
+      "title": "CATAN",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.98546faf-6a24-46df-abf7-15bd4cb8d4a9",
+      "storeUrl": "https://luna.amazon.com/game/catan/B0HTCQCLM4"
     },
     {
-      "title": "Baldur's Gate: Enhanced Edition",
+      "title": "Clue",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Bang Bang Racing",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Banners of Ruin",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "BATS: Bloodsucker Anti-Terror Squad",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Battlefield 1",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Battlefield V",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Beasts of Maravilla Island",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Beat Cop",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Behind the Frame: The Finest Scenery VR",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Behind the Frame: The Finest Scenery",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Beholder 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Beholder 3",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Berserk Boy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Besiege + The Splintered Sea DLC",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Between Time: Escape Room",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Big Adventure: Trip to Europe 6 - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "BioShock 2 Remastered",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "BioShock Infinite: Complete Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "BioShock Remastered",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Blade of Darkness",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Blast Brigade vs. the Evil Legion of Dr. Cread",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Blood Omen 2: Legacy of Kain",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Blood Omen: Legacy of Kain",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Blood West",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Bloodshed",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Blue Fire",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Bō: Path of the Teal Lotus",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Book of Demons",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Borderlands 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Borderlands: The Pre-Sequel",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Botany Manor",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Boxes: Lost Fragments",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Bramble: The Mountain King",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Breakout: Recharged",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Breathedge",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Bridge Constructor Playground",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Brigador: Up-Armored Deluxe",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Brothers: A Tale of Two Sons",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Calico",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Call of Juarez",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Call of Juarez: Bound in Blood",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Call of Juarez: Gunslinger",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Candleman: The Complete Journey",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Captain Blood",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Caravan SandWitch",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Card Shark",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Castle on the Coast",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Cat Quest II",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Cat Quest",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Caverns of Mars: Recharged",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Chasm: The Rift",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Chessarama",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Chicken Police",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Chimp Quest: Spirit Isle",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Chivalry 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Christmas Adventure: Candy Storm",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Christmas Fables: The Magic Snowflake - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "City Legends: The Ghost of Misty Hill - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "City Legends: Trapped in Mirror - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Clair Obscur: Expedition 33",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "Clash: Artifacts of Chaos",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "CLeM",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Close to the Sun",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Clouds & Sheep 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Colt Canyon",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Conarium",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.e68e1746-3073-4d4a-88b8-b3639091151d",
+      "storeUrl": "https://luna.amazon.com/game/clue/B0F97WWW2Q"
     },
     {
       "title": "Control Ultimate Edition",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.ddfd40ed-c852-4bc3-b2a1-954568ade94f",
+      "storeUrl": "https://luna.amazon.com/game/control-ultimate-edition/B09QRFS597"
     },
     {
-      "title": "Cook, Serve, Delicious! 3?!",
+      "title": "Courtroom Chaos - Starring Arnold Schwarzenegger",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.8bbe3624-90c6-4cd6-8135-dd651d3dbc69",
+      "storeUrl": "https://luna.amazon.com/game/courtroom-chaos-starring-arnold-schwarzenegger/B0GWC1XP24"
     },
     {
-      "title": "Coromon",
+      "title": "Courtroom Chaos - Starring Snoop Dogg",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.d374f28f-05a4-4ee7-b265-beb9fd517bc4",
+      "storeUrl": "https://luna.amazon.com/game/courtroom-chaos-starring-snoop-dogg/B0FR8SP73R"
     },
     {
-      "title": "Crime Boss: Rockay City",
+      "title": "Cranium Planet",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.1ef477e1-534f-4099-8433-74db6d8db697",
+      "storeUrl": "https://luna.amazon.com/game/cranium-planet/B0HJJRZXG5"
     },
     {
-      "title": "Crossed Swords",
+      "title": "Crisis Line: London",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.41653ff9-0134-4457-ae35-3e610481d8b8",
+      "storeUrl": "https://luna.amazon.com/game/crisis-line-london/B0HVC1CY3Q"
     },
     {
-      "title": "Crypto Against All Odds",
+      "title": "Disney Epic Mickey: Rebrushed",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Cursed to Golf",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "CyClones",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "D&D Dark Sun Series",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "D&D Krynn Series",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "D&D Ravenloft Series",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "D&D Stronghold: Kingdom Simulator",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dark City: International Intrigue - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dark City: Kyiv - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dark Deity: Complete Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dark Envoy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dark Sky",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Darkside Detective 2: A Fumble in the Dark",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dead Space 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Death Squared",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Death Squared",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Death Stranding",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "Death's Door",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "DeathKeep",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "DEATHLOOP",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Deceive Inc.",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Deep Sky Derelicts",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Defend the Rook",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Demon Hunter 2: New Chapter - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Desert Child",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Detective Agency: Gray Tie - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Deus Ex GOTY Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Deus Ex: Human Revolution - Director's Cut",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Deus Ex: Invisible War",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Deus Ex: Mankind Divided",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Deus Ex: Mankind Divided",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dexter Stardust: Adventures in Outer Space",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dishonored 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dishonored: Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Disney•Pixar Cars",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Disney•Pixar WALL-E",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.a2fd55c8-8008-4c42-96f9-a063d350e4d9",
+      "storeUrl": "https://luna.amazon.com/game/disney-epic-mickey-rebrushed/B0HPLXB8Z9"
     },
     {
       "title": "Dispatch",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.3c0d99f8-7be7-44dd-9642-cd93c6b14c54",
+      "storeUrl": "https://luna.amazon.com/game/dispatch/B0H6GQJMBN"
     },
     {
-      "title": "DOOM + DOOM II",
+      "title": "Dog Man: Bark in Action",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.7c245291-c878-4240-9041-a8a5e127c2fd",
+      "storeUrl": "https://luna.amazon.com/game/dog-man-bark-in-action/B0HTCM8NJP"
     },
     {
-      "title": "DOOM 3",
+      "title": "Draw & Guess",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.5338176c-b4fa-4b7d-a92c-c4c7b029da17",
+      "storeUrl": "https://luna.amazon.com/game/draw--guess/B0CW7B4R8P"
     },
     {
-      "title": "DOOM Eternal",
+      "title": "Dunk Dunk",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.1fa65659-cee9-4366-b96b-b7542a86ec5a",
+      "storeUrl": "https://luna.amazon.com/game/dunk-dunk/B0FGLQBP7C"
     },
     {
-      "title": "DOOM",
+      "title": "EA SPORTS Madden NFL 27",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.a42fca92-df8d-4fd9-b9ad-66ab85196a6f",
+      "storeUrl": "https://luna.amazon.com/game/ea-sports-madden-nfl-27/B0HQ5JBS3K"
     },
     {
-      "title": "Doors: Paradox",
+      "title": "Exploding Kittens 2",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Doors: Paradox",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Double Kick Heroes",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dragon Age: Inquisition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "DragonStrike",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Drawn: Trail of Shadows - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dread Templar",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "DreadOut 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dream Tactics",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dreamscaper",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "DREDGE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Drop Duchy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Duck Paradox",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dungeon of the ENDLESS Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Dungeons & Dragons: Neverwinter",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "EA SPORTS College Football 26",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "EA SPORTS FC 26",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "Eastern Exorcist",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "El Hijo - A Wild West Tale",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "ELDERBORN",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Electrician Simulator",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Elite Dangerous",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "EMPTY SHELL",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "En Garde!",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "ENDER LILIES: Quietus of the Knights",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "ENDLESS Legend Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "ENDLESS Space 2 Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "ENDLESS Space Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Endling - Extinction is Forever",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Escape Academy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Escape from Monkey Island",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Eternights",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Etherborn",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Evan's Remains",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Everdream Valley",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Facility 47",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fahrenheit: Indigo Prophecy Remastered",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fallout 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fallout 3: Game of the Year Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.6f606fc1-fc20-4fe5-a119-a2a257268f29",
+      "storeUrl": "https://luna.amazon.com/game/exploding-kittens-2/B0D1HXZH9T"
     },
     {
       "title": "Fallout 4: Game of the Year Edition",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.114ff301-61c3-4acf-b1c8-e2755d75840c",
+      "storeUrl": "https://luna.amazon.com/game/fallout-4-game-of-the-year-edition/B0G2254WF6"
     },
     {
-      "title": "Fallout 76 [PC]",
+      "title": "Flappy Golf Party",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fallout 76 [XBOX]",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fallout 76",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fallout",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fallout: New Vegas - Ultimate Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fallout: New Vegas Ultimate Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "Family Mysteries: Poisonous Promises - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fantasy Empires",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fantasy General",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Far Cry 4",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Faraway 2: Jungle Escape",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Faraway: Arctic Escape",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Faraway: Puzzle Escape",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fashion Police Squad",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fatal Fury Special",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "FATE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "FATE: The Cursed King",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "FATE: The Traitor Soul",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "FATE: The Undiscovered Realms",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fell Seal: Arbiter's Mark",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Figment 2: Creed Valley",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Filthy Animals | Heist Simulator",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fishing: North Atlantic",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Five Nights at Freddy's: Into the Pit",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Football Manager 2021",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Football Manager 2022",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Football Manager 2023",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Football Manager 2024",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Forager",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Forgotten Realms: The Archives - Collection One",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Forgotten Realms: The Archives - Collection Three",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Forgotten Realms: The Archives - Collection Two",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Fort Solis",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.530e1940-8170-49ce-83ea-d3d25d50ac05",
+      "storeUrl": "https://luna.amazon.com/game/flappy-golf-party/B0CTHQFNRZ"
     },
     {
       "title": "Fortnite",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.090330b3-1fe1-49a8-99e7-8b24f5f55227",
+      "storeUrl": "https://luna.amazon.com/game/fortnite"
     },
     {
-      "title": "FRAMED Collection",
+      "title": "Fortnite Battle Royale",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.6a64a0e0-814b-4208-a176-86120b103ad1",
+      "storeUrl": "https://luna.amazon.com/game/fortnite-battle-royale/B0CXG1X89Z"
     },
     {
-      "title": "Frostpunk",
+      "title": "Fortnite Festival",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.bb073cf5-90f0-4b3c-8362-f6b2d89b2af1",
+      "storeUrl": "https://luna.amazon.com/game/fortnite-festival/B0CLKBMYPV"
     },
     {
-      "title": "Fruitbus",
+      "title": "Fortnite Save the World",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.54511a5f-3754-4f1c-a460-a47e613d6e60",
+      "storeUrl": "https://luna.amazon.com/game/fortnite-save-the-world/B0GFW2CQHT"
     },
     {
-      "title": "G.I. JOE: Wrath of Cobra",
+      "title": "Garfield Kart 2 - All You Can Drift",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.059a7b0e-6d40-4984-9da5-7b9e9b8086a5",
+      "storeUrl": "https://luna.amazon.com/game/garfield-kart-2-all-you-can-drift/B0FPTM87HH"
     },
     {
-      "title": "Galaxy of Pen & Paper",
+      "title": "Goat Simulator 3",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gamedec - Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gargoyles Remastered",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gas Station Simulator",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gems of Destiny: Homeless Dwarf",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Genesis Noir",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ghost Pilots",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ghost Song",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ghostbusters: Spirits Unleashed Ecto Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ghostrunner",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ghostwire: Tokyo",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Giana Sisters: Twisted Dreams",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Glass Masquerade: Origins",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gloomhaven",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gloomy Tales: One-Way Ticket - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "God's Trigger",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Golazo! Soccer League",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Golden Light",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.ccb31fce-9f8d-4dc9-9e82-c03b16d92968",
+      "storeUrl": "https://luna.amazon.com/game/goat-simulator-3/B0G4SQ18L7"
     },
     {
       "title": "Golf With Your Friends",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Golfie",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gone Viral",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gravity Circuit",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "GreedFall: Gold Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "GRID Legends",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Grime",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "GRIP: Combat Racing",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "GRUNND",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Guild of Ascension",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gunslugs 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gunslugs",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Gunslugs: Rogue Tactics",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "GYLT",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Halloween Stories: Horror Movie - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Halo: Campaign Evolved",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "Hard West 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hardspace: Shipbreaker",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Harold Halibut",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Haunted Hotel: Personal Nightmare - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Havendock",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Heaven Dust 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hell Pie",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hellslave",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hero's Hour",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hero's Hour",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Heroes of Loot 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Heroes of Loot",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hexguardian",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "High on Life",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hitman: Absolution",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hive Jump 2: Survivors",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hiveswap Friendsim",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.df0e4fb3-96e6-4464-94c8-7d432576ecb0",
+      "storeUrl": "https://luna.amazon.com/game/golf-with-your-friends/B0G76WLCNR"
     },
     {
       "title": "Hogwarts Legacy",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.9b5d2e6f-0824-4e41-a481-def995e5098a",
+      "storeUrl": "https://luna.amazon.com/game/hogwarts-legacy/B0FVWBCF89"
     },
     {
-      "title": "Horace",
+      "title": "Human Fall Flat",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hot Brass",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "House of 1000 Doors: Family Secrets",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "House of Golf 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hue",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "HUE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hundred Days - Winemaking Simulator",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Hypnospace Outlaw",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "I Love Finding Cats & Pups - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "I Love Finding Wild Friends - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Icewind Dale: Enhanced Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "In Other Waters",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "In Sound Mind",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Indiana Jones and the Fate of Atlantis",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.691f5a7e-2c4b-4353-994b-24fd2df62703",
+      "storeUrl": "https://luna.amazon.com/game/human-fall-flat/B0F1ZNQLHD"
     },
     {
       "title": "Indiana Jones and the Great Circle",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.56b9de62-9128-4f94-a617-4ec0af20132f",
+      "storeUrl": "https://luna.amazon.com/game/indiana-jones-and-the-great-circle/B0CZK9YXW6"
     },
     {
-      "title": "Indiana Jones and the Last Crusade",
+      "title": "INVERSUS",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.8e2aec0e-c3c8-4640-9dc1-b4a4cd13d901",
+      "storeUrl": "https://luna.amazon.com/game/inversus/B0CW17DHZ8"
     },
     {
-      "title": "INDUSTRIA",
+      "title": "It's Quiz Time: Guinness World Records Edition",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.070c0e90-8390-4442-b6d3-fa14984c3159",
+      "storeUrl": "https://luna.amazon.com/game/its-quiz-time-guinness-world-records-edition/B0HH148Q4Z"
     },
     {
-      "title": "Into the Breach",
+      "title": "Just Shapes & Beats",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.5f4adf5e-4f00-495b-9701-5895e440826d",
+      "storeUrl": "https://luna.amazon.com/game/just-shapes--beats/B0GFWFBYGZ"
     },
     {
-      "title": "Jennifer Wilde: Unlikely Revolutionaries",
+      "title": "King of Tokyo",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Journey to the Savage Planet",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Jupiter Hell",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Jurassic World Evolution 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Jurassic World Evolution",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Just Die Already",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Kerbal Space Program",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "KeyWe",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Kiborg",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Killing Floor 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "King of Retail",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "King of the Monsters 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.b85b162b-d847-4426-ac54-fce148c7b615",
+      "storeUrl": "https://luna.amazon.com/game/king-of-tokyo/B0HGZS8YNP"
     },
     {
       "title": "Kingdom Come: Deliverance II",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.5a471db7-90c8-4e15-a2b3-a94d5319257c",
+      "storeUrl": "https://luna.amazon.com/game/kingdom-come-deliverance-ii/B0FSTD4YHR"
     },
     {
-      "title": "KinnikuNeko: SUPER MUSCLE CAT",
+      "title": "Kingdomino",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.47a3c580-8ff5-42d9-85cd-ade28138cf51",
+      "storeUrl": "https://luna.amazon.com/game/kingdomino/B0HMJMGD9L"
     },
     {
-      "title": "Kizuna Encounter",
+      "title": "Lara Croft and the Temple of Osiris",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.4c66d7f6-7e55-4875-84a2-0b4cbe4982a7",
+      "storeUrl": "https://luna.amazon.com/game/lara-croft-and-the-temple-of-osiris/B0GFVRPZZN"
     },
     {
-      "title": "Knockout City",
+      "title": "LEGO Fortnite Brick Life",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.88aced8c-ed02-4ebc-8815-45cb18038303",
+      "storeUrl": "https://luna.amazon.com/game/lego-fortnite-brick-life/B0DBPKQ68Y"
     },
     {
-      "title": "Kombinera",
+      "title": "LEGO Fortnite Odyssey",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.b021d9aa-0d9b-40f2-9dd2-b5cfd38a1515",
+      "storeUrl": "https://luna.amazon.com/game/lego-fortnite-odyssey/B0CM951F5D"
     },
     {
-      "title": "Kraken Academy!!",
+      "title": "LEGO Star Wars: The Skywalker Saga",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.8fa4f982-dc45-4b72-89b9-31dbce3aea25",
+      "storeUrl": "https://luna.amazon.com/game/lego-star-wars-the-skywalker-saga/B0HTCVC48K"
     },
     {
-      "title": "Labyrinth City: Pierre the Maze Detective",
+      "title": "Lovers in a Dangerous Spacetime",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.fd67e507-5438-4477-9e92-120496efce5e",
+      "storeUrl": "https://luna.amazon.com/game/lovers-in-a-dangerous-spacetime/B0FS9P9RPR"
     },
     {
-      "title": "Last Resort",
+      "title": "Marbles On Stream",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lawn Mowing Simulator",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Legacy of Kain: Defiance",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "LEGO 2K Drive",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "LEGO Indiana Jones: The Original Adventures",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "LEGO Party!",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "LEGO STAR WARS III - The Clone Wars",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "LEGO STAR WARS: The Complete Saga",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "LEGO The Hobbit",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "LEGO The Lord of the Rings",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Let's Build a Zoo",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lethal Honor - Order of the Apocalypse",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Liberated",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Liberté",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lila's Sky Ark",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Living Legends: Fallen Sky - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Living Legends: The Crystal Tear - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "LONESTAR",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "looK INside",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Looking for Aliens",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Loom",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Loop Hero",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lost & Found Agency - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lost Eidolons: Veil of the Witch",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lost Horizon 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lost Lands: Sand Captivity - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lovecraft's Untold Stories",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lullaby of Life",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Lysfanga: The Time Shift Warrior",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Madden NFL 22",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mafia II: Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mafia III: Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mafia: Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Magician Lord",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mahokenshi - The Samurai Deckbuilder",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mail Mole",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mail Time",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Maneater",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Maniac Mansion",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Manual Samuel",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.df7a7c1a-5c9c-467e-9e39-1dc93c2628aa",
+      "storeUrl": "https://luna.amazon.com/game/marbles-on-stream/B0HPX7NT7F"
     },
     {
       "title": "Marvel's Guardians of the Galaxy",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.0d09ced9-b9f2-4c73-82c2-f4b22b053684",
+      "storeUrl": "https://luna.amazon.com/game/marvels-guardians-of-the-galaxy/B0GZJ4DT33"
     },
     {
-      "title": "Marvel's Midnight Suns",
+      "title": "Masters of the Universe: Legends Unite",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mass Effect Legendary Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Masterplan Tycoon",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Max: The Curse of Brotherhood",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Meganoid",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Metal Slug 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "METAL SLUG 3",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Metal Slug 4",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Metal Slug X",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Metal Slug",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Metal Unit",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Metamorphosis",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Middle-earth: Shadow of Mordor - Game of the Year Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Midnight Fight Express",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Minabo - A walk through life",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Minecraft Legends [PC]",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Minecraft Legends [XBOX]",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Missile Command: Recharged",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.fa6737de-3536-4472-9a95-9ffce7f6b667",
+      "storeUrl": "https://luna.amazon.com/game/masters-of-the-universe-legends-unite/B0GSSC24F7"
     },
     {
       "title": "Mixtape",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.bbb1f75c-d8b4-4165-ade3-38c091805769",
+      "storeUrl": "https://luna.amazon.com/game/mixtape/B0HPMC5MJX"
     },
     {
-      "title": "Monkey Island 2 Special Edition: LeChuck's Revenge",
+      "title": "MOUSE: P.I. For Hire",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.8f1c74e9-ed88-46d8-a923-2c0f036eeb4e",
+      "storeUrl": "https://luna.amazon.com/game/mouse-pi-for-hire/B0HTCSHWGM"
     },
     {
-      "title": "Monster Harvest",
+      "title": "NBA THE RUN",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Monster Prom 2: Monster Camp",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Monster Train",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Moon Mystery",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Moonlighter",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Moonscars",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Morbid: The Seven Acolytes",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mordheim: City of the Damned",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Morkredd",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mortal Shell",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ms. Holmes: The Case of the Dancing Men - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mutation Nation",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mutazione",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mystery Box: Hidden Secrets",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mystery Case Files: Black Crown - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mystery Case Files: The Dalimar Legacy - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mystic Academy: Escape Room",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Mystical Riddles: Ghostly Park - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "MythForce",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Nanotale - Typing Chronicles",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Necroking",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Necromunda: Hired Gun",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Need for Speed Heat",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Need for Speed Hot Pursuit Remastered",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Neo Cab",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Neverwinter Nights: Enhanced Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "New Tales from the Borderlands",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "New York Mysteries: Power of Art - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Night Reverie",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Nine Witches: Family Disruption",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ninja Commando",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ninja Master's",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "No Straight Roads",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Nordic Storm Solitaire",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Normal Lost Phone",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Once Upon a Jester",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.d8cc7428-f2ef-4f49-bc0c-addf334c7547",
+      "storeUrl": "https://luna.amazon.com/game/nba-the-run/B0HQ5N3DWK"
     },
     {
       "title": "One Hand Clapping",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.23a2ac5c-be02-4058-92b0-b198a18ecb57",
+      "storeUrl": "https://luna.amazon.com/game/one-hand-clapping/B0FP7L1PVM"
     },
     {
-      "title": "Onsen Master",
+      "title": "Pink Panther: Diamond Heist",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.0052f580-1a9b-4387-b6cd-526e1e0a0d33",
+      "storeUrl": "https://luna.amazon.com/game/pink-panther-diamond-heist/B0HMTLMVN7"
     },
     {
-      "title": "Orten Was The Case",
+      "title": "Police Simulator: Patrol Officers",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.2c9a964d-5270-4285-93fe-8106774e8474",
+      "storeUrl": "https://luna.amazon.com/game/police-simulator-patrol-officers/B0HPVN613X"
     },
     {
-      "title": "Out of Line",
+      "title": "Scattergories Weekly",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.7854d5c8-e14f-4683-a755-33bed28d4179",
+      "storeUrl": "https://luna.amazon.com/game/scattergories-weekly/B0FQP5TXPK"
     },
     {
-      "title": "Over Top",
+      "title": "Ship of Fools",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.6bea9088-5858-43b0-b9f1-ee715c8f4ef8",
+      "storeUrl": "https://luna.amazon.com/game/ship-of-fools/B0G76G81X5"
     },
     {
-      "title": "Overcooked: Gourmet Edition",
+      "title": "Smurfs Kart",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.2858bbc1-d9eb-451f-85f6-5cbef6003cc2",
+      "storeUrl": "https://luna.amazon.com/game/smurfs-kart/B0CWPYQDJ5"
     },
     {
-      "title": "Overcooked! 2",
+      "title": "Sonic Mania Plus",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.1d5d7573-07ef-44a8-a83e-6185f80c7065",
+      "storeUrl": "https://luna.amazon.com/game/sonic-mania-plus/B08F9XDX1M"
     },
     {
-      "title": "Ozymandias: Bronze Age Empire Sim",
+      "title": "SONIC X SHADOW GENERATIONS",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.91338a7f-29a1-462e-95f0-72b46ceff340",
+      "storeUrl": "https://luna.amazon.com/game/sonic-x-shadow-generations/B0HLNB1ZCJ"
     },
     {
-      "title": "Paleo Pines",
+      "title": "Space Metal Mania",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.9f655d50-2da5-4cea-9576-644418991d59",
+      "storeUrl": "https://luna.amazon.com/game/space-metal-mania/B0HD25WSB6"
     },
     {
-      "title": "Palindrome Syndrome: Escape Room",
+      "title": "Spacelines from the Far Out",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.31074481-2609-474d-bf94-40f66cebd56c",
+      "storeUrl": "https://luna.amazon.com/game/spacelines-from-the-far-out/B0F8MHRW82"
     },
     {
-      "title": "Paper Beast: Folded Edition",
+      "title": "Star Wars Outlaws",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.88ee6982-9d5c-4389-8453-95c08d9a8f52",
+      "storeUrl": "https://luna.amazon.com/game/star-wars-outlaws/B0DDMXR2WZ"
     },
     {
-      "title": "Paquerette Down the Bunburrows",
+      "title": "STAR WARS: Galactic Racer",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.bef8572c-d814-4c91-b8e7-980d5c84ad16",
+      "storeUrl": "https://luna.amazon.com/game/star-wars-galactic-racer/B0HLN4GG5K"
     },
     {
-      "title": "Paradise Killer",
+      "title": "Stunt Kite Party",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.520b208c-c7ed-4020-83d3-1e01ae3771f2",
+      "storeUrl": "https://luna.amazon.com/game/stunt-kite-party/B0FH4PSPZW"
     },
     {
-      "title": "Peaky Blinders: Mastermind",
+      "title": "Sushi Go Party!",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.1a30953d-d625-4b0c-9a86-3f0fe99a59f9",
+      "storeUrl": "https://luna.amazon.com/game/sushi-go-party/B0HS5Q6ZR5"
     },
     {
-      "title": "Pesterquest",
+      "title": "Taboo - Official Party Game",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.4bc60990-1a32-43a2-942a-17851d4c8a91",
+      "storeUrl": "https://luna.amazon.com/game/taboo-official-party-game/B0FLBKSJTJ"
     },
     {
-      "title": "Phantasie Memorial Set",
+      "title": "Tetris Effect: Connected Party Edition",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.ef2114bb-6c6e-4270-8e88-92fed01ef5ba",
+      "storeUrl": "https://luna.amazon.com/game/tetris-effect-connected-party-edition/B0FP26PXGD"
     },
     {
-      "title": "Pinball Spire",
+      "title": "The Game of Life 2",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.6424060a-9d72-4e86-8997-f151264a29ee",
+      "storeUrl": "https://luna.amazon.com/game/the-game-of-life-2/B0GFVWKZT8"
     },
     {
-      "title": "Pixel Cafe",
+      "title": "The Man with the Bag - Naughty or Nice",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.3c638bf3-9fc6-4e79-ad3a-f8fa7857b23b",
+      "storeUrl": "https://luna.amazon.com/game/the-man-with-the-bag-naughty-or-nice/B0HMTP59GQ"
     },
     {
-      "title": "Planet Alpha",
+      "title": "The Smurfs - Village Party",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.e5c24fd3-db29-47f2-9056-53344edc3ed9",
+      "storeUrl": "https://luna.amazon.com/game/the-smurfs-village-party/B0D7XHG4RN"
     },
     {
-      "title": "Planet of Lana",
+      "title": "Ticket to Ride",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.0618d83e-266c-4578-af49-edb9fcbe8cce",
+      "storeUrl": "https://luna.amazon.com/game/ticket-to-ride/B0CW183PV8"
     },
     {
-      "title": "Plants vs. Zombies: Game of the Year",
+      "title": "Tricky Towers",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.e05f6eea-f052-4621-9063-798bb4f354de",
+      "storeUrl": "https://luna.amazon.com/game/tricky-towers/B0GD8Y2KP4"
     },
     {
-      "title": "PlateUp!",
+      "title": "Tumblestone",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Please, Touch the Artwork",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Poly Vita",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Predator: Hunting Grounds",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Prey",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Priest Simulator: Vampire Show",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Pro Basketball Manager 2026",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Projection: First Light",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Pumped BMX Pro",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Pumpkin Jack",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Puzzle Agent 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Puzzle Agent",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Pyramids and Aliens: Escape Room",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Q.U.B.E. Director's Cut",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Quake II",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Quake",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Radiolight",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "RAGE 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Rain World",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Real Bout Fatal Fury 2: The Newcomers",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Rebel Galaxy Outlaw",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Rebel Galaxy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Recompile",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Red Wings: Aces of the Sky",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Redemption Reapers",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "ReDrawn: The Painted Tower - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Reflections of Life: Dark Architect - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Regular Factory: Escape Room",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Republic of Jungle",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Residual",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Revita",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Right and Down",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "RiMS Racing",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "RIOT - Civil Unrest",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Rise of the Tomb Raider: 20 Year Celebration",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Road Trip",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Robo Army",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Rocket League",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "Rogue Heroes: Ruins of Tasos",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Roguebook",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Rose Riddle 2: Werewolf Shadow - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Rose Riddle: The Fairy Tale Detective - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Royal Romances: Cursed Hearts - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Royal Romances: Forbidden Magic",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Saints Row 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Saints Row IV: Re-Elected",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Saints Row: Gat out of Hell",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Saints Row: The Third Remastered",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sam & Max Hit the Road",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sam & Max Save the World",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Samurai Bringer",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Samurai Shodown II",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Samurai Shodown IV: Amakusa's Revenge",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sands of Aura",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "SCARF",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Scorn",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "ScourgeBringer",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "SeaOrama: World of Shipping",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Secret Files 2: Puritas Cordis",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Secret Files 3",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Secret Files: Tunguska",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sengoku 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sengoku",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Serial Cleaner",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Session: Skate Sim",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Shadow of the Tomb Raider: Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Shattered - Tale of the Forgotten King",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Shogun Showdown",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Shotgun King: The Final Checkmate",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Shovel Knight: Showdown",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Showgunners",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sid Meier's Civilization III: Complete",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sid Meier's Civilization IV: The Complete Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sid Meier's Civilization VI",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Siege of Avalon: Anthology",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Silver Box Classics",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Simulakros",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sin Slayers: Reign of The 8th",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sine Mora EX",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sir Questionnaire",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sir Whoopass: Immortal Death",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Skydrift Infinity",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Snake Core",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Snakebird Complete",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "SNK 40th Anniversary Collection",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Soccer Brawl",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Song of Horror Complete Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Soulstice",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "South of the Circle",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Space Crew: Legendary Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Space Grunts 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Space Grunts",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Space Grunts: Chrono Shard",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Space Hulk: Deathwing - Enhanced Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Space Warlord Organ Trading Simulator",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spellcaster University",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spelljammer: Pirates of Realmspace",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spells & Secrets",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spelunky",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spinch",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spirit Mancer",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spirit of the North",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spirits of Mystery: Whisper of the Past - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spitlings",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Spray Paint Simulator",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Squirrel with a Gun",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Star Stuff",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS Battlefront II (Classic, 2005)",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS Galactic Battlegrounds Saga",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS Jedi Knight II: Jedi Outcast",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS Jedi Knight: Dark Forces II",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS Jedi Knight: Jedi Academy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS Jedi: Fallen Order",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS Knights of the Old Republic II - The Sith Lords",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS Knights of the Old Republic",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS: Bounty Hunter",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS: Rebellion",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS: Rogue Squadron 3D",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS: Squadrons",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS: The Force Unleashed",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STAR WARS: The Old Republic",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "StarCraft: Remastered",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "STASIS: BONE TOTEM",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Station to Station",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "SteamWorld Dig 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "SteamWorld Heist",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "SteamWorld Quest: Hand of Gilgamech",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "SteamWorld Quest: Hand of Gilgamech",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Steelrising",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Stellaris",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Still There",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Stillness of the Wind",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Stray Gods: Orpheus",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Stray Gods: The Roleplaying Musical",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Stubbs the Zombie in Rebel Without a Pulse",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Stunt Kite Masters VR",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Styx: Master of Shadows",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Subterrain: Mines of Titan",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Sugardew Island",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Suicide Squad: Kill the Justice League",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Summertime Madness",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Super Adventure Hand",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Super Meat Boy Forever",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Super Meat Boy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Super Sidekicks",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Super Spy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Surf World Series",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Survival: Fountain of Youth",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Surviving Mars",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Suzerain",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Syberia: The World Before",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Symphony of War: The Nephilim Saga",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tales from the Borderlands",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tales of Monkey Island Chapter 1: Launch of the Screaming Narwhal",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tales of Monkey Island Chapter 2: The Siege of Spinner Cay",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tales of Monkey Island Chapter 3: Lair of the Leviathan",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tales of Monkey Island Chapter 4: The Trial and Execution of Guybrush Threepwood",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tales of Monkey Island Chapter 5: Rise of the Pirate God",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tandem: A Tale of Shadows",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tattoo Tycoon",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tavern Talk",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tearstone: Thieves of the Heart - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Technotopia",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Terraformers",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Terraforming Mars",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tested on Humans: Escape Room",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Academy: The First Riddle",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Addling",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Amazing American Circus",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Beast Inside",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Collage Atlas",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Coma 2: Vicious Sisters - Deluxe Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Coma 2B: Catacomb",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Coma: Recut",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Crow's Eye",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Curse of Monkey Island",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Da Vinci Cryptex",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Darkside Detective",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Dig",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Dungeon Of Naheulbeuk: The Amulet Of Chaos - Chicken Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Dungeon of Naheulbeuk: The Amulet of Chaos",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Elder Scrolls III: Morrowind GOTY Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Elder Scrolls IV: Oblivion Game of the Year Edition Deluxe",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Elder Scrolls V: Skyrim Special Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
-    },
-    {
-      "title": "The Eternal Cylinder",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Evil Within 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Falconeer: Standard Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Forgotten City",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Gallery of Things: Reveries",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Gap",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Gunk",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Invisible Hand",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The King of Fighters 2000",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The King of Fighters 2002",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The King of Fighters 2003",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Last Blade 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Last Blade",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Last Campfire",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Last Show of Mr. Chardish",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Last Spell",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Lost Ashford Ring",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Metronomicon: Slay the Dance Floor",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Outer Worlds",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Pale Beyond",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Puzzle of the Year",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Smurfs 2 - The Prisoner of the Green Stone",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Talos Principle: Gold Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Textorcist: The Story of Ray Bibbia",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "The Whispering Valley",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Thief Gold",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Thief II: The Metal Age",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Thief: Deadly Shadows",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Thief: Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Thronebreaker: The Witcher Tales",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Through the Darkest of Times",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tin Hearts",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tiny Robots Recharged",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tiny Sticker Tales - Collector's Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tiny Tina's Wonderlands",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "To the Rescue!",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "TOEM",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tomb Raider GOTY Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tomb Raider I-III Remastered Starring Lara Croft",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tomb Raider IV-VI Remastered",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tomb Raider: Anniversary",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tomb Raider: Legend",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tomb Raider: The Angel of Darkness",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tomb Raider: The Last Revelation + Chronicles",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tomb Raider: Underworld",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tools Up!",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Top Hunter: Roddy & Cathy",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tormented Souls",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Total War: ATTILA",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Total War: PHARAOH DYNASTIES",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Total War: Rome II - Emperor Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Total War: THREE KINGDOMS",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Total War: WARHAMMER II",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Total War: WARHAMMER",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tower of Time",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Town of Light",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Trash Goblin",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Trek to Yomi",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Trinity Fusion",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Troublemaker: Raise Your Gang",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "True Fear: Forsaken Souls Part 1",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "True Fear: Forsaken Souls Part 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Tunche",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Turmoil",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Turnip Boy Commits Tax Evasion",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Twinkle Star Sprites",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Two Point Hospital",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.44682dc8-0654-4772-b17c-683f33b9da2d",
+      "storeUrl": "https://luna.amazon.com/game/tumblestone/B0921SH32J"
     },
     {
       "title": "Ultimate Chicken Horse",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "subscription"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.89bd113b-184c-4aae-b012-5b17d74cd1a1",
+      "storeUrl": "https://luna.amazon.com/game/ultimate-chicken-horse/B0FQP8NM5T"
     },
     {
-      "title": "Unmemory",
+      "title": "Warhammer 40,000: Space Marine 2",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.53d2e47a-ff65-4568-867a-969f30cae9cd",
+      "storeUrl": "https://luna.amazon.com/game/warhammer-40000-space-marine-2/B0HTCV3TN7"
     },
     {
-      "title": "Unsolved Case: Murderous Script - CE",
+      "title": "What Do You Meme? The Party Video Game",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.luna.product.03b3ef00-de27-4bde-886c-ef5c81af7eb7",
+      "storeUrl": "https://luna.amazon.com/game/what-do-you-meme-the-party-video-game/B0HW9L6B1J"
     },
     {
-      "title": "Vampire: The Masquerade - Reckoning of New York",
+      "title": "Who Wants to Be a Millionaire?",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.05da8997-43ba-4869-9554-d23a52bc9736",
+      "storeUrl": "https://luna.amazon.com/game/who-wants-to-be-a-millionaire/B0FLWXDWVM"
     },
     {
-      "title": "Vampire: The Masquerade - Swansong",
+      "title": "Wobbly Life",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.ebdf5090-f9a4-47d2-ab45-8ffbc17aa4fe",
+      "storeUrl": "https://luna.amazon.com/game/wobbly-life/B0G87D74S2"
     },
     {
-      "title": "Veil of Darkness",
+      "title": "Worms W.M.D",
       "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Venba",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Vlad Circus: Descend Into Madness",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wall World 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wall World",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wallace & Gromit's Grand Adventures - Episode 1: Fright of the Bumblebees",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wallace & Gromit's Grand Adventures - Episode 2: The Last Resort",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wallace & Gromit's Grand Adventures - Episode 3: Muzzled!",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wallace & Gromit's Grand Adventures - Episode 4: The Bogey Man",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "War Hospital",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "WarBreeds",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wargame Construction Set III: Age of Rifles 1846-1905",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Warhammer 40,000: Dawn of War II",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Warhammer 40,000: Dawn of War",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Warhammer 40,000: Space Marine",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "We. The Revolution",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Weakless",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Weird West: Definitive Edition",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Werewolf: The Apocalypse - Earthblood",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Werewolf: The Apocalypse — Heart of the Forest",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Whiskey & Zombies",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Whispered Secrets: Everburning - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wild Country",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wisbey Mystery",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wolfenstein II: The New Colossus Digital Deluxe Edition [PC]",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wolfenstein II: The New Colossus Digital Deluxe Edition [XBOX]",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wolfenstein: The New Order",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wolfenstein: The Old Blood [PC]",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wolfenstein: The Old Blood [XBOX]",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wolfenstein: Youngblood [PC]",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Wolfenstein: Youngblood [XBOX]",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Word Law: Interactive Word Game - CE",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "World War Z: Aftermath",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "WRC 7 FIA World Rally Championship",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "WRC 8 FIA World Rally Championship",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "WRC 9 FIA World Rally Championship",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "WRC Generations",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "XCOM 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "XCOM: Chimera Squad",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "XCOM: Enemy Unknown Complete Pack",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Yars: Recharged",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Yes, Your Grace",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Ynglet",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "You Will Die Here Tonight",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Young Souls",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Youtubers Life 2",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Youtubers Life",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Zak McKracken and the Alien Mindbenders",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Zombie Army 4: Dead War",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Zombies Ate My Neighbors and Ghoul Patrol",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
-    },
-    {
-      "title": "Zoria: Age of Shattering",
-      "platform": "amazon-luna",
-      "account": "Luna-Main",
-      "ownership": "free_claim"
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.4845a109-b308-43ce-80cc-52480dac57d3",
+      "storeUrl": "https://luna.amazon.com/game/worms-wmd/B0GD9723R4"
     }
   ]
 }

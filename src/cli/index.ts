@@ -9,15 +9,18 @@ import { type CsvFormat, type CsvScope, exportCsv } from './export-csv'
 import { importSource } from './import-source'
 import { migrateNotionExport } from './migrate-notion'
 import { syncAmazon } from './sync-amazon'
+import { syncEa } from './sync-ea'
 import { syncEpic } from './sync-epic'
 import { syncGamePass } from './sync-gamepass'
 import { authGog, syncGog } from './sync-gog'
+import { syncLuna } from './sync-luna'
 import { syncMetadata } from './sync-metadata'
 import { syncPsn } from './sync-psn'
 import { syncRetroAchievements } from './sync-retroachievements'
 import { syncSteam } from './sync-steam'
 import { authSteamFamily, syncSteamFamily } from './sync-steam-family'
 import { syncSwitch } from './sync-switch'
+import { syncUbisoft } from './sync-ubisoft'
 import { syncXbox } from './sync-xbox'
 import { syncYouTube } from './sync-youtube'
 
@@ -145,6 +148,9 @@ async function main(): Promise<void> {
         epic: () => syncEpic(DATA_DIR),
         gog: () => syncGog(DATA_DIR),
         amazon: () => syncAmazon(DATA_DIR),
+        luna: () => syncLuna(DATA_DIR),
+        ea: () => syncEa(DATA_DIR),
+        ubisoft: () => syncUbisoft(DATA_DIR),
         switch: () => syncSwitch(DATA_DIR),
         retroachievements: () => syncRetroAchievements(DATA_DIR),
         youtube: () => syncYouTube(DATA_DIR, getFlag(rest, '--from-raw')),
@@ -200,6 +206,19 @@ async function main(): Promise<void> {
             Boolean(process.env.AMAZON_NILE_USER_JSON),
             'AMAZON_NILE_USER_JSON unset',
             () => syncAmazon(DATA_DIR),
+          ),
+          await runOptionalSync('luna', true, '', () => syncLuna(DATA_DIR)),
+          await runOptionalSync(
+            'ea',
+            Boolean(process.env.EA_AUTH_COOKIES_JSON),
+            'EA_AUTH_COOKIES_JSON unset',
+            () => syncEa(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'ubisoft',
+            Boolean(process.env.UBISOFT_AUTH_JSON),
+            'UBISOFT_AUTH_JSON unset',
+            () => syncUbisoft(DATA_DIR),
           ),
           await runOptionalSync(
             'switch',
