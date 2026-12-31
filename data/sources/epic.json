@@ -1,6 +1,6 @@
 {
   "source": "epic",
-  "syncedAt": "2026-12-31T22:09:09.871Z",
+  "syncedAt": "2026-12-31T22:17:39.273Z",
   "syncMode": "ci",
   "items": [
     {
@@ -60,11 +60,32 @@
       "externalId": "feb451892b70438899408915c1fd96df"
     },
     {
+      "title": "Antstream Arcade",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "4f50a062a8c34a259e507260a0311163"
+    },
+    {
+      "title": "ARK ModKit (UE4)",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "ARKDevKit"
+    },
+    {
       "title": "Astrea Six Sided Oracles",
       "platform": "epic",
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "f9685170f7b142909c661a080bd9e60c"
+    },
+    {
+      "title": "Atlas Mod Kit",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Junco"
     },
     {
       "title": "Auto Chess",
@@ -81,6 +102,13 @@
       "externalId": "a5c160fefaa34497b8f6a277cc105f37"
     },
     {
+      "title": "Battalion Dev Kit",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Battalion"
+    },
+    {
       "title": "Bloodstained: Ritual of the Night",
       "platform": "epic",
       "account": "David-Main",
@@ -93,6 +121,13 @@
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "Catnip"
+    },
+    {
+      "title": "Brave",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "4d44fcda3adf45baa6bbd818839ce4b7"
     },
     {
       "title": "Bread and Fred",
@@ -114,6 +149,41 @@
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "ee14b5dc6d2747eaa8d0897b330e7ee3"
+    },
+    {
+      "title": "Conan Exiles Dev Kit",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "ConanExiles"
+    },
+    {
+      "title": "Content Examples",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "ContentExamples_5.6"
+    },
+    {
+      "title": "Content Examples",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "ContentExamples_5.7"
+    },
+    {
+      "title": "Content Examples",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "ContentExamples_5.8"
+    },
+    {
+      "title": "Content Examples",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "ContentExamples_5.9"
     },
     {
       "title": "Core",
@@ -172,11 +242,25 @@
       "externalId": "Kingfisher"
     },
     {
+      "title": "DCL The Game - Track Editor",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "7f784f23084045e68c4dc8febb5b2cc2"
+    },
+    {
       "title": "Death Stranding Content",
       "platform": "epic",
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "5bf67f3153364181b54cb9e40ca7fa82"
+    },
+    {
+      "title": "DEATH STRANDING DIRECTOR'S CUT - Artbook",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "b040ff628a3346e4944fdf8db265e0d4"
     },
     {
       "title": "DEATH STRANDING DIRECTOR'S CUT",
@@ -212,6 +296,27 @@
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "Honeycreeper"
+    },
+    {
+      "title": "Discord",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "6fbbc765b38c4f2ea3d9a9caa620bae7"
+    },
+    {
+      "title": "DMX Previs Sample",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "DMXPrevis_5.6"
+    },
+    {
+      "title": "DMX Previs Sample",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "DMXPrevis_5.7"
     },
     {
       "title": "Dying Light",
@@ -284,6 +389,20 @@
       "externalId": "fab83c3bf3d449718e042d44369e7fb6"
     },
     {
+      "title": "Helium Rain Mod Kit",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Sunflower"
+    },
+    {
+      "title": "Hello Mod Kit",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "HelloNeighborEditor"
+    },
+    {
       "title": "Heroes & Generals WWII",
       "platform": "epic",
       "account": "David-Main",
@@ -305,11 +424,95 @@
       "externalId": "59cb8c5ab6fd4e99bba6cbbe1d03dcb2"
     },
     {
+      "title": "Horn",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "9c55d94bb42b450181ef1bf9835b436d"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.0"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.6"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.7"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.8"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.9"
+    },
+    {
       "title": "Idle Champions of the Forgotten Realms",
       "platform": "epic",
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "40cb42e38c0b4a14a1bb133eb3291572"
+    },
+    {
+      "title": "Insurgency: Sandstorm - Mod Tools & Editor",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Bass"
+    },
+    {
+      "title": "itch.io",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "8bee68c078d946e9a0678941d4c7a733"
+    },
+    {
+      "title": "Journeyman's Minimap",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Journeym0921ef7f52cdV22"
+    },
+    {
+      "title": "Journeyman's Minimap",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Journeym14bbd2cf115fV21"
+    },
+    {
+      "title": "Journeyman's Minimap",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Journeym270d54c92578V20"
+    },
+    {
+      "title": "Journeyman's Minimap",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Journeymb1819cee0563V19"
     },
     {
       "title": "Kena: Bridge of Spirits",
@@ -361,11 +564,46 @@
       "externalId": "stargazer"
     },
     {
+      "title": "Mars 2030 Editor",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Mars2030Editor"
+    },
+    {
       "title": "Mechabellum",
       "platform": "epic",
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "a477f73fc8b54e09ba7a35f9579797cb"
+    },
+    {
+      "title": "MechWarrior 5 Editor",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "HoopoeEditor"
+    },
+    {
+      "title": "MetaHumans",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "MetaHumanSample_5.6"
+    },
+    {
+      "title": "MetaHumans",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "MetaHumanSample_5.7"
+    },
+    {
+      "title": "N0va Desktop",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "35f0a73326bf46c0a2db9e85b5c1b341"
     },
     {
       "title": "Neverwinter",
@@ -380,6 +618,20 @@
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "fbace43e4ba944f1997fdac5af43a8ae"
+    },
+    {
+      "title": "OHDcore Mod Kit",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "fa63bac4a0104fd4b68227fe16d8a0f7"
+    },
+    {
+      "title": "Opera GX - The First Browser for Gamers",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "70f5fffe8a0e4c3db69fddaccc156e20"
     },
     {
       "title": "Out of Sight",
@@ -431,6 +683,34 @@
       "externalId": "e52bef87f2c542d380cc5e68adc7e291"
     },
     {
+      "title": "Pixel Streaming Demo",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "PixelStreamingDemo_5.6"
+    },
+    {
+      "title": "Pixel Streaming Demo",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "PixelStreamingDemo_5.7"
+    },
+    {
+      "title": "Pixel Streaming Demo",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "PixelStreamingDemo_5.8"
+    },
+    {
+      "title": "Pixel Streaming Demo",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "PixelStreamingDemo_5.9"
+    },
+    {
       "title": "Primordials: Battle of Gods",
       "platform": "epic",
       "account": "David-Main",
@@ -450,6 +730,13 @@
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "Pewee"
+    },
+    {
+      "title": "RPG in a Box",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "d68f964c809145b682e1d768aa126f31"
     },
     {
       "title": "Saints Row IV Re-Elected",
@@ -487,11 +774,88 @@
       "externalId": "f9b5d1f1a85e4a63acd3a4471cafed29"
     },
     {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.0"
+    },
+    {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.6"
+    },
+    {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.7"
+    },
+    {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.8"
+    },
+    {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.9"
+    },
+    {
       "title": "SMITE",
       "platform": "epic",
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "Greenbul"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "SpatialA765c10e7-a945"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "SpatialA95ea3395-6f56"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "SpatialA9974e10b-b124"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "SpatialAae56575f-d471"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "SpatialAd3e742c0-a843"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "SpatialAe37a7a47-7362"
     },
     {
       "title": "Spellbreak",
@@ -506,6 +870,62 @@
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "7b92cb9582b04a36b629321e848b12a1"
+    },
+    {
+      "title": "Spotify Music and Podcasts",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "2b04bd96d2c34822b37c91ece7fa5f1c"
+    },
+    {
+      "title": "Squad 44 Mod SDK",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "98575e87c5eb43b5aab1d14de85eba69"
+    },
+    {
+      "title": "Squad Editor Public Testing",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "1c5dfd4cdc0a448e9f46be17c545f48d"
+    },
+    {
+      "title": "Squad Editor",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Squad"
+    },
+    {
+      "title": "Stack O Bot",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "StackOBot_5.6"
+    },
+    {
+      "title": "Stack O Bot",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "StackOBot_5.7"
+    },
+    {
+      "title": "Stack O Bot",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "StackOBot_5.8"
+    },
+    {
+      "title": "Stack O Bot",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "StackOBot_5.9"
     },
     {
       "title": "Star Trek Online",
@@ -578,11 +998,74 @@
       "externalId": "Pigeon"
     },
     {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "UnrealSt481012e2-1f81"
+    },
+    {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "UnrealSt72d05d81-0973"
+    },
+    {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "UnrealSt92f665b8-5dd2"
+    },
+    {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "UnrealStbdf01ae1-2ff4"
+    },
+    {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "UnrealStbe36b5ea-a9e5"
+    },
+    {
+      "title": "Unreal Match 3",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "Match3_4.11"
+    },
+    {
       "title": "Unreal Tournament",
       "platform": "epic",
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "UnrealTournamentDev"
+    },
+    {
+      "title": "UT Editor",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "UnrealTournamentEditor"
+    },
+    {
+      "title": "Valley of the Ancient",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "AncientGame_5.6"
+    },
+    {
+      "title": "Valley of the Ancient",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "AncientGame_5.7"
     },
     {
       "title": "VALORANT",
@@ -597,6 +1080,41 @@
       "account": "David-Main",
       "ownership": "free_claim",
       "externalId": "3af7c58395914a0e92e660783470dac9"
+    },
+    {
+      "title": "Virtual Studio",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "VirtualStudio_5.6"
+    },
+    {
+      "title": "Virtual Studio",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "VirtualStudio_5.7"
+    },
+    {
+      "title": "Virtual Studio",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "VirtualStudio_5.8"
+    },
+    {
+      "title": "Virtual Studio",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "VirtualStudio_5.9"
+    },
+    {
+      "title": "VR Funhouse Editor",
+      "platform": "epic",
+      "account": "David-Main",
+      "ownership": "free_claim",
+      "externalId": "VRFunhouse"
     },
     {
       "title": "Warface: Clutch",
