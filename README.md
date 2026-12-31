@@ -6,16 +6,37 @@ Live dashboard: <https://thedavidweng.github.io/playlog/>
 
 ## What It Replaces
 
-Instead of maintaining a flat Notion table where platform IDs, playtime, and scrape notes pile up inside free-text cells, `playlog` stores structured snapshots in Git and compiles a static Letterboxd/Trakt-style dashboard on every push and scheduled sync:
+Instead of maintaining a flat Notion table where platform IDs, playtime, and scrape notes pile up inside free-text cells, `playlog` stores structured snapshots in Git and compiles a bilingual (EN / 中文) static Letterboxd/Trakt-style dashboard on every push and scheduled sync:
 
-- `data/sources/*.json` holds deterministic machine-synced snapshots per platform plus the `@ChannelGWD` video and playlist index.
-- `data/curated/*.yaml` holds personal progress (`playing`, `completed`, ratings, reviews, physical cartridges, diary entries) and title/video alias rules. Connectors never overwrite this layer.
-- `data/metadata/games-meta.json` caches cover art lookups for non-Steam titles.
-- `web` (`index.html` + `src/web/`) builds a zero-framework static dashboard deployed to GitHub Pages.
+- `data/sources/*.json` holds deterministic machine-synced snapshots per platform plus the `@ChannelGWD` video and playlist index (public + unlisted).
+- `data/curated/*.yaml` holds personal progress (`playing`, `completed`, ratings, reviews, physical copies, diary entries) and title/bundle/video alias rules. Connectors never overwrite this layer.
+- `data/metadata/games-meta.json` caches cover art and official EN/ZH titles.
+- `web` (`index.html` + `src/web/`) builds a zero-framework static dashboard deployed to GitHub Pages, alongside automated CSV backups for external trackers.
+
+## Toolchain & Upstream Ecosystem
+
+`playlog` composes mature upstream CLIs, SDKs, and official APIs rather than maintaining fragile custom scrapers:
+
+| Capability | Upstream Tool / API | Role |
+| --- | --- | --- |
+| Automated free-game claiming | [`feldorn/free-games-claimer`](https://github.com/feldorn/free-games-claimer) | Companion self-hosted claimer for Epic, GOG, Prime Gaming, and Steam; `playlog` reconciles delivered copies |
+| Steam owned & recent | Official Steam Web API + `IStoreBrowseService` | Owned library, playtime, hashed CDN covers, and localized titles |
+| Steam Family Sharing | [`DoctorMcKay/node-steam-session`](https://github.com/DoctorMcKay/node-steam-session) | `IFamilyGroupsService` shared library sync with local Steam Guard TOTP bootstrap |
+| Xbox Game Pass rotation | Microsoft Game Pass Catalog API (`catalog.gamepass.com` + `displaycatalog.mp.microsoft.com`) | Zero-auth daily active catalog sync with official Xbox Store verification links |
+| Xbox play history | [OpenXBL](https://xbl.io/) | Last-played updates for owned Xbox titles |
+| PlayStation (PSN) | [`achievements-app/psn-api`](https://github.com/achievements-app/psn-api) | Played titles, playtime, and auto-rotated refresh tokens |
+| Epic Games Store | [`derrod/legendary`](https://github.com/derrod/legendary) (`legendary-gl`) | Headless Epic library sync |
+| Amazon Games App | [`imLinguin/nile`](https://github.com/imLinguin/nile) | Headless Amazon Games delivery library sync |
+| GOG | GOG Galaxy OAuth + `embed.gog.com` | Owned library sync with product IDs |
+| Nintendo Switch playtime | [`pantherale0/pynintendoparental`](https://github.com/pantherale0/pynintendoparental) | Parental-controls playtime sync |
+| RetroAchievements | [RetroAchievements Web API](https://retroachievements.org/) | Retro mastery and completion sync |
+| YouTube `@ChannelGWD` | YouTube Data API v3 + [`eat-pray-ai/yutu`](https://github.com/eat-pray-ai/yutu) | Full public + unlisted video and playlist indexing |
+| Non-Steam cover art | [SteamGridDB API v2](https://www.steamgriddb.com/) | 600×900 vertical covers for console and non-Steam titles |
+| Secrets & token rotation | [Bitwarden Secrets Manager (`bws`)](https://bitwarden.com/products/secrets-manager/) | Runtime secret injection and OAuth refresh token write-back |
 
 ## Privacy Boundary
 
-This repository is public. Readable account labels (for example `Steam-CN`, `Switch-JP`, `David-Main`) and purchase prices are kept so duplicate purchases across accounts stay obvious. Emails, order numbers, family-sharing friends' handles, and local file paths are rejected automatically by `mise run validate-data`.
+This repository is public. Readable account labels (for example `Steam-CN`, `Switch-JP`, `David-Main`) and purchase prices are kept so duplicate purchases across accounts stay obvious. Emails, order numbers, family-sharing friends' handles, private hostnames, and local file paths are rejected automatically by `mise run validate-data`.
 
 ## Quick Start
 
@@ -31,14 +52,15 @@ Run all local checks before pushing:
 mise run gate
 ```
 
-## Syncing Data
+## CLI Commands
 
 See [docs/connectors/README.md](docs/connectors/README.md) for the full connector matrix, `bws` secret keys, and per-platform refresh runbooks.
 
 ```sh
-bun run cli sync steam
-bun run cli sync youtube
-bun run cli sync metadata
-bun run cli import epic export.json --account David-Main --mode local-cli
-bun run cli unmatched
+bun run cli sync all          # run all configured connectors + live Game Pass + metadata
+bun run cli sync gamepass     # refresh active Xbox Game Pass catalog & store verification links
+bun run cli sync youtube      # sync public + unlisted @ChannelGWD videos and playlists
+bun run cli audit-claims      # reconcile Prime/Luna claims against actual delivery stores
+bun run cli export-csv --format backloggd --scope core
+bun run cli unmatched         # list @ChannelGWD videos not mapped to a game
 ```

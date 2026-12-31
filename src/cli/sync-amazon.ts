@@ -20,7 +20,7 @@ export async function syncAmazon(dataDir: string): Promise<void> {
   if (!rawUser) {
     throw new Error('AMAZON_NILE_USER_JSON is required')
   }
-  const account = process.env.AMAZON_ACCOUNT_LABEL || 'Luna-Main'
+  const account = process.env.AMAZON_ACCOUNT_LABEL || 'Amazon-Games'
   const nileBin = process.env.NILE_BIN || 'nile'
 
   const cfgDir = await mkdtemp(join(tmpdir(), 'playlog-nile-'))
@@ -59,7 +59,7 @@ export async function syncAmazon(dataDir: string): Promise<void> {
     await rm(cfgDir, { recursive: true, force: true })
   }
 
-  const outPath = join(dataDir, 'sources/amazon-luna.json')
+  const outPath = join(dataDir, 'sources/amazon-games.json')
   const existing: SourceCopy[] = (await Bun.file(outPath).exists())
     ? (((await Bun.file(outPath).json()) as SourceSnapshot).items ?? [])
     : []
@@ -77,7 +77,7 @@ export async function syncAmazon(dataDir: string): Promise<void> {
     const prev = byNorm.get(norm)
     const copy: SourceCopy = {
       title,
-      platform: 'amazon-luna',
+      platform: 'amazon-games',
       account,
       ownership: prev?.ownership === 'owned' ? 'owned' : 'free_claim',
     }
@@ -98,7 +98,7 @@ export async function syncAmazon(dataDir: string): Promise<void> {
   )
 
   const snapshot: SourceSnapshot = {
-    source: 'amazon-luna',
+    source: 'amazon-games',
     syncedAt: new Date().toISOString(),
     syncMode: 'ci',
     items: merged,

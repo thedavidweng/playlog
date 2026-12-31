@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import { buildCatalog } from '../lib/catalog'
 import { validateDataDir } from '../lib/validate'
 import type { Ownership, SyncMode } from '../types'
+import { auditClaims } from './audit-claims'
 import { type CsvFormat, type CsvScope, exportCsv } from './export-csv'
 import { importSource } from './import-source'
 import { migrateNotionExport } from './migrate-notion'
@@ -264,6 +265,10 @@ async function main(): Promise<void> {
       const scope = (getFlag(allArgs, '--scope') ?? 'core') as CsvScope
       const outPath = getFlag(allArgs, '--out') ?? join(ROOT, `public/data/playlog-${format}.csv`)
       await exportCsv(DATA_DIR, format, outPath, scope)
+      return
+    }
+    case 'audit-claims': {
+      await auditClaims(DATA_DIR, allArgs.includes('--json'))
       return
     }
     case 'migrate-notion': {
