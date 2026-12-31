@@ -1,1 +1,9 @@
-games: {}
+games:
+  dispatch:
+    status: playing
+  mixtape:
+    status: completed
+    completedAt: "2026-12-02"
+  3dmark:
+    tags:
+      - utility

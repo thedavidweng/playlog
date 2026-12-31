@@ -146,14 +146,22 @@ function attachImageFallbacks(root: HTMLElement): void {
 }
 
 function renderOverview(cat: Catalog): string {
-  const nowPlaying = cat.games
-    .filter((g) => g.status === 'playing')
-    .concat(
-      cat.games.filter(
-        (g) => g.status !== 'playing' && g.recordings.length > 0 && g.lastRecordedAt,
+  const playingGames = cat.games.filter(
+    (g) => g.status === 'playing' && !g.tags.includes('utility'),
+  )
+  const recentGames = [...cat.games]
+    .filter(
+      (g) =>
+        g.status !== 'playing' &&
+        !g.tags.includes('utility') &&
+        Boolean(g.lastPlayedAt || g.lastRecordedAt),
+    )
+    .sort((a, b) =>
+      (b.lastPlayedAt ?? b.lastRecordedAt ?? '').localeCompare(
+        a.lastPlayedAt ?? a.lastRecordedAt ?? '',
       ),
     )
-    .slice(0, 12)
+  const nowPlaying = [...playingGames, ...recentGames].slice(0, 12)
 
   const recentVideos = cat.activity.filter((a) => a.kind === 'recording' && a.url).slice(0, 8)
   const mostPlayed = [...cat.games]

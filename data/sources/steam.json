@@ -1,7 +1,7 @@
 {
   "source": "steam",
-  "syncedAt": "2026-12-31T08:45:52.620Z",
-  "syncMode": "notion-migration",
+  "syncedAt": "2026-12-31T09:08:40.779Z",
+  "syncMode": "ci",
   "items": [
     {
       "title": "Bayonetta",
@@ -589,7 +589,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "223850",
-      "playtimeMinutes": 2628
+      "playtimeMinutes": 2700,
+      "lastPlayedAt": "2026-12-15"
     },
     {
       "title": "7 Days to Die",
@@ -649,6 +650,15 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "390710"
+    },
+    {
+      "title": "ACE COMBAT 8: WINGS OF THEVE - DEMO",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "free_claim",
+      "externalId": "5513840",
+      "playtimeMinutes": 150,
+      "lastPlayedAt": "2026-12-21"
     },
     {
       "title": "ADOM (Ancient Domains Of Mystery)",
@@ -3481,7 +3491,8 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "553850",
-      "playtimeMinutes": 156
+      "playtimeMinutes": 180,
+      "lastPlayedAt": "2026-12-15"
     },
     {
       "title": "Helltaker",

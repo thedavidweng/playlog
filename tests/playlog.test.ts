@@ -3,6 +3,7 @@ import { mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
+import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { buildCatalog } from '../src/lib/catalog'
 import { scanTextForPii, scrubNote } from '../src/lib/pii'
 import {
@@ -29,6 +30,19 @@ describe('slug and title parsing', () => {
     expect(
       extractGameCandidateFromVideoTitle('Call of Duty: Modern Warfare 4 DMZ 2026-12-21'),
     ).toBe('Call of Duty: Modern Warfare 4')
+  })
+
+  test('parses Steam public profile recent_game HTML', () => {
+    const html = `
+      <div class="recent_game">
+        <div class="game_name"><a href="https://steamcommunity.com/app/553850">HELLDIVERS™ 2</a></div>
+        <div class="game_info_details">3 hrs on record<br>last played on 15 Dec</div>
+      </div>
+    `
+    const parsed = parseSteamPublicRecentHtml(html, new Date('2026-12-31T00:00:00Z'))
+    expect(parsed).toEqual([
+      { appId: '553850', title: 'HELLDIVERS™ 2', playtimeMinutes: 180, lastPlayedAt: '2026-12-15' },
+    ])
   })
 })
 
