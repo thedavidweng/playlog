@@ -7,8 +7,18 @@ titleMerges:
   "Grand Theft Auto Online (Xbox Series X|S)": Grand Theft Auto V
   "ACE COMBAT 8: WINGS OF THEVE - DEMO": "ACE COMBAT 8: WINGS OF THEVE"
   "Call of Duty: Modern Warfare II": "Call of Duty: Modern Warfare II (2022)"
+  "Call of Duty: Modern Warfare III (2023)": "Call of Duty: Modern Warfare III"
   "Call of Duty: Modern Warfare (2019)": "Call of Duty: Modern Warfare"
+  "Call of Duty 4: Modern Warfare (2007)": "Call of Duty 4: Modern Warfare"
   "Call of Duty: Modern Warfare 4 - Beta": "Call of Duty: Modern Warfare 4"
+  "Call of Duty: Black Ops 6 - Cross-Gen Bundle": "Call of Duty: Black Ops 6"
+  "Call of Duty: Black Ops 6 - Standard Edition (Windows)": "Call of Duty: Black Ops 6"
+  "Call of Duty: Black Ops 7 - Cross-Gen Bundle": "Call of Duty: Black Ops 7"
+  "Midnight Club: Los Angeles Complete": "Midnight Club: Los Angeles"
+  "BattleBit Remastered Playtest": "BattleBit Remastered"
+  "Destroy All Humans! Demo": "Destroy All Humans!"
+  "REANIMAL Demo": "REANIMAL"
+  "Skate Story Demo": "Skate Story"
   "PICO PARK:Classic Edition": "PICO PARK: Classic Edition"
   "Persona 5 The Phantom X (P5X) on Steam Deck (Steam OS)": "Persona 5: The Phantom X"
   GRID Legends Apple Store Demo Playthrough: GRID Legends
@@ -60,6 +70,10 @@ bundleExpansions:
   "Assassin's Creed The Rebel Collection":
     - "Assassin's Creed IV: Black Flag"
     - "Assassin's Creed Rogue"
+  "Assassin's Creed III Remastered":
+    - "Assassin's Creed: Liberation Remastered"
+  "Halo: The Master Chief Collection":
+    - "Halo: Reach"
 playlistToGame:
   "Intros, Outros & GMVs": null
 videoPrefixToGame:

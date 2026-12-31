@@ -110,6 +110,12 @@ export interface CuratedGameEntry {
   tags?: string[]
   completedAt?: string
   manualCopies?: SourceCopy[]
+  copyOverrides?: Array<{
+    platform: Platform
+    account?: string
+    ownership?: Ownership
+    note?: string
+  }>
 }
 
 export interface CuratedGamesFile {

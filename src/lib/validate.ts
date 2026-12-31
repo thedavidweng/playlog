@@ -147,6 +147,21 @@ export async function validateDataDir(dataDir: string): Promise<ValidationResult
         ) {
           errors.push(`${rel}#${slug}: rating must be 0.5..5`)
         }
+        if (Array.isArray(entry.copyOverrides)) {
+          for (const ov of entry.copyOverrides) {
+            const ovRec = assertRecord(ov, `${rel}#${slug}.copyOverrides`, errors)
+            if (!ovRec) continue
+            if (typeof ovRec.platform !== 'string' || !PLATFORM_SET.has(ovRec.platform)) {
+              errors.push(`${rel}#${slug}.copyOverrides: invalid platform`)
+            }
+            if (
+              ovRec.ownership !== undefined &&
+              (typeof ovRec.ownership !== 'string' || !OWNERSHIP_SET.has(ovRec.ownership))
+            ) {
+              errors.push(`${rel}#${slug}.copyOverrides: invalid ownership`)
+            }
+          }
+        }
       }
     }
   }

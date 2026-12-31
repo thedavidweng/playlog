@@ -442,6 +442,16 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
 
   for (const acc of bySlug.values()) {
     const curatedEntry = curated.games?.[acc.slug]
+    if (curatedEntry?.copyOverrides?.length) {
+      for (const override of curatedEntry.copyOverrides) {
+        for (const copy of acc.copies) {
+          if (copy.platform !== override.platform) continue
+          if (override.account && copy.account !== override.account) continue
+          if (override.ownership) copy.ownership = override.ownership
+          if (override.note !== undefined) copy.note = override.note
+        }
+      }
+    }
     const meta = metaCache.games?.[acc.slug]
     const steamAppId = acc.steamAppId ?? meta?.steamAppId
     const platforms = Array.from(

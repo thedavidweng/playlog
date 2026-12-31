@@ -11,3 +11,11 @@ games:
     title: "Assassin's Creed: Bloodlines"
     titleEn: "Assassin's Creed: Bloodlines"
     titleZh: "刺客信条：血统"
+  donkey-kong-bananza:
+    copyOverrides:
+      - platform: nintendo-switch
+        ownership: physical
+  a-summer-in-the-northeast-of-china:
+    title: "A Summer in the Northeast of China"
+    titleEn: "A Summer in the Northeast of China"
+    titleZh: "东北之夏"
