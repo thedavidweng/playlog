@@ -1,0 +1,123 @@
+import { chmod, mkdir, mkdtemp, rm } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+
+import { persistBwsSecret } from '../lib/bws'
+import type { SourceCopy, SourceSnapshot } from '../types'
+
+interface LegendaryGame {
+  app_name?: string
+  app_title?: string
+}
+
+export async function syncEpic(dataDir: string): Promise<void> {
+  const rawAccounts = process.env.EPIC_LEGENDARY_ACCOUNTS_JSON
+  if (!rawAccounts) {
+    throw new Error('EPIC_LEGENDARY_ACCOUNTS_JSON is required')
+  }
+  const accounts = JSON.parse(rawAccounts) as Record<string, Record<string, unknown>>
+  const outPath = join(dataDir, 'sources/epic.json')
+
+  const existing: SourceCopy[] = (await Bun.file(outPath).exists())
+    ? (((await Bun.file(outPath).json()) as SourceSnapshot).items ?? [])
+    : []
+
+  const prevByKey = new Map<string, SourceCopy>()
+  for (const item of existing) {
+    prevByKey.set(`${item.account}:${item.externalId ?? item.title}`, item)
+  }
+
+  const syncedAccounts = new Set<string>(Object.keys(accounts))
+  const updatedAccountConfigs: Record<string, Record<string, unknown>> = {}
+  let tokenRotated = false
+  const syncedItems: SourceCopy[] = []
+
+  for (const [account, userJson] of Object.entries(accounts)) {
+    const cfgDir = await mkdtemp(join(tmpdir(), 'playlog-legendary-'))
+    try {
+      await chmod(cfgDir, 0o700)
+      const userPath = join(cfgDir, 'user.json')
+      const originalText = JSON.stringify(userJson)
+      await Bun.write(userPath, originalText)
+      await chmod(userPath, 0o600)
+
+      const cmd = process.env.LEGENDARY_BIN
+        ? [process.env.LEGENDARY_BIN, 'list', '--platform', 'Windows', '-T', '--json']
+        : [
+            'uvx',
+            '--from',
+            'legendary-gl',
+            'legendary',
+            'list',
+            '--platform',
+            'Windows',
+            '-T',
+            '--json',
+          ]
+      const proc = Bun.spawn(cmd, {
+        stdout: 'pipe',
+        stderr: 'pipe',
+        env: { ...process.env, LEGENDARY_CONFIG_PATH: cfgDir },
+      })
+      const [stdout, stderr, code] = await Promise.all([
+        new Response(proc.stdout).text(),
+        new Response(proc.stderr).text(),
+        proc.exited,
+      ])
+      if (code !== 0) {
+        throw new Error(`legendary list failed for ${account} (exit ${code}): ${stderr.trim()}`)
+      }
+
+      const games = JSON.parse(stdout) as LegendaryGame[]
+      for (const game of games) {
+        const title = game.app_title?.trim()
+        if (!title) continue
+        const key = `${account}:${game.app_name ?? title}`
+        const prev = prevByKey.get(key)
+        const copy: SourceCopy = {
+          title,
+          platform: 'epic',
+          account,
+          ownership: prev?.ownership ?? 'free_claim',
+        }
+        if (game.app_name) copy.externalId = game.app_name
+        if (prev?.playtimeMinutes) copy.playtimeMinutes = prev.playtimeMinutes
+        if (prev?.lastPlayedAt) copy.lastPlayedAt = prev.lastPlayedAt
+        if (prev?.acquiredAt) copy.acquiredAt = prev.acquiredAt
+        if (prev?.price) copy.price = prev.price
+        syncedItems.push(copy)
+      }
+
+      const updatedUser = (await Bun.file(userPath).json()) as Record<string, unknown>
+      updatedAccountConfigs[account] = updatedUser
+      if (updatedUser.refresh_token !== userJson.refresh_token) {
+        tokenRotated = true
+      }
+    } finally {
+      await rm(cfgDir, { recursive: true, force: true })
+    }
+  }
+
+  if (tokenRotated) {
+    await persistBwsSecret('EPIC_LEGENDARY_ACCOUNTS_JSON', JSON.stringify(updatedAccountConfigs))
+  }
+
+  const preservedOther = existing.filter((item) => !syncedAccounts.has(item.account))
+  const merged = [...preservedOther, ...syncedItems].sort((a, b) =>
+    `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
+      `${b.account}:${b.title}:${b.externalId ?? ''}`,
+    ),
+  )
+
+  const snapshot: SourceSnapshot = {
+    source: 'epic',
+    syncedAt: new Date().toISOString(),
+    syncMode: 'ci',
+    items: merged,
+  }
+  await mkdir(join(dataDir, 'sources'), { recursive: true })
+  await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
+  console.log(
+    `synced epic: ${syncedItems.length} games across ${syncedAccounts.size} account(s) (total ${merged.length})`,
+  )
+}

@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   sync:
-    name: Sync Tier A sources
+    name: Sync automated sources
     runs-on: ubuntu-slim
     timeout-minutes: 15
     permissions:
@@ -28,6 +28,7 @@ jobs:
       - run: bun install --frozen-lockfile
 
       - name: Run automated connectors via bws
+        id: sync
         env:
           BWS_ACCESS_TOKEN: ${{ secrets.BWS_ACCESS_TOKEN }}
           BWS_PROJECT_ID: ${{ vars.BWS_PROJECT_ID }}
@@ -43,8 +44,12 @@ jobs:
             BWS_ARGS=(--project-id "${BWS_PROJECT_ID}")
           fi
 
-          mise x bitwarden-secrets-manager@latest -- \
+          set +e
+          mise x uv@latest bitwarden-secrets-manager@latest 'github:imLinguin/nile[bin=nile]@1.2.0' -- \
             bws run "${BWS_ARGS[@]}" -- bun run cli sync all --limit 30
+          SYNC_EXIT=$?
+          set -e
+          echo "sync_exit=${SYNC_EXIT}" >> "${GITHUB_OUTPUT}"
 
       - name: Validate data and PII boundary
         run: mise run validate-data
@@ -60,3 +65,9 @@ jobs:
           git add data/
           git commit -m "chore(data): sync game library snapshots"
           git push
+
+      - name: Fail if any connector reported an error
+        if: steps.sync.outputs.sync_exit != '' && steps.sync.outputs.sync_exit != '0'
+        run: |
+          echo "One or more connectors failed (see sync step logs above for expired tokens)."
+          exit 1

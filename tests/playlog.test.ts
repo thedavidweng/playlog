@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
 import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
+import { parseIsoDurationSeconds } from '../src/lib/bws'
 import { buildCatalog } from '../src/lib/catalog'
 import { scanTextForPii, scrubNote } from '../src/lib/pii'
 import {
@@ -43,6 +44,12 @@ describe('slug and title parsing', () => {
     expect(parsed).toEqual([
       { appId: '553850', title: 'HELLDIVERS™ 2', playtimeMinutes: 180, lastPlayedAt: '2026-12-15' },
     ])
+  })
+
+  test('parses ISO 8601 durations for PSN and YouTube playtime', () => {
+    expect(parseIsoDurationSeconds('PT228H56M33S')).toBe(228 * 3600 + 56 * 60 + 33)
+    expect(parseIsoDurationSeconds('PT45M')).toBe(2700)
+    expect(parseIsoDurationSeconds('invalid')).toBeUndefined()
   })
 })
 
