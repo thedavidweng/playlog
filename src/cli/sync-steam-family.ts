@@ -122,17 +122,70 @@ export async function syncSteamFamily(dataDir: string): Promise<void> {
   console.log(`synced steam-family: ${sharedItems.length} shared apps (total ${merged.length})`)
 }
 
-export async function authSteamFamily(): Promise<void> {
+interface BwItem {
+  login?: {
+    username?: string
+    password?: string
+  }
+}
+
+async function readFromBw(itemName: string): Promise<{
+  accountName: string
+  password: string
+  steamGuardCode: string
+}> {
+  if (!process.env.BW_SESSION) {
+    throw new Error('BW_SESSION is not set. Run: export BW_SESSION="$(bw unlock --raw)"')
+  }
+  const runBw = async (args: string[]): Promise<string> => {
+    const proc = Bun.spawn(['bw', ...args], {
+      stdout: 'pipe',
+      stderr: 'pipe',
+      env: process.env,
+    })
+    const [stdout, stderr, code] = await Promise.all([
+      new Response(proc.stdout).text(),
+      new Response(proc.stderr).text(),
+      proc.exited,
+    ])
+    if (code !== 0) {
+      throw new Error(`bw ${args.join(' ')} failed (exit ${code}): ${stderr.trim()}`)
+    }
+    return stdout.trim()
+  }
+
+  const item = JSON.parse(await runBw(['get', 'item', itemName])) as BwItem
+  const accountName = item.login?.username?.trim()
+  const password = item.login?.password
+  if (!accountName || !password) {
+    throw new Error(`Bitwarden item '${itemName}' is missing login.username or login.password`)
+  }
+  const steamGuardCode = (await runBw(['get', 'totp', itemName])).toUpperCase()
+  return { accountName, password, steamGuardCode }
+}
+
+export async function authSteamFamily(bwItem?: string): Promise<void> {
   const readline = await import('node:readline/promises')
   const rl = readline.createInterface({ input: process.stdin, output: process.stdout })
   try {
-    const accountName = (await rl.question('Steam account name: ')).trim()
-    const password = (await rl.question('Steam password: ')).trim()
-    const steamGuardCode = (
-      await rl.question('Steam Guard 5-char code (from 2FAS / steamguard-cli): ')
-    )
-      .trim()
-      .toUpperCase()
+    let accountName: string
+    let password: string
+    let steamGuardCode: string
+
+    if (bwItem) {
+      const creds = await readFromBw(bwItem)
+      accountName = creds.accountName
+      password = creds.password
+      steamGuardCode = creds.steamGuardCode
+      console.log(`Loaded Steam credentials and live TOTP from Bitwarden item '${bwItem}'.`)
+    } else {
+      accountName = (await rl.question('Steam account name: ')).trim()
+      password = (await rl.question('Steam password: ')).trim()
+      steamGuardCode = (await rl.question('Steam Guard 5-char code (from 2FAS / steamguard-cli): '))
+        .trim()
+        .toUpperCase()
+    }
+
     if (!accountName || !password) {
       throw new Error('Steam account name and password are required')
     }
