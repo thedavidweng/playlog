@@ -15,7 +15,7 @@ updates:
           - "patch"
     cooldown:
       default-days: 7
-  - package-ecosystem: "npm"
+  - package-ecosystem: "bun"
     directory: "/"
     schedule:
       interval: "weekly"
