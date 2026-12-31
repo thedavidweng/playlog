@@ -168,6 +168,79 @@ describe('catalog assembly and validation', () => {
       await rm(dir, { recursive: true, force: true })
     }
   })
+
+  test('expands bundles across platforms and attributes Switch 30s clips', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'playlog-bundle-'))
+    try {
+      await Bun.write(
+        join(dir, 'curated/aliases.yaml'),
+        `titleMerges: {}\nbundleExpansions:\n  "Assassin's Creed The Rebel Collection":\n    - "Assassin's Creed IV: Black Flag"\n    - "Assassin's Creed Rogue"\nplaylistToGame: {}\nvideoPrefixToGame: {}\nvideoIdToGame: {}\n`,
+      )
+      await Bun.write(
+        join(dir, 'sources/nintendo-switch.json'),
+        JSON.stringify({
+          source: 'nintendo-switch',
+          syncedAt: '2026-12-31T00:00:00Z',
+          syncMode: 'notion-migration',
+          items: [
+            {
+              title: "Assassin's Creed The Rebel Collection",
+              platform: 'nintendo-switch',
+              account: 'Switch-BR',
+              ownership: 'owned',
+            },
+          ],
+        }),
+      )
+      await Bun.write(
+        join(dir, 'sources/xbox.json'),
+        JSON.stringify({
+          source: 'xbox',
+          syncedAt: '2026-12-31T00:00:00Z',
+          syncMode: 'ci',
+          items: [
+            {
+              title: "Assassin's Creed Rogue",
+              platform: 'xbox',
+              account: 'David-Main',
+              ownership: 'subscription',
+            },
+          ],
+        }),
+      )
+      await Bun.write(
+        join(dir, 'sources/youtube-gwd.json'),
+        JSON.stringify({
+          channelHandle: '@ChannelGWD',
+          channelId: 'UCWbqCQfRhgs9BGisiivpLsw',
+          channelTitle: 'Gaming with David',
+          syncedAt: '2026-12-31T00:00:00Z',
+          playlists: [],
+          videos: [
+            {
+              id: 'clip1',
+              title: "Assassin's Creed: Rogue Clip 2022-07-02",
+              url: 'https://www.youtube.com/watch?v=clip1',
+              kind: 'video',
+              privacyStatus: 'unlisted',
+              durationSec: 30,
+              recordedDate: '2022-07-02',
+              playlistIds: [],
+            },
+          ],
+        }),
+      )
+
+      const { catalog } = await buildCatalog(dir)
+      const rogue = catalog.games.find((g) => g.slug === 'assassins-creed-rogue')
+      expect(rogue).toBeDefined()
+      expect(rogue?.platforms).toEqual(['nintendo-switch', 'xbox'])
+      expect(rogue?.copies).toHaveLength(2)
+      expect(rogue?.recordings[0]?.recordedPlatform).toBe('nintendo-switch')
+    } finally {
+      await rm(dir, { recursive: true, force: true })
+    }
+  })
 })
 
 describe('bilingual title display', () => {

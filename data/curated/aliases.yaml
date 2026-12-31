@@ -56,6 +56,10 @@ titleMerges:
   高能英雄 High Energy Heroes: High Energy Heroes
   魔女的夜宴: Sabbat of the Witch
   觅长生: MiChangSheng
+bundleExpansions:
+  "Assassin's Creed The Rebel Collection":
+    - "Assassin's Creed IV: Black Flag"
+    - "Assassin's Creed Rogue"
 playlistToGame:
   "Intros, Outros & GMVs": null
 videoPrefixToGame:
