@@ -7,3 +7,7 @@ games:
   3dmark:
     tags:
       - utility
+  assassins-creed-bloodlines:
+    title: "Assassin's Creed: Bloodlines"
+    titleEn: "Assassin's Creed: Bloodlines"
+    titleZh: "刺客信条：血统"

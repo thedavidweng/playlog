@@ -1,14 +1,61 @@
 titleMerges:
   Half-Life 1: Half-Life
   Red Dead Redemption II: Red Dead Redemption 2
+  Red Dead Redemption Remastered: Red Dead Redemption
   God of War (2018): God of War
   Grand Theft Auto Online: Grand Theft Auto V
   "Grand Theft Auto Online (Xbox Series X|S)": Grand Theft Auto V
   "ACE COMBAT 8: WINGS OF THEVE - DEMO": "ACE COMBAT 8: WINGS OF THEVE"
   "Call of Duty: Modern Warfare II": "Call of Duty: Modern Warfare II (2022)"
+  "Call of Duty: Modern Warfare (2019)": "Call of Duty: Modern Warfare"
+  "Call of Duty: Modern Warfare 4 - Beta": "Call of Duty: Modern Warfare 4"
   "PICO PARK:Classic Edition": "PICO PARK: Classic Edition"
   "Persona 5 The Phantom X (P5X) on Steam Deck (Steam OS)": "Persona 5: The Phantom X"
   GRID Legends Apple Store Demo Playthrough: GRID Legends
+  "The Witcher 3: Wild Hunt — Remastered": "The Witcher 3: Wild Hunt"
+  "巫師3：狂獵 — 重製版": "The Witcher 3: Wild Hunt"
+  Dave the Diver Switch 2 Edition: DAVE THE DIVER
+  潛水員戴夫: DAVE THE DIVER
+  Crack Down: Crackdown
+  "Minecraft: Bedrock Edition": Minecraft
+  "Minecraft: Bedrock": Minecraft
+  Assassins Creed Syndicate: "Assassin's Creed Syndicate"
+  Nintendo Switch 版 Fortnite: Fortnite
+  Nintendo Switch 運動: Nintendo Switch Sports
+  グランツーリスモ７: Gran Turismo 7
+  ホグワーツ・レガシー: Hogwarts Legacy
+  霍格華茲的傳承: Hogwarts Legacy
+  黒神話：悟空: "Black Myth: Wukong"
+  超級瑪利歐 奧德賽: Super Mario Odyssey
+  集合啦！動物森友會: "Animal Crossing: New Horizons"
+  咚奇剛 蕉力全開: Donkey Kong Bananza
+  斯普拉遁 2: Splatoon 2
+  斯普拉遁 3: Splatoon 3
+  薩爾達傳說 曠野之息: "The Legend of Zelda: Breath of the Wild"
+  薩爾達傳說 王國之淚: "The Legend of Zelda: Tears of the Kingdom"
+  瑪利歐賽車世界: Mario Kart World
+  瑪利歐賽車8 豪華版: Mario Kart 8 Deluxe
+  瑪利歐＋瘋狂兔子 王國之戰: Mario + Rabbids Kingdom Battle
+  超級瑪利歐派對: Super Mario Party
+  超級瑪利歐派對 空前盛會: Super Mario Party Jamboree
+  星露谷物語: Stardew Valley
+  歧路旅人: OCTOPATH TRAVELER
+  窟窿騎士: Hollow Knight
+  黑帝斯: Hades
+  光·遇: "Sky: Children of the Light"
+  世界遊戲大全51: "Clubhouse Games: 51 Worldwide Classics"
+  任天堂明星大亂鬥 特別版: Super Smash Bros. Ultimate
+  你裁我剪！斯尼帕: Snipperclips
+  卡比的美食節: "Kirby's Dream Buffet"
+  蘇菲的鍊金工房2 ～不可思議夢的鍊金術士～: "Atelier Sophie 2: The Alchemist of the Mysterious Dream"
+  英雄不再: No More Heroes
+  荒野行動: Knives Out
+  躲避球特攻隊: Knockout City
+  鬼谷八荒 Tale of Immortal: Tale of Immortal
+  "趣拼拼：肖像画 Pleasure Puzzle:Portrait": "Pleasure Puzzle: Portrait"
+  高能英雄 High Energy Heroes: High Energy Heroes
+  魔女的夜宴: Sabbat of the Witch
+  觅长生: MiChangSheng
 playlistToGame:
   "Intros, Outros & GMVs": null
 videoPrefixToGame:
@@ -16,4 +63,9 @@ videoPrefixToGame:
   "How to Install Zenless Zone Zero": zenless-zone-zero
   "Call of Duty: Modern Warfare 4 Beta": call-of-duty-modern-warfare-4
   "Call of Duty: Black Ops 7": call-of-duty-black-ops-7
-videoIdToGame: {}
+videoIdToGame:
+  4d7h6zdQLsg: far-cry-4
+  HhvxULa0vgw: far-cry-2
+  89uc_eV9vLg: assassins-creed-bloodlines
+  hcI32YT7X8o: spec-ops-the-line
+  WiMYtX2h0pc: black-myth-wukong

@@ -72,6 +72,7 @@ export interface YouTubeVideo {
   title: string
   url: string
   kind: 'video' | 'stream'
+  privacyStatus?: 'public' | 'unlisted'
   durationSec?: number
   recordedDate?: string
   publishedAt?: string
@@ -89,6 +90,8 @@ export interface YouTubeSnapshot {
 
 export interface CuratedGameEntry {
   title?: string
+  titleEn?: string
+  titleZh?: string
   status?: PlayStatus
   rating?: number
   review?: string
@@ -124,6 +127,8 @@ export interface DiaryFile {
 }
 
 export interface GameMetadata {
+  titleEn?: string
+  titleZh?: string
   coverUrl?: string
   headerUrl?: string
   steamAppId?: number
@@ -142,6 +147,7 @@ export interface CatalogRecording {
   title: string
   url: string
   kind: 'video' | 'stream'
+  privacyStatus?: 'public' | 'unlisted'
   durationSec?: number
   date?: string
   playlistTitles: string[]
@@ -157,6 +163,8 @@ export interface CatalogPlaylist {
 export interface CatalogGame {
   slug: string
   title: string
+  titleEn?: string
+  titleZh?: string
   platforms: Platform[]
   copies: SourceCopy[]
   primaryOwnership: Ownership
@@ -184,8 +192,11 @@ export interface CatalogActivityItem {
   kind: 'recording' | DiaryEventKind
   slug?: string
   gameTitle: string
+  gameTitleEn?: string
+  gameTitleZh?: string
   title: string
   url?: string
+  privacyStatus?: 'public' | 'unlisted'
   durationSec?: number
   note?: string
   rating?: number

@@ -16,6 +16,7 @@ import {
   toSlug,
 } from '../src/lib/slug'
 import { validateDataDir } from '../src/lib/validate'
+import { displayActivityGameTitle, displayGameTitle, secondaryGameTitle } from '../src/web/i18n'
 
 describe('slug and title parsing', () => {
   test('strips edition suffixes and normalizes slugs', () => {
@@ -166,5 +167,33 @@ describe('catalog assembly and validation', () => {
     } finally {
       await rm(dir, { recursive: true, force: true })
     }
+  })
+})
+
+describe('bilingual title display', () => {
+  test('switches primary and secondary titles cleanly between EN and ZH', () => {
+    const game = { title: 'Hades', titleEn: 'Hades', titleZh: '哈迪斯' }
+    expect(displayGameTitle(game, 'en')).toBe('Hades')
+    expect(displayGameTitle(game, 'zh')).toBe('哈迪斯')
+    expect(secondaryGameTitle(game, 'en')).toBe('哈迪斯')
+    expect(secondaryGameTitle(game, 'zh')).toBe('Hades')
+
+    const noZh = { title: '3DMark', titleEn: '3DMark' }
+    expect(displayGameTitle(noZh, 'zh')).toBe('3DMark')
+    expect(secondaryGameTitle(noZh, 'zh')).toBeUndefined()
+
+    expect(
+      displayActivityGameTitle(
+        {
+          date: '2026-12-20',
+          kind: 'recording',
+          gameTitle: 'Hades',
+          gameTitleEn: 'Hades',
+          gameTitleZh: '哈迪斯',
+          title: 'Hades Pt. 1',
+        },
+        'zh',
+      ),
+    ).toBe('哈迪斯')
   })
 })

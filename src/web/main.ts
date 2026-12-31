@@ -5,11 +5,21 @@ import {
   formatHours,
   formatShortDate,
   formatTotalRecordingHours,
-  OWNERSHIP_LABELS,
-  PLATFORM_LABELS,
-  STATUS_LABELS,
   ytThumbUrl,
 } from './format'
+import {
+  displayActivityGameTitle,
+  displayGameTitle,
+  type Lang,
+  loadInitialLang,
+  OWNERSHIP_LABELS,
+  PLATFORM_LABELS,
+  saveLang,
+  secondaryGameTitle,
+  STATUS_LABELS,
+  SYNC_MODE_LABELS,
+  UI_COPY,
+} from './i18n'
 
 type Tab = 'overview' | 'library' | 'recordings' | 'sources'
 type LibraryScope = 'core' | 'recorded' | 'all'
@@ -19,6 +29,7 @@ type SortKey = 'featured' | 'playtime' | 'recordings' | 'recent' | 'title'
 const CORE_OWNERSHIPS = new Set<Ownership>(['owned', 'physical', 'game_key_card'])
 
 interface AppState {
+  lang: Lang
   tab: Tab
   scope: LibraryScope
   view: LibraryView
@@ -32,6 +43,7 @@ interface AppState {
 }
 
 const state: AppState = {
+  lang: loadInitialLang(),
   tab: 'overview',
   scope: 'core',
   view: 'grid',
@@ -47,6 +59,7 @@ const state: AppState = {
 let catalog: Catalog | null = null
 let gameBySlug = new Map<string, CatalogGame>()
 let isComposing = false
+let activeDialogSlug: string | null = null
 
 const appEl = document.getElementById('app') as HTMLElement
 const dialogEl = document.getElementById('game-dialog') as HTMLDialogElement
@@ -63,51 +76,111 @@ function isCoreGame(g: CatalogGame): boolean {
   )
 }
 
+function applyChromeLanguage(): void {
+  const copy = UI_COPY[state.lang]
+  document.documentElement.lang = state.lang === 'zh' ? 'zh-CN' : 'en'
+  document.title = copy.pageTitle
+
+  const nav = document.getElementById('primary-nav')
+  if (nav) nav.setAttribute('aria-label', copy.navAria)
+
+  const tabLabels: Record<Tab, string> = {
+    overview: copy.navOverview,
+    library: copy.navLibrary,
+    recordings: copy.navRecordings,
+    sources: copy.navSources,
+  }
+  document.querySelectorAll<HTMLButtonElement>('.nav-btn').forEach((btn) => {
+    const tab = btn.dataset.tab as Tab | undefined
+    if (tab && tabLabels[tab]) {
+      btn.textContent = tabLabels[tab]
+    }
+  })
+
+  const langToggle = document.getElementById('lang-toggle')
+  if (langToggle) {
+    langToggle.textContent = copy.langButton
+    langToggle.title = copy.langButtonTitle
+    langToggle.setAttribute('aria-label', copy.langButtonTitle)
+  }
+
+  const themeToggle = document.getElementById('theme-toggle')
+  if (themeToggle) {
+    themeToggle.textContent = copy.themeButton
+    themeToggle.title = copy.themeButtonTitle
+    themeToggle.setAttribute('aria-label', copy.themeButtonTitle)
+  }
+
+  const repoLink = document.getElementById('footer-repo-link')
+  if (repoLink) {
+    repoLink.textContent = copy.footerRepo
+  }
+
+  if (catalog) {
+    footerMetaEl.textContent = copy.footerMeta(
+      formatShortDate(catalog.generatedAt),
+      catalog.summary.uniqueGames,
+      catalog.summary.totalRecordings,
+    )
+  } else {
+    footerMetaEl.textContent = copy.footerDefault
+  }
+}
+
 function posterMarkup(game: CatalogGame): string {
+  const copy = UI_COPY[state.lang]
+  const platforms = PLATFORM_LABELS[state.lang]
+  const ownerships = OWNERSHIP_LABELS[state.lang]
+  const title = displayGameTitle(game, state.lang)
+
   const firstVideo = game.recordings[0]
   const fallbackSrc = game.headerUrl ?? (firstVideo ? ytThumbUrl(firstVideo.id) : '')
   const primarySrc = game.coverUrl ?? fallbackSrc
   const platformTag =
     game.platforms.length > 0
-      ? game.platforms.map((p) => PLATFORM_LABELS[p]).join(', ')
-      : OWNERSHIP_LABELS[game.primaryOwnership]
+      ? game.platforms.map((p) => platforms[p]).join(', ')
+      : ownerships[game.primaryOwnership]
 
   if (primarySrc) {
     const isLandscape = !game.coverUrl
-    return `<img src="${escapeHtml(primarySrc)}" data-fallback="${escapeHtml(fallbackSrc)}" data-title="${escapeHtml(game.title)}" data-platform="${escapeHtml(platformTag)}" alt="${escapeHtml(game.title)} cover" loading="lazy" class="${isLandscape ? 'is-landscape' : ''}" />`
+    return `<img src="${escapeHtml(primarySrc)}" data-fallback="${escapeHtml(fallbackSrc)}" data-title="${escapeHtml(title)}" data-platform="${escapeHtml(platformTag)}" alt="${escapeHtml(copy.coverAlt(title))}" loading="lazy" class="${isLandscape ? 'is-landscape' : ''}" />`
   }
 
   return `<div class="poster-fallback">
     <span class="poster-fallback-platform">${escapeHtml(platformTag)}</span>
-    <span class="poster-fallback-title">${escapeHtml(game.title)}</span>
+    <span class="poster-fallback-title">${escapeHtml(title)}</span>
   </div>`
 }
 
 function posterCardMarkup(game: CatalogGame): string {
+  const copy = UI_COPY[state.lang]
+  const platforms = PLATFORM_LABELS[state.lang]
+  const ownerships = OWNERSHIP_LABELS[state.lang]
+  const statuses = STATUS_LABELS[state.lang]
+  const title = displayGameTitle(game, state.lang)
+
   const videoBadge =
     game.recordings.length > 0
-      ? `<span class="poster-badge tabular">${game.recordings.length} vid</span>`
+      ? `<span class="poster-badge tabular">${escapeHtml(copy.vidBadge(game.recordings.length))}</span>`
       : ''
   const statusBadge =
-    game.status === 'playing'
-      ? '<span class="poster-status">Playing</span>'
-      : game.status === 'completed'
-        ? '<span class="poster-status">Completed</span>'
-        : ''
+    game.status === 'playing' || game.status === 'completed'
+      ? `<span class="poster-status">${escapeHtml(statuses[game.status])}</span>`
+      : ''
   const leftMeta =
     game.playtimeMinutes > 0
-      ? formatHours(game.playtimeMinutes)
+      ? formatHours(game.playtimeMinutes, state.lang)
       : game.platforms.length > 0
-        ? PLATFORM_LABELS[game.platforms[0]]
-        : OWNERSHIP_LABELS[game.primaryOwnership]
+        ? platforms[game.platforms[0]]
+        : ownerships[game.primaryOwnership]
   const rightMeta =
     game.rating !== undefined
       ? `${game.rating.toFixed(1)} / 5`
       : game.lastRecordedAt
         ? game.lastRecordedAt
         : game.copies.length > 1
-          ? `${game.copies.length} copies`
-          : OWNERSHIP_LABELS[game.primaryOwnership]
+          ? copy.copiesCount(game.copies.length)
+          : ownerships[game.primaryOwnership]
 
   return `<button type="button" class="poster-card" data-open-game="${escapeHtml(game.slug)}">
     <div class="poster-media">
@@ -116,7 +189,7 @@ function posterCardMarkup(game: CatalogGame): string {
       ${statusBadge}
     </div>
     <div class="poster-body">
-      <div class="poster-title" title="${escapeHtml(game.title)}">${escapeHtml(game.title)}</div>
+      <div class="poster-title" title="${escapeHtml(title)}">${escapeHtml(title)}</div>
       <div class="poster-meta tabular">
         <span>${escapeHtml(leftMeta)}</span>
         <span>${escapeHtml(rightMeta)}</span>
@@ -146,6 +219,7 @@ function attachImageFallbacks(root: HTMLElement): void {
 }
 
 function renderOverview(cat: Catalog): string {
+  const copy = UI_COPY[state.lang]
   const playingGames = cat.games.filter(
     (g) => g.status === 'playing' && !g.tags.includes('utility'),
   )
@@ -174,33 +248,33 @@ function renderOverview(cat: Catalog): string {
     .slice(0, 10)
 
   return `
-    <section class="kpi-grid" aria-label="Library summary">
+    <section class="kpi-grid" aria-label="${escapeHtml(copy.kpiAria)}">
       <div class="kpi-card">
-        <div class="kpi-label">Unique Games</div>
+        <div class="kpi-label">${escapeHtml(copy.kpiUniqueGames)}</div>
         <div class="kpi-value tabular">${cat.summary.uniqueGames.toLocaleString()}</div>
-        <div class="kpi-sub tabular">${cat.summary.coreGames.toLocaleString()} core, ${cat.summary.totalCopies.toLocaleString()} total copies</div>
+        <div class="kpi-sub tabular">${escapeHtml(copy.kpiUniqueGamesSub(cat.summary.coreGames, cat.summary.totalCopies))}</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Tracked Playtime</div>
-        <div class="kpi-value tabular">${formatHours(cat.summary.totalPlaytimeMinutes)}</div>
-        <div class="kpi-sub tabular">${cat.summary.playingCount} playing, ${cat.summary.completedCount} completed</div>
+        <div class="kpi-label">${escapeHtml(copy.kpiPlaytime)}</div>
+        <div class="kpi-value tabular">${escapeHtml(formatHours(cat.summary.totalPlaytimeMinutes, state.lang))}</div>
+        <div class="kpi-sub tabular">${escapeHtml(copy.kpiPlaytimeSub(cat.summary.playingCount, cat.summary.completedCount))}</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">@ChannelGWD Videos</div>
+        <div class="kpi-label">${escapeHtml(copy.kpiVideos)}</div>
         <div class="kpi-value tabular">${cat.summary.totalRecordings.toLocaleString()}</div>
-        <div class="kpi-sub tabular">${formatTotalRecordingHours(cat.summary.totalRecordingDurationSec)} recorded footage</div>
+        <div class="kpi-sub tabular">${escapeHtml(copy.kpiVideosSub(formatTotalRecordingHours(cat.summary.totalRecordingDurationSec, state.lang)))}</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Linked Coverage</div>
+        <div class="kpi-label">${escapeHtml(copy.kpiCoverage)}</div>
         <div class="kpi-value tabular">${cat.summary.matchedRecordings.toLocaleString()} / ${cat.summary.totalRecordings.toLocaleString()}</div>
-        <div class="kpi-sub tabular">${cat.sources.length} connected sources</div>
+        <div class="kpi-sub tabular">${escapeHtml(copy.kpiCoverageSub(cat.sources.length))}</div>
       </div>
     </section>
 
     <section class="section">
       <div class="section-header">
-        <h2 class="section-title">Active &amp; Recently Recorded</h2>
-        <button type="button" class="section-link" data-jump-tab="library">Open full library</button>
+        <h2 class="section-title">${escapeHtml(copy.sectionActive)}</h2>
+        <button type="button" class="section-link" data-jump-tab="library">${escapeHtml(copy.openFullLibrary)}</button>
       </div>
       <div class="poster-grid">
         ${nowPlaying.map(posterCardMarkup).join('')}
@@ -209,13 +283,18 @@ function renderOverview(cat: Catalog): string {
 
     <section class="section">
       <div class="section-header">
-        <h2 class="section-title">Latest on ${escapeHtml(cat.channel.handle)}</h2>
-        <button type="button" class="section-link" data-jump-tab="recordings">All recordings</button>
+        <h2 class="section-title">${escapeHtml(copy.sectionLatestOn(cat.channel.handle))}</h2>
+        <button type="button" class="section-link" data-jump-tab="recordings">${escapeHtml(copy.allRecordings)}</button>
       </div>
       <div class="video-grid">
         ${recentVideos
           .map((item) => {
             const vidId = item.url ? (new URL(item.url).searchParams.get('v') ?? '') : ''
+            const gameLabel = displayActivityGameTitle(item, state.lang)
+            const unlistedBadge =
+              item.privacyStatus === 'unlisted'
+                ? `<span class="pill pill-muted">${escapeHtml(copy.unlisted)}</span>`
+                : ''
             return `<article class="video-card">
               <a class="video-thumb" href="${escapeHtml(item.url ?? '#')}" target="_blank" rel="noopener noreferrer">
                 ${vidId ? `<img src="${escapeHtml(ytThumbUrl(vidId))}" alt="${escapeHtml(item.title)}" loading="lazy" />` : ''}
@@ -225,7 +304,8 @@ function renderOverview(cat: Catalog): string {
                 <a class="video-title" href="${escapeHtml(item.url ?? '#')}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
                 <div class="video-meta tabular">
                   <span>${escapeHtml(item.date)}</span>
-                  ${item.slug ? `<button type="button" class="section-link" data-open-game="${escapeHtml(item.slug)}">Game details</button>` : ''}
+                  ${unlistedBadge}
+                  ${item.slug ? `<button type="button" class="section-link" data-open-game="${escapeHtml(item.slug)}" title="${escapeHtml(gameLabel)}">${escapeHtml(copy.gameDetails)}</button>` : ''}
                 </div>
               </div>
             </article>`
@@ -237,14 +317,14 @@ function renderOverview(cat: Catalog): string {
     <section class="section two-col">
       <div class="panel">
         <div class="section-header">
-          <h2 class="section-title">Most Played</h2>
+          <h2 class="section-title">${escapeHtml(copy.sectionMostPlayed)}</h2>
         </div>
         <ol class="rank-list">
           ${mostPlayed
             .map(
               (g) => `<li class="rank-item">
-                <button type="button" class="rank-btn" data-open-game="${escapeHtml(g.slug)}">${escapeHtml(g.title)}</button>
-                <span class="rank-val tabular">${escapeHtml(formatHours(g.playtimeMinutes))}</span>
+                <button type="button" class="rank-btn" data-open-game="${escapeHtml(g.slug)}">${escapeHtml(displayGameTitle(g, state.lang))}</button>
+                <span class="rank-val tabular">${escapeHtml(formatHours(g.playtimeMinutes, state.lang))}</span>
               </li>`,
             )
             .join('')}
@@ -252,14 +332,14 @@ function renderOverview(cat: Catalog): string {
       </div>
       <div class="panel">
         <div class="section-header">
-          <h2 class="section-title">Most Recorded on @ChannelGWD</h2>
+          <h2 class="section-title">${escapeHtml(copy.sectionMostRecorded)}</h2>
         </div>
         <ol class="rank-list">
           ${mostRecorded
             .map(
               (g) => `<li class="rank-item">
-                <button type="button" class="rank-btn" data-open-game="${escapeHtml(g.slug)}">${escapeHtml(g.title)}</button>
-                <span class="rank-val tabular">${g.recordings.length} videos, ${escapeHtml(formatTotalRecordingHours(g.recordingDurationSec))}</span>
+                <button type="button" class="rank-btn" data-open-game="${escapeHtml(g.slug)}">${escapeHtml(displayGameTitle(g, state.lang))}</button>
+                <span class="rank-val tabular">${escapeHtml(copy.rankVideos(g.recordings.length, formatTotalRecordingHours(g.recordingDurationSec, state.lang)))}</span>
               </li>`,
             )
             .join('')}
@@ -271,6 +351,7 @@ function renderOverview(cat: Catalog): string {
 
 function getFilteredGames(cat: Catalog): CatalogGame[] {
   const q = state.query.trim().toLowerCase()
+  const locale = state.lang === 'zh' ? 'zh-Hans-CN' : 'en'
   const filtered = cat.games.filter((g) => {
     if (state.scope === 'core' && !isCoreGame(g)) return false
     if (state.scope === 'recorded' && g.recordings.length === 0) return false
@@ -284,6 +365,8 @@ function getFilteredGames(cat: Catalog): CatalogGame[] {
     if (q) {
       const hay = [
         g.title,
+        g.titleEn ?? '',
+        g.titleZh ?? '',
         ...g.copies.map((c) => `${c.account} ${c.title}`),
         ...g.playlists.map((p) => p.title),
       ]
@@ -295,23 +378,25 @@ function getFilteredGames(cat: Catalog): CatalogGame[] {
   })
 
   filtered.sort((a, b) => {
+    const titleA = displayGameTitle(a, state.lang)
+    const titleB = displayGameTitle(b, state.lang)
     switch (state.sort) {
       case 'playtime':
-        return b.playtimeMinutes - a.playtimeMinutes || a.title.localeCompare(b.title)
+        return b.playtimeMinutes - a.playtimeMinutes || titleA.localeCompare(titleB, locale)
       case 'recordings':
         return (
           b.recordings.length - a.recordings.length ||
           b.recordingDurationSec - a.recordingDurationSec ||
-          a.title.localeCompare(b.title)
+          titleA.localeCompare(titleB, locale)
         )
       case 'recent':
         return (
           (b.lastPlayedAt ?? b.acquiredAt ?? '').localeCompare(
             a.lastPlayedAt ?? a.acquiredAt ?? '',
-          ) || a.title.localeCompare(b.title)
+          ) || titleA.localeCompare(titleB, locale)
         )
       case 'title':
-        return a.title.localeCompare(b.title)
+        return titleA.localeCompare(titleB, locale)
       default:
         return 0
     }
@@ -321,38 +406,47 @@ function getFilteredGames(cat: Catalog): CatalogGame[] {
 }
 
 function renderLibraryResults(cat: Catalog): string {
+  const copy = UI_COPY[state.lang]
+  const platforms = PLATFORM_LABELS[state.lang]
+  const ownerships = OWNERSHIP_LABELS[state.lang]
+  const statuses = STATUS_LABELS[state.lang]
   const filtered = getFilteredGames(cat)
   const visible = filtered.slice(0, state.limit)
   const body =
     visible.length === 0
-      ? '<div class="empty-state">No games match the current filters. Try switching scope to All or clearing search.</div>'
+      ? `<div class="empty-state">${escapeHtml(copy.emptyLibrary)}</div>`
       : state.view === 'grid'
         ? `<div class="poster-grid">${visible.map(posterCardMarkup).join('')}</div>`
         : `<div class="table-wrap">
             <table class="data-table">
               <thead>
                 <tr>
-                  <th>Game</th>
-                  <th>Platforms</th>
-                  <th>Accounts</th>
-                  <th>Ownership</th>
-                  <th>Playtime</th>
-                  <th>Videos</th>
-                  <th>Status</th>
+                  <th>${escapeHtml(copy.colGame)}</th>
+                  <th>${escapeHtml(copy.colPlatforms)}</th>
+                  <th>${escapeHtml(copy.colAccounts)}</th>
+                  <th>${escapeHtml(copy.colOwnership)}</th>
+                  <th>${escapeHtml(copy.colPlaytime)}</th>
+                  <th>${escapeHtml(copy.colVideos)}</th>
+                  <th>${escapeHtml(copy.colStatus)}</th>
                 </tr>
               </thead>
               <tbody>
                 ${visible
                   .map((g) => {
                     const accounts = Array.from(new Set(g.copies.map((c) => c.account)))
+                    const title = displayGameTitle(g, state.lang)
+                    const altTitle = secondaryGameTitle(g, state.lang)
                     return `<tr data-open-game="${escapeHtml(g.slug)}">
-                      <td><strong>${escapeHtml(g.title)}</strong></td>
-                      <td><div class="pill-list">${g.platforms.map((p) => `<span class="pill">${PLATFORM_LABELS[p]}</span>`).join('') || '<span class="pill">Video</span>'}</div></td>
-                      <td>${escapeHtml(accounts.join(', ') || 'Recorded')}</td>
-                      <td>${escapeHtml(OWNERSHIP_LABELS[g.primaryOwnership])}</td>
-                      <td class="tabular">${g.playtimeMinutes > 0 ? escapeHtml(formatHours(g.playtimeMinutes)) : '—'}</td>
+                      <td>
+                        <strong>${escapeHtml(title)}</strong>
+                        ${altTitle ? `<div class="table-subtitle">${escapeHtml(altTitle)}</div>` : ''}
+                      </td>
+                      <td><div class="pill-list">${g.platforms.map((p) => `<span class="pill">${escapeHtml(platforms[p])}</span>`).join('') || `<span class="pill">${escapeHtml(copy.videoPlatformFallback)}</span>`}</div></td>
+                      <td>${escapeHtml(accounts.join(', ') || copy.recordedAccountFallback)}</td>
+                      <td>${escapeHtml(ownerships[g.primaryOwnership])}</td>
+                      <td class="tabular">${g.playtimeMinutes > 0 ? escapeHtml(formatHours(g.playtimeMinutes, state.lang)) : '—'}</td>
                       <td class="tabular">${g.recordings.length > 0 ? String(g.recordings.length) : '—'}</td>
-                      <td>${escapeHtml(STATUS_LABELS[g.status])}</td>
+                      <td>${escapeHtml(statuses[g.status])}</td>
                     </tr>`
                   })
                   .join('')}
@@ -362,12 +456,12 @@ function renderLibraryResults(cat: Catalog): string {
 
   const loadMore =
     visible.length < filtered.length
-      ? `<div class="load-more-wrap"><button type="button" class="btn" id="load-more-btn">Show more (${(filtered.length - visible.length).toLocaleString()} remaining)</button></div>`
+      ? `<div class="load-more-wrap"><button type="button" class="btn" id="load-more-btn">${escapeHtml(copy.showMore(filtered.length - visible.length))}</button></div>`
       : ''
 
   return `
     <div class="results-bar tabular">
-      <span>Showing ${visible.length.toLocaleString()} of ${filtered.length.toLocaleString()} games</span>
+      <span>${escapeHtml(copy.showingGames(visible.length, filtered.length))}</span>
     </div>
     ${body}
     ${loadMore}
@@ -375,59 +469,64 @@ function renderLibraryResults(cat: Catalog): string {
 }
 
 function renderLibrary(cat: Catalog): string {
-  const platformOptions = (Object.keys(PLATFORM_LABELS) as Platform[])
+  const copy = UI_COPY[state.lang]
+  const platforms = PLATFORM_LABELS[state.lang]
+  const ownerships = OWNERSHIP_LABELS[state.lang]
+  const statuses = STATUS_LABELS[state.lang]
+
+  const platformOptions = (Object.keys(platforms) as Platform[])
     .filter((p) => cat.summary.platformCounts[p] > 0)
     .map(
       (p) =>
-        `<option value="${p}" ${state.platform === p ? 'selected' : ''}>${PLATFORM_LABELS[p]} (${cat.summary.platformCounts[p]})</option>`,
+        `<option value="${p}" ${state.platform === p ? 'selected' : ''}>${escapeHtml(platforms[p])} (${cat.summary.platformCounts[p]})</option>`,
     )
     .join('')
 
-  const ownershipOptions = (Object.keys(OWNERSHIP_LABELS) as Ownership[])
+  const ownershipOptions = (Object.keys(ownerships) as Ownership[])
     .filter((o) => cat.summary.ownershipCounts[o] > 0)
     .map(
       (o) =>
-        `<option value="${o}" ${state.ownership === o ? 'selected' : ''}>${OWNERSHIP_LABELS[o]} (${cat.summary.ownershipCounts[o]})</option>`,
+        `<option value="${o}" ${state.ownership === o ? 'selected' : ''}>${escapeHtml(ownerships[o])} (${cat.summary.ownershipCounts[o]})</option>`,
     )
     .join('')
 
-  const statusOptions = (Object.keys(STATUS_LABELS) as PlayStatus[])
+  const statusOptions = (Object.keys(statuses) as PlayStatus[])
     .map(
       (s) =>
-        `<option value="${s}" ${state.status === s ? 'selected' : ''}>${STATUS_LABELS[s]}</option>`,
+        `<option value="${s}" ${state.status === s ? 'selected' : ''}>${escapeHtml(statuses[s])}</option>`,
     )
     .join('')
 
   return `
     <div class="toolbar">
-      <div class="segmented" role="group" aria-label="Library scope">
-        <button type="button" class="seg-btn" data-scope="core" aria-pressed="${state.scope === 'core'}">Core</button>
-        <button type="button" class="seg-btn" data-scope="recorded" aria-pressed="${state.scope === 'recorded'}">Recorded</button>
-        <button type="button" class="seg-btn" data-scope="all" aria-pressed="${state.scope === 'all'}">All</button>
+      <div class="segmented" role="group" aria-label="${escapeHtml(copy.scopeAria)}">
+        <button type="button" class="seg-btn" data-scope="core" aria-pressed="${state.scope === 'core'}">${escapeHtml(copy.scopeCore)}</button>
+        <button type="button" class="seg-btn" data-scope="recorded" aria-pressed="${state.scope === 'recorded'}">${escapeHtml(copy.scopeRecorded)}</button>
+        <button type="button" class="seg-btn" data-scope="all" aria-pressed="${state.scope === 'all'}">${escapeHtml(copy.scopeAll)}</button>
       </div>
-      <input id="library-search" class="search-input" type="search" placeholder="Search title, account, or playlist (/)" value="${escapeHtml(state.query)}" aria-label="Search games" />
-      <select id="filter-platform" class="filter-select" aria-label="Filter by platform">
-        <option value="all">All platforms</option>
+      <input id="library-search" class="search-input" type="search" placeholder="${escapeHtml(copy.searchPlaceholder)}" value="${escapeHtml(state.query)}" aria-label="${escapeHtml(copy.searchAria)}" />
+      <select id="filter-platform" class="filter-select" aria-label="${escapeHtml(copy.filterPlatformAria)}">
+        <option value="all">${escapeHtml(copy.allPlatforms)}</option>
         ${platformOptions}
       </select>
-      <select id="filter-ownership" class="filter-select" aria-label="Filter by ownership">
-        <option value="all">All ownership</option>
+      <select id="filter-ownership" class="filter-select" aria-label="${escapeHtml(copy.filterOwnershipAria)}">
+        <option value="all">${escapeHtml(copy.allOwnership)}</option>
         ${ownershipOptions}
       </select>
-      <select id="filter-status" class="filter-select" aria-label="Filter by status">
-        <option value="all">All statuses</option>
+      <select id="filter-status" class="filter-select" aria-label="${escapeHtml(copy.filterStatusAria)}">
+        <option value="all">${escapeHtml(copy.allStatuses)}</option>
         ${statusOptions}
       </select>
-      <select id="filter-sort" class="filter-select" aria-label="Sort games">
-        <option value="featured" ${state.sort === 'featured' ? 'selected' : ''}>Sort: Featured</option>
-        <option value="playtime" ${state.sort === 'playtime' ? 'selected' : ''}>Sort: Playtime</option>
-        <option value="recordings" ${state.sort === 'recordings' ? 'selected' : ''}>Sort: Recordings</option>
-        <option value="recent" ${state.sort === 'recent' ? 'selected' : ''}>Sort: Recently active</option>
-        <option value="title" ${state.sort === 'title' ? 'selected' : ''}>Sort: Title A to Z</option>
+      <select id="filter-sort" class="filter-select" aria-label="${escapeHtml(copy.sortAria)}">
+        <option value="featured" ${state.sort === 'featured' ? 'selected' : ''}>${escapeHtml(copy.sortFeatured)}</option>
+        <option value="playtime" ${state.sort === 'playtime' ? 'selected' : ''}>${escapeHtml(copy.sortPlaytime)}</option>
+        <option value="recordings" ${state.sort === 'recordings' ? 'selected' : ''}>${escapeHtml(copy.sortRecordings)}</option>
+        <option value="recent" ${state.sort === 'recent' ? 'selected' : ''}>${escapeHtml(copy.sortRecent)}</option>
+        <option value="title" ${state.sort === 'title' ? 'selected' : ''}>${escapeHtml(copy.sortTitle)}</option>
       </select>
-      <div class="segmented" role="group" aria-label="Layout view">
-        <button type="button" class="seg-btn" data-view="grid" aria-pressed="${state.view === 'grid'}">Grid</button>
-        <button type="button" class="seg-btn" data-view="table" aria-pressed="${state.view === 'table'}">Table</button>
+      <div class="segmented" role="group" aria-label="${escapeHtml(copy.viewAria)}">
+        <button type="button" class="seg-btn" data-view="grid" aria-pressed="${state.view === 'grid'}">${escapeHtml(copy.viewGrid)}</button>
+        <button type="button" class="seg-btn" data-view="table" aria-pressed="${state.view === 'table'}">${escapeHtml(copy.viewTable)}</button>
       </div>
     </div>
     <div id="library-results">${renderLibraryResults(cat)}</div>
@@ -435,15 +534,18 @@ function renderLibrary(cat: Catalog): string {
 }
 
 function renderRecordingsResults(cat: Catalog): string {
+  const copy = UI_COPY[state.lang]
   const q = state.recordingQuery.trim().toLowerCase()
   const items = cat.activity.filter((item) => {
     if (!q) return true
-    return `${item.gameTitle} ${item.title} ${item.date}`.toLowerCase().includes(q)
+    return `${item.gameTitle} ${item.gameTitleEn ?? ''} ${item.gameTitleZh ?? ''} ${item.title} ${item.date}`
+      .toLowerCase()
+      .includes(q)
   })
 
   const byMonth = new Map<string, typeof items>()
   for (const item of items) {
-    const month = item.date.slice(0, 7) || 'Undated'
+    const month = item.date.slice(0, 7) || copy.undated
     const list = byMonth.get(month) ?? []
     list.push(item)
     byMonth.set(month, list)
@@ -455,56 +557,64 @@ function renderRecordingsResults(cat: Catalog): string {
         <h2 class="diary-month-title tabular">${escapeHtml(month)} (${rows.length})</h2>
         <div class="diary-list">
           ${rows
-            .map(
-              (r) => `<div class="diary-row">
+            .map((r) => {
+              const gameTitle = displayActivityGameTitle(r, state.lang)
+              const unlistedBadge =
+                r.privacyStatus === 'unlisted'
+                  ? ` <span class="pill pill-muted">${escapeHtml(copy.unlisted)}</span>`
+                  : ''
+              return `<div class="diary-row">
                 <span class="diary-date tabular">${escapeHtml(r.date)}</span>
                 <div class="diary-main">
-                  ${r.slug ? `<button type="button" class="rank-btn diary-game" data-open-game="${escapeHtml(r.slug)}">${escapeHtml(r.gameTitle)}</button>` : `<span class="diary-game">${escapeHtml(r.gameTitle)}</span>`}
-                  <span class="diary-sub">${escapeHtml(r.title)}${r.durationSec ? ` (${formatDurationSec(r.durationSec)})` : ''}</span>
+                  ${r.slug ? `<button type="button" class="rank-btn diary-game" data-open-game="${escapeHtml(r.slug)}">${escapeHtml(gameTitle)}</button>` : `<span class="diary-game">${escapeHtml(gameTitle)}</span>`}
+                  <span class="diary-sub">${escapeHtml(r.title)}${r.durationSec ? ` (${formatDurationSec(r.durationSec)})` : ''}${unlistedBadge}</span>
                 </div>
-                ${r.url ? `<a class="diary-action" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">Watch</a>` : ''}
-              </div>`,
-            )
+                ${r.url ? `<a class="diary-action" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.watch)}</a>` : ''}
+              </div>`
+            })
             .join('')}
         </div>
       </section>`,
     )
     .join('')
 
-  return sections || '<div class="empty-state">No recordings match this search.</div>'
+  return `
+    <div class="results-bar tabular">
+      <span>${escapeHtml(copy.showingRecordings(items.length, cat.activity.length))}</span>
+    </div>
+    ${sections || `<div class="empty-state">${escapeHtml(copy.emptyRecordings)}</div>`}
+  `
 }
 
 function renderRecordings(cat: Catalog): string {
+  const copy = UI_COPY[state.lang]
   return `
     <div class="toolbar">
-      <input id="recording-search" class="search-input" type="search" placeholder="Filter recordings and diary by game or date" value="${escapeHtml(state.recordingQuery)}" aria-label="Filter recordings" />
-      <a class="btn" href="${escapeHtml(cat.channel.url)}" target="_blank" rel="noopener noreferrer">Open ${escapeHtml(cat.channel.handle)}</a>
+      <input id="recording-search" class="search-input" type="search" placeholder="${escapeHtml(copy.recordingSearchPlaceholder)}" value="${escapeHtml(state.recordingQuery)}" aria-label="${escapeHtml(copy.recordingSearchAria)}" />
+      <a class="btn" href="${escapeHtml(cat.channel.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.openChannel(cat.channel.handle))}</a>
     </div>
     <div id="recordings-results">${renderRecordingsResults(cat)}</div>
   `
 }
 
 function renderSources(cat: Catalog): string {
-  const modeLabel: Record<string, string> = {
-    ci: 'Automated CI',
-    'local-cli': 'Local CLI',
-    'local-browser': 'Local Browser',
-    'notion-migration': 'Notion Import',
-  }
+  const copy = UI_COPY[state.lang]
+  const modeLabel = SYNC_MODE_LABELS[state.lang]
+  const platforms = PLATFORM_LABELS[state.lang]
 
   return `
     <section class="section">
       <div class="section-header">
-        <h2 class="section-title">Data Sources &amp; Sync Freshness</h2>
+        <h2 class="section-title">${escapeHtml(copy.sourcesHeading)}</h2>
       </div>
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Source</th>
-              <th>Sync Mode</th>
-              <th>Items</th>
-              <th>Last Synced</th>
+              <th>${escapeHtml(copy.colSource)}</th>
+              <th>${escapeHtml(copy.colSyncMode)}</th>
+              <th>${escapeHtml(copy.colItems)}</th>
+              <th>${escapeHtml(copy.colLastSynced)}</th>
             </tr>
           </thead>
           <tbody>
@@ -525,16 +635,16 @@ function renderSources(cat: Catalog): string {
 
     <section class="section">
       <div class="section-header">
-        <h2 class="section-title">Platform Breakdown</h2>
+        <h2 class="section-title">${escapeHtml(copy.platformBreakdown)}</h2>
       </div>
       <div class="kpi-grid">
-        ${(Object.keys(PLATFORM_LABELS) as Platform[])
+        ${(Object.keys(platforms) as Platform[])
           .filter((p) => cat.summary.platformCounts[p] > 0)
           .map(
             (p) => `<div class="kpi-card">
-              <div class="kpi-label">${PLATFORM_LABELS[p]}</div>
+              <div class="kpi-label">${escapeHtml(platforms[p])}</div>
               <div class="kpi-value tabular">${cat.summary.platformCounts[p].toLocaleString()}</div>
-              <div class="kpi-sub">unique titles</div>
+              <div class="kpi-sub">${escapeHtml(copy.uniqueTitles)}</div>
             </div>`,
           )
           .join('')}
@@ -543,9 +653,13 @@ function renderSources(cat: Catalog): string {
   `
 }
 
-function openGameDialog(slug: string): void {
-  const game = gameBySlug.get(slug)
-  if (!game) return
+function renderGameDialogContent(game: CatalogGame): void {
+  const copy = UI_COPY[state.lang]
+  const platforms = PLATFORM_LABELS[state.lang]
+  const ownerships = OWNERSHIP_LABELS[state.lang]
+  const statuses = STATUS_LABELS[state.lang]
+  const title = displayGameTitle(game, state.lang)
+  const altTitle = secondaryGameTitle(game, state.lang)
 
   const copiesMarkup =
     game.copies.length > 0
@@ -553,22 +667,22 @@ function openGameDialog(slug: string): void {
           <table class="data-table">
             <thead>
               <tr>
-                <th>Platform</th>
-                <th>Account</th>
-                <th>Ownership</th>
-                <th>Playtime</th>
-                <th>Price</th>
-                <th>Acquired</th>
+                <th>${escapeHtml(copy.colPlatform)}</th>
+                <th>${escapeHtml(copy.colAccount)}</th>
+                <th>${escapeHtml(copy.colOwnership)}</th>
+                <th>${escapeHtml(copy.colPlaytime)}</th>
+                <th>${escapeHtml(copy.colPrice)}</th>
+                <th>${escapeHtml(copy.colAcquired)}</th>
               </tr>
             </thead>
             <tbody>
               ${game.copies
                 .map(
                   (c) => `<tr>
-                    <td>${escapeHtml(PLATFORM_LABELS[c.platform])}</td>
+                    <td>${escapeHtml(platforms[c.platform])}</td>
                     <td>${escapeHtml(c.account)}</td>
-                    <td>${escapeHtml(OWNERSHIP_LABELS[c.ownership])}</td>
-                    <td class="tabular">${c.playtimeMinutes ? escapeHtml(formatHours(c.playtimeMinutes)) : '—'}</td>
+                    <td>${escapeHtml(ownerships[c.ownership])}</td>
+                    <td class="tabular">${c.playtimeMinutes ? escapeHtml(formatHours(c.playtimeMinutes, state.lang)) : '—'}</td>
                     <td class="tabular">${escapeHtml(c.price ?? '—')}</td>
                     <td class="tabular">${escapeHtml(c.acquiredAt ?? '—')}</td>
                   </tr>`,
@@ -577,7 +691,7 @@ function openGameDialog(slug: string): void {
             </tbody>
           </table>
         </div>`
-      : '<p class="diary-sub">Logged from @ChannelGWD gameplay recordings with no digital store copy tracked yet.</p>'
+      : `<p class="diary-sub">${escapeHtml(copy.noCopies)}</p>`
 
   const playlistsMarkup =
     game.playlists.length > 0
@@ -585,7 +699,7 @@ function openGameDialog(slug: string): void {
           ${game.playlists
             .map(
               (pl) =>
-                `<a class="pill" href="${escapeHtml(pl.url)}" target="_blank" rel="noopener noreferrer">Playlist: ${escapeHtml(pl.title)} (${pl.videoCount})</a>`,
+                `<a class="pill" href="${escapeHtml(pl.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.playlistLabel(pl.title, pl.videoCount))}</a>`,
             )
             .join('')}
         </div>`
@@ -595,48 +709,53 @@ function openGameDialog(slug: string): void {
     game.recordings.length > 0
       ? `<div class="diary-list">
           ${game.recordings
-            .map(
-              (r) => `<div class="diary-row">
+            .map((r) => {
+              const unlistedBadge =
+                r.privacyStatus === 'unlisted'
+                  ? ` <span class="pill pill-muted">${escapeHtml(copy.unlisted)}</span>`
+                  : ''
+              return `<div class="diary-row">
                 <span class="diary-date tabular">${escapeHtml(r.date ?? '—')}</span>
                 <div class="diary-main">
                   <span class="diary-game">${escapeHtml(r.title)}</span>
-                  <span class="diary-sub tabular">${escapeHtml(formatDurationSec(r.durationSec) || r.kind)}</span>
+                  <span class="diary-sub tabular">${escapeHtml(formatDurationSec(r.durationSec) || r.kind)}${unlistedBadge}</span>
                 </div>
-                <a class="diary-action" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">Watch</a>
-              </div>`,
-            )
+                <a class="diary-action" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.watch)}</a>
+              </div>`
+            })
             .join('')}
         </div>`
-      : '<p class="diary-sub">No recordings linked from @ChannelGWD yet.</p>'
+      : `<p class="diary-sub">${escapeHtml(copy.noRecordings)}</p>`
 
   dialogContentEl.innerHTML = `
     <div class="dialog-top">
       <div class="dialog-poster">${posterMarkup(game)}</div>
       <div>
-        <h2 id="dialog-title" class="dialog-title">${escapeHtml(game.title)}</h2>
+        <h2 id="dialog-title" class="dialog-title">${escapeHtml(title)}</h2>
+        ${altTitle ? `<div class="dialog-subtitle">${escapeHtml(altTitle)}</div>` : ''}
         <div class="pill-list">
-          <span class="pill">${escapeHtml(STATUS_LABELS[game.status])}</span>
-          <span class="pill">${escapeHtml(OWNERSHIP_LABELS[game.primaryOwnership])}</span>
+          <span class="pill">${escapeHtml(statuses[game.status])}</span>
+          <span class="pill">${escapeHtml(ownerships[game.primaryOwnership])}</span>
           ${game.rating !== undefined ? `<span class="pill tabular">${game.rating.toFixed(1)} / 5</span>` : ''}
-          ${game.steamAppId ? `<a class="pill" href="https://store.steampowered.com/app/${game.steamAppId}" target="_blank" rel="noopener noreferrer">Steam Store</a>` : ''}
+          ${game.steamAppId ? `<a class="pill" href="https://store.steampowered.com/app/${game.steamAppId}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.dialogSteamStore)}</a>` : ''}
         </div>
         <div class="dialog-stats tabular">
-          <span>Playtime: <strong>${escapeHtml(formatHours(game.playtimeMinutes))}</strong></span>
-          <span>Recordings: <strong>${game.recordings.length}</strong>${game.recordingDurationSec > 0 ? ` (${escapeHtml(formatTotalRecordingHours(game.recordingDurationSec))})` : ''}</span>
-          ${game.lastPlayedAt ? `<span>Last active: <strong>${escapeHtml(game.lastPlayedAt)}</strong></span>` : ''}
+          <span>${escapeHtml(copy.dialogPlaytime)}: <strong>${escapeHtml(formatHours(game.playtimeMinutes, state.lang))}</strong></span>
+          <span>${escapeHtml(copy.dialogRecordings)}: <strong>${game.recordings.length}</strong>${game.recordingDurationSec > 0 ? ` (${escapeHtml(formatTotalRecordingHours(game.recordingDurationSec, state.lang))})` : ''}</span>
+          ${game.lastPlayedAt ? `<span>${escapeHtml(copy.dialogLastActive)}: <strong>${escapeHtml(game.lastPlayedAt)}</strong></span>` : ''}
         </div>
         ${game.review ? `<p style="margin-top: 12px; font-size: 0.875rem;">${escapeHtml(game.review)}</p>` : ''}
       </div>
-      <button type="button" class="icon-btn" id="dialog-close">Close</button>
+      <button type="button" class="icon-btn" id="dialog-close">${escapeHtml(copy.dialogClose)}</button>
     </div>
 
     <div class="dialog-section">
-      <h3>Copies (${game.copies.length})</h3>
+      <h3>${escapeHtml(copy.dialogCopiesHeading(game.copies.length))}</h3>
       ${copiesMarkup}
     </div>
 
     <div class="dialog-section">
-      <h3>@ChannelGWD Recordings (${game.recordings.length})</h3>
+      <h3>${escapeHtml(copy.dialogRecordingsHeading(game.recordings.length))}</h3>
       ${playlistsMarkup}
       ${recordingsMarkup}
     </div>
@@ -644,7 +763,16 @@ function openGameDialog(slug: string): void {
 
   attachImageFallbacks(dialogContentEl)
   dialogContentEl.querySelector('#dialog-close')?.addEventListener('click', () => dialogEl.close())
-  dialogEl.showModal()
+}
+
+function openGameDialog(slug: string): void {
+  const game = gameBySlug.get(slug)
+  if (!game) return
+  activeDialogSlug = slug
+  renderGameDialogContent(game)
+  if (!dialogEl.open) {
+    dialogEl.showModal()
+  }
 }
 
 function render(): void {
@@ -668,6 +796,11 @@ function render(): void {
 
   attachImageFallbacks(appEl)
   wireViewHandlers()
+
+  if (dialogEl.open && activeDialogSlug) {
+    const game = gameBySlug.get(activeDialogSlug)
+    if (game) renderGameDialogContent(game)
+  }
 }
 
 function wireOpenGameHandlers(root: HTMLElement): void {
@@ -791,6 +924,8 @@ function wireViewHandlers(): void {
 }
 
 function initChrome(): void {
+  applyChromeLanguage()
+
   document.querySelectorAll<HTMLButtonElement>('.nav-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       const tab = btn.dataset.tab as Tab | undefined
@@ -812,6 +947,17 @@ function initChrome(): void {
 
   dialogEl.addEventListener('click', (e) => {
     if (e.target === dialogEl) dialogEl.close()
+  })
+  dialogEl.addEventListener('close', () => {
+    activeDialogSlug = null
+  })
+
+  const langToggle = document.getElementById('lang-toggle') as HTMLButtonElement | null
+  langToggle?.addEventListener('click', () => {
+    state.lang = state.lang === 'en' ? 'zh' : 'en'
+    saveLang(state.lang)
+    applyChromeLanguage()
+    render()
   })
 
   const themeToggle = document.getElementById('theme-toggle') as HTMLButtonElement
@@ -848,15 +994,16 @@ function initChrome(): void {
 
 async function boot(): Promise<void> {
   initChrome()
+  appEl.innerHTML = `<div class="loading-state">${escapeHtml(UI_COPY[state.lang].loading)}</div>`
   try {
     const res = await fetch('./data/catalog.json')
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     catalog = (await res.json()) as Catalog
     gameBySlug = new Map(catalog.games.map((g) => [g.slug, g]))
-    footerMetaEl.textContent = `Updated ${formatShortDate(catalog.generatedAt)} — ${catalog.summary.uniqueGames.toLocaleString()} games, ${catalog.summary.totalRecordings.toLocaleString()} recordings`
+    applyChromeLanguage()
     render()
   } catch (err) {
-    appEl.innerHTML = `<div class="error-state">Failed to load catalog data (${escapeHtml(String(err))}). Refresh the page to try again.</div>`
+    appEl.innerHTML = `<div class="error-state">${escapeHtml(UI_COPY[state.lang].loadError(String(err)))}</div>`
   }
 }
 
