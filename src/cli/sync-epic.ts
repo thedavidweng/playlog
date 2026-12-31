@@ -10,6 +10,35 @@ interface LegendaryGame {
   app_title?: string
 }
 
+// legendary-gl 0.21+ hits launcher.store.epicgames.com/graphql once per app for achievements
+// on a cold config directory, tripping HTTP 429 on large libraries. Skip achievements since
+// playlog only reads app_name and app_title.
+const LEGENDARY_EXPORT_PY = `
+import json, sys
+from legendary.core import LegendaryCore
+
+core = LegendaryCore()
+if not core.login():
+    sys.stderr.write("legendary login failed\\n")
+    sys.exit(1)
+
+core.egs.get_game_achievements = lambda *args, **kwargs: {"data": {"Achievement": {"productAchievementsRecordBySandbox": {"achievements": []}}}}
+games, _ = core.get_game_and_dlc_list(platform="Windows")
+seen = set()
+out = []
+for g in games:
+    if g.app_name in seen:
+        continue
+    seen.add(g.app_name)
+    out.append({"app_name": g.app_name, "app_title": g.app_title})
+for g in core.get_non_asset_library_items(skip_ue=True)[0]:
+    if g.app_name in seen:
+        continue
+    seen.add(g.app_name)
+    out.append({"app_name": g.app_name, "app_title": g.app_title})
+print(json.dumps(out))
+`
+
 export async function syncEpic(dataDir: string): Promise<void> {
   const rawAccounts = process.env.EPIC_LEGENDARY_ACCOUNTS_JSON
   if (!rawAccounts) {
@@ -41,19 +70,7 @@ export async function syncEpic(dataDir: string): Promise<void> {
       await Bun.write(userPath, originalText)
       await chmod(userPath, 0o600)
 
-      const cmd = process.env.LEGENDARY_BIN
-        ? [process.env.LEGENDARY_BIN, 'list', '--platform', 'Windows', '-T', '--json']
-        : [
-            'uvx',
-            '--from',
-            'legendary-gl',
-            'legendary',
-            'list',
-            '--platform',
-            'Windows',
-            '-T',
-            '--json',
-          ]
+      const cmd = ['uvx', '--from', 'legendary-gl', 'python3', '-c', LEGENDARY_EXPORT_PY]
       const proc = Bun.spawn(cmd, {
         stdout: 'pipe',
         stderr: 'pipe',
@@ -65,7 +82,7 @@ export async function syncEpic(dataDir: string): Promise<void> {
         proc.exited,
       ])
       if (code !== 0) {
-        throw new Error(`legendary list failed for ${account} (exit ${code}): ${stderr.trim()}`)
+        throw new Error(`legendary sync failed for ${account} (exit ${code}): ${stderr.trim()}`)
       }
 
       const games = JSON.parse(stdout) as LegendaryGame[]

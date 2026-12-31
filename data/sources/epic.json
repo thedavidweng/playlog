@@ -1,7 +1,7 @@
 {
   "source": "epic",
-  "syncedAt": "2026-12-31T08:45:52.620Z",
-  "syncMode": "notion-migration",
+  "syncedAt": "2026-12-31T22:09:09.871Z",
+  "syncMode": "ci",
   "items": [
     {
       "title": "3 out of 10, EP 1: \"Welcome To Shovelworks\"",
@@ -634,6 +634,76 @@
       "externalId": "a79746038c6948558274065d24f3faa3"
     },
     {
+      "title": "\"ArchViz\" Explorer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ArchVizE49d2c9900ff7V10"
+    },
+    {
+      "title": "\"ArchViz\" Explorer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ArchVizEb8018fc905acV9"
+    },
+    {
+      "title": "[Blueprint] Array Helper",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprin6c712adf6514V12"
+    },
+    {
+      "title": "[Blueprint] Array Helper",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprin9d900a5d5da5V9"
+    },
+    {
+      "title": "[Blueprint] Array Helper",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprinc2d0d5cc7237V10"
+    },
+    {
+      "title": "[Blueprint] Array Helper",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprinea9d29e89c6dV11"
+    },
+    {
+      "title": "[Blueprint] File Helper",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprin0513900149b4V10"
+    },
+    {
+      "title": "[Blueprint] File Helper",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprinbc3523428b06V9"
+    },
+    {
+      "title": "[Blueprint] File Helper",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprinbc67850f3beeV12"
+    },
+    {
+      "title": "[Blueprint] File Helper",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprine5d3130ea324V11"
+    },
+    {
       "title": ">observer_",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -718,6 +788,20 @@
       "externalId": "9a1aae61129247fb971ce96ab6a959da"
     },
     {
+      "title": "4K Materials: Wood Flooring Vol.01",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "4KMateribfbfb091df01V3"
+    },
+    {
+      "title": "4K Materials: Wood Flooring Vol.02",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "4KMateri2befb4030727V4"
+    },
+    {
       "title": "911 Operator",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -781,11 +865,172 @@
       "externalId": "Curry"
     },
     {
+      "title": "Achievement System (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Achievem004a613bd15eV11"
+    },
+    {
+      "title": "Achievement System (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Achievem2ff0db5871b7V14"
+    },
+    {
+      "title": "Achievement System (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Achievem34abe74ca011V15"
+    },
+    {
+      "title": "Achievement System (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Achievem4a53dcedcfa7V16"
+    },
+    {
+      "title": "Achievement System (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Achievem7411862a44a9V13"
+    },
+    {
+      "title": "Achievement System (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Achievemb2b34633677eV12"
+    },
+    {
+      "title": "Achievement System (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Achieveme90d58e2b070V10"
+    },
+    {
+      "title": "Actions Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ActionsE969d52fd9981V6"
+    },
+    {
+      "title": "Actions Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ActionsE9be46a21d755V5"
+    },
+    {
+      "title": "Actions Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ActionsEc44b5125e1a4V7"
+    },
+    {
       "title": "Adios",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "73c56a1f38a548b2852ce8608c5e436e"
+    },
+    {
+      "title": "Advanced Cel Shader Lite",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanceddffcefa302e4V2"
+    },
+    {
+      "title": "Advanced Fade Objects",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced098aef31f8b8V11"
+    },
+    {
+      "title": "Advanced Fade Objects",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced29d0ed1474b7V9"
+    },
+    {
+      "title": "Advanced Fade Objects",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced672ef17e1330V12"
+    },
+    {
+      "title": "Advanced Fade Objects",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced6fc56588d3e5V10"
+    },
+    {
+      "title": "Advanced Fade Objects",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced8c1a9f8707dfV13"
+    },
+    {
+      "title": "Advanced Puzzle Constructor – Modular Gameplay Toolkit & Level Kit",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced7bcd6a7df627V2"
+    },
+    {
+      "title": "Advanced RPG System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced05b0c058bbf7V10"
+    },
+    {
+      "title": "Advanced RPG System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced9d0b1db5b210V11"
+    },
+    {
+      "title": "Advanced Vehicle System - [Replicated Modular Vehicle Physics]",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced16d6bb969866V11"
+    },
+    {
+      "title": "Advanced Vehicle System - [Replicated Modular Vehicle Physics]",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanced323742ccce9aV14"
+    },
+    {
+      "title": "Advanced Vehicle System - [Replicated Modular Vehicle Physics]",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advanceda47fe1f7021cV12"
+    },
+    {
+      "title": "Advanced Vehicle System - [Replicated Modular Vehicle Physics]",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Advancede82d970b8114V13"
     },
     {
       "title": "AER Memories of Old",
@@ -800,6 +1045,41 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "cca13b369c5748e2b52af7de8c06281e"
+    },
+    {
+      "title": "Agora Static Mesh Thumbnail Render Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AgoraSta37cc0ca79130V11"
+    },
+    {
+      "title": "Agora Static Mesh Thumbnail Render Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AgoraSta7e6930add722V10"
+    },
+    {
+      "title": "Agora Static Mesh Thumbnail Render Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AgoraSta9cc4c1cead7cV12"
+    },
+    {
+      "title": "Agora Static Mesh Thumbnail Render Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AgoraStabbc0ff12f63eV14"
+    },
+    {
+      "title": "Agora Static Mesh Thumbnail Render Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AgoraStad7d4d9e744c3V13"
     },
     {
       "title": "Airship Kingdoms Adrift",
@@ -900,11 +1180,25 @@
       "externalId": "a96de508ac71471fa05e7c1c695e3b5d"
     },
     {
+      "title": "Animalia - German Shepherd Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "d35e7a8ff06f4d1383a585fd59f95592"
+    },
+    {
       "title": "Anodyne 2: Return to Dust",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Tanzanite"
+    },
+    {
+      "title": "Another Crab's Treasure",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "0d81d900e1214163ae4e765c4d8fe913"
     },
     {
       "title": "Ape Out",
@@ -921,11 +1215,39 @@
       "externalId": "makalu"
     },
     {
+      "title": "AppsFlyer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AppsFlyer_4.26"
+    },
+    {
       "title": "Arcadegeddon",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "b0b94ccc68564c729568cd07f9cfb812"
+    },
+    {
+      "title": "ArchViz Interactive UI and Tools",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ArchVizI1342a15199b9V8"
+    },
+    {
+      "title": "ArchViz Interior Vol.1",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ArchVizI34ea5e82e59bV5"
+    },
+    {
+      "title": "ArchViz Interior Vol.1",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ArchVizI36918a1a19d6V4"
     },
     {
       "title": "Are You Smarter Than A 5th Grader",
@@ -935,11 +1257,25 @@
       "externalId": "8052968859fb46aea7cbc381c19188d2"
     },
     {
+      "title": "ARK ModKit (UE4)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ARKDevKit"
+    },
+    {
       "title": "ARK: Survival Evolved",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "aafc587fbf654758802c8e41e4fb3255"
+    },
+    {
+      "title": "Arknights: Endfield",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "bcd55b0d87c245dd867f5b1bd496f1df"
     },
     {
       "title": "Arranger: A Role-Puzzling Adventure",
@@ -956,11 +1292,60 @@
       "externalId": "01805192c8074820b1257fcfd97f2648"
     },
     {
+      "title": "articy:draft 3 Importer Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "e9fa15bdd61145308c8b4c0359749db8"
+    },
+    {
+      "title": "articy:draft 3 Importer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "articydrca24a3f27e6dV7"
+    },
+    {
       "title": "Assassins Creed Syndicate",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Albacore"
+    },
+    {
+      "title": "Assets Cleaner - Unused Assets Tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AssetsCl261c15a75512V14"
+    },
+    {
+      "title": "Assets Cleaner - Unused Assets Tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AssetsCl9e0d816ac7e9V12"
+    },
+    {
+      "title": "Assets Cleaner - Unused Assets Tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AssetsCla379ef303956V15"
+    },
+    {
+      "title": "Assets Cleaner - Unused Assets Tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AssetsClae3a1b4cefa4V11"
+    },
+    {
+      "title": "Assets Cleaner - Unused Assets Tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AssetsClf7eb10bb1478V13"
     },
     {
       "title": "Asteroids: Recharged",
@@ -991,11 +1376,102 @@
       "externalId": "e3c0d11648554383b33da58d075fd101"
     },
     {
+      "title": "Async Loading Screen",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AsyncLoa13683b3dc24aV19"
+    },
+    {
+      "title": "Async Loading Screen",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AsyncLoa9ae35e976f36V16"
+    },
+    {
+      "title": "Async Loading Screen",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AsyncLoabb9e7e751a1fV12"
+    },
+    {
+      "title": "Async Loading Screen",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AsyncLoac1ceae7b44acV11"
+    },
+    {
+      "title": "Async Loading Screen",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AsyncLoad5652ef104ffV13"
+    },
+    {
       "title": "Atari Mania",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "b74fd85fc1af47019e4e7a065694141d"
+    },
+    {
+      "title": "Attributes Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Attribut23c8ecefaceaV10"
+    },
+    {
+      "title": "Attributes Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Attribut3031d4d1acc7V9"
+    },
+    {
+      "title": "Attributes Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Attribut6275970506b1V8"
+    },
+    {
+      "title": "Audio Analysis Tools (Beat Detection)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AudioAna45795aeb3120V11"
+    },
+    {
+      "title": "Audio Analysis Tools (Beat Detection)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AudioAna6edc5911f96cV12"
+    },
+    {
+      "title": "Audio Analysis Tools (Beat Detection)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AudioAna81b052bb38feV13"
+    },
+    {
+      "title": "Audio Analysis Tools (Beat Detection)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AudioAnac1f6ed0cffdfV8"
+    },
+    {
+      "title": "Audio Analysis Tools (Beat Detection)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AudioAnad2e0f5490909V14"
     },
     {
       "title": "Auto Chess",
@@ -1005,11 +1481,67 @@
       "externalId": "Chicken"
     },
     {
+      "title": "Auto Size Comments",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AutoSize109b491ea28aV18"
+    },
+    {
+      "title": "Auto Size Comments",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AutoSize9834891cfd42V17"
+    },
+    {
+      "title": "Auto Size Comments",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AutoSize9f2315417a2aV19"
+    },
+    {
+      "title": "Auto Size Comments",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AutoSizea389ffe2eab0V20"
+    },
+    {
+      "title": "Auto Size Comments",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AutoSizec06247d73541V16"
+    },
+    {
       "title": "Automachef",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "069a60f6b0514a5fbe81b38957c1ddfd"
+    },
+    {
+      "title": "Automotive Configurator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CarConfigurator_5.6"
+    },
+    {
+      "title": "Automotive Configurator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CarConfigurator_5.7"
+    },
+    {
+      "title": "Automotive Configurator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CarConfigurator_5.8"
     },
     {
       "title": "Aven Colony",
@@ -1173,6 +1705,41 @@
       "externalId": "ed5f5b7f2e1f43c89ea8bafd15591bda"
     },
     {
+      "title": "Blockout Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blockout1cfad1b9f3ddV14"
+    },
+    {
+      "title": "Blockout Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blockout247ad3f18343V16"
+    },
+    {
+      "title": "Blockout Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blockouta97b42e05863V12"
+    },
+    {
+      "title": "Blockout Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blockoutd2a06d30e0e2V13"
+    },
+    {
+      "title": "Blockout Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blockoute60d8e1bd542V15"
+    },
+    {
       "title": "Blood West",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -1199,6 +1766,76 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "7786b355a13b47a6b3915335117cd0b2"
+    },
+    {
+      "title": "Bloons TD 6",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "d3415df86511418da7e10e2301b179a4"
+    },
+    {
+      "title": "Blueprint CSV Parsing",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprin6347b1243178V8"
+    },
+    {
+      "title": "Blueprint CSV Parsing",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprinac5c1e99e5f2V10"
+    },
+    {
+      "title": "Blueprint CSV Parsing",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprind60c996705e0V9"
+    },
+    {
+      "title": "Blueprint CSV Parsing",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprindbec352b62ddV7"
+    },
+    {
+      "title": "Blueprint FileSDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprin3e61b1ef1137V9"
+    },
+    {
+      "title": "Blueprint FileSDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprinde72a47ef82eV10"
+    },
+    {
+      "title": "Blueprint FileSDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprine2f9cbbbe8ecV7"
+    },
+    {
+      "title": "Blueprint FileSDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Blueprinec620314d09bV8"
+    },
+    {
+      "title": "Blueprint Graph Screenshot for Unreal Engine 4 — Export Any Graph as PNG",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "BluerpintGraphScreenshot_4.24"
     },
     {
       "title": "Borderlands 2",
@@ -1292,11 +1929,39 @@
       "externalId": "1712357717804dce97a6598c0d91d1d2"
     },
     {
+      "title": "Bus Simulator 18",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "BusSimulator18"
+    },
+    {
       "title": "Bus Simulator 21 Next Stop",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "0fcb6881984f4e9ab91f5e22e4bf844c"
+    },
+    {
+      "title": "C++ Module Generator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CModuleG3cf3ac077508V11"
+    },
+    {
+      "title": "C++ Module Generator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CModuleGa6f944f06ec8V10"
+    },
+    {
+      "title": "Calico",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "53d503047b664b85b1fea539bcc44267"
     },
     {
       "title": "Calico",
@@ -1306,11 +1971,116 @@
       "externalId": "aa069bf2d1fb439cb44d659eda568c40"
     },
     {
+      "title": "Calico",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "b3bf9b1331554eb0a6f46df02abf41ba"
+    },
+    {
       "title": "Call of the Sea",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "6278dd278d714aeb88239a423fa0f8be"
+    },
+    {
+      "title": "Capsule Trace Rotation",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapsuleT076ee0c366e5V9"
+    },
+    {
+      "title": "Capsule Trace Rotation",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapsuleTb956826ae903V10"
+    },
+    {
+      "title": "Capsule Trace Rotation",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapsuleTed1a13a87881V11"
+    },
+    {
+      "title": "Capsule Trace Rotation",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapsuleTfc3eac709172V8"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyL3235323f423eV79"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyL3dd4af558c2fV31"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyL51b070ad66d5V28"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyL6cf67094a480V25"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyL6d24691ea793V29"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyL704e890b7ae4V24"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyL8425779baa41V26"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyL8c01dad9d477V22"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyL9ec1ea3d62f6V30"
+    },
+    {
+      "title": "Captury Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CapturyLca5d619118a8V27"
     },
     {
       "title": "Car Mechanic Simulator 2018",
@@ -1404,6 +2174,13 @@
       "externalId": "Salt"
     },
     {
+      "title": "Cemetery - VOL.1 - Gravestones Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "2e6aa95982f844ff8927004b4704af3e"
+    },
+    {
       "title": "Centipede Recharged",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -1416,6 +2193,76 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "c40939566ad44585bde9302bdbe82734"
+    },
+    {
+      "title": "Cesium for Unreal",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Cesiumfo27e669801be6V8"
+    },
+    {
+      "title": "Cesium for Unreal",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Cesiumfo4a28c7d2eeceV9"
+    },
+    {
+      "title": "Cesium for Unreal",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Cesiumfo5b7c98b8073cV11"
+    },
+    {
+      "title": "Cesium for Unreal",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Cesiumfo9eaf76ca58f3V10"
+    },
+    {
+      "title": "CheckAppInstance",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CheckApp1465c0dc46f1V14"
+    },
+    {
+      "title": "CheckAppInstance",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CheckApp414ae5ed69b6V13"
+    },
+    {
+      "title": "CheckAppInstance",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CheckApp43f000d7c9fbV11"
+    },
+    {
+      "title": "CheckAppInstance",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CheckApp681265666781V10"
+    },
+    {
+      "title": "CheckAppInstance",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CheckApp85512da14154V15"
+    },
+    {
+      "title": "CheckAppInstance",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CheckApp9122241e5b23V12"
     },
     {
       "title": "Chess Ultra",
@@ -1453,6 +2300,34 @@
       "externalId": "Peppermint"
     },
     {
+      "title": "Circular Dependencies Detector",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Circular60d4999a5f6aV12"
+    },
+    {
+      "title": "Circular Dependencies Detector",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Circular97d5e90e52e0V11"
+    },
+    {
+      "title": "Circular Dependencies Detector",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Circular990d38ec71cdV13"
+    },
+    {
+      "title": "Circular Dependencies Detector",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Circularffb532f6e8e6V10"
+    },
+    {
       "title": "Circus Electrique",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -1488,6 +2363,41 @@
       "externalId": "002b00085aeb49b1a3f3c42e3f918f2f"
     },
     {
+      "title": "City Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CitySample_5.6"
+    },
+    {
+      "title": "City Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CitySample_5.7"
+    },
+    {
+      "title": "City Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CitySample_5.8"
+    },
+    {
+      "title": "City Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CitySample_5.9"
+    },
+    {
+      "title": "City Subway Train Modular Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "591e147d989241efb46b451a9f824539"
+    },
+    {
       "title": "Clash - Artifacts of Chaos",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -1516,11 +2426,102 @@
       "externalId": "Silene"
     },
     {
+      "title": "COALA - Map Plugin With Real World Integration",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "COALAMap00b04c35da5bV12"
+    },
+    {
+      "title": "COALA - Map Plugin With Real World Integration",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "COALAMap565d4a9870f0V13"
+    },
+    {
+      "title": "COALA - Map Plugin With Real World Integration",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "COALAMape52168c08a9dV11"
+    },
+    {
+      "title": "Compact Email Service [Email, Notification, Verification, Remote Config...]",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CompactE5aaa7b26293eV12"
+    },
+    {
+      "title": "Compact Email Service [Email, Notification, Verification, Remote Config...]",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CompactE6470584d36d6V11"
+    },
+    {
+      "title": "Compact Email Service [Email, Notification, Verification, Remote Config...]",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CompactE797cf67daccdV10"
+    },
+    {
       "title": "Conarium",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Canary"
+    },
+    {
+      "title": "Construction Site VOL. 1 - Supply and Material Props Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "2e1d34d9fd004897b9f8b6b08112ff27"
+    },
+    {
+      "title": "Construction Site VOL. 2 - Tools, Parts, and Machine Props Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "53f33ceb7fc646db868108cffc457e41"
+    },
+    {
+      "title": "Content Examples",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ContentExamples_5.6"
+    },
+    {
+      "title": "Content Examples",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ContentExamples_5.7"
+    },
+    {
+      "title": "Content Examples",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ContentExamples_5.8"
+    },
+    {
+      "title": "Content Examples",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ContentExamples_5.9"
+    },
+    {
+      "title": "Control Rig Samples Pack",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ControlRigSamplesUE57"
     },
     {
       "title": "Control",
@@ -1593,6 +2594,34 @@
       "externalId": "e7d92786abe54fae9319c1ddb94ae271"
     },
     {
+      "title": "Cropout Sample Project",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Cropout_5.6"
+    },
+    {
+      "title": "Cropout Sample Project",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Cropout_5.7"
+    },
+    {
+      "title": "Cropout Sample Project",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Cropout_5.8"
+    },
+    {
+      "title": "Cropout Sample Project",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Cropout_5.9"
+    },
+    {
       "title": "CRSED: Cuisine Royale",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -1626,6 +2655,20 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "077d2507a5fe4073bf0dd69485f425f5"
+    },
+    {
+      "title": "Custom Shape Volumes",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CustomSh293546b1034eV12"
+    },
+    {
+      "title": "Custom Shape Volumes",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "CustomShc1dac4ecdbbaV11"
     },
     {
       "title": "CYGNI - All Guns Blazing",
@@ -1698,11 +2741,46 @@
       "externalId": "Jackal"
     },
     {
+      "title": "DCS Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DCSPlugia1885308160bV11"
+    },
+    {
+      "title": "DCS Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DCSPlugib108e4b29c96V9"
+    },
+    {
+      "title": "DCS Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DCSPlugic41b8aef27d9V10"
+    },
+    {
+      "title": "DCS Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DCSPlugic4ec11f268baV8"
+    },
+    {
       "title": "Dead by Daylight",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Brill"
+    },
+    {
+      "title": "Dead Cells",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "48e9612c55fa43bd9aa95550e21d8bfd"
     },
     {
       "title": "Dead Cells",
@@ -1768,11 +2846,46 @@
       "externalId": "3206dba3f9b14fd3b01c18f9dcbc864a"
     },
     {
+      "title": "Debug Logging Library (For C++ and Blueprints)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Debug_5.1"
+    },
+    {
       "title": "Deceive Inc",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "cccdbadd66124f609ba706a9c4c73756"
+    },
+    {
+      "title": "Deep Elder Caves",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DeepElde26078aea74dcV17"
+    },
+    {
+      "title": "Deep Elder Caves",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DeepElde267121c56bc7V22"
+    },
+    {
+      "title": "Deep Elder Caves",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DeepEldea49196f1f652V19"
+    },
+    {
+      "title": "Deep Elder Caves",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DeepEldeda8652d6e0c1V18"
     },
     {
       "title": "Defense Grid: The Awakening",
@@ -1817,6 +2930,13 @@
       "externalId": "b8b37813c5634dbdac61d88ff411135c"
     },
     {
+      "title": "Demonic Mahjong",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "c6070a6bbccd4a489cdef31cbeb1f6c6"
+    },
+    {
       "title": "Destiny 2",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -1838,11 +2958,60 @@
       "externalId": "Honeycreeper"
     },
     {
+      "title": "Directional & Planet Gravity",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Directio39d076fff97eV15"
+    },
+    {
+      "title": "Directional & Planet Gravity",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Directio45042d20b8e1V14"
+    },
+    {
+      "title": "Directional & Planet Gravity",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Directiobd98d30eb42eV16"
+    },
+    {
+      "title": "Directional & Planet Gravity",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Directioc9067510eb8aV17"
+    },
+    {
+      "title": "Directional & Planet Gravity",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Directiof7f0734827eaV18"
+    },
+    {
+      "title": "Directional & Planet Gravity",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DirGravity_5.2"
+    },
+    {
       "title": "Disco Elysium - The Final Cut",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "7334aba246154b63857435cb9c7eecd5"
+    },
+    {
+      "title": "Discord",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "6fbbc765b38c4f2ea3d9a9caa620bae7"
     },
     {
       "title": "Dishonored - Definitive Edition",
@@ -1871,6 +3040,20 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "2a7875f5060d4381af355104773ca649"
+    },
+    {
+      "title": "DMX Previs Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DMXPrevis_5.6"
+    },
+    {
+      "title": "DMX Previs Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DMXPrevis_5.7"
     },
     {
       "title": "DNF Duel",
@@ -1922,6 +3105,13 @@
       "externalId": "Daisy"
     },
     {
+      "title": "Dreamscape: Stylized Environment Tower - Stylized Nature Open World Fantasy",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Dreamsca5d47ad51b755V3"
+    },
+    {
       "title": "Dreamscaper",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -1947,7 +3137,21 @@
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
+      "externalId": "141870ada5814922bad6e820fbcfd5b5"
+    },
+    {
+      "title": "Dumb Ways to Die 2: The Games",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
       "externalId": "bfe6855788d241c3856f428f11dbe0b8"
+    },
+    {
+      "title": "Dungeon Clawler",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "e81e3717c82a4aafaaf9e74fe6a4f643"
     },
     {
       "title": "Dungeon of the Endless: Apogee",
@@ -1971,6 +3175,34 @@
       "externalId": "04a54ed532ce4fbfbf8fd5833f60def0"
     },
     {
+      "title": "DzX Radial Menu - UMG",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DzXRadia1f8fe8e51023V11"
+    },
+    {
+      "title": "DzX Radial Menu - UMG",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DzXRadia550fd64493afV12"
+    },
+    {
+      "title": "DzX Radial Menu - UMG",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DzXRadiae9325321a3b4V13"
+    },
+    {
+      "title": "DzX Radial Menu - UMG",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "DzXRadiaf8157a26f4dfV14"
+    },
+    {
       "title": "EARTHLOCK",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -1982,7 +3214,182 @@
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
+      "externalId": "09e8f92d436c4484b4c666bac75bc041"
+    },
+    {
+      "title": "Eastern Exorcist",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
       "externalId": "15b19b0c4791459f8e60942b328ee460"
+    },
+    {
+      "title": "Eastern Exorcist",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "a9d9244cc3dd4265bcc9c524ddf1c0c5"
+    },
+    {
+      "title": "Easy File Dialog",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyFile11efb677edf2V13"
+    },
+    {
+      "title": "Easy File Dialog",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyFile1be7dacf210fV11"
+    },
+    {
+      "title": "Easy File Dialog",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyFile5f6e17b7adbcV10"
+    },
+    {
+      "title": "Easy File Dialog",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyFile80d1cc449e5fV12"
+    },
+    {
+      "title": "Easy JWT",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyJWT3a1cb345e52fV9"
+    },
+    {
+      "title": "EasyBallistics Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyBall56e5d881c661V24"
+    },
+    {
+      "title": "EasyBallistics Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyBall6728c926826cV22"
+    },
+    {
+      "title": "EasyBallistics Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyBall82fd3adc895fV23"
+    },
+    {
+      "title": "EasyBallistics Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyBalle55a27bc8c3fV25"
+    },
+    {
+      "title": "EasyJsonParser V2 - Read, Write & Parse JSON with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyJson14561af075b7V18"
+    },
+    {
+      "title": "EasyJsonParser V2 - Read, Write & Parse JSON with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyJson49a7aab56a1cV14"
+    },
+    {
+      "title": "EasyJsonParser V2 - Read, Write & Parse JSON with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyJson7136fe07b9a8V15"
+    },
+    {
+      "title": "EasyJsonParser V2 - Read, Write & Parse JSON with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyJson9a532f261015V17"
+    },
+    {
+      "title": "EasyJsonParser V2 - Read, Write & Parse JSON with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyJsond6f0e71eb014V16"
+    },
+    {
+      "title": "EasySynth",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasySynt2e561df5699cV6"
+    },
+    {
+      "title": "EasySynth",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasySynt37eb2ea38d5bV8"
+    },
+    {
+      "title": "EasySynth",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasySynt4a01887f6f00V9"
+    },
+    {
+      "title": "EasySynth",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasySynt9bb5ecb3bfd4V7"
+    },
+    {
+      "title": "EasyXMLParser - Read, Write & Parse XML with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyXMLP88701de1c4d5V15"
+    },
+    {
+      "title": "EasyXMLParser - Read, Write & Parse XML with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyXMLPa990608cc53dV16"
+    },
+    {
+      "title": "EasyXMLParser - Read, Write & Parse XML with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyXMLPaebca4423f28V21"
+    },
+    {
+      "title": "EasyXMLParser - Read, Write & Parse XML with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyXMLPbb575687c1e5V17"
+    },
+    {
+      "title": "EasyXMLParser - Read, Write & Parse XML with Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EasyXMLPcdaccf9012d2V14"
     },
     {
       "title": "El Hijo",
@@ -1990,6 +3397,34 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "feb56be2152940029af3bc193970799d"
+    },
+    {
+      "title": "Electric Dreams Env",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ElectricDreamsSample_5.6"
+    },
+    {
+      "title": "Electric Dreams Env",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ElectricDreamsSample_5.7"
+    },
+    {
+      "title": "Electric Dreams Env",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ElectricDreamsSample_5.8"
+    },
+    {
+      "title": "Electric Dreams Env",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ElectricDreamsSample_5.9"
     },
     {
       "title": "Electrician Simulator",
@@ -2018,6 +3453,13 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "7965f1986b164300886ff35757217f54"
+    },
+    {
+      "title": "Endless Runner Creator V4",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EndlessR61f5b841ebb7V9"
     },
     {
       "title": "Enter the Gungeon",
@@ -2097,6 +3539,27 @@
       "externalId": "70f92598b33d42e290e411f07397aeee"
     },
     {
+      "title": "EZtracking Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EZtracki6fb1a0064876V7"
+    },
+    {
+      "title": "EZtracking Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EZtrackia607ca7d67f0V5"
+    },
+    {
+      "title": "EZtracking Live Link Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "EZtrackif68e638824a1V6"
+    },
+    {
       "title": "F.I.S.T.: Forged In Shadow Torch",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2109,6 +3572,62 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "03c9fe3b2869452ba8433ee7708a3e93"
+    },
+    {
+      "title": "FACEMOTION3D Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FACEMOTI0af335d2e872V11"
+    },
+    {
+      "title": "FACEMOTION3D Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FACEMOTI39e56bdfc343V8"
+    },
+    {
+      "title": "FACEMOTION3D Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FACEMOTI5eff2175471dV9"
+    },
+    {
+      "title": "FACEMOTION3D Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FACEMOTI7698ad5a298bV10"
+    },
+    {
+      "title": "FACEMOTION3D Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FACEMOTIec2545adc89bV34"
+    },
+    {
+      "title": "Factions Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Factions02531558c78eV11"
+    },
+    {
+      "title": "Factions Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Factions2272c1957458V9"
+    },
+    {
+      "title": "Factions Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Factionsc2b60fbd145bV10"
     },
     {
       "title": "Faeria",
@@ -2181,6 +3700,41 @@
       "externalId": "34207deee7704cae912ff861937af7ed"
     },
     {
+      "title": "Fast Noise Generator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FastNois224ffcc29c57V16"
+    },
+    {
+      "title": "Fast Noise Generator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FastNois52132fc01d02V14"
+    },
+    {
+      "title": "Fast Noise Generator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FastNois7ea425023fb9V15"
+    },
+    {
+      "title": "Fast Noise Generator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FastNois8cafcd1ce027V13"
+    },
+    {
+      "title": "Fast Noise Generator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "FastNoisa268f1df273fV12"
+    },
+    {
       "title": "Faster Than Light",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2188,11 +3742,25 @@
       "externalId": "Blowfish"
     },
     {
+      "title": "Fechtbuch: Real Swordfighting behind Kingdom Come",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "d5aec4c1d5ae4e77945fac16f5af9345"
+    },
+    {
       "title": "Felix The Reaper",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "7ec86711ef70447fbfd4370ba9f185c6"
+    },
+    {
+      "title": "Festival Suite",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "8c845d616cfb4dedb46e4ab7c53b4235"
     },
     {
       "title": "Fez",
@@ -2263,6 +3831,20 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "b1cb2fc221124bf88472bc1be0de2034"
+    },
+    {
+      "title": "FM21 Editor",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "5d69d0ab27814455ae0ddce0fcfbb86a"
+    },
+    {
+      "title": "FM21 Resource Archiver",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "75c4c59461b946028448dd1bf17b64c6"
     },
     {
       "title": "Football Manager 2020",
@@ -2405,6 +3987,48 @@
       "externalId": "5f1c66366b2c4a6496d535d88c56e6cf"
     },
     {
+      "title": "GameAnalytics - Fast, Free Game Analytics",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GameAnal0baacb9bd136V43"
+    },
+    {
+      "title": "GameAnalytics - Fast, Free Game Analytics",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GameAnal205fdaa0bdb3V44"
+    },
+    {
+      "title": "GameAnalytics - Fast, Free Game Analytics",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GameAnal9ab73b0e4216V45"
+    },
+    {
+      "title": "GameAnalytics - Fast, Free Game Analytics",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GameAnalb832b3241a79V33"
+    },
+    {
+      "title": "GameAnalytics - Fast, Free Game Analytics",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GameAnalcffda794efbcV47"
+    },
+    {
+      "title": "GameAnalytics - Fast, Free Game Analytics",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GameAnalee19843d12ceV46"
+    },
+    {
       "title": "Gamedec - Definitive Edition",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2545,6 +4169,13 @@
       "externalId": "Emperor"
     },
     {
+      "title": "Good SKY",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GoodSKYdae4679fb013V4"
+    },
+    {
       "title": "Grand Theft Auto V Enhanced",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2559,11 +4190,116 @@
       "externalId": "9d2d0eb64d5c44529cece33fe2a46482"
     },
     {
+      "title": "Graph Formatter",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphFor510f5b0d20b8V17"
+    },
+    {
+      "title": "Graph Formatter",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphFor802180f1900aV16"
+    },
+    {
+      "title": "Graph Formatter",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphFordb08a965c7d3V15"
+    },
+    {
+      "title": "Graph Formatter",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphFordd4ad039fff0V13"
+    },
+    {
+      "title": "Graph Formatter",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphFore5ca2b5656d4V14"
+    },
+    {
+      "title": "Graph Printer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphPri15198cbe0ff8V24"
+    },
+    {
+      "title": "Graph Printer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphPri2020c2d945d5V11"
+    },
+    {
+      "title": "Graph Printer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphPriab5fb13ed7c2V13"
+    },
+    {
+      "title": "Graph Printer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphPric3b44a4fdd1fV12"
+    },
+    {
+      "title": "Graph Printer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "GraphPricf613d5edecdV10"
+    },
+    {
       "title": "Gravewood High - Alpha 2 Free Demo",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "c1af97233f7e466d8412f7d42c6d4b67"
+    },
+    {
+      "title": "Graveyard Keeper",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "d60897483b5d47d39d9b90143feaa17b"
+    },
+    {
+      "title": "Gridly",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Gridly1a251601075aV9"
+    },
+    {
+      "title": "Gridly",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Gridly53e0f4eac52eV6"
+    },
+    {
+      "title": "Gridly",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Gridlybdc111510a08V7"
+    },
+    {
+      "title": "Gridly",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Gridlyc3a271bbd717V8"
     },
     {
       "title": "GRIME",
@@ -2594,6 +4330,34 @@
       "externalId": "b8bdc716e79e461bbf161d99f842f29a"
     },
     {
+      "title": "Hack And Slash FX",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HackAndS2b87ee6bc4ccV10"
+    },
+    {
+      "title": "Hack And Slash FX",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HackAndS583329a677a8V12"
+    },
+    {
+      "title": "Hack And Slash FX",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HackAndSe1774098ef99V9"
+    },
+    {
+      "title": "Hack And Slash FX",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HackAndSf37af7ce23e3V11"
+    },
+    {
       "title": "Halcyon 6",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2620,6 +4384,13 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "52c0559bfc1a481aae81a179d8466848"
+    },
+    {
+      "title": "Helium Rain Mod Kit",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Sunflower"
     },
     {
       "title": "Hell is other demons",
@@ -2650,6 +4421,41 @@
       "externalId": "8836f84a700140bb86103556cd7db0d4"
     },
     {
+      "title": "Hex Blocks Game - Code vs Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HexBlock047b66bcf8f3V18"
+    },
+    {
+      "title": "Hex Blocks Game - Code vs Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HexBlock7a33f72d1fd4V15"
+    },
+    {
+      "title": "Hex Blocks Game - Code vs Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HexBlockcfa03dd115f3V14"
+    },
+    {
+      "title": "Hex Blocks Game - Code vs Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HexBlockd461fb93e54bV16"
+    },
+    {
+      "title": "Hex Blocks Game - Code vs Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HexBlockf29520e2646dV17"
+    },
+    {
       "title": "Hexguardian",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2671,6 +4477,20 @@
       "externalId": "bf6280c4650b492c8a601faa1d2b59bc"
     },
     {
+      "title": "Hillside Sample Project",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Hillside_5.6"
+    },
+    {
+      "title": "Hillside Sample Project",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Hillside_5.7"
+    },
+    {
       "title": "HITMAN 3",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2685,11 +4505,25 @@
       "externalId": "Barbet"
     },
     {
+      "title": "HLSL Material",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HLSLMate9cf8dbbb8011V6"
+    },
+    {
       "title": "Hogwarts Legacy",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "fa4240e57a3c46b39f169041b7811293"
+    },
+    {
+      "title": "Hollywood Movie Props VOL.3 Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "6812185331f74f4b894ac031f74c3ea1"
     },
     {
       "title": "Home - A Unique Horror Adventure",
@@ -2748,6 +4582,48 @@
       "externalId": "bb406082b69a47208489d3616b22b5c2"
     },
     {
+      "title": "Horizon UI Plugin (DialogueMsgTextBlock and Flipbook)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HorizonU1b76a1dd0cedV26"
+    },
+    {
+      "title": "Horizon UI Plugin (DialogueMsgTextBlock and Flipbook)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HorizonU55e6891c72e1V23"
+    },
+    {
+      "title": "Horizon UI Plugin (DialogueMsgTextBlock and Flipbook)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HorizonUd1aed560396dV24"
+    },
+    {
+      "title": "Horizon UI Plugin (DialogueMsgTextBlock and Flipbook)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HorizonUe91ae8c5a313V27"
+    },
+    {
+      "title": "Horizon UI Plugin (DialogueMsgTextBlock and Flipbook)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "HorizonUed62ee56ccd0V25"
+    },
+    {
+      "title": "Horn",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "59cb8c5ab6fd4e99bba6cbbe1d03dcb2"
+    },
+    {
       "title": "Horn",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2797,6 +4673,55 @@
       "externalId": "be206f84f9e94500a33e1265fa1d9117"
     },
     {
+      "title": "iClone Unreal Live Link （Now Built Into Auto Setup All-in-One）",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "iCloneUn912019acf635V16"
+    },
+    {
+      "title": "iClone Unreal Live Link （Now Built Into Auto Setup All-in-One）",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "iCloneUnac0a97c73501V15"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.0"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.6"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.7"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.8"
+    },
+    {
+      "title": "ICVFX Production Test",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TheOrigin_5.9"
+    },
+    {
       "title": "Idle Champions of the Forgotten Realms",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2804,11 +4729,81 @@
       "externalId": "40cb42e38c0b4a14a1bb133eb3291572"
     },
     {
+      "title": "ImageResizUEr",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ImageRes2643a081af6dV22"
+    },
+    {
+      "title": "ImageResizUEr",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ImageRes2ee7077c3885V23"
+    },
+    {
+      "title": "ImageResizUEr",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ImageResc03f9e671b09V21"
+    },
+    {
+      "title": "ImageResizUEr",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ImageResf7da34e535e2V24"
+    },
+    {
       "title": "Immortals Fenyx Rising™ - Demo",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "abfb607d895e4bebb4002e67ee558fad"
+    },
+    {
+      "title": "In Camera VFX Example",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "InCameraVFXExample_5.0"
+    },
+    {
+      "title": "In Camera VFX Example",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "InCameraVFXExample_5.4"
+    },
+    {
+      "title": "In Camera VFX Example",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "InCameraVFXExample_5.6"
+    },
+    {
+      "title": "In Camera VFX Example",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "InCameraVFXExample_5.7"
+    },
+    {
+      "title": "In Camera VFX Example",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "InCameraVFXExample_5.8"
+    },
+    {
+      "title": "In Camera VFX Example",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "InCameraVFXExample_5.9"
     },
     {
       "title": "In Sound Mind",
@@ -2823,6 +4818,13 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "c7b3c16f56cb45abbfd915d59fd39689"
+    },
+    {
+      "title": "Infinity Nikki",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "0f38d0cc976546a1aea3a60736d17502"
     },
     {
       "title": "InnerSpace",
@@ -2844,6 +4846,27 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "8b556e7471ac46eda46445d93fa2e73f"
+    },
+    {
+      "title": "InteractML : Interactive Machine Learning System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Interact2f4106709d88V9"
+    },
+    {
+      "title": "InteractML : Interactive Machine Learning System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Interact987d7c9510a2V10"
+    },
+    {
+      "title": "InteractML : Interactive Machine Learning System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Interactb46ee6e3e9e5V8"
     },
     {
       "title": "Into The Breach",
@@ -2881,11 +4904,25 @@
       "externalId": "5e37739a766b4457981d2992f93ac72c"
     },
     {
+      "title": "Isometric - Interiors",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Isometri5501cdc5a730V1"
+    },
+    {
       "title": "Isonzo",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "654a21e54b844324bb6a34e995f620bc"
+    },
+    {
+      "title": "itch.io",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "8bee68c078d946e9a0678941d4c7a733"
     },
     {
       "title": "Jennifer Wilde Unlikely Revolutionaries",
@@ -3049,6 +5086,62 @@
       "externalId": "14b24b932f3f484f8c707157c29f9c43"
     },
     {
+      "title": "LabStreamingLayer Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LabStrea2900edcc3c49V12"
+    },
+    {
+      "title": "LabStreamingLayer Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LabStrea3f24882530e3V11"
+    },
+    {
+      "title": "LabStreamingLayer Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LabStrea64e30df83ea6V10"
+    },
+    {
+      "title": "LabStreamingLayer Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LabStreab6c743c36520V8"
+    },
+    {
+      "title": "LabStreamingLayer Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LabStreab7fbe37f9ebfV9"
+    },
+    {
+      "title": "Lambda Web Browser",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LambdaWe1e2344ede223V11"
+    },
+    {
+      "title": "Lambda Web Browser",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LambdaWe9fd6c15d02d0V10"
+    },
+    {
+      "title": "Landscape Mountains",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LandscapeMountains_4.6"
+    },
+    {
       "title": "Last Day of June",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3068,6 +5161,41 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Cilantro"
+    },
+    {
+      "title": "LE Extended Standard Library",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEExtend0518862b1acbV25"
+    },
+    {
+      "title": "LE Extended Standard Library",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEExtend32339b645eccV28"
+    },
+    {
+      "title": "LE Extended Standard Library",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEExtend395af98d3fa0V26"
+    },
+    {
+      "title": "LE Extended Standard Library",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEExtend7b5bed5a4575V27"
+    },
+    {
+      "title": "LE Extended Standard Library",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEExtendf53945887962V29"
     },
     {
       "title": "League of Legends",
@@ -3133,6 +5261,41 @@
       "externalId": "0b2f8e139c2344e7ac30b8de7239fcb0"
     },
     {
+      "title": "LEVEL DESIGN ASSISTANT DEMO",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEVELDES114e90e33195V14"
+    },
+    {
+      "title": "LEVEL DESIGN ASSISTANT DEMO",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEVELDES3f42be6097cdV11"
+    },
+    {
+      "title": "LEVEL DESIGN ASSISTANT DEMO",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEVELDES653e7ad99958V12"
+    },
+    {
+      "title": "LEVEL DESIGN ASSISTANT DEMO",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEVELDES937f15d93117V15"
+    },
+    {
+      "title": "LEVEL DESIGN ASSISTANT DEMO",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LEVELDESfb2328270b75V13"
+    },
+    {
       "title": "Liberte",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3145,6 +5308,41 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "860a4feefe2a4f48905ae86c61d5db64"
+    },
+    {
+      "title": "Light Explorer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LightExp029d9408be65V14"
+    },
+    {
+      "title": "Light Explorer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LightExp2c7e69b1fd27V12"
+    },
+    {
+      "title": "Light Explorer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LightExp88d79bd30eeaV13"
+    },
+    {
+      "title": "Light Explorer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LightExpdd4f0d082151V11"
+    },
+    {
+      "title": "Light Explorer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LightExpe5bc22396f8eV10"
     },
     {
       "title": "Limbo",
@@ -3161,6 +5359,76 @@
       "externalId": "Clover"
     },
     {
+      "title": "Log Cabin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogCabin90cfa5b99f7fV3"
+    },
+    {
+      "title": "Log Viewer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogViewe20318f65a4a5V13"
+    },
+    {
+      "title": "Log Viewer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogViewe8e069f36d6d9V14"
+    },
+    {
+      "title": "Log Viewer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogViewea2071e7b0f82V16"
+    },
+    {
+      "title": "Log Viewer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogVieweeec702fe73ebV15"
+    },
+    {
+      "title": "Logic Driver Lite - State Machine Blueprint Editor",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogicDri2b9494cc6165V15"
+    },
+    {
+      "title": "Logic Driver Lite - State Machine Blueprint Editor",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogicDri3d9d6486f8d8V14"
+    },
+    {
+      "title": "Logic Driver Lite - State Machine Blueprint Editor",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogicDri5258cf19a89eV13"
+    },
+    {
+      "title": "Logic Driver Lite - State Machine Blueprint Editor",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogicDri722f514496b1V11"
+    },
+    {
+      "title": "Logic Driver Lite - State Machine Blueprint Editor",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LogicDrib84627fb4074V12"
+    },
+    {
       "title": "LONESTAR",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3173,6 +5441,48 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "f7a0ebb44f93430fb1c4388a395eba96"
+    },
+    {
+      "title": "LootLocker SDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LootLock115ff57a8d7dV21"
+    },
+    {
+      "title": "LootLocker SDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LootLock1f2831cb02e7V19"
+    },
+    {
+      "title": "LootLocker SDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LootLock20be08c72f0cV22"
+    },
+    {
+      "title": "LootLocker SDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LootLock666fb9553c06V23"
+    },
+    {
+      "title": "LootLocker SDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LootLock9697aca37768V20"
+    },
+    {
+      "title": "LootLocker SDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "LootLockf1af72b61be9V24"
     },
     {
       "title": "Lost Castle",
@@ -3210,11 +5520,46 @@
       "externalId": "5ff96008f7314df4bb188cd085b1cdf4"
     },
     {
+      "title": "Lyra Starter Game",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Lyra_5.6"
+    },
+    {
+      "title": "Lyra Starter Game",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Lyra_5.7"
+    },
+    {
+      "title": "Lyra Starter Game",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Lyra_5.8"
+    },
+    {
+      "title": "Lyra Starter Game",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Lyra_5.9"
+    },
+    {
       "title": "Lysfanga: The Time Shift Warrior",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "f3208566bd004bbfb1a7a4d40fbf8ea4"
+    },
+    {
+      "title": "M5 VFX Vol2. Fire and Flames(Niagara)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "M5VFXVol9bd13f92b688V3"
     },
     {
       "title": "Machinarium",
@@ -3236,6 +5581,48 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "4b920bb4aebf4586a4f6d823817fe32d"
+    },
+    {
+      "title": "Magic Leap UE4 Editor",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Bamboo"
+    },
+    {
+      "title": "Magic Node",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MagicNod2d5d54653835V15"
+    },
+    {
+      "title": "Magic Node",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MagicNod624c48c79cf8V14"
+    },
+    {
+      "title": "Magic Node",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MagicNod86fab049130cV17"
+    },
+    {
+      "title": "Magic Node",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MagicNod90a5feb629feV16"
+    },
+    {
+      "title": "Magic Node",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MagicNoda05d21def4cdV18"
     },
     {
       "title": "Magic: Legends",
@@ -3280,6 +5667,41 @@
       "externalId": "49550aa9fcd74552ae07c4e9f2c262fe"
     },
     {
+      "title": "Maya ML Deformer - Data Generation Maya Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MayaMLDe134995ef1f4cV4"
+    },
+    {
+      "title": "Maya ML Deformer - Data Generation Maya Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MayaMLDe590d6b5927b0V7"
+    },
+    {
+      "title": "Maya ML Deformer - Data Generation Maya Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MayaMLDe92094fb274c5V6"
+    },
+    {
+      "title": "Maya ML Deformer - Data Generation Maya Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MayaMLDea13ed2f117d7V5"
+    },
+    {
+      "title": "Meadow - Environment Set Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "3be9d6afbd634b85975fe622ea12e128"
+    },
+    {
       "title": "Mechabellum",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3287,11 +5709,53 @@
       "externalId": "a477f73fc8b54e09ba7a35f9579797cb"
     },
     {
+      "title": "Meerkat Demo",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MeerkatDemo_5.6"
+    },
+    {
+      "title": "Meerkat Demo",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MeerkatDemo_5.7"
+    },
+    {
+      "title": "Meerkat Demo",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MeerkatDemo_5.8"
+    },
+    {
+      "title": "Meerkat Demo",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MeerkatDemo_5.9"
+    },
+    {
       "title": "Melvor Idle",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "7458160f5c18450cad7e95844a5dcdff"
+    },
+    {
+      "title": "MetaHumans",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MetaHumanSample_5.6"
+    },
+    {
+      "title": "MetaHumans",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MetaHumanSample_5.7"
     },
     {
       "title": "Metro 2033 Redux",
@@ -3343,6 +5807,188 @@
       "externalId": "e53c84b3b84d45e58f6235dc6454356c"
     },
     {
+      "title": "MiVRy 3D Gesture Recognition",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MiVRy3DG1b01c53b5617V8"
+    },
+    {
+      "title": "MiVRy 3D Gesture Recognition",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MiVRy3DG4aa884b411a7V9"
+    },
+    {
+      "title": "MiVRy 3D Gesture Recognition",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MiVRy3DG990110176138V10"
+    },
+    {
+      "title": "ML Deformer Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MLDeformerSample_5.6"
+    },
+    {
+      "title": "ML Deformer Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MLDeformerSample_5.7"
+    },
+    {
+      "title": "ML Deformer Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MLDeformerSample_5.8"
+    },
+    {
+      "title": "ML Deformer Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MLDeformerSample_5.9"
+    },
+    {
+      "title": "Mo-Sys LiveLink",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MoSysLiv2fee9fd9dbe0V14"
+    },
+    {
+      "title": "Mo-Sys LiveLink",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MoSysLiv324c05fe2313V17"
+    },
+    {
+      "title": "Mo-Sys LiveLink",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MoSysLiv8dd87e7fe745V15"
+    },
+    {
+      "title": "Mo-Sys LiveLink",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MoSysLiv9daad4f50eaeV16"
+    },
+    {
+      "title": "Mo-Sys LiveLink",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MoSysLivf188a36107e5V21"
+    },
+    {
+      "title": "Modular House",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ModularH4250c8c3a076V7"
+    },
+    {
+      "title": "Modular Military Operation Urban Training Environment - Arabian Pack",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ModularM8ab5ae4681caV5"
+    },
+    {
+      "title": "Modular Sci Fi Office",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ModularSdd8ecb688edbV6"
+    },
+    {
+      "title": "Modular Snap System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ModularS20a0ba887fdaV11"
+    },
+    {
+      "title": "Modular Snap System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ModularS2e1192063311V14"
+    },
+    {
+      "title": "Modular Snap System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ModularS3279a7f70971V12"
+    },
+    {
+      "title": "Modular Snap System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ModularSffd2fb7bfd82V13"
+    },
+    {
+      "title": "Modular Swimming Pool Megapack",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ModularS733db2bd9264V2"
+    },
+    {
+      "title": "Moneytalks",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Moneytal2801bbf4f508V7"
+    },
+    {
+      "title": "Monitor Utilities",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MonitorU373e44602fb0V12"
+    },
+    {
+      "title": "Monitor Utilities",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MonitorUce16434fe2dbV8"
+    },
+    {
+      "title": "Monitor Utilities",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MonitorUd5b4df75f8c0V10"
+    },
+    {
+      "title": "Monitor Utilities",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MonitorUe59107720fd5V9"
+    },
+    {
+      "title": "Monitor Utilities",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "MonitorUf145e47e2c5fV11"
+    },
+    {
       "title": "Monster Harvest",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3355,6 +6001,20 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "b6a61216fc15446d921ac1703939649a"
+    },
+    {
+      "title": "Monument Valley 3",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "cc49f1a0c8474096966c5fabc8f2f9f6"
+    },
+    {
+      "title": "Monument Valley",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "6a5a9639d86d47c9a852f70652a3216e"
     },
     {
       "title": "Monument Valley",
@@ -3490,6 +6150,69 @@
       "externalId": "331b6a9944d9475dadac1469dc4390de"
     },
     {
+      "title": "n00dEmotes",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "n00dEmot312deb54f47eV6"
+    },
+    {
+      "title": "n00dEmotes",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "n00dEmot33269af95262V5"
+    },
+    {
+      "title": "n00dEmotes",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "n00dEmot43dbce0af90aV4"
+    },
+    {
+      "title": "n00dEmotes",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "n00dEmotb8a1a3942e84V3"
+    },
+    {
+      "title": "n00dFootsteps",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "n00dFoot060aa8bece07V6"
+    },
+    {
+      "title": "n00dFootsteps",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "n00dFoot111dd558ecbbV3"
+    },
+    {
+      "title": "n00dFootsteps",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "n00dFoot5a2881ad2e75V4"
+    },
+    {
+      "title": "n00dFootsteps",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "n00dFoot6ed9af8561c5V5"
+    },
+    {
+      "title": "N0va Desktop",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "35f0a73326bf46c0a2db9e85b5c1b341"
+    },
+    {
       "title": "NBA 2K21",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3511,6 +6234,104 @@
       "externalId": "a9999cf992d74279b410a0ac9608e153"
     },
     {
+      "title": "Network Stats",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NetworkS165816009d89V11"
+    },
+    {
+      "title": "Network Stats",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NetworkS3fe29dde47c7V9"
+    },
+    {
+      "title": "Network Stats",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NetworkS4f1351f0a856V13"
+    },
+    {
+      "title": "Network Stats",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NetworkS906383a615bdV10"
+    },
+    {
+      "title": "Network Stats",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NetworkSb403f1aec505V12"
+    },
+    {
+      "title": "Neuron Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NeuronLi32abb091596fV11"
+    },
+    {
+      "title": "Neuron Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NeuronLi36ed9a1c88e2V7"
+    },
+    {
+      "title": "Neuron Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NeuronLi391456bf5b9dV12"
+    },
+    {
+      "title": "Neuron Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NeuronLi40c7c2adfe44V8"
+    },
+    {
+      "title": "Neuron Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NeuronLi6ebfd8204a4eV14"
+    },
+    {
+      "title": "Neuron Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NeuronLi6f45341ed51aV10"
+    },
+    {
+      "title": "Neuron Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NeuronLi736c55b23cf4V13"
+    },
+    {
+      "title": "Neuron Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NeuronLi758a57905cd5V9"
+    },
+    {
+      "title": "Neuron Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NeuronLi772ea82992b1V15"
+    },
+    {
       "title": "Never Alone (Kisima Ingitchuna)",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3523,6 +6344,27 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "87be9bd6707748888bce1f79b025c5dd"
+    },
+    {
+      "title": "New C++ Module tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NewCModu79a89fe89044V9"
+    },
+    {
+      "title": "New C++ Module tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NewCModube83b2f118c5V12"
+    },
+    {
+      "title": "New C++ Module tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NewCModudb96f6077d6bV11"
     },
     {
       "title": "New Tales from the Borderlands",
@@ -3539,6 +6381,41 @@
       "externalId": "Sumac"
     },
     {
+      "title": "Niagara UI Renderer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NiagaraU17226d29a6e4V12"
+    },
+    {
+      "title": "Niagara UI Renderer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NiagaraU409cc0a0b725V9"
+    },
+    {
+      "title": "Niagara UI Renderer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NiagaraU4b35ff3681ccV8"
+    },
+    {
+      "title": "Niagara UI Renderer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NiagaraUad4541316520V10"
+    },
+    {
+      "title": "Niagara UI Renderer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NiagaraUdbf061a1752cV11"
+    },
+    {
       "title": "Nioh: The Complete Edition",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3551,6 +6428,34 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Raven"
+    },
+    {
+      "title": "NPC Optimizator - automatic optimize NPC for you game",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NPCOptim06b444d31a84V10"
+    },
+    {
+      "title": "NPC Optimizator - automatic optimize NPC for you game",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NPCOptim1bf51dd88c85V11"
+    },
+    {
+      "title": "NPC Optimizator - automatic optimize NPC for you game",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "NPCOptim9e05c2a4d763V9"
+    },
+    {
+      "title": "NTE: Neverness to Everness",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "b675fd2fd3354d48960f4c1eaa6af466"
     },
     {
       "title": "Nuclear Throne",
@@ -3567,11 +6472,53 @@
       "externalId": "635e08e4b4824baabd24ef3cf941743c"
     },
     {
+      "title": "ObjectDeliverer - Networking over TCP/IP, UDP, File, WebSocket & Shared Memory",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ObjectDe326c1e22ff4bV16"
+    },
+    {
+      "title": "ObjectDeliverer - Networking over TCP/IP, UDP, File, WebSocket & Shared Memory",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ObjectDe4740ce984e43V14"
+    },
+    {
+      "title": "ObjectDeliverer - Networking over TCP/IP, UDP, File, WebSocket & Shared Memory",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ObjectDeb134648deefbV15"
+    },
+    {
+      "title": "ObjectDeliverer - Networking over TCP/IP, UDP, File, WebSocket & Shared Memory",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ObjectDeb9c93120523eV17"
+    },
+    {
+      "title": "ObjectDeliverer - Networking over TCP/IP, UDP, File, WebSocket & Shared Memory",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ObjectDef0edb443c7abV21"
+    },
+    {
       "title": "Oddworld: New 'n' Tasty",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "7c566548d24343e48151125ced4b494c"
+    },
+    {
+      "title": "Office Scene",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "OfficeSc1d1cecaf167eV4"
     },
     {
       "title": "Offworld Trading Company",
@@ -3593,6 +6540,41 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "1210ffe29886422c9e63abbd3fe94894"
+    },
+    {
+      "title": "Omega Game Framework",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "OmegaGam0af904c35528V9"
+    },
+    {
+      "title": "Omega Game Framework",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "OmegaGamda415a9906f7V10"
+    },
+    {
+      "title": "Omega Game Framework",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "OmegaGame6dcbfdb5a5aV8"
+    },
+    {
+      "title": "Open Virtual Film Project",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "OpenVirt18d3c58d52baV10"
+    },
+    {
+      "title": "Open Virtual Film Project",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "OpenVirt53e4d33c9ebbV11"
     },
     {
       "title": "Orcs Must Die! 3",
@@ -3644,6 +6626,20 @@
       "externalId": "7a2c2b2504844b2c9c96bc08a12da647"
     },
     {
+      "title": "Particle Effects",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Effects_4.8"
+    },
+    {
+      "title": "Path of Exile 2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "57d39134358849b1b765ee649ea6a6e9"
+    },
+    {
       "title": "Pathfinder Kingmaker - Enhanced Plus Edition",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3663,6 +6659,13 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "7d6b8784bab94d6cac5fea5ab7bb07a4"
+    },
+    {
+      "title": "PAYDAY 3",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "00afc6ee6c3b4f78a72b4d4472fef355"
     },
     {
       "title": "PC Building Simulator",
@@ -3721,6 +6724,34 @@
       "externalId": "f2360b908b804d7f92b98238b9ec315e"
     },
     {
+      "title": "Pixel Streaming Demo",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PixelStreamingDemo_5.6"
+    },
+    {
+      "title": "Pixel Streaming Demo",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PixelStreamingDemo_5.7"
+    },
+    {
+      "title": "Pixel Streaming Demo",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PixelStreamingDemo_5.8"
+    },
+    {
+      "title": "Pixel Streaming Demo",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PixelStreamingDemo_5.9"
+    },
+    {
       "title": "PlateUp!",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3728,11 +6759,67 @@
       "externalId": "541ae054ff3d487caf0a6d7521b66f90"
     },
     {
+      "title": "Player Statistics (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PlayerSt164bed7a76d7V11"
+    },
+    {
+      "title": "Player Statistics (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PlayerSt7858f684334dV13"
+    },
+    {
+      "title": "Player Statistics (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PlayerStb18757a724a1V10"
+    },
+    {
+      "title": "Player Statistics (Blueprint Compatible)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PlayerStb84d95ec581cV12"
+    },
+    {
+      "title": "PlayFab SDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PlayFabS3ab87d7b34b1V12"
+    },
+    {
+      "title": "PlayFab SDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PlayFabS577192bfc48eV13"
+    },
+    {
+      "title": "PlayFab SDK",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PlayFabS62ca5d44d0c6V11"
+    },
+    {
       "title": "Poker Club",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "e355b009d8334b7e8f3983cafc9a2dc1"
+    },
+    {
+      "title": "PoseAI LiveLink",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PoseAILi3aa89796a119V8"
     },
     {
       "title": "Predator: Hunting Grounds Standard Edition",
@@ -3747,6 +6834,13 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "97b084f37e344733ac82f493ac90753c"
+    },
+    {
+      "title": "Prefabricator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Prefabri49ae00efcee6V13"
     },
     {
       "title": "PREY",
@@ -3777,6 +6871,48 @@
       "externalId": "668ffa8fce0847ef9f1c005995cee6df"
     },
     {
+      "title": "Productivity Tools Lite",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProductivityToolsLite_5.3"
+    },
+    {
+      "title": "ProInstance Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProInsta2d00e0ccc00fV13"
+    },
+    {
+      "title": "ProInstance Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProInsta35728a885b9eV15"
+    },
+    {
+      "title": "ProInstance Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProInstad5676b45b74dV14"
+    },
+    {
+      "title": "ProInstance Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProInstad70d460e75e4V11"
+    },
+    {
+      "title": "ProInstance Tools Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProInstafd7573a317a5V12"
+    },
+    {
       "title": "Project Winter",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3784,11 +6920,151 @@
       "externalId": "31d26cc98fcd4aa9920315f03b55ad0b"
     },
     {
+      "title": "ProjectCleaner",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProjectC08d64fa2704bV9"
+    },
+    {
+      "title": "ProjectCleaner",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProjectC871baf61f36aV10"
+    },
+    {
+      "title": "ProjectCleaner",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProjectC9f3263f8f1b0V8"
+    },
+    {
+      "title": "ProjectCleaner",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProjectCcf72bed77002V7"
+    },
+    {
+      "title": "ProjectVersionFromGit",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProjectV79a1ca2d9b68V11"
+    },
+    {
+      "title": "ProjectVersionFromGit",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProjectV79bf29c6cef3V13"
+    },
+    {
+      "title": "ProjectVersionFromGit",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProjectV81fe836c1a57V12"
+    },
+    {
+      "title": "ProjectVersionFromGit",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProjectVd3fd8ab02094V14"
+    },
+    {
+      "title": "ProjectVersionFromGit",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ProjectVe387c6700c85V10"
+    },
+    {
+      "title": "Property Transfer Tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Property1a9be8a18b7eV17"
+    },
+    {
+      "title": "Property Transfer Tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Property1c05688c6dd7V19"
+    },
+    {
+      "title": "Property Transfer Tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Property93056b1715a2V16"
+    },
+    {
+      "title": "Property Transfer Tool",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Propertyc95cab9a226eV18"
+    },
+    {
+      "title": "PSD2UMG",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PSD2UMG2ab92f405955V15"
+    },
+    {
+      "title": "PSD2UMG",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "PSD2UMGd4a0c05387d3V16"
+    },
+    {
       "title": "PUBG: BATTLEGROUNDS",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "9361c8c6d2f34b42b5f2f61093eedf48"
+    },
+    {
+      "title": "Pulldown Builder",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Pulldown0869a552d494V10"
+    },
+    {
+      "title": "Pulldown Builder",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Pulldown25704e03baa9V23"
+    },
+    {
+      "title": "Pulldown Builder",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Pulldown7b504608a081V12"
+    },
+    {
+      "title": "Pulldown Builder",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Pulldowna8483760af5fV9"
+    },
+    {
+      "title": "Pulldown Builder",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Pulldownfec975176b08V11"
     },
     {
       "title": "Q.U.B.E. 10th Anniversary",
@@ -3819,6 +7095,48 @@
       "externalId": "18161d3ef68e4166968036626d173f25"
     },
     {
+      "title": "Qualisys QTM Connect Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Qualisys044498a431d9V9"
+    },
+    {
+      "title": "Qualisys QTM Connect Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Qualisys4ffb88b1f1c2V7"
+    },
+    {
+      "title": "Qualisys QTM Connect Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Qualisysca098b0ef5cfV8"
+    },
+    {
+      "title": "Qualisys QTM Connect Live Link",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Qualisysfcf89c0fd40bV11"
+    },
+    {
+      "title": "QuickCommands",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "QuickCom1a3f8b947d39V13"
+    },
+    {
+      "title": "QuickCommands",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "QuickCom6c0d9ddc5012V14"
+    },
+    {
       "title": "Radiolight",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3845,6 +7163,41 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "93228a1a7b2b4205811d8edf930a0c18"
+    },
+    {
+      "title": "Realtime Mesh - Core",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Realtime64f935f82eedV20"
+    },
+    {
+      "title": "Realtime Mesh - Core",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Realtime6a9046b0f918V18"
+    },
+    {
+      "title": "Realtime Mesh - Core",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Realtimedb600fa1b95bV17"
+    },
+    {
+      "title": "Realtime Mesh - Core",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Realtimee782b8d5f4e1V25"
+    },
+    {
+      "title": "Realtime Mesh - Core",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Realtimee81af4739f42V19"
     },
     {
       "title": "Rebel Galaxy",
@@ -3875,6 +7228,27 @@
       "externalId": "1be5efb848844b1dabf9d67f8017a7ae"
     },
     {
+      "title": "Regex in Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RegexinBbb37320a8f2aV12"
+    },
+    {
+      "title": "Regex in Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RegexinBbc76e7d95194V14"
+    },
+    {
+      "title": "Regex in Blueprints",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RegexinBfe4859ec4fd6V13"
+    },
+    {
       "title": "Relicta",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3887,6 +7261,13 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "b4a0d2d15acb4db894a599b810297543"
+    },
+    {
+      "title": "Replica Studios - AI Voice Actors",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ReplicaS46f5b6e45fb4V9"
     },
     {
       "title": "Republic of Jungle",
@@ -4015,6 +7396,34 @@
       "externalId": "f65f1282d47945d0a2462c9590ff810b"
     },
     {
+      "title": "Rokoko Studio Live",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RokokoSt1a8c39a304b3V10"
+    },
+    {
+      "title": "Rokoko Studio Live",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RokokoSt5d34ce2fbf26V9"
+    },
+    {
+      "title": "Rokoko Studio Live",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RokokoSt5e597afdee95V8"
+    },
+    {
+      "title": "Rokoko Studio Live",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RokokoStf72197538320V11"
+    },
+    {
       "title": "Roller Champions",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4027,6 +7436,48 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "281a47e363284108b82bf05c1a612145"
+    },
+    {
+      "title": "Root Motion Guide",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RootMoti2615eb1ac33cV20"
+    },
+    {
+      "title": "Root Motion Guide",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RootMoti3702b86e126eV18"
+    },
+    {
+      "title": "Root Motion Guide",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RootMoti930f4e288eb7V21"
+    },
+    {
+      "title": "Root Motion Guide",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RootMoti9c011c72da48V22"
+    },
+    {
+      "title": "Root Motion Guide",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RootMotiaeece88a1b62V19"
+    },
+    {
+      "title": "RPG in a Box",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "d68f964c809145b682e1d768aa126f31"
     },
     {
       "title": "RUINER",
@@ -4043,11 +7494,165 @@
       "externalId": "85efb11aaeec4239989113f9a598b372"
     },
     {
+      "title": "Runtime Audio Importer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeA1ab9fd9194ecV16"
+    },
+    {
+      "title": "Runtime Audio Importer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeA4479fbfba5d8V13"
+    },
+    {
+      "title": "Runtime Audio Importer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeA4828486d76d6V11"
+    },
+    {
+      "title": "Runtime Audio Importer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeA901e7772e4f8V17"
+    },
+    {
+      "title": "Runtime Audio Importer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeA9528540aa04cV12"
+    },
+    {
+      "title": "Runtime Audio Importer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeAbef94916d7baV15"
+    },
+    {
+      "title": "Runtime Audio Importer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeAc0a78dace0f5V9"
+    },
+    {
+      "title": "Runtime Audio Importer",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeAcd0e72637c3dV14"
+    },
+    {
+      "title": "Runtime Files Downloader",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeF5e9678a74ef1V11"
+    },
+    {
+      "title": "Runtime Files Downloader",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeF7b78e37f72b6V12"
+    },
+    {
+      "title": "Runtime Files Downloader",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeF84de7ed6bf9cV10"
+    },
+    {
+      "title": "Runtime Files Downloader",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeFdae9d9b0353eV13"
+    },
+    {
+      "title": "Runtime Files Downloader",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "RuntimeFe86f6d657951V14"
+    },
+    {
       "title": "Sable",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "9b48cbb1a0cf4a73b87ccbf4cde04b26"
+    },
+    {
+      "title": "Safe Delete",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SafeDele06579e0df337V7"
+    },
+    {
+      "title": "Safe Delete",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SafeDele0aa002a127c5V9"
+    },
+    {
+      "title": "Safe Delete",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SafeDele1f9d342a024aV6"
+    },
+    {
+      "title": "Safe Delete",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SafeDele57508a37a4f4V11"
+    },
+    {
+      "title": "Safe Delete",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SafeDele5addb1b4135bV10"
+    },
+    {
+      "title": "Safe Delete",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SafeDele75d310ae8525V8"
+    },
+    {
+      "title": "Safe Delete",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SafeDele8669dd83990cV12"
+    },
+    {
+      "title": "Safe Delete",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SafeDeled33c211ec04dV5"
+    },
+    {
+      "title": "Safe Delete",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SafeDelee3a7d6ffc3d9V13"
     },
     {
       "title": "Saints Row IV Re-Elected",
@@ -4106,6 +7711,27 @@
       "externalId": "dbee85010fa34bef9f3611faee19220e"
     },
     {
+      "title": "Save Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SaveExte08b4401b6025V8"
+    },
+    {
+      "title": "Save Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SaveExte3db1918bf5fdV6"
+    },
+    {
+      "title": "Save Extension",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SaveExte51961454ea01V7"
+    },
+    {
       "title": "Scarf",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4120,11 +7746,88 @@
       "externalId": "502bae648130454faa79bf1e7e741cbd"
     },
     {
+      "title": "Sci-Fi Character 08 (Renegade) Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "b71f56adf0cb4edebc7bdd41d8aa3a38"
+    },
+    {
       "title": "Scourgebringer",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "bf363d9625a5406f904d925f3e613327"
+    },
+    {
+      "title": "ScreenFade Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ScreenFa29134d6be23aV9"
+    },
+    {
+      "title": "ScreenFade Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ScreenFa3a1e5112a66cV13"
+    },
+    {
+      "title": "ScreenFade Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ScreenFa3fcdb3dea169V14"
+    },
+    {
+      "title": "ScreenFade Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ScreenFa42d7545b6418V11"
+    },
+    {
+      "title": "ScreenFade Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ScreenFa5afe7a47ec48V8"
+    },
+    {
+      "title": "ScreenFade Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ScreenFa843b6739caa7V15"
+    },
+    {
+      "title": "ScreenFade Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ScreenFad8d7658f54c9V25"
+    },
+    {
+      "title": "ScreenFade Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ScreenFaf3e4624eb5ceV10"
+    },
+    {
+      "title": "SCUE4 Anti-Cheat Solution",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SCUE4Ant7e1dedf6daaeV21"
+    },
+    {
+      "title": "Sea of Stars: Sunset Edition",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "fbaa73b780e84f7d81f6d1bfff910b0c"
     },
     {
       "title": "Second Extinction™",
@@ -4274,6 +7977,41 @@
       "externalId": "6d3e443c997b4ebdb61a299161b3367a"
     },
     {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.0"
+    },
+    {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.6"
+    },
+    {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.7"
+    },
+    {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.8"
+    },
+    {
+      "title": "Slay Animation Sample",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Slay_5.9"
+    },
+    {
       "title": "Sludge Life",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4344,6 +8082,48 @@
       "externalId": "263aeee122aa4be7b5d4c67230900fff"
     },
     {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SpatialA765c10e7-a945"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SpatialA95ea3395-6f56"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SpatialA9974e10b-b124"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SpatialAae56575f-d471"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SpatialAd3e742c0-a843"
+    },
+    {
+      "title": "Spatial Audio Temple",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SpatialAe37a7a47-7362"
+    },
+    {
       "title": "Speed Brawl",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4370,6 +8150,41 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "d2d941e5c1ec44ae9e87e9e7cdddf1dd"
+    },
+    {
+      "title": "Spotify Music and Podcasts",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "2b04bd96d2c34822b37c91ece7fa5f1c"
+    },
+    {
+      "title": "Stack O Bot",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "StackOBot_5.6"
+    },
+    {
+      "title": "Stack O Bot",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "StackOBot_5.7"
+    },
+    {
+      "title": "Stack O Bot",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "StackOBot_5.8"
+    },
+    {
+      "title": "Stack O Bot",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "StackOBot_5.9"
     },
     {
       "title": "Star Stuff",
@@ -4421,6 +8236,20 @@
       "externalId": "Goldfish"
     },
     {
+      "title": "STOMP Over Web Sockets BP",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "STOMPOve9dc2132ac90fV9"
+    },
+    {
+      "title": "STOMP Over Web Sockets BP",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "STOMPOvef658597d23c6V8"
+    },
+    {
       "title": "Stories Untold",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4456,6 +8285,27 @@
       "externalId": "272d51db75be476f9ad60c0e7fc24470"
     },
     {
+      "title": "Stylized Nature Pack",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Stylizedb0876115cea0V12"
+    },
+    {
+      "title": "Stylized Rendering",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Stylized_4.6"
+    },
+    {
+      "title": "Stylized Rendering",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Stylized_4.9"
+    },
+    {
       "title": "Submerged Hidden Depths",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4468,6 +8318,69 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Jaguar"
+    },
+    {
+      "title": "Substance 3D for Unreal Engine",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Substanc16fa4e5b3fbcV28"
+    },
+    {
+      "title": "Substance 3D for Unreal Engine",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Substanc62d2b1b7d197V27"
+    },
+    {
+      "title": "Substance 3D for Unreal Engine",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Substanc8f08b879e842V26"
+    },
+    {
+      "title": "Substance 3D for Unreal Engine",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Substancc34306f24483V29"
+    },
+    {
+      "title": "Subsystem Browser Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Subsyste14d076316bb4V7"
+    },
+    {
+      "title": "Subsystem Browser Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Subsyste23a827741674V8"
+    },
+    {
+      "title": "Subsystem Browser Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Subsyste2f9184f76d71V11"
+    },
+    {
+      "title": "Subsystem Browser Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Subsystecdcb2e34fa78V9"
+    },
+    {
+      "title": "Subsystem Browser Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Subsystef2f3d9616fa0V10"
     },
     {
       "title": "Suicide Squad: Kill the Justice League",
@@ -4512,6 +8425,13 @@
       "externalId": "67042b70b5964ebd8f1976a82f76c5c7"
     },
     {
+      "title": "Super Meat Boy Forever Mobile",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "8c3f8983ff3b486eb48b3b42e4988d49"
+    },
+    {
       "title": "Super Meat Boy Forever",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4552,6 +8472,41 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "1b037ad2c1e94e7e996b4a16f741025a"
+    },
+    {
+      "title": "Surface Footstep System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SurfaceF47ec6e94a5e1V14"
+    },
+    {
+      "title": "Surface Footstep System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SurfaceF8d8c59903ec2V13"
+    },
+    {
+      "title": "Surface Footstep System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SurfaceF905e378651cfV29"
+    },
+    {
+      "title": "Surface Footstep System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SurfaceFcb2afc509452V12"
+    },
+    {
+      "title": "Surface Footstep System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "SurfaceFf2fa5259c819V11"
     },
     {
       "title": "Surviving Mars",
@@ -4624,6 +8579,34 @@
       "externalId": "ecfdc10170eb49b6b61cf16b3aa36d56"
     },
     {
+      "title": "Target System Component Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TargetSy0860b1795735V15"
+    },
+    {
+      "title": "Target System Component Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TargetSy477a3a448eb7V16"
+    },
+    {
+      "title": "Target System Component Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TargetSy5ca7a0ce9d5fV14"
+    },
+    {
+      "title": "Target System Component Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TargetSy84d785cb582dV13"
+    },
+    {
       "title": "Tattoo Tycoon",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4631,11 +8614,95 @@
       "externalId": "e75733d7dbb0463f9942ed6a2cd4acfb"
     },
     {
+      "title": "TCP Socket Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TCPSocke56b1bc0193fbV17"
+    },
+    {
+      "title": "TCP Socket Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TCPSocke57144f0e59ecV14"
+    },
+    {
+      "title": "TCP Socket Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TCPSocke91e0b6af4709V16"
+    },
+    {
+      "title": "TCP Socket Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TCPSockea4d6d5413624V15"
+    },
+    {
+      "title": "TCP Socket Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TCPSockef796fcaa5867V13"
+    },
+    {
+      "title": "Technocrane Tracker",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Technocr2884cbc1b216V12"
+    },
+    {
+      "title": "Technocrane Tracker",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Technocr4cf7da564b6bV16"
+    },
+    {
+      "title": "Technocrane Tracker",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Technocr9acadb2a252eV13"
+    },
+    {
+      "title": "Technocrane Tracker",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Technocrc2b9fa2b094bV15"
+    },
+    {
       "title": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "16a7b366b94c4cf2843dd0dfda4bbd19"
+    },
+    {
+      "title": "Teleportation and Portal Format Audience",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "5cf109876d754dac8a58a14ab82523c7"
+    },
+    {
+      "title": "Teleportation and Portal",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Teleport05a418f9fb77V3"
+    },
+    {
+      "title": "Teleportation and Portal",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Teleportbe75a6966e68V2"
     },
     {
       "title": "Telltale Batman Season 1",
@@ -4699,6 +8766,13 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "0b223008703b4fcf9c18961b29fb94d8"
+    },
+    {
+      "title": "The Dark Meadow",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "062c3a1898744b8287a847bd0fc87789"
     },
     {
       "title": "The Dark Meadow",
@@ -4862,6 +8936,13 @@
       "externalId": "Rosemallow"
     },
     {
+      "title": "The Seven Enchantments",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "4a1986ec7f7c4ca89cd938428d3fa4cd"
+    },
+    {
       "title": "The Silent Age",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4895,6 +8976,13 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "ee9aba2358a7484da67fef34106bb13a"
+    },
+    {
+      "title": "The Survivalists",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "3b8ff154327f4dd99e4d25dd11715f7a"
     },
     {
       "title": "The Talos Principle",
@@ -4974,6 +9062,34 @@
       "externalId": "Towhee"
     },
     {
+      "title": "Time Clock",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TimeCloc057b5e6c52bdV12"
+    },
+    {
+      "title": "Time Clock",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TimeCloc8f62d0f377ceV11"
+    },
+    {
+      "title": "Time Clock",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TimeCloc9f1515a28a7bV10"
+    },
+    {
+      "title": "Time Clock",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TimeClocea935807280dV13"
+    },
+    {
       "title": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -5007,6 +9123,13 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "8d3aca1e5ccb454abc4e83429439cb50"
+    },
+    {
+      "title": "Together After Dark",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "a2ffb8fba4894fc8b4ce37db61c96e96"
     },
     {
       "title": "TOMAK: Save the Earth Regeneration",
@@ -5219,11 +9342,60 @@
       "externalId": "3d34f303a68c44c2a9b44a3988533e90"
     },
     {
+      "title": "Twinmotion EDU 2020.1.2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "TM_EDU_2020.1"
+    },
+    {
+      "title": "Twinmotion EDU 2020.2.3",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "b159aae5bc25466da1a61a23f34d02af"
+    },
+    {
+      "title": "Twinmotion EDU 2021.1.4",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "6ababcf0ceda4b77b25eb65a85bbfb93"
+    },
+    {
+      "title": "Twinmotion EDU 2022.1.2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "e4a50430e07c4cafb4efc4e9ac0964c5"
+    },
+    {
+      "title": "Twinmotion EDU 2022.2.3",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "8b666300f5034092a80b9aa4d2dd890d"
+    },
+    {
+      "title": "Twinmotion EDU 2023.1.2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "f56e8672dac44fe68b79e81be2c95114"
+    },
+    {
       "title": "Two Point Hospital",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "4ad17ed617f44a4dbf7e8a960484c619"
+    },
+    {
+      "title": "Two Skateboards Driving Simulator",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "215a6fc968b940909eeb1558d48d24bf"
     },
     {
       "title": "Tyranny - Gold Edition",
@@ -5233,11 +9405,81 @@
       "externalId": "36b0e40890f147fbb1e3965f87369156"
     },
     {
+      "title": "UIWS - Unified Interactive Water System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "UIWSUnif0e996b8bc6cbV14"
+    },
+    {
+      "title": "UIWS - Unified Interactive Water System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "UIWSUnifab8346425889V15"
+    },
+    {
+      "title": "UIWS - Unified Interactive Water System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "UIWSUnifb3200818a75bV16"
+    },
+    {
+      "title": "UNBEATABLE",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "1e55ae3b9f4544c1a3bbc4f4c4b1d219"
+    },
+    {
       "title": "Universe for Sale",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "5bdaa943f48a41598f0614391975242f"
+    },
+    {
+      "title": "Unrailed",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "76233c0af0a441c7bd541e7d7ab3cde1"
+    },
+    {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "UnrealSt481012e2-1f81"
+    },
+    {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "UnrealSt72d05d81-0973"
+    },
+    {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "UnrealSt92f665b8-5dd2"
+    },
+    {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "UnrealStbdf01ae1-2ff4"
+    },
+    {
+      "title": "Unreal Datasmith",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "UnrealStbe36b5ea-a9e5"
     },
     {
       "title": "Unreal Tournament",
@@ -5247,11 +9489,39 @@
       "externalId": "UnrealTournamentDev"
     },
     {
+      "title": "Using Magic Leap in Unreal Engine",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "UsingMag44ba4b5a8a24V2"
+    },
+    {
+      "title": "Valley of the Ancient",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AncientGame_5.6"
+    },
+    {
+      "title": "Valley of the Ancient",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AncientGame_5.7"
+    },
+    {
       "title": "VALORANT",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "602eb4abc8764c87b7f2607a1ef8c18e"
+    },
+    {
+      "title": "VAMPIR",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "5cdb2ad232234b3db33069b2616f355a"
     },
     {
       "title": "Vampire Survivors",
@@ -5289,6 +9559,34 @@
       "externalId": "3af7c58395914a0e92e660783470dac9"
     },
     {
+      "title": "Varjo OpenXR",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VarjoOpe2984c6730f4cV7"
+    },
+    {
+      "title": "Varjo OpenXR",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VarjoOpe5baac534173dV8"
+    },
+    {
+      "title": "Varjo OpenXR",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VarjoOpe84fb49d80850V10"
+    },
+    {
+      "title": "Varjo OpenXR",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VarjoOpebde6706699d8V9"
+    },
+    {
       "title": "Verdun",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -5296,11 +9594,81 @@
       "externalId": "38c0129b680e4843b4807b98bad67027"
     },
     {
+      "title": "Virtual Studio",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VirtualStudio_5.6"
+    },
+    {
+      "title": "Virtual Studio",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VirtualStudio_5.7"
+    },
+    {
+      "title": "Virtual Studio",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VirtualStudio_5.8"
+    },
+    {
+      "title": "Virtual Studio",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VirtualStudio_5.9"
+    },
+    {
+      "title": "Visual Novel Framework - Full System",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VisualNo156c4b1e9f2bV6"
+    },
+    {
+      "title": "VNTANA 3D Model Unreal Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VNTANA3D63f077d58dfdV8"
+    },
+    {
+      "title": "VNTANA 3D Model Unreal Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VNTANA3D7e3a19c9f282V7"
+    },
+    {
+      "title": "VNTANA 3D Model Unreal Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VNTANA3D96816234cdbeV9"
+    },
+    {
+      "title": "VNTANA 3D Model Unreal Plugin",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VNTANA3Dbb384bb08115V6"
+    },
+    {
       "title": "Void Bastards",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "595e35287b824902a2f7107139603732"
+    },
+    {
+      "title": "Voxel Plugin Free Legacy",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "VoxelPlu0eb183a029d0V11"
     },
     {
       "title": "War Hospital",
@@ -5429,6 +9797,55 @@
       "externalId": "a95bf4df6627431ca5baff8173c59635"
     },
     {
+      "title": "WindowCapture2D - Real-Time Window Capture & Screen Capture (Win, Mac & Linux)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "WindowCa42ebbfad0f64V14"
+    },
+    {
+      "title": "WindowCapture2D - Real-Time Window Capture & Screen Capture (Win, Mac & Linux)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "WindowCa5cac4cdcccaaV12"
+    },
+    {
+      "title": "WindowCapture2D - Real-Time Window Capture & Screen Capture (Win, Mac & Linux)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "WindowCa68ce86fb94edV13"
+    },
+    {
+      "title": "WindowCapture2D - Real-Time Window Capture & Screen Capture (Win, Mac & Linux)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "WindowCa719c030cb9b2V15"
+    },
+    {
+      "title": "WindowCapture2D - Real-Time Window Capture & Screen Capture (Win, Mac & Linux)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "WindowCa968e719d5de7V22"
+    },
+    {
+      "title": "WindowCapture2D - Real-Time Window Capture & Screen Capture (Win, Mac & Linux)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "WindowCadd48ed3ffaa9V16"
+    },
+    {
+      "title": "WindowCapture2D - Real-Time Window Capture & Screen Capture (Win, Mac & Linux)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "WindowCafadcf985ad71V11"
+    },
+    {
       "title": "Witch It",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -5490,6 +9907,20 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "3be3c4d681bc46b3b8b26c5df3ae0a18"
+    },
+    {
+      "title": "Xsolla Game Commerce",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "XsollaGa5c93a76437acV10"
+    },
+    {
+      "title": "Xsolla Game Commerce",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "XsollaGac66f595d1f88V11"
     },
     {
       "title": "Yars: Recharged",
