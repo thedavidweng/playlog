@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:37:04.930Z",
+  "updatedAt": "2026-12-31T09:41:05.011Z",
   "games": {
     "a-way-out": {
       "steamAppId": 1222700,
@@ -139,6 +139,9 @@
     "crackdown": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/0d866018f63b5c0f9b822175e2c5d72c.png"
     },
+    "crossy-road": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2b37dcb0e189f4886f1a934da4c5cc0f.png"
+    },
     "destiny": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/7ce8d085f2949d320015a3fd53c2f74b.png",
       "releaseYear": 2014
@@ -181,9 +184,25 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/6c4d541fc68d426aa028bc05f38164d1.png",
       "releaseYear": 2017
     },
+    "ghost-of-tsushima": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/3e1a813196d7bfc007bedb02c7956842.png",
+      "releaseYear": 2020
+    },
+    "goldeneye-007": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/f0971d67a49ade9bab406f7664e8129d.png",
+      "releaseYear": 1997
+    },
+    "gorilla-tag-and-population-one": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/b279efaa958b0ad1b1c43b43d1efaba5.png",
+      "releaseYear": 2021
+    },
     "gran-turismo-7": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/db0097b1e6998853db2e7411951f3d30.png",
       "releaseYear": 2021
+    },
+    "grand-theft-auto-v": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/e68aea589393df47d1ffb43dcdbdff49.png",
+      "releaseYear": 2013
     },
     "grid-legends": {
       "steamAppId": 1307710,
@@ -233,6 +252,14 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/811bcb76c51d4010e61e4662c1b69e33.png",
       "releaseYear": 2009
     },
+    "kirbys-dream-buffet": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/3866a1c0c762230d56d7cb9d746a3710.jpg",
+      "releaseYear": 2022
+    },
+    "lego-fortnite-odyssey": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/1d301432c58efe7f101cad3c04281bd9.png",
+      "releaseYear": 2024
+    },
     "like-a-dragon-gaiden-the-man-who-erased-his-name": {
       "steamAppId": 2375550,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2375550/library_600x900.jpg",
@@ -252,43 +279,98 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f09a201b4e265d204352b00b8b174b15.png",
       "releaseYear": 2019
     },
+    "mario-kart-world": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/c2526ac91cf2dba8f8b1b58935c7597c.png",
+      "releaseYear": 2025
+    },
+    "mario-party-superstars": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2df6a99eec56aa765a8476eb586b1c78.png",
+      "releaseYear": 2021
+    },
     "marvels-guardians-of-the-galaxy": {
       "steamAppId": 1088850,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1088850/header.jpg"
     },
+    "meta-horizon-worlds": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/94d5dc6087f9fee4d47ed1b178e2b9a4.png"
+    },
     "midnight-club-los-angeles": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/39df89088e26527b6113a1bb247ba69a.png",
       "releaseYear": 2008
+    },
+    "minecraft-bedrock": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2599183eebce2dae92d1347b39cb2d63.png",
+      "releaseYear": 2017
     },
     "minecraft-dungeons": {
       "steamAppId": 1672970,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672970/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672970/header.jpg"
     },
+    "mirrors-edge": {
+      "steamAppId": 17410,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17410/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/17410/header.jpg"
+    },
     "mixtape": {
       "steamAppId": 2582320,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/header.jpg"
+    },
+    "moving-out-2": {
+      "steamAppId": 1641700,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1641700/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1641700/header.jpg"
     },
     "need-for-speed-heat": {
       "steamAppId": 1222680,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/header.jpg"
     },
+    "ninjala": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/953c63081d4ba281ede755aefe425dd7.png",
+      "releaseYear": 2020
+    },
     "overcooked": {
       "steamAppId": 448510,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/header.jpg"
+    },
+    "party-animals": {
+      "steamAppId": 1260320,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260320/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260320/header.jpg"
+    },
+    "peppa-pig-the-game": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/5e91648fa91c47a72558f4ea4143f3b7.png",
+      "releaseYear": 2008
+    },
+    "persona-5-the-phantom-x": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/3fb438b2c01f329e1c80e28f54b7d728.png",
+      "releaseYear": 2024
     },
     "pistol-whip": {
       "steamAppId": 1079800,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1079800/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1079800/header.jpg"
     },
+    "plants-vs": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/ee7aa4daa3d20f02cbe3d9d68bbd869a.png",
+      "releaseYear": 2010
+    },
     "plants-vs-zombies-garden-warfare-2": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a1c470f9006ee12d3041fe60bc2d3ef7.png",
       "releaseYear": 2016
+    },
+    "population-one": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/b0c86223eb2cad6679314d72fd62c718.png",
+      "releaseYear": 2020
+    },
+    "reanimal": {
+      "steamAppId": 2129530,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/header.jpg"
     },
     "red-dead-redemption": {
       "steamAppId": 2668510,
@@ -318,6 +400,11 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2081470/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2081470/header.jpg"
     },
+    "ride-4": {
+      "steamAppId": 1259980,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1259980/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1259980/header.jpg"
+    },
     "rocket-league": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/e4e4005042cf598805d581754fe9256f.png",
       "releaseYear": 2015
@@ -326,6 +413,16 @@
       "steamAppId": 2138710,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg"
+    },
+    "skate": {
+      "steamAppId": 3354750,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3354750/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3354750/header.jpg"
+    },
+    "skate-story": {
+      "steamAppId": 1263240,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1263240/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1263240/header.jpg"
     },
     "split-fiction": {
       "steamAppId": 2001120,
@@ -342,6 +439,11 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237950/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237950/header.jpg"
     },
+    "star-wars-outlaws": {
+      "steamAppId": 2842040,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842040/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842040/header.jpg"
+    },
     "super-mario-bros-wonder": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/66da3b21fe18692332284c64e08b8e02.png",
       "releaseYear": 2023
@@ -354,6 +456,11 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/e407ebda50100920810c87e64a79abd8.png",
       "releaseYear": 2010
     },
+    "superliminal": {
+      "steamAppId": 1049410,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1049410/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1049410/header.jpg"
+    },
     "the-house-of-the-dead-remake": {
       "steamAppId": 1694600,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1694600/library_600x900.jpg",
@@ -364,6 +471,10 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1265780/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1265780/header.jpg"
     },
+    "the-thrill-of-the-fight-vr-boxing": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/d6065473c9761841e9bb307e98cfa926.png",
+      "releaseYear": 2016
+    },
     "the-werecleaner": {
       "steamAppId": 2795000,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2795000/library_600x900.jpg",
@@ -373,6 +484,11 @@
       "steamAppId": 1237970,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1237970/header.jpg"
+    },
+    "tom-clancys-rainbow-six-extraction": {
+      "steamAppId": 2379390,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379390/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379390/header.jpg"
     },
     "ultimate-chicken-horse": {
       "steamAppId": 386940,
