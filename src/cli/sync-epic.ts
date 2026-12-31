@@ -8,6 +8,7 @@ import type { SourceCopy, SourceSnapshot } from '../types'
 interface LegendaryGame {
   app_name?: string
   app_title?: string
+  cover_url?: string | null
 }
 
 // legendary-gl 0.21+ hits launcher.store.epicgames.com/graphql once per app for achievements
@@ -24,18 +25,39 @@ if not core.login():
 
 core.egs.get_game_achievements = lambda *args, **kwargs: {"data": {"Achievement": {"productAchievementsRecordBySandbox": {"achievements": []}}}}
 games, _ = core.get_game_and_dlc_list(platform="Windows")
+
+def is_non_game_asset(g):
+    meta = getattr(g, "metadata", None) or {}
+    ns = str(meta.get("namespace") or "").lower()
+    if ns in ("ue", "fab"):
+        return True
+    cats = {str(c.get("path") or "").lower() for c in (meta.get("categories") or []) if isinstance(c, dict)}
+    if cats and not any(c == "games" or c.startswith("games/") for c in cats):
+        if any(c.startswith(("assets", "plugins", "projects", "applications", "engines", "unreal")) for c in cats):
+            return True
+    return False
+
+def pick_cover(g):
+    meta = getattr(g, "metadata", None) or {}
+    imgs = meta.get("keyImages") or []
+    for preferred in ("DieselGameBoxTall", "OfferImageTall", "Thumbnail", "DieselGameBox"):
+        for img in imgs:
+            if isinstance(img, dict) and img.get("type") == preferred and img.get("url"):
+                return img["url"]
+    return None
+
 seen = set()
 out = []
 for g in games:
-    if g.app_name in seen:
+    if g.app_name in seen or is_non_game_asset(g):
         continue
     seen.add(g.app_name)
-    out.append({"app_name": g.app_name, "app_title": g.app_title})
+    out.append({"app_name": g.app_name, "app_title": g.app_title, "cover_url": pick_cover(g)})
 for g in core.get_non_asset_library_items(skip_ue=True)[0]:
-    if g.app_name in seen:
+    if g.app_name in seen or is_non_game_asset(g):
         continue
     seen.add(g.app_name)
-    out.append({"app_name": g.app_name, "app_title": g.app_title})
+    out.append({"app_name": g.app_name, "app_title": g.app_title, "cover_url": pick_cover(g)})
 print(json.dumps(out))
 `
 
@@ -98,6 +120,7 @@ export async function syncEpic(dataDir: string): Promise<void> {
           ownership: prev?.ownership ?? 'free_claim',
         }
         if (game.app_name) copy.externalId = game.app_name
+        if (game.cover_url?.startsWith('https://')) copy.coverUrl = game.cover_url
         if (prev?.playtimeMinutes) copy.playtimeMinutes = prev.playtimeMinutes
         if (prev?.lastPlayedAt) copy.lastPlayedAt = prev.lastPlayedAt
         if (prev?.acquiredAt) copy.acquiredAt = prev.acquiredAt

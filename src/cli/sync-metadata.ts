@@ -3,7 +3,7 @@ import { join } from 'node:path'
 
 import { buildCatalog, steamHeaderUrl, steamLibraryCoverUrl } from '../lib/catalog'
 import { cleanTitle, normalizeKey } from '../lib/slug'
-import type { GameMetadata, MetadataCacheFile } from '../types'
+import type { CatalogGame, GameMetadata, MetadataCacheFile, Platform } from '../types'
 
 interface SteamStoreSearchResponse {
   items?: Array<{
@@ -42,6 +42,8 @@ interface SgdbGridsResponse {
   success?: boolean
   data?: Array<{
     url?: string
+    width?: number
+    height?: number
   }>
 }
 
@@ -54,6 +56,29 @@ interface SteamBrowseInfo {
 const CJK_RE = /[\u4e00-\u9fff]/
 const STEAM_ASSET_BASE = 'https://shared.fastly.steamstatic.com/store_item_assets/'
 
+const CONSOLE_PLATFORMS = new Set<Platform>([
+  'psp',
+  'ps1',
+  'ps2',
+  'ps3',
+  'ps4',
+  'ps5',
+  'n64',
+  'wii',
+  'wii-u',
+  'nintendo-switch',
+])
+
+const LIBRETRO_SYSTEMS: Partial<Record<Platform, string>> = {
+  psp: 'Sony - PlayStation Portable',
+  ps2: 'Sony - PlayStation 2',
+  ps1: 'Sony - PlayStation',
+  ps3: 'Sony - PlayStation 3',
+  n64: 'Nintendo - Nintendo 64',
+  wii: 'Nintendo - Wii',
+  'wii-u': 'Nintendo - Wii U',
+}
+
 function buildSteamAssetUrl(format?: string, filename?: string): string | undefined {
   if (!format || !filename) return undefined
   return `${STEAM_ASSET_BASE}${format.replace('${FILENAME}', filename)}`
@@ -64,6 +89,113 @@ function isLegacyUnverifiedSteamUrl(url?: string): boolean {
   return /^https:\/\/shared\.fastly\.steamstatic\.com\/store_item_assets\/steam\/apps\/\d+\/(?:library_600x900|header)\.jpg$/.test(
     url,
   )
+}
+
+function stripParensAndRegions(raw: string): string {
+  return raw
+    .replace(/\.png$/i, '')
+    .replace(/\s*\([^)]*\)/g, '')
+    .replace(/\s*\[[^\]]*\]/g, '')
+    .replace(/,\s*(The|A|An)$/i, '')
+    .trim()
+}
+
+function regionPriority(filename: string): number {
+  const lower = filename.toLowerCase()
+  if (lower.includes('(demo)') || lower.includes('(beta)') || lower.includes('(proto)')) return 0
+  if (lower.includes('(usa')) return 5
+  if (lower.includes('(world')) return 4
+  if (lower.includes('(europe')) return 3
+  if (lower.includes('(asia') || lower.includes('(china') || lower.includes('(taiwan')) return 2
+  return 1
+}
+
+async function loadLibretroBoxarts(
+  platformsNeeded: Platform[],
+): Promise<Map<Platform, Map<string, string>>> {
+  const indexes = new Map<Platform, Map<string, string>>()
+  const targets = platformsNeeded.filter((p) => Boolean(LIBRETRO_SYSTEMS[p]))
+  await Promise.all(
+    targets.map(async (plat) => {
+      const sysName = LIBRETRO_SYSTEMS[plat]
+      if (!sysName) return
+      const base = `https://thumbnails.libretro.com/${encodeURIComponent(sysName)}/Named_Boxarts/`
+      try {
+        const res = await fetch(base, {
+          headers: { 'User-Agent': 'playlog-metadata-sync/1.0' },
+        })
+        if (!res.ok) return
+        const html = await res.text()
+        const byNorm = new Map<string, { url: string; score: number }>()
+        for (const match of html.matchAll(/href="([^"]+\.png)"/g)) {
+          const href = match[1]
+          if (!href) continue
+          const decoded = decodeURIComponent(href)
+          const score = regionPriority(decoded)
+          if (score === 0) continue
+          const baseName = stripParensAndRegions(decoded)
+          const keys = new Set<string>([normalizeKey(baseName)])
+          if (/,\s*The$/i.test(decoded.replace(/\s*\([^)]*\).*$/i, ''))) {
+            keys.add(normalizeKey(`The ${baseName}`))
+          }
+          const fullUrl = `${base}${href}`
+          for (const k of keys) {
+            if (!k) continue
+            const prev = byNorm.get(k)
+            if (!prev || score > prev.score) {
+              byNorm.set(k, { url: fullUrl, score })
+            }
+          }
+        }
+        const flat = new Map<string, string>()
+        for (const [k, v] of byNorm.entries()) flat.set(k, v.url)
+        indexes.set(plat, flat)
+      } catch {
+        // Non-fatal if a specific Libretro system index is unreachable
+      }
+    }),
+  )
+  return indexes
+}
+
+function matchLibretroCover(
+  game: CatalogGame,
+  indexes: Map<Platform, Map<string, string>>,
+): string | undefined {
+  const candidates = [game.titleEn, game.title]
+    .filter((t): t is string => Boolean(t))
+    .flatMap((t) => {
+      const stripped = stripParensAndRegions(t)
+      return [
+        normalizeKey(t),
+        normalizeKey(stripped),
+        normalizeKey(stripped.replace(/^the\s+/i, '')),
+      ]
+    })
+    .filter(Boolean)
+
+  for (const plat of game.platforms) {
+    const idx = indexes.get(plat)
+    if (!idx) continue
+    for (const key of candidates) {
+      const hit = idx.get(key)
+      if (hit) return hit
+    }
+    let bestUrl: string | undefined
+    let bestScore = 0
+    for (const key of candidates) {
+      if (key.split(' ').length < 2) continue
+      for (const [idxKey, url] of idx.entries()) {
+        const score = tokenOverlapScore(key, idxKey)
+        if (score >= 0.75 && score > bestScore) {
+          bestScore = score
+          bestUrl = url
+        }
+      }
+    }
+    if (bestUrl) return bestUrl
+  }
+  return undefined
 }
 
 async function fetchSteamBrowseBatch(
@@ -105,37 +237,79 @@ async function fetchSteamBrowseBatch(
   return out
 }
 
+function tokenOverlapScore(a: string, b: string): number {
+  const ta = new Set(a.split(' ').filter((w) => w.length > 1))
+  const tb = new Set(b.split(' ').filter((w) => w.length > 1))
+  if (ta.size === 0 || tb.size === 0) return 0
+  let inter = 0
+  for (const w of ta) if (tb.has(w)) inter += 1
+  return inter / Math.max(ta.size, tb.size)
+}
+
 async function fetchSteamGridDbCover(
-  title: string,
+  rawTitle: string,
   apiKey: string,
+  altTitle?: string,
 ): Promise<GameMetadata | undefined> {
   const headers = { Authorization: `Bearer ${apiKey}` }
-  const searchRes = await fetch(
-    `https://www.steamgriddb.com/api/v2/search/autocomplete/${encodeURIComponent(title)}`,
-    { headers },
+  const queries = Array.from(
+    new Set(
+      [rawTitle, altTitle, stripParensAndRegions(rawTitle)]
+        .filter((s): s is string => Boolean(s?.trim()))
+        .map((s) => s.trim()),
+    ),
   )
-  if (!searchRes.ok) return undefined
-  const searchData = (await searchRes.json()) as SgdbSearchResponse
-  const targetNorm = normalizeKey(title)
-  const hit =
-    (searchData.data ?? []).find((item) => normalizeKey(item.name) === targetNorm) ??
-    searchData.data?.[0]
-  if (!hit) return undefined
 
-  const gridRes = await fetch(
-    `https://www.steamgriddb.com/api/v2/grids/game/${hit.id}?dimensions=600x900&types=static&nsfw=false&humor=false`,
-    { headers },
-  )
-  if (!gridRes.ok) return undefined
-  const gridData = (await gridRes.json()) as SgdbGridsResponse
-  const coverUrl = gridData.data?.[0]?.url
-  if (!coverUrl) return undefined
+  let bestGame: { id: number; name: string; release_date?: number } | undefined
+  for (const q of queries) {
+    const searchRes = await fetch(
+      `https://www.steamgriddb.com/api/v2/search/autocomplete/${encodeURIComponent(q)}`,
+      { headers },
+    )
+    if (!searchRes.ok) continue
+    const searchData = (await searchRes.json()) as SgdbSearchResponse
+    const results = searchData.data ?? []
+    if (results.length === 0) continue
 
-  const meta: GameMetadata = { coverUrl }
-  if (hit.release_date && hit.release_date > 0) {
-    meta.releaseYear = new Date(hit.release_date * 1000).getUTCFullYear()
+    const targetNorm = normalizeKey(q)
+    const exact = results.find((item) => normalizeKey(item.name) === targetNorm)
+    if (exact) {
+      bestGame = exact
+      break
+    }
+    const scored = results
+      .map((item) => ({ item, score: tokenOverlapScore(targetNorm, normalizeKey(item.name)) }))
+      .sort((a, b) => b.score - a.score)
+    if (scored[0] && scored[0].score >= 0.6) {
+      bestGame = scored[0].item
+      break
+    }
   }
-  return meta
+  if (!bestGame) return undefined
+
+  // Prefer 600x900 vertical grid; fall back to any static portrait grid (older console titles)
+  for (const qs of [
+    'dimensions=600x900&types=static&nsfw=false&humor=false',
+    'types=static&nsfw=false&humor=false',
+  ]) {
+    const gridRes = await fetch(
+      `https://www.steamgriddb.com/api/v2/grids/game/${bestGame.id}?${qs}`,
+      { headers },
+    )
+    if (!gridRes.ok) continue
+    const gridData = (await gridRes.json()) as SgdbGridsResponse
+    const grids = gridData.data ?? []
+    const portrait =
+      grids.find((g) => g.url && (!g.width || !g.height || g.height >= g.width)) ?? grids[0]
+    if (portrait?.url) {
+      const meta: GameMetadata = { coverUrl: portrait.url }
+      if (bestGame.release_date && bestGame.release_date > 0) {
+        meta.releaseYear = new Date(bestGame.release_date * 1000).getUTCFullYear()
+      }
+      return meta
+    }
+  }
+  return undefined
 }
 
 async function fetchSteamStoreMatch(title: string): Promise<number | undefined> {
@@ -146,6 +320,22 @@ async function fetchSteamStoreMatch(title: string): Promise<number | undefined> 
   const targetNorm = normalizeKey(title)
   const exact = (data.items ?? []).find((item) => normalizeKey(item.name) === targetNorm)
   return exact?.id
+}
+
+async function runPool<T>(
+  items: T[],
+  concurrency: number,
+  worker: (item: T) => Promise<void>,
+): Promise<void> {
+  let idx = 0
+  const runners = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+    while (idx < items.length) {
+      const cur = items[idx]
+      idx += 1
+      if (cur !== undefined) await worker(cur)
+    }
+  })
+  await Promise.all(runners)
 }
 
 export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
@@ -225,15 +415,18 @@ export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
     }
   }
 
-  // Step 2: Enrich missing covers (non-Steam games and Steam apps without library_capsule) via SteamStore + SteamGridDB
+  // Step 2: Enrich missing covers (console games + non-Steam PC) via SteamGridDB + Libretro Boxarts + SteamStore
   const candidates = catalog.games.filter((g) => {
+    if (g.coverUrl && !isLegacyUnverifiedSteamUrl(g.coverUrl)) return false
     const cachedCover = cache.games[g.slug]?.coverUrl
     if (cachedCover && !isLegacyUnverifiedSteamUrl(cachedCover)) return false
-    return !cachedCover
+    return true
   })
+
   const priority = candidates.sort((a, b) => {
-    const score = (x: typeof a): number =>
-      (x.recordings.length > 0 ? 10 : 0) +
+    const score = (x: CatalogGame): number =>
+      (x.recordings.length > 0 ? 12 : 0) +
+      (x.platforms.some((p) => CONSOLE_PLATFORMS.has(p)) ? 8 : 0) +
       (x.status === 'playing' || x.status === 'completed' ? 5 : 0) +
       (x.playtimeMinutes > 0 ? 4 : 0) +
       (x.lastPlayedAt ? 3 : 0) +
@@ -241,12 +434,24 @@ export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
     return score(b) - score(a)
   })
 
+  const batch = priority.slice(0, limit)
+  const consolePlatformsNeeded = Array.from(
+    new Set(batch.flatMap((g) => g.platforms).filter((p) => Boolean(LIBRETRO_SYSTEMS[p]))),
+  )
+  const libretroIndexes =
+    consolePlatformsNeeded.length > 0
+      ? await loadLibretroBoxarts(consolePlatformsNeeded)
+      : new Map<Platform, Map<string, string>>()
+
   let enriched = 0
-  for (const game of priority.slice(0, limit)) {
+  let libretroHits = 0
+  await runPool(batch, 8, async (game) => {
     try {
       let meta: GameMetadata | undefined
-      if (!game.steamAppId && !cache.games[game.slug]?.steamAppId) {
-        const matchedAppId = await fetchSteamStoreMatch(game.title)
+      const isConsoleOnly = game.platforms.every((p) => CONSOLE_PLATFORMS.has(p))
+
+      if (!isConsoleOnly && !game.steamAppId && !cache.games[game.slug]?.steamAppId) {
+        const matchedAppId = await fetchSteamStoreMatch(game.titleEn ?? game.title)
         if (matchedAppId) {
           const browse = await fetchSteamBrowseBatch([matchedAppId], 'english', 'US', true)
           const info = browse.get(matchedAppId)
@@ -265,21 +470,30 @@ export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
           }
         }
       }
+
       if ((!meta || isLegacyUnverifiedSteamUrl(meta.coverUrl)) && sgdbKey) {
-        const sgdb = await fetchSteamGridDbCover(game.title, sgdbKey)
+        const sgdb = await fetchSteamGridDbCover(game.titleEn ?? game.title, sgdbKey, game.title)
         if (sgdb) {
           meta = { ...meta, ...sgdb }
         }
       }
+
+      if ((!meta || !meta.coverUrl) && libretroIndexes.size > 0) {
+        const boxart = matchLibretroCover(game, libretroIndexes)
+        if (boxart) {
+          meta = { ...meta, coverUrl: boxart }
+          libretroHits += 1
+        }
+      }
+
       if (meta?.coverUrl) {
         cache.games[game.slug] = { ...cache.games[game.slug], ...meta }
         enriched += 1
       }
-      await Bun.sleep(200)
     } catch {
-      continue
+      // Skip individual lookup failures
     }
-  }
+  })
 
   cache.updatedAt = new Date().toISOString()
   await mkdir(join(dataDir, 'metadata'), { recursive: true })
@@ -291,7 +505,8 @@ export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
     `${JSON.stringify({ updatedAt: cache.updatedAt, games: sortedGames }, null, 2)}\n`,
   )
   console.log(
-    `refreshed ${refreshedAssets} Steam assets, enriched ${enriched} covers via SteamStore${sgdbKey ? '+SteamGridDB' : ''}, ` +
+    `refreshed ${refreshedAssets} Steam assets, enriched ${enriched} covers ` +
+      `(SteamStore${sgdbKey ? '+SteamGridDB' : ''}${libretroHits > 0 ? `+Libretro:${libretroHits}` : ''}), ` +
       `localized ${titled} Steam titles (cache size: ${Object.keys(sortedGames).length})`,
   )
 }

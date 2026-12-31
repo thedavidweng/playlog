@@ -487,7 +487,9 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       recordings.length > 0
     if (isCore) coreGames += 1
 
-    const coverUrl = meta?.coverUrl ?? (steamAppId ? steamLibraryCoverUrl(steamAppId) : undefined)
+    const copyCoverUrl = acc.copies.find((c) => c.coverUrl)?.coverUrl
+    const coverUrl =
+      meta?.coverUrl ?? copyCoverUrl ?? (steamAppId ? steamLibraryCoverUrl(steamAppId) : undefined)
     const headerUrl = meta?.headerUrl ?? (steamAppId ? steamHeaderUrl(steamAppId) : undefined)
 
     games.push({
