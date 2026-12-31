@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:15:21.179Z",
+  "updatedAt": "2026-12-31T10:35:40.363Z",
   "games": {
     "a-way-out": {
       "steamAppId": 1222700,
@@ -307,6 +307,28 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1fbfa92495d30d20aa39fd57cee4bf0a.png",
       "releaseYear": 2020
     },
+    "far-cry-3-blood-dragon": {
+      "steamAppId": 233270,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233270/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/233270/header.jpg"
+    },
+    "far-cry-primal": {
+      "steamAppId": 371660,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/371660/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/371660/header.jpg"
+    },
+    "fifa-17": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/0aecd99299cd68332fb39253d9a0341e.png",
+      "releaseYear": 2016
+    },
+    "flappy-bird": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/301597ca9b9c8bd0bac29d8864a35105.jpg",
+      "releaseYear": 2022
+    },
+    "flappy-bird-classical": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/301597ca9b9c8bd0bac29d8864a35105.jpg",
+      "releaseYear": 2022
+    },
     "forager": {
       "steamAppId": 751780,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/751780/library_600x900.jpg",
@@ -315,6 +337,26 @@
     "fortnite": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/6c4d541fc68d426aa028bc05f38164d1.png",
       "releaseYear": 2017
+    },
+    "forza-horizon-4-demo": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/ab704bd383ad12c1e7f6bcaa0da165b0.png",
+      "releaseYear": 2018
+    },
+    "forza-motorsport-6-apex": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/f595665710db841ea95fe9697aa61b02.png",
+      "releaseYear": 2015
+    },
+    "forza-street": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/ae1d743db3f0c0503cdc39c1bf65a4af.jpg",
+      "releaseYear": 2019
+    },
+    "gangstar-new-orleans": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/e56f3017e90fcd795d803c7a50652243.png",
+      "releaseYear": 2017
+    },
+    "gears-of-war-4": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/67777aed059b79871ae1be572bcd107c.png",
+      "releaseYear": 2016
     },
     "genshin-impact": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/17ac85cc7b94b7e29577acb5f9b38aa7.png",
@@ -336,14 +378,38 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/db0097b1e6998853db2e7411951f3d30.png",
       "releaseYear": 2021
     },
+    "grand-theft-auto-iii": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/7856a3a5b530f10a69bec1c57d90330e.png",
+      "releaseYear": 2001
+    },
+    "grand-theft-auto-iv": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/a32bc8141e168ff20fdfe3f0fbc72155.png",
+      "releaseYear": 2008
+    },
+    "grand-theft-auto-san-andreas": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/c4e954b93dc03b0f846db4051a1e6d25.png",
+      "releaseYear": 2005
+    },
     "grand-theft-auto-v": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/e68aea589393df47d1ffb43dcdbdff49.png",
       "releaseYear": 2013
+    },
+    "grand-theft-auto-vice-city": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/c35f96e6c46a58248ab0ca39bae23039.png",
+      "releaseYear": 2002
     },
     "grid-legends": {
       "steamAppId": 1307710,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307710/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1307710/header.jpg"
+    },
+    "gt-racing-2-the-real-car-experience": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/da900312dbc37ae2fa631cd47d29b365.png",
+      "releaseYear": 2013
+    },
+    "halo-2": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/ff2d9e29dce3a287da608e021c2b81a5.png",
+      "releaseYear": 2004
     },
     "halo-5-guardians": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/e741529b32a46aa38d8b5428fa95bf9c.png",
@@ -369,10 +435,19 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/header.jpg"
     },
+    "high-on-life": {
+      "steamAppId": 1583230,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1583230/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1583230/header.jpg"
+    },
     "human-fall-flat-vr": {
       "steamAppId": 2777220,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2777220/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2777220/header.jpg"
+    },
+    "i-am-alive": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/f77216877e47dc6b39283028047f0122.png",
+      "releaseYear": 2012
     },
     "it-takes-two": {
       "steamAppId": 1426210,
