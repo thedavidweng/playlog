@@ -2,7 +2,7 @@
   "channelHandle": "@channelgwd",
   "channelId": "UCWbqCQfRhgs9BGisiivpLsw",
   "channelTitle": "Gaming with David",
-  "syncedAt": "2026-12-31T11:10:16.381Z",
+  "syncedAt": "2026-12-31T12:05:53.293Z",
   "playlists": [
     {
       "id": "PLwkg67EXj_JFEMD33lmroTr8aSc5fTYFX",
@@ -1381,186 +1381,6 @@
     }
   ],
   "videos": [
-    {
-      "id": "1-pg9ThXSyU",
-      "title": "BBS字幕组片头暂定",
-      "url": "https://www.youtube.com/watch?v=1-pg9ThXSyU",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 14,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "2Eucyl47xmU",
-      "title": "op a",
-      "url": "https://www.youtube.com/watch?v=2Eucyl47xmU",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 65,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "4d7h6zdQLsg",
-      "title": "孤岛惊魂4",
-      "url": "https://www.youtube.com/watch?v=4d7h6zdQLsg",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 132,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "7E9UgDxTbn8",
-      "title": "片尾",
-      "url": "https://www.youtube.com/watch?v=7E9UgDxTbn8",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 120,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "89uc_eV9vLg",
-      "title": "刺客信条血缘",
-      "url": "https://www.youtube.com/watch?v=89uc_eV9vLg",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 55,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "hcI32YT7X8o",
-      "title": "特殊行动 一线生机",
-      "url": "https://www.youtube.com/watch?v=hcI32YT7X8o",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 94,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "HhvxULa0vgw",
-      "title": "孤岛惊魂2",
-      "url": "https://www.youtube.com/watch?v=HhvxULa0vgw",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 80,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "i8rRT9GipdE",
-      "title": "片尾remix",
-      "url": "https://www.youtube.com/watch?v=i8rRT9GipdE",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 178,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "iM6Qh4DVVoQ",
-      "title": "pt2ed2",
-      "url": "https://www.youtube.com/watch?v=iM6Qh4DVVoQ",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 186,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "j5WZGy8AxFI",
-      "title": "MP开头",
-      "url": "https://www.youtube.com/watch?v=j5WZGy8AxFI",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 6,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "KNvsLIG5k6Y",
-      "title": "电视雪花噪点",
-      "url": "https://www.youtube.com/watch?v=KNvsLIG5k6Y",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 8,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "mlR9rk2Az5U",
-      "title": "MP",
-      "url": "https://www.youtube.com/watch?v=mlR9rk2Az5U",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 10,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "OnPDD05lOFI",
-      "title": "新片头",
-      "url": "https://www.youtube.com/watch?v=OnPDD05lOFI",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 6,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "Y5PiZedKuig",
-      "title": "OP2",
-      "url": "https://www.youtube.com/watch?v=Y5PiZedKuig",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 74,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
-    {
-      "id": "zenmKUuqm8A",
-      "title": "pt2片尾",
-      "url": "https://www.youtube.com/watch?v=zenmKUuqm8A",
-      "kind": "video",
-      "privacyStatus": "unlisted",
-      "durationSec": 106,
-      "publishedAt": "2026-12-28",
-      "playlistIds": [
-        "PLAlYGe4v9Ln0"
-      ]
-    },
     {
       "id": "4a3ZPkNdBBU",
       "title": "【MP】【虐杀原形2】电影向最高难度全剧情攻略解说-第五期(长影计划+黑网行动：怪兽)",
@@ -10250,6 +10070,32 @@
       ]
     },
     {
+      "id": "KNvsLIG5k6Y",
+      "title": "[Asset] 电视雪花噪点 (2020-02-17)",
+      "url": "https://www.youtube.com/watch?v=KNvsLIG5k6Y",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 8,
+      "recordedDate": "2020-02-17",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "OnPDD05lOFI",
+      "title": "[Intro] 新片头 (2020-02-17)",
+      "url": "https://www.youtube.com/watch?v=OnPDD05lOFI",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 6,
+      "recordedDate": "2020-02-17",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
       "id": "5G4xD6y0vM4",
       "title": "Prototype 2 Pt. 19 2018-08-16",
       "url": "https://www.youtube.com/watch?v=5G4xD6y0vM4",
@@ -10536,6 +10382,45 @@
       ]
     },
     {
+      "id": "7E9UgDxTbn8",
+      "title": "[Outro] 片尾 (2018-07-30)",
+      "url": "https://www.youtube.com/watch?v=7E9UgDxTbn8",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 120,
+      "recordedDate": "2018-07-30",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "i8rRT9GipdE",
+      "title": "[Outro] 片尾 Remix (2018-07-30)",
+      "url": "https://www.youtube.com/watch?v=i8rRT9GipdE",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 178,
+      "recordedDate": "2018-07-30",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "iM6Qh4DVVoQ",
+      "title": "[Outro / ED] pt2ed2 (2018-07-23)",
+      "url": "https://www.youtube.com/watch?v=iM6Qh4DVVoQ",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 186,
+      "recordedDate": "2018-07-23",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
       "id": "OfBK_WJZeg8",
       "title": "Prototype 2 Pt. 3 终结技 2018-07-23",
       "url": "https://www.youtube.com/watch?v=OfBK_WJZeg8",
@@ -10572,6 +10457,136 @@
       "publishedAt": "2026-12-24",
       "playlistIds": [
         "PLQZaIfb2kNu0"
+      ]
+    },
+    {
+      "id": "zenmKUuqm8A",
+      "title": "[Outro / ED] pt2片尾 (2018-07-08)",
+      "url": "https://www.youtube.com/watch?v=zenmKUuqm8A",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 106,
+      "recordedDate": "2018-07-08",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "1-pg9ThXSyU",
+      "title": "[Intro] BBS字幕组片头(暂定) (2018-06-03)",
+      "url": "https://www.youtube.com/watch?v=1-pg9ThXSyU",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 14,
+      "recordedDate": "2018-06-03",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "2Eucyl47xmU",
+      "title": "[Intro / OP] op a (2018-04-21)",
+      "url": "https://www.youtube.com/watch?v=2Eucyl47xmU",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 65,
+      "recordedDate": "2018-04-21",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "Y5PiZedKuig",
+      "title": "[Intro / OP] OP2 (2018-04-14)",
+      "url": "https://www.youtube.com/watch?v=Y5PiZedKuig",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 74,
+      "recordedDate": "2018-04-14",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "hcI32YT7X8o",
+      "title": "Spec Ops: The Line — GMV (特殊行动：一线生机 剪辑) 2018-04-12",
+      "url": "https://www.youtube.com/watch?v=hcI32YT7X8o",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 94,
+      "recordedDate": "2018-04-12",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "HhvxULa0vgw",
+      "title": "Far Cry 2 — GMV (孤岛惊魂2 剪辑) 2018-04-07",
+      "url": "https://www.youtube.com/watch?v=HhvxULa0vgw",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 80,
+      "recordedDate": "2018-04-07",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "mlR9rk2Az5U",
+      "title": "[Intro] MP 片头 (2018-03-06)",
+      "url": "https://www.youtube.com/watch?v=mlR9rk2Az5U",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 10,
+      "recordedDate": "2018-03-06",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "4d7h6zdQLsg",
+      "title": "Far Cry 4 — GMV (孤岛惊魂4 剪辑) 2018-01-02",
+      "url": "https://www.youtube.com/watch?v=4d7h6zdQLsg",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 132,
+      "recordedDate": "2018-01-02",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "89uc_eV9vLg",
+      "title": "Assassin's Creed: Bloodlines — GMV (刺客信条：血统 剪辑) 2017-10-28",
+      "url": "https://www.youtube.com/watch?v=89uc_eV9vLg",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 55,
+      "recordedDate": "2017-10-28",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
+      ]
+    },
+    {
+      "id": "j5WZGy8AxFI",
+      "title": "[Intro] MP开头 (2017-06-25)",
+      "url": "https://www.youtube.com/watch?v=j5WZGy8AxFI",
+      "kind": "video",
+      "privacyStatus": "unlisted",
+      "durationSec": 6,
+      "recordedDate": "2017-06-25",
+      "publishedAt": "2026-12-28",
+      "playlistIds": [
+        "PLAlYGe4v9Ln0"
       ]
     }
   ]

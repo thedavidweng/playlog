@@ -706,6 +706,17 @@ function renderSources(cat: Catalog): string {
 
     <section class="section">
       <div class="section-header">
+        <h2 class="section-title">${escapeHtml(copy.backupExportsHeading)}</h2>
+      </div>
+      <div class="pill-list">
+        <a class="btn" href="./data/playlog-backloggd.csv" download="playlog-backloggd.csv">Backloggd CSV</a>
+        <a class="btn" href="./data/playlog-infinite-backlog.csv" download="playlog-infinite-backlog.csv">Infinite Backlog / Universal CSV</a>
+        <a class="btn" href="./data/playlog-switch-retro.csv" download="playlog-switch-retro.csv">Switch &amp; Retro CSV</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
         <h2 class="section-title">${escapeHtml(copy.platformBreakdown)}</h2>
       </div>
       <div class="kpi-grid">
