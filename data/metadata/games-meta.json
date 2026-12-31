@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:14:07.188Z",
+  "updatedAt": "2026-12-31T10:15:21.179Z",
   "games": {
     "a-way-out": {
       "steamAppId": 1222700,
@@ -71,10 +71,28 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311560/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311560/header.jpg"
     },
+    "assassins-creed-syndicate": {
+      "steamAppId": 368500,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368500/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368500/header.jpg"
+    },
+    "assassins-creed-unity-companion": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2947007280adf8859edffdaf48e6e558.png",
+      "releaseYear": 2014
+    },
+    "assassins-creed-valhalla": {
+      "steamAppId": 2208920,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2208920/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg"
+    },
     "avatar-frontiers-of-pandora": {
       "steamAppId": 2840770,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840770/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2840770/header.jpg"
+    },
+    "batman-arkham-city": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/bfc205b508e5db258232dd4fe426987b.png",
+      "releaseYear": 2011
     },
     "battlebit-remastered": {
       "steamAppId": 671860,
@@ -91,6 +109,16 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238820/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238820/header.jpg"
     },
+    "battlefield-4": {
+      "steamAppId": 1238860,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238860/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238860/header.jpg"
+    },
+    "battlefield-hardline": {
+      "steamAppId": 1238880,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238880/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238880/header.jpg"
+    },
     "battlefield-redsec": {
       "steamAppId": 3028330,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3028330/library_600x900.jpg",
@@ -105,6 +133,11 @@
       "steamAppId": 620980,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620980/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620980/header.jpg"
+    },
+    "borderlands-the-pre-sequel": {
+      "steamAppId": 261640,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261640/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/261640/header.jpg"
     },
     "brawl-stars": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/5266ecb0dd2aff6547fbc0f769922438.jpg",
@@ -160,6 +193,11 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/05ed1987620e03be7b15b9322ed05cfa.png",
       "releaseYear": 2023
     },
+    "call-of-duty-vanguard": {
+      "steamAppId": 1985820,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1985820/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1985820/header.jpg"
+    },
     "call-of-duty-wwii": {
       "steamAppId": 476600,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/476600/library_600x900.jpg",
@@ -174,6 +212,10 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3399680/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3399680/header.jpg"
     },
+    "counter-strike-global-offensive": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/c6a8488de86eddf87c84edf4136a1126.png",
+      "releaseYear": 2012
+    },
     "crack-down": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/b9d5bc78f84e070f6c88f1ab4b967c54.png",
       "releaseYear": 1990
@@ -184,6 +226,31 @@
     "crossy-road": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/2b37dcb0e189f4886f1a934da4c5cc0f.png"
     },
+    "crysis": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/e652d45ea3178f6c3b465daa32a9e71f.png",
+      "releaseYear": 2007
+    },
+    "crysis-2": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/01b0a736edebbeb4d272d3836ccca896.png",
+      "releaseYear": 2011
+    },
+    "dance-central-spotlight": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/50fdedfc471ab6186cc3f2a6b01c1b36.png",
+      "releaseYear": 2019
+    },
+    "dantes-inferno": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/4b16f49bdb6b891e01276afbaed1d675.png",
+      "releaseYear": 2010
+    },
+    "dead-space": {
+      "steamAppId": 1693980,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg"
+    },
+    "despicable-me-minion-rush": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/4b98dd1e8cee57dcacc85a16c369e2c4.png",
+      "releaseYear": 2013
+    },
     "destiny": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/7ce8d085f2949d320015a3fd53c2f74b.png",
       "releaseYear": 2014
@@ -192,6 +259,10 @@
       "steamAppId": 803330,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/803330/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/803330/header.jpg"
+    },
+    "deus-ex-human-revolution": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/6e3262beb24c53ca2e4d7bc4b378fa8a.png",
+      "releaseYear": 2011
     },
     "dispatch": {
       "steamAppId": 2592160,
@@ -212,6 +283,11 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2384580/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2384580/header.jpg"
     },
+    "dynasty-warriors-origins-demo": {
+      "steamAppId": 3273240,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3273240/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3273240/header.jpg"
+    },
     "eleven-table-tennis": {
       "steamAppId": 488310,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/488310/library_600x900.jpg",
@@ -221,6 +297,15 @@
       "steamAppId": 503770,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/503770/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/503770/header.jpg"
+    },
+    "f-e-a-r-3": {
+      "steamAppId": 21100,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21100/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21100/header.jpg"
+    },
+    "fall-guys-ultimate-knockout": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/1fbfa92495d30d20aa39fd57cee4bf0a.png",
+      "releaseYear": 2020
     },
     "forager": {
       "steamAppId": 751780,
