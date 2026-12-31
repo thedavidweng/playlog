@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:21:44.800Z",
+  "updatedAt": "2026-12-31T22:37:22.462Z",
   "games": {
     "007-first-light": {
       "titleEn": "007 First Light"
@@ -3379,7 +3379,8 @@
       "titleEn": "Death and Taxes Demo",
       "steamAppId": 1166300,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1166300/library_600x900_2x.jpg?t=1727614195",
-      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1166300/header.jpg?t=1727614195"
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1166300/header.jpg?t=1727614195",
+      "titleZh": "死亡与税赋 Demo"
     },
     "death-coming": {
       "titleEn": "Death Coming"
@@ -3648,7 +3649,9 @@
     },
     "deus-ex-2-invisible-war": {
       "titleEn": "Deus Ex 2: Invisible War",
-      "titleZh": "杀出重围2"
+      "titleZh": "杀出重围2",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/ea0df668251fcba4d0d44bf6bdd45d85.png",
+      "releaseYear": 2015
     },
     "deus-ex-human-revolution": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/6e3262beb24c53ca2e4d7bc4b378fa8a.png",
@@ -3658,7 +3661,9 @@
     },
     "deus-ex-human-revolution-directors-cut": {
       "titleEn": "Deus Ex: Human Revolution - Director's Cut",
-      "titleZh": "杀出重围：人类革命"
+      "titleZh": "杀出重围：人类革命",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/9799d486733c19e847204b60c44ea7e7.png",
+      "releaseYear": 2013
     },
     "deus-ex-invisible-war": {
       "titleEn": "Deus Ex: Invisible War",
@@ -3666,7 +3671,10 @@
     },
     "deus-ex-mankind-divided": {
       "titleEn": "Deus Ex: Mankind Divided",
-      "titleZh": "杀出重围：人类分裂"
+      "titleZh": "杀出重围：人类分裂",
+      "steamAppId": 337000,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/library_600x900_2x.jpg?t=1780670420",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/39cf848b5d93541865bdf81e1f415cc615de5d80/header.jpg?t=1780670420"
     },
     "devil-may-cry-2": {
       "titleEn": "Devil May Cry 2",
@@ -3692,17 +3700,24 @@
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1274570/bb90f9fa36e4c35a5f28cdc38cf75b3eb5c39032/header.jpg?t=1765533474"
     },
     "dex": {
-      "titleEn": "Dex"
+      "titleEn": "Dex",
+      "steamAppId": 269650,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/269650/library_600x900_2x.jpg?t=1637152112",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/269650/header.jpg?t=1637152112"
     },
     "dex-demo": {
-      "titleEn": "Dex Demo"
+      "titleEn": "Dex Demo",
+      "steamAppId": 542810,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/542810/portrait.png?t=1509186373",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/542810/header.jpg?t=1509186373"
     },
     "dexter-stardust-adventures-in-outer-space": {
       "titleEn": "Dexter Stardust: Adventures in Outer Space"
     },
     "diablo-iii-eternal-collection": {
       "titleEn": "Diablo III: Eternal Collection",
-      "titleZh": "暗黑破坏神3"
+      "titleZh": "暗黑破坏神3",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/0cd1f7b24ff9ab56980652a197357732.png"
     },
     "diabotical": {
       "titleEn": "Diabotical"
@@ -3716,10 +3731,14 @@
       "titleZh": "数码暴龙机 携带版"
     },
     "dink-smallwood-hd": {
-      "titleEn": "Dink Smallwood HD"
+      "titleEn": "Dink Smallwood HD",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/03fc42929327f24cb152415cbe7aadc8.png"
     },
     "dins-legacy-demo": {
-      "titleEn": "Din's Legacy Demo"
+      "titleEn": "Din's Legacy Demo",
+      "steamAppId": 1144190,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1144190/portrait.png?t=1566322920",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1144190/header.jpg?t=1566322920"
     },
     "dirt-5": {
       "titleEn": "DIRT 5",
@@ -3746,7 +3765,10 @@
     },
     "disaster-report-4-summer-memories-demo": {
       "titleEn": "Disaster Report 4: Summer Memories Demo",
-      "titleZh": "灾难报告4：夏日回忆"
+      "titleZh": "灾难报告4：夏日回忆",
+      "steamAppId": 1272310,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272310/library_600x900_2x.jpg?t=1732584002",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272310/header.jpg?t=1732584002"
     },
     "disco-elysium": {
       "titleEn": "Disco Elysium - The Final Cut",
@@ -3768,20 +3790,32 @@
     },
     "dishonored": {
       "titleEn": "Dishonored",
-      "titleZh": "神偷"
+      "titleZh": "神偷",
+      "steamAppId": 205100,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205100/library_600x900_2x.jpg?t=1789050056",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/205100/08e23dc25023aac81f2b40e35785e01de64dd171/header.jpg?t=1789050056"
     },
     "dishonored-2": {
       "titleEn": "Dishonored 2",
-      "titleZh": "神偷2"
+      "titleZh": "神偷2",
+      "steamAppId": 403640,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403640/library_600x900_2x.jpg?t=1750785918",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403640/header.jpg?t=1750785918"
     },
     "dishonored-death-of-the-outsider": {
       "titleEn": "Dishonored: Death of the Outsider"
     },
     "disjunction": {
-      "titleEn": "Disjunction"
+      "titleEn": "Disjunction",
+      "steamAppId": 979310,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979310/library_600x900_2x.jpg?t=1650620592",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/979310/header.jpg?t=1650620592"
     },
     "disjunction-demo": {
-      "titleEn": "Disjunction Demo"
+      "titleEn": "Disjunction Demo",
+      "steamAppId": 998870,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/998870/library_600x900_2x.jpg?t=1615461750",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/998870/header.jpg?t=1615461750"
     },
     "disney-pixar-cars": {
       "titleEn": "Disney•Pixar Cars",
@@ -3792,7 +3826,10 @@
       "titleZh": "瓦力"
     },
     "disney-speedstorm": {
-      "titleEn": "Disney Speedstorm"
+      "titleEn": "Disney Speedstorm",
+      "steamAppId": 1537830,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1537830/library_600x900_2x.jpg?t=1796759570",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1537830/header.jpg?t=1796759570"
     },
     "dispatch": {
       "steamAppId": 2592160,
@@ -3810,7 +3847,9 @@
       "titleZh": "最终幻想：纷争"
     },
     "distraint": {
-      "titleEn": "DISTRAINT"
+      "titleEn": "DISTRAINT",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/9e61b8c53dd6201d0a9216fd9c341eb8.jpg",
+      "releaseYear": 2015
     },
     "divide-by-sheep": {
       "titleEn": "Divide By Sheep",
@@ -3885,7 +3924,9 @@
     },
     "doom-2016": {
       "titleEn": "DOOM",
-      "titleZh": "毁灭战士"
+      "titleZh": "毁灭战士",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/6a58c0b77af4d8e8cf5364b56bbe56b9.png",
+      "releaseYear": 2016
     },
     "doom-3": {
       "titleEn": "DOOM 3",
@@ -3923,7 +3964,9 @@
     },
     "doom-i-enhanced": {
       "titleEn": "DOOM I Enhanced",
-      "titleZh": "毁灭战士"
+      "titleZh": "毁灭战士",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2b4a31d8f333db874891affd5ca41593.png",
+      "releaseYear": 1994
     },
     "doom-ii": {
       "titleEn": "DOOM II",
@@ -3933,11 +3976,15 @@
     },
     "doom-ii-enhanced": {
       "titleEn": "DOOM II Enhanced",
-      "titleZh": "毁灭战士2"
+      "titleZh": "毁灭战士2",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2b4a31d8f333db874891affd5ca41593.png",
+      "releaseYear": 1994
     },
     "doom-ii-master-levels": {
       "titleEn": "DOOM II + Master Levels",
-      "titleZh": "毁灭战士2"
+      "titleZh": "毁灭战士2",
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/468a6110e2c79e3329df7dcbc5be02ed.png",
+      "releaseYear": 1995
     },
     "doomblade": {
       "titleEn": "DOOMBLADE"
