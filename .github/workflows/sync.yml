@@ -27,26 +27,38 @@ jobs:
 
       - run: bun install --frozen-lockfile
 
-      - name: Run automated connectors via bws
+      - name: Run automated connectors
         id: sync
         env:
           BWS_ACCESS_TOKEN: ${{ secrets.BWS_ACCESS_TOKEN }}
           BWS_PROJECT_ID: ${{ vars.BWS_PROJECT_ID }}
+          PLAYLOG_GH_SECRETS_TOKEN: ${{ secrets.PLAYLOG_GH_SECRETS_TOKEN }}
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+          STEAM_ACCOUNT_MAP_JSON: ${{ secrets.STEAM_ACCOUNT_MAP_JSON }}
+          STEAM_FAMILY_REFRESH_TOKEN: ${{ secrets.STEAM_FAMILY_REFRESH_TOKEN }}
+          OPENXBL_API_KEY: ${{ secrets.OPENXBL_API_KEY }}
+          PSN_AUTH_JSON: ${{ secrets.PSN_AUTH_JSON }}
+          EPIC_LEGENDARY_ACCOUNTS_JSON: ${{ secrets.EPIC_LEGENDARY_ACCOUNTS_JSON }}
+          GOG_REFRESH_TOKEN: ${{ secrets.GOG_REFRESH_TOKEN }}
+          AMAZON_NILE_USER_JSON: ${{ secrets.AMAZON_NILE_USER_JSON }}
+          NINTENDO_PARENTAL_SESSION_TOKEN: ${{ secrets.NINTENDO_PARENTAL_SESSION_TOKEN }}
+          RETROACHIEVEMENTS_API_KEY: ${{ secrets.RETROACHIEVEMENTS_API_KEY }}
+          RETROACHIEVEMENTS_USERNAME: ${{ secrets.RETROACHIEVEMENTS_USERNAME }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          STEAMGRIDDB_API_KEY: ${{ secrets.STEAMGRIDDB_API_KEY }}
         run: |
-          if [ -z "${BWS_ACCESS_TOKEN}" ]; then
-            echo "BWS_ACCESS_TOKEN is not configured yet; running metadata sync only."
-            bun run cli sync metadata --limit 30
-            exit 0
-          fi
-
-          BWS_ARGS=()
-          if [ -n "${BWS_PROJECT_ID}" ]; then
-            BWS_ARGS=(--project-id "${BWS_PROJECT_ID}")
-          fi
-
           set +e
-          mise x uv@latest bitwarden-secrets-manager@latest 'github:imLinguin/nile[bin=nile]@1.2.0' -- \
-            bws run "${BWS_ARGS[@]}" -- bun run cli sync all --limit 30
+          if [ -n "${BWS_ACCESS_TOKEN}" ]; then
+            BWS_ARGS=()
+            if [ -n "${BWS_PROJECT_ID}" ]; then
+              BWS_ARGS=(--project-id "${BWS_PROJECT_ID}")
+            fi
+            mise x uv@latest bitwarden-secrets-manager@latest 'github:imLinguin/nile[bin=nile]@1.2.0' -- \
+              bws run "${BWS_ARGS[@]}" -- bun run cli sync all --limit 30
+          else
+            mise x uv@latest 'github:imLinguin/nile[bin=nile]@1.2.0' -- \
+              bun run cli sync all --limit 30
+          fi
           SYNC_EXIT=$?
           set -e
           echo "sync_exit=${SYNC_EXIT}" >> "${GITHUB_OUTPUT}"
