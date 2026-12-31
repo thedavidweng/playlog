@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test'
-import { mkdtemp, rm } from 'node:fs/promises'
+import { mkdir, mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
@@ -322,5 +322,40 @@ describe('CSV backup exports', () => {
     )
     expect(switchOnly).toContain('Hades,哈迪斯,Nintendo Switch,Switch-JP,physical,Completed')
     expect(switchOnly).not.toContain('Steam-CN')
+  })
+
+  test('curated copyOverrides replace source ownership without duplicating copies', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'playlog-override-'))
+    try {
+      await mkdir(join(dir, 'sources'), { recursive: true })
+      await mkdir(join(dir, 'curated'), { recursive: true })
+      await Bun.write(
+        join(dir, 'sources/nintendo-switch.json'),
+        JSON.stringify({
+          source: 'nintendo-switch',
+          syncedAt: '2026-01-01T00:00:00Z',
+          syncMode: 'ci',
+          items: [
+            {
+              title: 'Donkey Kong Bananza',
+              platform: 'nintendo-switch',
+              account: 'Switch-JP',
+              ownership: 'owned',
+            },
+          ],
+        }),
+      )
+      await Bun.write(
+        join(dir, 'curated/games.yaml'),
+        'games:\n  donkey-kong-bananza:\n    copyOverrides:\n      - platform: nintendo-switch\n        ownership: physical\n',
+      )
+      const { catalog } = await buildCatalog(dir)
+      const dk = catalog.games.find((g) => g.slug === 'donkey-kong-bananza')
+      expect(dk).toBeDefined()
+      expect(dk?.copies.length).toBe(1)
+      expect(dk?.primaryOwnership).toBe('physical')
+    } finally {
+      await rm(dir, { recursive: true, force: true })
+    }
   })
 })
