@@ -18,6 +18,8 @@ export const PLATFORMS = [
   'amazon-luna',
   'ea',
   'ubisoft',
+  'meta-quest',
+  'ios',
   'other',
 ] as const
 

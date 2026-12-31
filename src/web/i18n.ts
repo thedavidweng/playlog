@@ -65,6 +65,8 @@ export const PLATFORM_LABELS: Record<Lang, Record<Platform, string>> = {
     'amazon-luna': 'Luna',
     ea: 'EA',
     ubisoft: 'Ubisoft',
+    'meta-quest': 'Meta Quest',
+    ios: 'iOS',
     other: 'Other',
   },
   zh: {
@@ -87,6 +89,8 @@ export const PLATFORM_LABELS: Record<Lang, Record<Platform, string>> = {
     'amazon-luna': 'Luna',
     ea: 'EA',
     ubisoft: '育碧',
+    'meta-quest': 'Meta Quest',
+    ios: 'iOS',
     other: '其他',
   },
 }

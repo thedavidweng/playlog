@@ -73,3 +73,129 @@ games:
         platform: nintendo-switch
         account: Switch-Physical
         ownership: physical
+  beat-saber:
+    manualCopies:
+      - title: "Beat Saber"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  pistol-whip:
+    manualCopies:
+      - title: "Pistol Whip"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  red-matter:
+    manualCopies:
+      - title: "Red Matter"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  red-matter-2:
+    manualCopies:
+      - title: "Red Matter 2"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  dungeons-of-eternity:
+    manualCopies:
+      - title: "Dungeons of Eternity"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  eleven-table-tennis:
+    manualCopies:
+      - title: "Eleven Table Tennis"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  ghosts-of-tabor:
+    manualCopies:
+      - title: "Ghosts of Tabor"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  job-simulator:
+    manualCopies:
+      - title: "Job Simulator"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  population-one:
+    manualCopies:
+      - title: "POPULATION: ONE"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: free_claim
+  gorilla-tag-and-population-one:
+    manualCopies:
+      - title: "Gorilla Tag & Population One"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: free_claim
+  human-fall-flat-vr:
+    manualCopies:
+      - title: "Human: Fall Flat VR"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  the-thrill-of-the-fight-vr-boxing:
+    manualCopies:
+      - title: "The Thrill of the Fight - VR Boxing"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  walk-the-plank-vr:
+    manualCopies:
+      - title: "Walk The Plank VR"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  elven-assassin:
+    manualCopies:
+      - title: "Elven Assassin"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  cooking-clash:
+    manualCopies:
+      - title: "Cooking Clash"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: owned
+  meta-horizon-worlds:
+    manualCopies:
+      - title: "Meta Horizon Worlds"
+        platform: meta-quest
+        account: Meta Quest
+        ownership: free_claim
+  brawl-stars:
+    manualCopies:
+      - title: "Brawl Stars"
+        platform: ios
+        account: iOS
+        ownership: free_claim
+  crossy-road:
+    manualCopies:
+      - title: "Crossy Road"
+        platform: ios
+        account: iOS
+        ownership: free_claim
+  combat-master-mobile:
+    manualCopies:
+      - title: "Combat Master Mobile"
+        platform: ios
+        account: iOS
+        ownership: free_claim
+  game-for-peace:
+    manualCopies:
+      - title: "Game for Peace"
+        platform: ios
+        account: iOS
+        ownership: free_claim
+  high-energy-heroes:
+    manualCopies:
+      - title: "High Energy Heroes"
+        platform: ios
+        account: iOS
+        ownership: free_claim
