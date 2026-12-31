@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:35:40.363Z",
+  "updatedAt": "2026-12-31T10:54:02.378Z",
   "games": {
     "a-way-out": {
       "steamAppId": 1222700,
@@ -449,6 +449,10 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f77216877e47dc6b39283028047f0122.png",
       "releaseYear": 2012
     },
+    "i-wanna-be-the-guy": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/39a513fefbb3ab2a6eec88e877a71820.png",
+      "releaseYear": 2007
+    },
     "it-takes-two": {
       "steamAppId": 1426210,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/library_600x900.jpg",
@@ -463,9 +467,17 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/811bcb76c51d4010e61e4662c1b69e33.png",
       "releaseYear": 2009
     },
+    "kinect-sports-rivals": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/6f7e4967e171655e9f1412779f43f599.png"
+    },
     "kirbys-dream-buffet": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/3866a1c0c762230d56d7cb9d746a3710.jpg",
       "releaseYear": 2022
+    },
+    "l-a-noire": {
+      "steamAppId": 110800,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/110800/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/110800/header.jpg"
     },
     "lego-fortnite-odyssey": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1d301432c58efe7f101cad3c04281bd9.png",
@@ -490,6 +502,10 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f09a201b4e265d204352b00b8b174b15.png",
       "releaseYear": 2019
     },
+    "mafia-definitive-edition-for-xbox-one": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/edf9ea91fabfb986033870a6c317a7c4.png",
+      "releaseYear": 2020
+    },
     "mario-kart-world": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c2526ac91cf2dba8f8b1b58935c7597c.png",
       "releaseYear": 2025
@@ -506,9 +522,21 @@
     "meta-horizon-worlds": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/94d5dc6087f9fee4d47ed1b178e2b9a4.png"
     },
+    "metal-gear-rising-revengeance": {
+      "steamAppId": 235460,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/235460/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/235460/header.jpg"
+    },
+    "microsoft-solitaire-collection": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/3e1c3ef46aaa8b57458d2df424f99f1e.png"
+    },
     "midnight-club-los-angeles": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/39df89088e26527b6113a1bb247ba69a.png",
       "releaseYear": 2008
+    },
+    "minecraft": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/a73027901f88055aaa0fd1a9e25d36c7.png",
+      "releaseYear": 2011
     },
     "minecraft-bedrock": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/2599183eebce2dae92d1347b39cb2d63.png",
@@ -518,6 +546,14 @@
       "steamAppId": 1672970,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672970/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672970/header.jpg"
+    },
+    "minecraft-launcher": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/5f3fcb29f750d4489f5a235f1a0dfadc.png",
+      "releaseYear": 2021
+    },
+    "minecraft-preview-for-windows": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/07b2b4fe3807556cf4062b03d58f52e2.png",
+      "releaseYear": 2022
     },
     "mirrors-edge": {
       "steamAppId": 17410,
@@ -529,10 +565,32 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2582320/header.jpg"
     },
+    "modern-combat-5-blackout": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/bd935b81fd4d6136c79746351f232c92.jpg",
+      "releaseYear": 2018
+    },
+    "modern-combat-versus": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/67c639d37d8085672cbcb916589879f9.jpg",
+      "releaseYear": 2017
+    },
     "moving-out-2": {
       "steamAppId": 1641700,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1641700/library_600x900.jpg",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1641700/header.jpg"
+    },
+    "my-friend-peppa-pig": {
+      "steamAppId": 1635590,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1635590/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1635590/header.jpg"
+    },
+    "naraka-bladepoint": {
+      "steamAppId": 1203220,
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203220/library_600x900.jpg",
+      "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203220/header.jpg"
+    },
+    "nba-2k17": {
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2e9c2ccfb88118f795ec1bff5d1a9ee1.png",
+      "releaseYear": 2016
     },
     "need-for-speed-heat": {
       "steamAppId": 1222680,
