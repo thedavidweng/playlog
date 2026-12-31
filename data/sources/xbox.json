@@ -4,258 +4,10 @@
   "syncMode": "ci",
   "items": [
     {
-      "title": "A Way Out",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "869175187",
-      "lastPlayedAt": "2024-06-09"
-    },
-    {
-      "title": "ACE COMBAT 6",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1313671121",
-      "lastPlayedAt": "2025-11-25"
-    },
-    {
-      "title": "ACE COMBAT™ 7: SKIES UNKNOWN",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "300763685",
-      "lastPlayedAt": "2024-01-04"
-    },
-    {
-      "title": "Aimlabs",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2038330799",
-      "lastPlayedAt": "2024-07-19"
-    },
-    {
-      "title": "Alice: Madness Returns",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1161890070",
-      "lastPlayedAt": "2025-10-01"
-    },
-    {
-      "title": "Another Crab's Treasure",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1682965706",
-      "lastPlayedAt": "2024-05-29"
-    },
-    {
-      "title": "Apex Legends™",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1628516715",
-      "lastPlayedAt": "2024-01-07"
-    },
-    {
-      "title": "ARC Raiders - Server Slam",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1908300140",
-      "lastPlayedAt": "2025-10-18"
-    },
-    {
-      "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "lastPlayedAt": "2026-09-30",
-      "externalId": "1976275779"
-    },
-    {
-      "title": "Asphalt 8: Airborne",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1195776861",
-      "lastPlayedAt": "2018-09-12"
-    },
-    {
       "title": "Asphalt Legends",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Asphalt Xtreme",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1868699320",
-      "lastPlayedAt": "2017-07-07"
-    },
-    {
-      "title": "Assassin's Creed II",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2120478476",
-      "lastPlayedAt": "2022-07-20"
-    },
-    {
-      "title": "Assassin's Creed IV: Black Flag",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1895943310",
-      "lastPlayedAt": "2020-11-27"
-    },
-    {
-      "title": "Assassin's Creed Rogue",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2129671989",
-      "lastPlayedAt": "2016-09-18"
-    },
-    {
-      "title": "Assassin's Creed Syndicate",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1666630298",
-      "lastPlayedAt": "2016-10-23"
-    },
-    {
-      "title": "Assassin's Creed Unity",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1888419990",
-      "lastPlayedAt": "2023-12-18"
-    },
-    {
-      "title": "Assassin's Creed Unity® Companion",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1858676077",
-      "lastPlayedAt": "2017-07-19"
-    },
-    {
-      "title": "Assassin's Creed Valhalla",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1728105232",
-      "lastPlayedAt": "2024-05-30"
-    },
-    {
-      "title": "Assassin's Creed: Brotherhood",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1722166166",
-      "lastPlayedAt": "2022-07-20"
-    },
-    {
-      "title": "Assassin's Creed: Revelations",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1949281027",
-      "lastPlayedAt": "2022-07-20"
-    },
-    {
-      "title": "Assassin's Creed® Mirage",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1975500769",
-      "lastPlayedAt": "2024-06-06"
-    },
-    {
-      "title": "Atomic Heart",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1628688048",
-      "lastPlayedAt": "2023-12-29"
-    },
-    {
-      "title": "Avatar: Frontiers of Pandora™",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "lastPlayedAt": "2026-10-04",
-      "externalId": "1682363458"
-    },
-    {
-      "title": "Batman: Arkham City",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1637834869",
-      "lastPlayedAt": "2017-07-08"
-    },
-    {
-      "title": "BattleBit Remastered",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1938704787",
-      "lastPlayedAt": "2023-12-02"
-    },
-    {
-      "title": "BattleBlock Theater",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2064723124",
-      "lastPlayedAt": "2017-08-04"
-    },
-    {
-      "title": "Battlefield 1",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2040962988",
-      "lastPlayedAt": "2020-03-19"
-    },
-    {
-      "title": "Battlefield 3™",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1683225567",
-      "lastPlayedAt": "2024-07-13"
-    },
-    {
-      "title": "Battlefield 4",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1738186740",
-      "lastPlayedAt": "2016-11-06"
-    },
-    {
-      "title": "Battlefield V",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "256364670",
-      "lastPlayedAt": "2023-12-19"
-    },
-    {
-      "title": "Battlefield™ Hardline",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "301917535",
-      "lastPlayedAt": "2025-06-14"
     },
     {
       "title": "Battlefield™",
@@ -264,54 +16,6 @@
       "ownership": "owned",
       "externalId": "1840884885",
       "lastPlayedAt": "2025-11-10"
-    },
-    {
-      "title": "Blitz Brigade",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2024675557",
-      "lastPlayedAt": "2016-09-11"
-    },
-    {
-      "title": "Borderlands 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1611681745",
-      "lastPlayedAt": "2022-05-05"
-    },
-    {
-      "title": "Borderlands: The Pre-Sequel",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2118421038",
-      "lastPlayedAt": "2022-04-02"
-    },
-    {
-      "title": "Broforce",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1914086330",
-      "lastPlayedAt": "2026-06-17"
-    },
-    {
-      "title": "Call of Duty 4: Modern Warfare",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1635550049",
-      "lastPlayedAt": "2026-05-25"
-    },
-    {
-      "title": "Call of Duty: Vanguard",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1900407842",
-      "lastPlayedAt": "2022-04-02"
     },
     {
       "title": "Call of Duty®: Black Ops Cold War - Xbox Series X|S",
@@ -328,22 +32,6 @@
       "ownership": "owned"
     },
     {
-      "title": "Call of Duty®: Infinite Warfare",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "796798669",
-      "lastPlayedAt": "2024-07-01"
-    },
-    {
-      "title": "Call of Duty®: Modern Warfare® 4 - Beta",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1680003655",
-      "lastPlayedAt": "2026-08-29"
-    },
-    {
       "title": "Call of Duty®: Modern Warfare® II",
       "platform": "xbox",
       "account": "David-Main",
@@ -356,22 +44,6 @@
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Call of Duty®: Modern Warfare®",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1787008472",
-      "lastPlayedAt": "2024-06-17"
-    },
-    {
-      "title": "Call of Duty®: WWII",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "lastPlayedAt": "2026-10-22",
-      "externalId": "545844082"
     },
     {
       "title": "Call of Duty®",
@@ -388,36 +60,12 @@
       "ownership": "owned"
     },
     {
-      "title": "Counter-Strike: Global Offensive",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1701961169",
-      "lastPlayedAt": "2021-03-26"
-    },
-    {
       "title": "Crackdown",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned",
       "externalId": "1297287132",
       "lastPlayedAt": "2025-10-21"
-    },
-    {
-      "title": "Crysis 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1755006572",
-      "lastPlayedAt": "2016-09-15"
-    },
-    {
-      "title": "Crysis",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1687064270",
-      "lastPlayedAt": "2017-08-15"
     },
     {
       "title": "Cyberpunk 2077",
@@ -428,38 +76,6 @@
       "lastPlayedAt": "2025-10-01"
     },
     {
-      "title": "Dance Central Spotlight",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "694107204",
-      "lastPlayedAt": "2020-12-10"
-    },
-    {
-      "title": "Dante's Inferno™",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1161889999",
-      "lastPlayedAt": "2025-10-19"
-    },
-    {
-      "title": "Dark Souls III",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1648978890",
-      "lastPlayedAt": "2017-08-25"
-    },
-    {
-      "title": "Dead Space",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2056593009",
-      "lastPlayedAt": "2021-02-18"
-    },
-    {
       "title": "Delta Force",
       "platform": "xbox",
       "account": "David-Main",
@@ -468,88 +84,16 @@
       "lastPlayedAt": "2026-01-01"
     },
     {
-      "title": "Despicable Me: Minion Rush",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1620101729",
-      "lastPlayedAt": "2016-09-11"
-    },
-    {
-      "title": "Destiny 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1762047744",
-      "lastPlayedAt": "2020-01-16"
-    },
-    {
-      "title": "Destiny",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "247546985",
-      "lastPlayedAt": "2024-07-07"
-    },
-    {
-      "title": "Destroy All Humans!",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "106901580",
-      "lastPlayedAt": "2024-01-13"
-    },
-    {
-      "title": "Deus Ex: Human Revolution",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1820987797",
-      "lastPlayedAt": "2016-09-24"
-    },
-    {
       "title": "Disney Speedstorm",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
     },
     {
-      "title": "DOOM + DOOM II",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1714795112",
-      "lastPlayedAt": "2025-01-30"
-    },
-    {
-      "title": "DOOM",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2100192686",
-      "lastPlayedAt": "2018-10-23"
-    },
-    {
       "title": "Doritos Crash Course",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Dying Light",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1664288261",
-      "lastPlayedAt": "2021-06-28"
-    },
-    {
-      "title": "DYNASTY WARRIORS: ORIGINS Demo",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2109921570",
-      "lastPlayedAt": "2025-09-24"
     },
     {
       "title": "Enlisted Xbox One",
@@ -564,130 +108,10 @@
       "ownership": "owned"
     },
     {
-      "title": "Euro Truck Simulator 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1914928042",
-      "lastPlayedAt": "2017-11-26"
-    },
-    {
-      "title": "F.E.A.R. 3",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1708769222",
-      "lastPlayedAt": "2016-09-22"
-    },
-    {
-      "title": "Fall Guys: Ultimate Knockout",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1619218235",
-      "lastPlayedAt": "2021-08-20"
-    },
-    {
-      "title": "Fall Guys",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2013614379",
-      "lastPlayedAt": "2026-07-21"
-    },
-    {
-      "title": "Fallout 4",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1621796646",
-      "lastPlayedAt": "2016-09-26"
-    },
-    {
       "title": "Fallout 76",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Fallout Shelter",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2142027917",
-      "lastPlayedAt": "2022-04-05"
-    },
-    {
-      "title": "Far Cry 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2055059989",
-      "lastPlayedAt": "2020-11-07"
-    },
-    {
-      "title": "Far Cry 3: Blood Dragon",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1847502223",
-      "lastPlayedAt": "2021-02-10"
-    },
-    {
-      "title": "Far Cry Primal",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2137495393",
-      "lastPlayedAt": "2021-07-29"
-    },
-    {
-      "title": "FIFA 17",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2089711717",
-      "lastPlayedAt": "2017-08-07"
-    },
-    {
-      "title": "Flappy Bird Classical",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1822953493",
-      "lastPlayedAt": "2020-05-04"
-    },
-    {
-      "title": "Flappy Bird",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1778095902",
-      "lastPlayedAt": "2020-05-04"
-    },
-    {
-      "title": "Flappy Frog",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1792158880",
-      "lastPlayedAt": "2025-10-24"
-    },
-    {
-      "title": "For Honor",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1610819540",
-      "lastPlayedAt": "2018-02-13"
-    },
-    {
-      "title": "Forager",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1684370682",
-      "lastPlayedAt": "2020-01-16"
     },
     {
       "title": "Fortnite",
@@ -698,180 +122,12 @@
       "lastPlayedAt": "2026-08-13"
     },
     {
-      "title": "Forza Horizon 4 Demo",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2084133512",
-      "lastPlayedAt": "2018-10-03"
-    },
-    {
-      "title": "Forza Horizon 4",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1985701699",
-      "lastPlayedAt": "2022-12-26"
-    },
-    {
-      "title": "Forza Motorsport 6: Apex",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "981972052",
-      "lastPlayedAt": "2018-07-24"
-    },
-    {
-      "title": "Forza Street",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1720533230",
-      "lastPlayedAt": "2021-03-13"
-    },
-    {
-      "title": "Gangstar New Orleans",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2145115359",
-      "lastPlayedAt": "2017-07-07"
-    },
-    {
-      "title": "Garry's Mod",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1703613380",
-      "lastPlayedAt": "2020-08-02"
-    },
-    {
-      "title": "Gears of War 4",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "552499398",
-      "lastPlayedAt": "2022-08-01"
-    },
-    {
       "title": "Genshin Impact",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned",
       "externalId": "1962957406",
       "lastPlayedAt": "2023-02-21"
-    },
-    {
-      "title": "Ghostrunner",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1933896543",
-      "lastPlayedAt": "2022-04-02"
-    },
-    {
-      "title": "GoldenEye 007",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1766089184",
-      "lastPlayedAt": "2024-01-03"
-    },
-    {
-      "title": "Grand Theft Auto III",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1744884988",
-      "lastPlayedAt": "2023-12-18"
-    },
-    {
-      "title": "Grand Theft Auto IV",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1759230317",
-      "lastPlayedAt": "2016-10-19"
-    },
-    {
-      "title": "Grand Theft Auto Online (Xbox Series X|S)",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "lastPlayedAt": "2026-12-10",
-      "externalId": "1778348973"
-    },
-    {
-      "title": "Grand Theft Auto V",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1862446374",
-      "lastPlayedAt": "2022-08-01"
-    },
-    {
-      "title": "Grand Theft Auto: San Andreas",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2142392202",
-      "lastPlayedAt": "2022-05-12"
-    },
-    {
-      "title": "Grand Theft Auto: Vice City",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1683566198",
-      "lastPlayedAt": "2022-05-12"
-    },
-    {
-      "title": "GRID 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1836790356",
-      "lastPlayedAt": "2020-04-04"
-    },
-    {
-      "title": "GT Racing 2: The Real Car Experience",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2139862020",
-      "lastPlayedAt": "2020-08-07"
-    },
-    {
-      "title": "Half-Life 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2070746417",
-      "lastPlayedAt": "2018-05-27"
-    },
-    {
-      "title": "Half-Life",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1773427894",
-      "lastPlayedAt": "2026-05-29"
-    },
-    {
-      "title": "Halo 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1850529939",
-      "lastPlayedAt": "2017-07-16"
-    },
-    {
-      "title": "Halo 5: Guardians",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "219630713",
-      "lastPlayedAt": "2026-08-22"
     },
     {
       "title": "Halo Infinite",
@@ -882,98 +138,10 @@
       "lastPlayedAt": "2024-05-27"
     },
     {
-      "title": "Halo: Campaign Evolved",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2082978535",
-      "lastPlayedAt": "2026-08-21"
-    },
-    {
-      "title": "Halo: The Master Chief Collection",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1144039928",
-      "lastPlayedAt": "2025-10-24"
-    },
-    {
-      "title": "Hellblade: Senua's Sacrifice",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1785862913",
-      "lastPlayedAt": "2023-12-04"
-    },
-    {
-      "title": "Hi-Fi RUSH",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1993022209",
-      "lastPlayedAt": "2024-01-02"
-    },
-    {
-      "title": "High On Life",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1874191487",
-      "lastPlayedAt": "2024-06-17"
-    },
-    {
-      "title": "Hitman 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1738221389",
-      "lastPlayedAt": "2021-03-26"
-    },
-    {
       "title": "HITMAN 3",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Hitman",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2058293585",
-      "lastPlayedAt": "2018-10-31"
-    },
-    {
-      "title": "Hogwarts Legacy",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1693340366",
-      "lastPlayedAt": "2024-02-13"
-    },
-    {
-      "title": "Hotline Miami 2: Wrong Number",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1811727594",
-      "lastPlayedAt": "2017-12-09"
-    },
-    {
-      "title": "I Am Alive",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1613934461",
-      "lastPlayedAt": "2021-02-15"
-    },
-    {
-      "title": "I Wanna Be The Guy",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1819593944",
-      "lastPlayedAt": "2021-07-26"
     },
     {
       "title": "Idle Champions of the Forgotten Realms",
@@ -990,50 +158,10 @@
       "lastPlayedAt": "2025-08-31"
     },
     {
-      "title": "Just Cause 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1819120761",
-      "lastPlayedAt": "2017-07-25"
-    },
-    {
-      "title": "Just Cause 3",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1737196777",
-      "lastPlayedAt": "2020-11-29"
-    },
-    {
       "title": "Killer Instinct",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Kinect Sports Rivals",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1840996916",
-      "lastPlayedAt": "2020-12-10"
-    },
-    {
-      "title": "L.A. Noire",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "lastPlayedAt": "2026-12-16",
-      "externalId": "504518218"
-    },
-    {
-      "title": "Left 4 Dead 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1643113131",
-      "lastPlayedAt": "2021-08-13"
     },
     {
       "title": "Life is Strange 2 - Episode 1",
@@ -1048,38 +176,6 @@
       "ownership": "owned"
     },
     {
-      "title": "Like a Dragon Gaiden: The Man Who Erased His Name",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1655517847",
-      "lastPlayedAt": "2024-01-01"
-    },
-    {
-      "title": "Love is all around (Demo)",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1919266957",
-      "lastPlayedAt": "2025-05-10"
-    },
-    {
-      "title": "Mafia II",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1806411705",
-      "lastPlayedAt": "2016-11-05"
-    },
-    {
-      "title": "Mafia: Definitive Edition for XBOX One",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1720075101",
-      "lastPlayedAt": "2024-10-18"
-    },
-    {
       "title": "Marvel Rivals",
       "platform": "xbox",
       "account": "David-Main",
@@ -1088,58 +184,10 @@
       "externalId": "1794906646"
     },
     {
-      "title": "Marvel's Guardians of the Galaxy",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "lastPlayedAt": "2026-12-17",
-      "externalId": "1923279922"
-    },
-    {
-      "title": "MCLA: Complete",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1414793208",
-      "lastPlayedAt": "2026-01-01"
-    },
-    {
       "title": "Metaball",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "METAL GEAR RISING: REVENGEANCE",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1263405066",
-      "lastPlayedAt": "2025-10-19"
-    },
-    {
-      "title": "Metal Gear Solid V: Ground Zeroes",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2065318711",
-      "lastPlayedAt": "2022-04-02"
-    },
-    {
-      "title": "Metal Gear Solid V: The Phantom Pain",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1672840140",
-      "lastPlayedAt": "2022-04-02"
-    },
-    {
-      "title": "Microsoft Solitaire Collection",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "85494077",
-      "lastPlayedAt": "2020-11-30"
     },
     {
       "title": "Midnight Club: Los Angeles Complete",
@@ -1148,178 +196,10 @@
       "ownership": "owned"
     },
     {
-      "title": "Minecraft Dungeons",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "lastPlayedAt": "2026-09-15",
-      "externalId": "1739375565"
-    },
-    {
-      "title": "Minecraft for Android",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1739947436",
-      "lastPlayedAt": "2022-02-28"
-    },
-    {
-      "title": "Minecraft for iOS",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1810924247",
-      "lastPlayedAt": "2025-11-12"
-    },
-    {
-      "title": "Minecraft for Windows",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "896928775",
-      "lastPlayedAt": "2026-05-24"
-    },
-    {
-      "title": "Minecraft Launcher",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1794566092",
-      "lastPlayedAt": "2026-05-24"
-    },
-    {
       "title": "Minecraft Legends",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Minecraft Preview for Windows",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1904044383",
-      "lastPlayedAt": "2022-02-18"
-    },
-    {
-      "title": "Minecraft",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1791712750",
-      "lastPlayedAt": "2020-02-03"
-    },
-    {
-      "title": "Mirror's Edge Catalyst",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1976417196",
-      "lastPlayedAt": "2017-08-02"
-    },
-    {
-      "title": "Mirror's Edge™",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1976624926",
-      "lastPlayedAt": "2024-06-21"
-    },
-    {
-      "title": "Modern Combat 5: Blackout",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1195776867",
-      "lastPlayedAt": "2020-08-20"
-    },
-    {
-      "title": "Modern Combat Versus",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1695926090",
-      "lastPlayedAt": "2018-03-10"
-    },
-    {
-      "title": "MONSTER HUNTER: WORLD™",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "226054795",
-      "lastPlayedAt": "2025-06-14"
-    },
-    {
-      "title": "Moving Out 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1777116945",
-      "lastPlayedAt": "2026-08-23"
-    },
-    {
-      "title": "Muse Dash",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2046677233",
-      "lastPlayedAt": "2021-06-21"
-    },
-    {
-      "title": "My Friend Peppa Pig",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2037558339",
-      "lastPlayedAt": "2024-06-16"
-    },
-    {
-      "title": "NARAKA: BLADEPOINT",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1837410971",
-      "lastPlayedAt": "2022-06-25"
-    },
-    {
-      "title": "NBA 2K17",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1768076067",
-      "lastPlayedAt": "2023-04-23"
-    },
-    {
-      "title": "Need for Speed: Hot Pursuit",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1905610298",
-      "lastPlayedAt": "2022-04-02"
-    },
-    {
-      "title": "Need for Speed: Most Wanted",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1667403984",
-      "lastPlayedAt": "2021-06-21"
-    },
-    {
-      "title": "Need for Speed: The Run",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1665186181",
-      "lastPlayedAt": "2021-03-26"
-    },
-    {
-      "title": "Need for Speed™ Heat",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "491582364",
-      "lastPlayedAt": "2024-09-25"
     },
     {
       "title": "NieR:Automata™ BECOME AS GODS Edition",
@@ -1328,82 +208,10 @@
       "ownership": "owned"
     },
     {
-      "title": "Osu!",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2090060949",
-      "lastPlayedAt": "2021-06-21"
-    },
-    {
-      "title": "Outlast",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2082907150",
-      "lastPlayedAt": "2020-05-01"
-    },
-    {
-      "title": "Overcooked",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1826127088",
-      "lastPlayedAt": "2021-06-21"
-    },
-    {
-      "title": "Overcooked! 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "308654313",
-      "lastPlayedAt": "2025-02-24"
-    },
-    {
-      "title": "Overkill 3",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1313086305",
-      "lastPlayedAt": "2016-09-11"
-    },
-    {
-      "title": "Overwatch",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1635723607",
-      "lastPlayedAt": "2022-06-25"
-    },
-    {
-      "title": "Party Animals",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2093153073",
-      "lastPlayedAt": "2024-09-20"
-    },
-    {
-      "title": "Payday 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1619686086",
-      "lastPlayedAt": "2018-03-04"
-    },
-    {
       "title": "Persona 5 Royal",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Plants vs. Zombies",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1633667505",
-      "lastPlayedAt": "2023-12-31"
     },
     {
       "title": "Plants vs. Zombies™ Garden Warfare 2",
@@ -1412,46 +220,6 @@
       "ownership": "owned",
       "externalId": "728655825",
       "lastPlayedAt": "2025-06-04"
-    },
-    {
-      "title": "PlayerUnknown's Battlegrounds",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2014204696",
-      "lastPlayedAt": "2022-04-15"
-    },
-    {
-      "title": "Portal 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1745473085",
-      "lastPlayedAt": "2020-01-16"
-    },
-    {
-      "title": "Postal 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1729728627",
-      "lastPlayedAt": "2017-08-03"
-    },
-    {
-      "title": "Powerstar Golf",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1302301894",
-      "lastPlayedAt": "2020-12-10"
-    },
-    {
-      "title": "Prototype 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1904011994",
-      "lastPlayedAt": "2021-03-20"
     },
     {
       "title": "Red Dead Redemption 2",
@@ -1476,130 +244,10 @@
       "ownership": "owned"
     },
     {
-      "title": "Remnant: From the Ashes",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2024574200",
-      "lastPlayedAt": "2021-06-19"
-    },
-    {
-      "title": "Roblox - Not Supported",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2021110805",
-      "lastPlayedAt": "2022-06-25"
-    },
-    {
-      "title": "Rocket League®",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "558797228",
-      "lastPlayedAt": "2025-06-21"
-    },
-    {
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Windows Edition",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2005028938",
-      "lastPlayedAt": "2024-10-21"
-    },
-    {
-      "title": "Sifu",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1758202833",
-      "lastPlayedAt": "2025-05-15"
-    },
-    {
-      "title": "Six-Guns",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1679235665",
-      "lastPlayedAt": "2016-09-11"
-    },
-    {
-      "title": "skate.™ (Game Preview)",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2106683993",
-      "lastPlayedAt": "2025-10-01"
-    },
-    {
-      "title": "Skateboard Party 3 Lite ft. Greg Lutzka",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2121910325",
-      "lastPlayedAt": "2017-07-07"
-    },
-    {
-      "title": "Sleeping Dogs",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1893539434",
-      "lastPlayedAt": "2019-08-28"
-    },
-    {
-      "title": "Slime Rancher",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1770581199",
-      "lastPlayedAt": "2017-11-26"
-    },
-    {
-      "title": "Slither Snake.io",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1749285688",
-      "lastPlayedAt": "2016-09-10"
-    },
-    {
-      "title": "Slitterhead Demo",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1950703681",
-      "lastPlayedAt": "2025-06-21"
-    },
-    {
       "title": "SMITE",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Sniper Fury - Elite Gun Shooter",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1675040608",
-      "lastPlayedAt": "2016-09-11"
-    },
-    {
-      "title": "Spec Ops: The Line",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2085844997",
-      "lastPlayedAt": "2018-04-20"
-    },
-    {
-      "title": "Split Fiction",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1703229686",
-      "lastPlayedAt": "2025-08-01"
     },
     {
       "title": "SPLITGATE: Arena Reloaded",
@@ -1620,36 +268,12 @@
       "ownership": "owned"
     },
     {
-      "title": "Star Wars Outlaws - Free Demo",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1618733759",
-      "lastPlayedAt": "2025-09-05"
-    },
-    {
       "title": "STAR WARS™ Battlefront™ II",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned",
       "externalId": "2119274508",
       "lastPlayedAt": "2025-10-13"
-    },
-    {
-      "title": "STAR WARS™ Battlefront™",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1681220621",
-      "lastPlayedAt": "2025-10-19"
-    },
-    {
-      "title": "Starbound",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1626728884",
-      "lastPlayedAt": "2017-08-03"
     },
     {
       "title": "Stumble Guys",
@@ -1664,26 +288,10 @@
       "ownership": "owned"
     },
     {
-      "title": "Superliminal",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2081484036",
-      "lastPlayedAt": "2023-12-04"
-    },
-    {
       "title": "Tell Me Why",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "The Crew",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1627472183",
-      "lastPlayedAt": "2016-10-03"
     },
     {
       "title": "THE FINALS",
@@ -1700,30 +308,6 @@
       "ownership": "owned"
     },
     {
-      "title": "The Forest",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1813451571",
-      "lastPlayedAt": "2021-04-04"
-    },
-    {
-      "title": "The Lord of the Rings: Gollum™",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1648318214",
-      "lastPlayedAt": "2024-01-13"
-    },
-    {
-      "title": "The Saboteur",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1807176782",
-      "lastPlayedAt": "2018-04-01"
-    },
-    {
       "title": "The Walking Dead",
       "platform": "xbox",
       "account": "David-Main",
@@ -1736,90 +320,10 @@
       "ownership": "owned"
     },
     {
-      "title": "The Witcher 3: Wild Hunt",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1625658903",
-      "lastPlayedAt": "2017-07-07"
-    },
-    {
-      "title": "Titanfall® 2",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1694142872",
-      "lastPlayedAt": "2025-10-01"
-    },
-    {
-      "title": "Tom Clancy's Ghost Recon: Wildlands",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1973621852",
-      "lastPlayedAt": "2023-04-23"
-    },
-    {
-      "title": "Tom Clancy's Rainbow Six Siege",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2081130223",
-      "lastPlayedAt": "2024-01-02"
-    },
-    {
-      "title": "Undertale",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1763423970",
-      "lastPlayedAt": "2021-06-26"
-    },
-    {
-      "title": "Unpacking",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1880727250",
-      "lastPlayedAt": "2024-06-16"
-    },
-    {
-      "title": "Valorant",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1856764962",
-      "lastPlayedAt": "2023-12-18"
-    },
-    {
-      "title": "Vampire Survivors",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1695638358",
-      "lastPlayedAt": "2026-08-29"
-    },
-    {
       "title": "Vigor",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "VRChat",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1910475576",
-      "lastPlayedAt": "2022-04-16"
-    },
-    {
-      "title": "War Of Criminals - Mafia Killers",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1952083580",
-      "lastPlayedAt": "2020-07-06"
     },
     {
       "title": "War Thunder",
@@ -1842,34 +346,10 @@
       "lastPlayedAt": "2021-06-29"
     },
     {
-      "title": "Watch Dogs",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2077251758",
-      "lastPlayedAt": "2023-04-24"
-    },
-    {
-      "title": "We Love Katamari REROLL+ Royal Reverie",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1629004246",
-      "lastPlayedAt": "2024-11-01"
-    },
-    {
       "title": "Where Winds Meet",
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "Wolfenstein: The New Order",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1981403899",
-      "lastPlayedAt": "2024-06-17"
     },
     {
       "title": "Wolfenstein: The Old Blood",
@@ -1912,22 +392,6 @@
       "platform": "xbox",
       "account": "David-Main",
       "ownership": "owned"
-    },
-    {
-      "title": "XDefiant",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "2040239934",
-      "lastPlayedAt": "2024-12-24"
-    },
-    {
-      "title": "Yakuza 0",
-      "platform": "xbox",
-      "account": "David-Main",
-      "ownership": "subscription",
-      "externalId": "1953589006",
-      "lastPlayedAt": "2025-05-31"
     },
     {
       "title": "Zenless Zone Zero",

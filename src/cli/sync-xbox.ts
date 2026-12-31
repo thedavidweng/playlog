@@ -25,8 +25,6 @@ export async function syncXbox(dataDir: string): Promise<void> {
   if (!apiKey) {
     throw new Error('OPENXBL_API_KEY is required for Xbox CI sync')
   }
-  const account = process.env.XBOX_ACCOUNT_LABEL || 'David-Main'
-
   const res = await fetch('https://api.xbl.io/v2/player/titleHistory', {
     headers: {
       'X-Authorization': apiKey,
@@ -46,8 +44,11 @@ export async function syncXbox(dataDir: string): Promise<void> {
     ? (((await Bun.file(outPath).json()) as SourceSnapshot).items ?? [])
     : []
 
+  // OpenXBL titleHistory includes Windows Game Bar launches and departed titles;
+  // live Game Pass subscriptions come exclusively from sync-gamepass.ts.
   const byNorm = new Map<string, SourceCopy>()
   for (const item of existing) {
+    if (item.ownership === 'subscription') continue
     byNorm.set(normalizeKey(item.title), { ...item })
   }
 
@@ -62,16 +63,6 @@ export async function syncXbox(dataDir: string): Promise<void> {
       if (lastPlayedAt && (!prev.lastPlayedAt || lastPlayedAt > prev.lastPlayedAt)) {
         prev.lastPlayedAt = lastPlayedAt
       }
-      updated += 1
-    } else if (lastPlayedAt) {
-      byNorm.set(norm, {
-        title: title.name,
-        platform: 'xbox',
-        account,
-        ownership: 'subscription',
-        externalId: title.titleId,
-        lastPlayedAt,
-      })
       updated += 1
     }
   }
