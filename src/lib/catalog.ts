@@ -34,13 +34,14 @@ const OWNERSHIP_PRIORITY: Record<Ownership, number> = {
   physical: 1,
   owned: 2,
   game_key_card: 3,
-  free_claim: 4,
-  family_shared: 5,
-  subscription: 6,
-  recorded_only: 7,
+  dumped: 4,
+  free_claim: 5,
+  family_shared: 6,
+  subscription: 7,
+  recorded_only: 8,
 }
 
-const CORE_OWNERSHIPS = new Set<Ownership>(['owned', 'physical', 'game_key_card'])
+const CORE_OWNERSHIPS = new Set<Ownership>(['owned', 'physical', 'game_key_card', 'dumped'])
 
 export function steamLibraryCoverUrl(appId: number): string {
   return `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${appId}/library_600x900.jpg`

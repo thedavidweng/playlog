@@ -21,6 +21,7 @@ export const OWNERSHIPS = [
   'subscription',
   'physical',
   'game_key_card',
+  'dumped',
   'recorded_only',
 ] as const
 
