@@ -46,6 +46,7 @@ export interface SourceCopy {
   account: string
   ownership: Ownership
   externalId?: string
+  storeUrl?: string
   playtimeMinutes?: number
   lastPlayedAt?: string
   acquiredAt?: string
@@ -55,7 +56,7 @@ export interface SourceCopy {
 }
 
 export interface SourceSnapshot {
-  source: Platform
+  source: Platform | 'local-archive' | 'xbox-gamepass'
   syncedAt: string
   syncMode: SyncMode
   items: SourceCopy[]

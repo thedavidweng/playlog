@@ -1,0 +1,128 @@
+import { mkdir } from 'node:fs/promises'
+import { join } from 'node:path'
+
+import { cleanTitle, normalizeKey } from '../lib/slug'
+import type { SourceCopy, SourceSnapshot } from '../types'
+
+const GAME_PASS_SIGLS: Array<{ label: string; id: string }> = [
+  { label: 'Console', id: 'f6f1f99f-9b49-4ccd-b3bf-4d9767a77f5e' },
+  { label: 'PC', id: 'fdd9e2a7-0fee-49f6-ad69-4354098401ff' },
+  { label: 'EA Play', id: '1d33fbb9-b895-4732-a8ca-a55c8b99fa2c' },
+]
+
+interface SiglEntry {
+  id?: string
+}
+
+interface DisplayCatalogProduct {
+  ProductId?: string
+  LocalizedProperties?: Array<{
+    ProductTitle?: string
+  }>
+}
+
+interface DisplayCatalogResponse {
+  Products?: DisplayCatalogProduct[]
+}
+
+export function xboxGamePassStoreUrl(productId: string): string {
+  return `https://www.xbox.com/en-US/games/store/_/${productId}`
+}
+
+async function fetchSiglIds(siglId: string): Promise<string[]> {
+  const url = `https://catalog.gamepass.com/sigls/v2?id=${siglId}&language=en-us&market=US`
+  const res = await fetch(url)
+  if (!res.ok) {
+    throw new Error(`Game Pass SIGL ${siglId} failed: HTTP ${res.status}`)
+  }
+  const data = (await res.json()) as SiglEntry[]
+  return data
+    .map((entry) => entry.id)
+    .filter((id): id is string => typeof id === 'string' && id.length > 0)
+}
+
+async function fetchDisplayCatalogProducts(productIds: string[]): Promise<DisplayCatalogProduct[]> {
+  const out: DisplayCatalogProduct[] = []
+  for (let i = 0; i < productIds.length; i += 20) {
+    const chunk = productIds.slice(i, i + 20)
+    const url =
+      `https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=${encodeURIComponent(chunk.join(','))}` +
+      `&market=US&languages=en-us&MS-CV=DGU1mcuYo0WMMp+F.1`
+    const res = await fetch(url)
+    if (!res.ok) continue
+    const data = (await res.json()) as DisplayCatalogResponse
+    for (const p of data.Products ?? []) {
+      out.push(p)
+    }
+  }
+  return out
+}
+
+export async function syncGamePass(dataDir: string): Promise<void> {
+  const tiersById = new Map<string, Set<string>>()
+  const siglResults = await Promise.all(
+    GAME_PASS_SIGLS.map(async (s) => ({ label: s.label, ids: await fetchSiglIds(s.id) })),
+  )
+  for (const { label, ids } of siglResults) {
+    for (const id of ids) {
+      const set = tiersById.get(id) ?? new Set<string>()
+      set.add(label)
+      tiersById.set(id, set)
+    }
+  }
+
+  const allIds = Array.from(tiersById.keys())
+  const products = await fetchDisplayCatalogProducts(allIds)
+
+  const byNorm = new Map<string, SourceCopy>()
+  for (const product of products) {
+    const pid = product.ProductId
+    const rawTitle = product.LocalizedProperties?.[0]?.ProductTitle
+    if (!pid || !rawTitle) continue
+    const title = cleanTitle(rawTitle)
+    const norm = normalizeKey(title)
+    if (!norm) continue
+    const tiers = Array.from(tiersById.get(pid) ?? []).sort()
+    const note =
+      tiers.length > 0 ? `Active on Game Pass (${tiers.join(' / ')})` : 'Active on Game Pass'
+
+    const existing = byNorm.get(norm)
+    if (existing) {
+      if (existing.note && !existing.note.includes(tiers.join(' / '))) {
+        const mergedTiers = new Set<string>()
+        for (const t of tiers) mergedTiers.add(t)
+        const m = /\(([^)]+)\)/.exec(existing.note)
+        if (m) {
+          for (const part of m[1].split(' / ')) mergedTiers.add(part)
+        }
+        existing.note = `Active on Game Pass (${Array.from(mergedTiers).sort().join(' / ')})`
+      }
+      continue
+    }
+
+    byNorm.set(norm, {
+      title,
+      platform: 'xbox',
+      account: 'Xbox Game Pass',
+      ownership: 'subscription',
+      externalId: pid,
+      storeUrl: xboxGamePassStoreUrl(pid),
+      note,
+    })
+  }
+
+  const items = [...byNorm.values()].sort((a, b) => a.title.localeCompare(b.title))
+  const snapshot: SourceSnapshot = {
+    source: 'xbox-gamepass',
+    syncedAt: new Date().toISOString(),
+    syncMode: 'ci',
+    items,
+  }
+
+  const outPath = join(dataDir, 'sources/xbox-gamepass.json')
+  await mkdir(join(dataDir, 'sources'), { recursive: true })
+  await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
+  console.log(
+    `synced xbox-gamepass: ${items.length} active catalog titles (${allIds.length} product IDs)`,
+  )
+}

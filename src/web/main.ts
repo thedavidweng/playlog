@@ -129,6 +129,33 @@ function applyChromeLanguage(): void {
   }
 }
 
+function getCopyStoreUrl(
+  copy: CatalogGame['copies'][number],
+  game: Pick<CatalogGame, 'title' | 'titleEn'>,
+): string | undefined {
+  if (copy.storeUrl) return copy.storeUrl
+  if (copy.ownership === 'subscription' && copy.platform === 'amazon-luna') {
+    return `https://luna.amazon.com/search?q=${encodeURIComponent(game.titleEn ?? game.title)}`
+  }
+  return undefined
+}
+
+function getSubscriptionVerifyLink(game: CatalogGame): { label: string; url: string } | undefined {
+  const xgp = game.copies.find(
+    (c) => c.ownership === 'subscription' && c.platform === 'xbox' && c.storeUrl,
+  )
+  if (xgp?.storeUrl) return { label: 'XGP ↗', url: xgp.storeUrl }
+  const luna = game.copies.find(
+    (c) => c.ownership === 'subscription' && c.platform === 'amazon-luna',
+  )
+  if (luna) {
+    const url = getCopyStoreUrl(luna, game)
+    if (url) return { label: 'Luna ↗', url }
+  }
+  const otherSub = game.copies.find((c) => c.ownership === 'subscription' && c.storeUrl)
+  if (otherSub?.storeUrl) return { label: 'Sub ↗', url: otherSub.storeUrl }
+  return undefined
+}
 function posterMarkup(game: CatalogGame): string {
   const copy = UI_COPY[state.lang]
   const platforms = PLATFORM_LABELS[state.lang]
@@ -195,11 +222,17 @@ function posterCardMarkup(game: CatalogGame): string {
             ? copy.copiesCount(game.copies.length)
             : ownerships[game.primaryOwnership]
 
-  return `<button type="button" class="poster-card" data-open-game="${escapeHtml(game.slug)}">
+  const subLink = getSubscriptionVerifyLink(game)
+  const verifyBadge = subLink
+    ? `<a class="poster-verify" href="${escapeHtml(subLink.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(copy.verifySubscription)}">${escapeHtml(subLink.label)}</a>`
+    : ''
+
+  return `<div class="poster-card" role="button" tabindex="0" data-open-game="${escapeHtml(game.slug)}">
     <div class="poster-media">
       ${posterMarkup(game)}
       ${videoBadge}
       ${statusBadge}
+      ${verifyBadge}
     </div>
     <div class="poster-body">
       <div class="poster-title" title="${escapeHtml(title)}">${escapeHtml(title)}</div>
@@ -208,7 +241,7 @@ function posterCardMarkup(game: CatalogGame): string {
         <span>${escapeHtml(rightMeta)}</span>
       </div>
     </div>
-  </button>`
+  </div>`
 }
 
 function attachImageFallbacks(root: HTMLElement): void {
@@ -755,20 +788,23 @@ function renderGameDialogContent(game: CatalogGame): void {
                 <th>${escapeHtml(copy.colPlaytime)}</th>
                 <th>${escapeHtml(copy.colPrice)}</th>
                 <th>${escapeHtml(copy.colAcquired)}</th>
+                <th>${escapeHtml(copy.colLink)}</th>
               </tr>
             </thead>
             <tbody>
               ${game.copies
-                .map(
-                  (c) => `<tr>
+                .map((c) => {
+                  const link = getCopyStoreUrl(c, game)
+                  return `<tr>
                     <td>${escapeHtml(platforms[c.platform])}</td>
                     <td>${escapeHtml(c.account)}</td>
                     <td>${escapeHtml(ownerships[c.ownership])}</td>
                     <td class="tabular">${c.playtimeMinutes ? escapeHtml(formatHours(c.playtimeMinutes, state.lang)) : '—'}</td>
                     <td class="tabular">${escapeHtml(c.price ?? '—')}</td>
                     <td class="tabular">${escapeHtml(c.acquiredAt ?? '—')}</td>
-                  </tr>`,
-                )
+                    <td>${link ? `<a class="section-link" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.openStore)}</a>` : '—'}</td>
+                  </tr>`
+                })
                 .join('')}
             </tbody>
           </table>
@@ -890,10 +926,20 @@ function render(): void {
 
 function wireOpenGameHandlers(root: HTMLElement): void {
   root.querySelectorAll<HTMLElement>('[data-open-game]').forEach((el) => {
-    el.addEventListener('click', () => {
+    el.addEventListener('click', (e) => {
+      if ((e.target as HTMLElement | null)?.closest('a')) return
       const slug = el.dataset.openGame
       if (slug) openGameDialog(slug)
     })
+    if (el.getAttribute('role') === 'button') {
+      el.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault()
+          const slug = el.dataset.openGame
+          if (slug) openGameDialog(slug)
+        }
+      })
+    }
   })
 }
 

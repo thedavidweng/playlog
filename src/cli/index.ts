@@ -9,6 +9,7 @@ import { importSource } from './import-source'
 import { migrateNotionExport } from './migrate-notion'
 import { syncAmazon } from './sync-amazon'
 import { syncEpic } from './sync-epic'
+import { syncGamePass } from './sync-gamepass'
 import { authGog, syncGog } from './sync-gog'
 import { syncMetadata } from './sync-metadata'
 import { syncPsn } from './sync-psn'
@@ -138,6 +139,7 @@ async function main(): Promise<void> {
         steam: () => syncSteam(DATA_DIR),
         'steam-family': () => syncSteamFamily(DATA_DIR),
         xbox: () => syncXbox(DATA_DIR),
+        gamepass: () => syncGamePass(DATA_DIR),
         psn: () => syncPsn(DATA_DIR),
         epic: () => syncEpic(DATA_DIR),
         gog: () => syncGog(DATA_DIR),
@@ -173,6 +175,7 @@ async function main(): Promise<void> {
             'OPENXBL_API_KEY unset',
             () => syncXbox(DATA_DIR),
           ),
+          await runOptionalSync('gamepass', true, '', () => syncGamePass(DATA_DIR)),
           await runOptionalSync(
             'psn',
             Boolean(process.env.PSN_AUTH_JSON),
