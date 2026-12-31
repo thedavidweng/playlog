@@ -71,9 +71,14 @@ bundleExpansions:
     - "Assassin's Creed IV: Black Flag"
     - "Assassin's Creed Rogue"
   "Assassin's Creed III Remastered":
+    - "Assassin's Creed III Remastered"
     - "Assassin's Creed: Liberation Remastered"
   "Halo: The Master Chief Collection":
+    - "Halo: The Master Chief Collection"
     - "Halo: Reach"
+  "Red Dead Redemption":
+    - "Red Dead Redemption"
+    - "Red Dead Redemption: Undead Nightmare"
 playlistToGame:
   "Intros, Outros & GMVs": null
 videoPrefixToGame:
