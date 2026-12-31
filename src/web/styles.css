@@ -397,6 +397,26 @@ select {
   text-overflow: ellipsis;
 }
 
+.poster-verify {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  z-index: 2;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  background: color-mix(in srgb, var(--bg) 86%, transparent);
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+.poster-verify:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
 .poster-meta {
   display: flex;
   align-items: center;

@@ -10,7 +10,7 @@ export interface ValidationResult {
 }
 
 const PLATFORM_SET = new Set<string>(PLATFORMS)
-const SOURCE_SET = new Set<string>([...PLATFORMS, 'local-archive'])
+const SOURCE_SET = new Set<string>([...PLATFORMS, 'local-archive', 'xbox-gamepass'])
 const OWNERSHIP_SET = new Set<string>(OWNERSHIPS)
 const STATUS_SET = new Set<string>(PLAY_STATUSES)
 
