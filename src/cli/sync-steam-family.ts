@@ -1,3 +1,4 @@
+import { createHmac } from 'node:crypto'
 import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
@@ -126,7 +127,57 @@ interface BwItem {
   login?: {
     username?: string
     password?: string
+    totp?: string
   }
+}
+
+const STEAM_ALPHABET = '23456789BCDFGHJKMNPQRTVWXY'
+const BASE32_ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567'
+
+function decodeBase32(input: string): Buffer {
+  const clean = input.toUpperCase().replace(/[^A-Z2-7]/g, '')
+  let bits = 0
+  let value = 0
+  const bytes: number[] = []
+  for (const ch of clean) {
+    const idx = BASE32_ALPHABET.indexOf(ch)
+    if (idx === -1) continue
+    value = (value << 5) | idx
+    bits += 5
+    if (bits >= 8) {
+      bits -= 8
+      bytes.push((value >>> bits) & 0xff)
+    }
+  }
+  return Buffer.from(bytes)
+}
+
+export function generateSteamGuardCode(totpUriOrSecret: string, nowMs = Date.now()): string {
+  let raw = totpUriOrSecret.trim()
+  if (raw.startsWith('steam://')) {
+    raw = raw.slice('steam://'.length)
+  } else if (raw.startsWith('otpauth://')) {
+    const secret = new URL(raw).searchParams.get('secret')
+    if (!secret) throw new Error('otpauth URI missing secret parameter')
+    raw = secret
+  }
+  const secretBytes = decodeBase32(raw)
+  const counter = BigInt(Math.floor(nowMs / 30000))
+  const buf = Buffer.alloc(8)
+  buf.writeBigUInt64BE(counter)
+  const hmac = createHmac('sha1', secretBytes).update(buf).digest()
+  const offset = hmac[19] & 0x0f
+  let codeInt =
+    ((hmac[offset] & 0x7f) << 24) |
+    ((hmac[offset + 1] & 0xff) << 16) |
+    ((hmac[offset + 2] & 0xff) << 8) |
+    (hmac[offset + 3] & 0xff)
+  let code = ''
+  for (let i = 0; i < 5; i += 1) {
+    code += STEAM_ALPHABET[codeInt % STEAM_ALPHABET.length]
+    codeInt = Math.floor(codeInt / STEAM_ALPHABET.length)
+  }
+  return code
 }
 
 async function readFromBw(itemName: string): Promise<{
@@ -137,30 +188,28 @@ async function readFromBw(itemName: string): Promise<{
   if (!process.env.BW_SESSION) {
     throw new Error('BW_SESSION is not set. Run: export BW_SESSION="$(bw unlock --raw)"')
   }
-  const runBw = async (args: string[]): Promise<string> => {
-    const proc = Bun.spawn(['bw', ...args], {
-      stdout: 'pipe',
-      stderr: 'pipe',
-      env: process.env,
-    })
-    const [stdout, stderr, code] = await Promise.all([
-      new Response(proc.stdout).text(),
-      new Response(proc.stderr).text(),
-      proc.exited,
-    ])
-    if (code !== 0) {
-      throw new Error(`bw ${args.join(' ')} failed (exit ${code}): ${stderr.trim()}`)
-    }
-    return stdout.trim()
+  const proc = Bun.spawn(['bw', 'get', 'item', itemName], {
+    stdout: 'pipe',
+    stderr: 'pipe',
+    env: process.env,
+  })
+  const [stdout, stderr, code] = await Promise.all([
+    new Response(proc.stdout).text(),
+    new Response(proc.stderr).text(),
+    proc.exited,
+  ])
+  if (code !== 0) {
+    throw new Error(`bw get item failed (exit ${code}): ${stderr.trim()}`)
   }
 
-  const item = JSON.parse(await runBw(['get', 'item', itemName])) as BwItem
+  const item = JSON.parse(stdout) as BwItem
   const accountName = item.login?.username?.trim()
   const password = item.login?.password
-  if (!accountName || !password) {
-    throw new Error(`Bitwarden item '${itemName}' is missing login.username or login.password`)
+  const totp = item.login?.totp
+  if (!accountName || !password || !totp) {
+    throw new Error(`Bitwarden item '${itemName}' must have login.username, password, and totp`)
   }
-  const steamGuardCode = (await runBw(['get', 'totp', itemName])).toUpperCase()
+  const steamGuardCode = generateSteamGuardCode(totp)
   return { accountName, password, steamGuardCode }
 }
 

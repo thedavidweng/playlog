@@ -5,6 +5,7 @@ import { join } from 'node:path'
 
 import { mapRaAwardToStatus } from '../src/cli/sync-retroachievements'
 import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
+import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
 import { parseIsoDurationSeconds } from '../src/lib/bws'
 import { buildCatalog } from '../src/lib/catalog'
 import { scanTextForPii, scrubNote } from '../src/lib/pii'
@@ -57,6 +58,14 @@ describe('slug and title parsing', () => {
     expect(mapRaAwardToStatus('beaten-hardcore')).toBe('completed')
     expect(mapRaAwardToStatus('mastered')).toBe('completed')
     expect(mapRaAwardToStatus(null)).toBeUndefined()
+  })
+
+  test('generates deterministic 5-character Steam Guard codes from Base32 / steam:// URI', () => {
+    const code = generateSteamGuardCode('steam://JBSWY3DPEHPK3PXP', 1_700_000_000_000)
+    expect(code).toMatch(/^[23456789BCDFGHJKMNPQRTVWXY]{5}$/)
+    expect(
+      generateSteamGuardCode('otpauth://totp/Steam?secret=JBSWY3DPEHPK3PXP', 1_700_000_000_000),
+    ).toBe(code)
   })
 })
 
