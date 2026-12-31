@@ -1,6 +1,6 @@
 {
   "source": "steam",
-  "syncedAt": "2026-12-31T10:14:53.752Z",
+  "syncedAt": "2026-12-31T10:35:11.182Z",
   "syncMode": "ci",
   "items": [
     {
@@ -9,7 +9,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "460790",
-      "playtimeMinutes": 420
+      "playtimeMinutes": 423
     },
     {
       "title": "Beholder",
@@ -26,12 +26,19 @@
       "externalId": "346010"
     },
     {
+      "title": "BioShock (2007)",
+      "platform": "steam",
+      "account": "Steam-AR",
+      "ownership": "owned",
+      "externalId": "7670"
+    },
+    {
       "title": "BioShock 2 Remastered",
       "platform": "steam",
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "409720",
-      "playtimeMinutes": 276
+      "playtimeMinutes": 278
     },
     {
       "title": "BioShock 2",
@@ -46,7 +53,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "8870",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 302
     },
     {
       "title": "BioShock Remastered",
@@ -54,14 +61,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "409710",
-      "playtimeMinutes": 264
-    },
-    {
-      "title": "BioShock",
-      "platform": "steam",
-      "account": "Steam-AR",
-      "ownership": "owned",
-      "externalId": "7670"
+      "playtimeMinutes": 263
     },
     {
       "title": "Black Mesa",
@@ -69,7 +69,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "362890",
-      "playtimeMinutes": 390
+      "playtimeMinutes": 393
     },
     {
       "title": "Bomber Crew",
@@ -140,7 +140,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "435150",
-      "playtimeMinutes": 414
+      "playtimeMinutes": 413
     },
     {
       "title": "DOOM + DOOM II",
@@ -197,7 +197,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "1483870",
-      "playtimeMinutes": 252
+      "playtimeMinutes": 250
     },
     {
       "title": "DuckTales Remastered",
@@ -227,7 +227,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "1151340",
-      "playtimeMinutes": 462
+      "playtimeMinutes": 464
     },
     {
       "title": "Final DOOM",
@@ -256,7 +256,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "1145360",
-      "playtimeMinutes": 486
+      "playtimeMinutes": 483
     },
     {
       "title": "Half-Life",
@@ -278,7 +278,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "367520",
-      "playtimeMinutes": 336
+      "playtimeMinutes": 335
     },
     {
       "title": "House of Detention",
@@ -300,7 +300,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "460950",
-      "playtimeMinutes": 276
+      "playtimeMinutes": 274
     },
     {
       "title": "Lost Planet 3",
@@ -399,7 +399,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "254700",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 302
     },
     {
       "title": "Resident Evil 5",
@@ -486,7 +486,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "113200",
-      "playtimeMinutes": 336
+      "playtimeMinutes": 337
     },
     {
       "title": "The Walking Dead: The Telltale Definitive Series",
@@ -501,7 +501,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "292030",
-      "playtimeMinutes": 420
+      "playtimeMinutes": 423
     },
     {
       "title": "Titan Quest Anniversary Edition",
@@ -537,7 +537,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "668630",
-      "playtimeMinutes": 372
+      "playtimeMinutes": 370
     },
     {
       "title": "Vanquish",
@@ -545,7 +545,7 @@
       "account": "Steam-AR",
       "ownership": "owned",
       "externalId": "460810",
-      "playtimeMinutes": 474
+      "playtimeMinutes": 475
     },
     {
       "title": "$1 Ride",
@@ -598,7 +598,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "251570"
+      "externalId": "251570",
+      "acquiredAt": "2025-02-14"
     },
     {
       "title": "911 Operator",
@@ -685,14 +686,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2286780"
+      "externalId": "2286780",
+      "acquiredAt": "2026-02-17"
     },
     {
       "title": "Against the Storm",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1336490"
+      "externalId": "1336490",
+      "acquiredAt": "2022-11-06"
     },
     {
       "title": "Age of Wonders III",
@@ -717,7 +720,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2407270"
+      "externalId": "2407270",
+      "acquiredAt": "2025-06-18"
     },
     {
       "title": "AI: Rampage",
@@ -785,7 +789,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "955900"
+      "externalId": "955900",
+      "acquiredAt": "2025-08-21"
     },
     {
       "title": "American Truck Simulator",
@@ -824,7 +829,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "945360"
+      "externalId": "945360",
+      "acquiredAt": "2023-01-01"
     },
     {
       "title": "Ampersand",
@@ -836,11 +842,12 @@
       "lastPlayedAt": "2017-05-15"
     },
     {
-      "title": "Ancestors: The Humankind Odyssey",
+      "title": "Ancestors: The Humankind Odyssey ",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "536270"
+      "externalId": "536270",
+      "acquiredAt": "2023-02-13"
     },
     {
       "title": "Anti-Opoly",
@@ -913,7 +920,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1808500"
+      "externalId": "1808500",
+      "acquiredAt": "2025-11-09"
     },
     {
       "title": "Arcade Moonlander",
@@ -936,7 +944,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2399830"
+      "externalId": "2399830",
+      "acquiredAt": "2025-11-06"
     },
     {
       "title": "ARK: Survival Evolved",
@@ -946,11 +955,27 @@
       "externalId": "346110"
     },
     {
+      "title": "ARK: Survival Evolved",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "346110",
+      "acquiredAt": "2022-06-15"
+    },
+    {
       "title": "ARK: Survival Of The Fittest",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "407530"
+    },
+    {
+      "title": "ARK: Survival Of The Fittest",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "407530",
+      "acquiredAt": "2022-06-15"
     },
     {
       "title": "Arma: Cold War Assault Mac/Linux",
@@ -978,7 +1003,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1888160"
+      "externalId": "1888160",
+      "acquiredAt": "2026-01-01"
     },
     {
       "title": "Armored Evolution",
@@ -1051,7 +1077,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1731070"
+      "externalId": "1731070",
+      "acquiredAt": "2025-01-30"
     },
     {
       "title": "Astronarch",
@@ -1065,7 +1092,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "668580"
+      "externalId": "668580",
+      "acquiredAt": "2023-02-21"
     },
     {
       "title": "Atomicrops",
@@ -1113,7 +1141,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2457220"
+      "externalId": "2457220",
+      "acquiredAt": "2025-02-18"
     },
     {
       "title": "Awesomenauts",
@@ -1156,14 +1185,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1086940"
+      "externalId": "1086940",
+      "acquiredAt": "2023-08-09"
     },
     {
       "title": "BALL x PIT",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2062430"
+      "externalId": "2062430",
+      "acquiredAt": "2026-02-01"
     },
     {
       "title": "Banishers: Ghosts of New Eden",
@@ -1203,7 +1234,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2001760"
+      "externalId": "2001760",
+      "acquiredAt": "2026-08-05"
     },
     {
       "title": "Bee Simulator",
@@ -1247,42 +1279,48 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "7670"
+      "externalId": "7670",
+      "acquiredAt": "2020-07-30"
     },
     {
       "title": "BioShock 2 Remastered",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "409720"
+      "externalId": "409720",
+      "acquiredAt": "2020-07-30"
     },
     {
       "title": "BioShock 2",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "8850"
+      "externalId": "8850",
+      "acquiredAt": "2020-07-30"
     },
     {
       "title": "BioShock Infinite",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "8870"
+      "externalId": "8870",
+      "acquiredAt": "2020-07-30"
     },
     {
       "title": "BioShock Remastered",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "409710"
+      "externalId": "409710",
+      "acquiredAt": "2020-07-30"
     },
     {
       "title": "Bishojo Mangekyo Kotowari to Meikyu no Shojo",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1310990"
+      "externalId": "1310990",
+      "acquiredAt": "2021-11-05"
     },
     {
       "title": "Bitcoin",
@@ -1334,7 +1372,8 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "2358720",
-      "playtimeMinutes": 42
+      "playtimeMinutes": 42,
+      "acquiredAt": "2024-08-20"
     },
     {
       "title": "Black Sand Drift",
@@ -1357,7 +1396,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2273430"
+      "externalId": "2273430",
+      "acquiredAt": "2023-08-20"
     },
     {
       "title": "Bloodsports.TV",
@@ -1407,7 +1447,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2346410"
+      "externalId": "2346410",
+      "acquiredAt": "2025-02-24"
     },
     {
       "title": "Borderlands 2",
@@ -1423,7 +1464,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "397540"
+      "externalId": "397540",
+      "acquiredAt": "2023-11-17"
     },
     {
       "title": "Braveland",
@@ -1503,7 +1545,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1829980"
+      "externalId": "1829980",
+      "acquiredAt": "2023-07-05"
     },
     {
       "title": "Call of Duty 4: Modern Warfare (2007)",
@@ -1515,22 +1558,6 @@
       "lastPlayedAt": "2026-05-25"
     },
     {
-      "title": "Call of Duty: Black Ops",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "42700",
-      "playtimeMinutes": 12
-    },
-    {
-      "title": "Call of Duty: Ghosts",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "209160",
-      "playtimeMinutes": 12
-    },
-    {
       "title": "Call of Duty: Modern Warfare 2 (2009) - Multiplayer",
       "platform": "steam",
       "account": "Steam-CN",
@@ -1540,6 +1567,14 @@
       "lastPlayedAt": "2025-10-14"
     },
     {
+      "title": "Call of Duty: Modern Warfare 2 (2009) - Multiplayer",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "10190",
+      "acquiredAt": "2010-03-17"
+    },
+    {
       "title": "Call of Duty: Modern Warfare 2 (2009)",
       "platform": "steam",
       "account": "Steam-CN",
@@ -1547,6 +1582,14 @@
       "externalId": "10180",
       "playtimeMinutes": 1035,
       "lastPlayedAt": "2025-10-14"
+    },
+    {
+      "title": "Call of Duty: Modern Warfare 2 (2009)",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "10180",
+      "acquiredAt": "2010-03-17"
     },
     {
       "title": "Call of Duty®: Modern Warfare® 3 (2011) - Multiplayer",
@@ -1601,6 +1644,14 @@
       "externalId": "204450"
     },
     {
+      "title": "Call of Juarez Gunslinger",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "204450",
+      "acquiredAt": "2021-12-14"
+    },
+    {
       "title": "Call of Juarez",
       "platform": "steam",
       "account": "Steam-CN",
@@ -1639,7 +1690,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "4249770"
+      "externalId": "4249770",
+      "acquiredAt": "2026-02-12"
     },
     {
       "title": "Car Mechanic Simulator 2018",
@@ -1649,6 +1701,14 @@
       "externalId": "645630"
     },
     {
+      "title": "Car Mechanic Simulator 2018",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "645630",
+      "acquiredAt": "2026-05-25"
+    },
+    {
       "title": "Castle Crashers",
       "platform": "steam",
       "account": "Steam-CN",
@@ -1656,6 +1716,14 @@
       "externalId": "204360",
       "playtimeMinutes": 4271,
       "lastPlayedAt": "2026-05-15"
+    },
+    {
+      "title": "Castle Crashers",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "204360",
+      "acquiredAt": "2020-03-30"
     },
     {
       "title": "Cataegis : The White Wind",
@@ -1687,7 +1755,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3548580"
+      "externalId": "3548580",
+      "acquiredAt": "2026-03-02"
     },
     {
       "title": "Chompy Chomp Chomp",
@@ -1728,7 +1797,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "255710"
+      "externalId": "255710",
+      "acquiredAt": "2021-12-24"
     },
     {
       "title": "City of Chains",
@@ -1794,7 +1864,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "678960"
+      "externalId": "678960",
+      "acquiredAt": "2023-03-17"
     },
     {
       "title": "Coin Pusher",
@@ -1842,14 +1913,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "931180"
+      "externalId": "931180",
+      "acquiredAt": "2024-09-08"
     },
     {
       "title": "Conan Exiles Enhanced",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "440900"
+      "externalId": "440900",
+      "acquiredAt": "2024-09-08"
     },
     {
       "title": "Content Warning",
@@ -1879,7 +1952,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1621690"
+      "externalId": "1621690",
+      "acquiredAt": "2026-06-25"
     },
     {
       "title": "Cosmic Dust & Rust",
@@ -1921,6 +1995,14 @@
       "externalId": "240",
       "playtimeMinutes": 1,
       "lastPlayedAt": "2018-06-15"
+    },
+    {
+      "title": "Counter-Strike: Source",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "240",
+      "acquiredAt": "2009-01-13"
     },
     {
       "title": "Counter-Strike",
@@ -1995,7 +2077,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "344740"
+      "externalId": "344740",
+      "acquiredAt": "2023-10-21"
     },
     {
       "title": "CT Special Forces: Fire for Effect",
@@ -2019,7 +2102,8 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "268910",
-      "playtimeMinutes": 180
+      "playtimeMinutes": 180,
+      "acquiredAt": "2023-05-03"
     },
     {
       "title": "Cyber City 2157: The Visual Novel",
@@ -2042,7 +2126,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1091500"
+      "externalId": "1091500",
+      "acquiredAt": "2020-12-09"
     },
     {
       "title": "Cyborg Invasion Shooter 2: Battle Of Earth",
@@ -2065,7 +2150,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "374320"
+      "externalId": "374320",
+      "acquiredAt": "2020-11-09"
     },
     {
       "title": "DarkEnd",
@@ -2090,14 +2176,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1940340"
+      "externalId": "1940340",
+      "acquiredAt": "2023-12-15"
     },
     {
       "title": "Darkest Dungeon®",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "262060"
+      "externalId": "262060",
+      "acquiredAt": "2024-12-01"
     },
     {
       "title": "DashBored",
@@ -2143,6 +2231,14 @@
       "lastPlayedAt": "2025-10-17"
     },
     {
+      "title": "DAVE THE DIVER",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "1868140",
+      "acquiredAt": "2026-02-15"
+    },
+    {
       "title": "Day of Defeat: Source",
       "platform": "steam",
       "account": "Steam-CN",
@@ -2150,6 +2246,14 @@
       "externalId": "300",
       "playtimeMinutes": 118,
       "lastPlayedAt": "2018-06-15"
+    },
+    {
+      "title": "Day of Defeat: Source",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "300",
+      "acquiredAt": "2009-01-13"
     },
     {
       "title": "Day of Defeat",
@@ -2165,21 +2269,24 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1259420"
+      "externalId": "1259420",
+      "acquiredAt": "2021-09-30"
     },
     {
       "title": "Dead by Daylight",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "381210"
+      "externalId": "381210",
+      "acquiredAt": "2022-08-10"
     },
     {
       "title": "Dead Island 2",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "934700"
+      "externalId": "934700",
+      "acquiredAt": "2025-05-29"
     },
     {
       "title": "Dead Island Riptide Definitive Edition",
@@ -2193,14 +2300,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "17470"
+      "externalId": "17470",
+      "acquiredAt": "2021-05-13"
     },
     {
       "title": "Dead Space 2",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "47780"
+      "externalId": "47780",
+      "acquiredAt": "2021-05-13"
     },
     {
       "title": "Dead6hot",
@@ -2243,7 +2352,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3228590"
+      "externalId": "3228590",
+      "acquiredAt": "2025-08-11"
     },
     {
       "title": "Dean Daimon",
@@ -2273,7 +2383,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1166290"
+      "externalId": "1166290",
+      "acquiredAt": "2023-12-07"
     },
     {
       "title": "Death penalty: Beginning ",
@@ -2289,14 +2400,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1850570"
+      "externalId": "1850570",
+      "acquiredAt": "2024-10-02"
     },
     {
       "title": "DEATHLOOP",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1252330"
+      "externalId": "1252330",
+      "acquiredAt": "2024-04-15"
     },
     {
       "title": "Deathmatch Classic",
@@ -2310,7 +2423,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "820520"
+      "externalId": "820520",
+      "acquiredAt": "2023-12-14"
     },
     {
       "title": "Defense of Egypt: Cleopatra Mission",
@@ -2415,28 +2529,24 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1222140"
+      "externalId": "1222140",
+      "acquiredAt": "2023-07-10"
     },
     {
       "title": "Devil May Cry 5",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "601150"
+      "externalId": "601150",
+      "acquiredAt": "2024-02-18"
     },
     {
       "title": "DEVOUR",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1274570"
-    },
-    {
-      "title": "Diablo® IV",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "2344520"
+      "externalId": "1274570",
+      "acquiredAt": "2022-09-21"
     },
     {
       "title": "DIRT 5",
@@ -2450,7 +2560,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "690790"
+      "externalId": "690790",
+      "acquiredAt": "2026-08-11"
     },
     {
       "title": "DiRT Rally",
@@ -2480,6 +2591,14 @@
       "lastPlayedAt": "2024-08-14"
     },
     {
+      "title": "Disco Elysium",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "632470",
+      "acquiredAt": "2022-10-24"
+    },
+    {
       "title": "Divide by Sheep",
       "platform": "steam",
       "account": "Steam-CN",
@@ -2498,7 +2617,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "435150"
+      "externalId": "435150",
+      "acquiredAt": "2023-08-05"
     },
     {
       "title": "DmC Devil May Cry",
@@ -2514,7 +2634,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1388880"
+      "externalId": "1388880",
+      "acquiredAt": "2024-12-23"
     },
     {
       "title": "Doki Doki Literature Club",
@@ -2535,6 +2656,14 @@
       "lastPlayedAt": "2026-02-06"
     },
     {
+      "title": "Don't Starve Together",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "322330",
+      "acquiredAt": "2025-08-07"
+    },
+    {
       "title": "Don't Starve",
       "platform": "steam",
       "account": "Steam-CN",
@@ -2544,11 +2673,20 @@
       "lastPlayedAt": "2018-06-15"
     },
     {
+      "title": "Don't Starve",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "219740",
+      "acquiredAt": "2020-10-22"
+    },
+    {
       "title": "DOOM Eternal",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "782330"
+      "externalId": "782330",
+      "acquiredAt": "2020-07-30"
     },
     {
       "title": "DOOM",
@@ -2587,7 +2725,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2054970"
+      "externalId": "2054970",
+      "acquiredAt": "2024-03-21"
     },
     {
       "title": "Dragon's Dogma: Dark Arisen",
@@ -2601,7 +2740,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1483870"
+      "externalId": "1483870",
+      "acquiredAt": "2023-02-23"
     },
     {
       "title": "Drawful 2",
@@ -2615,14 +2755,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1418630"
+      "externalId": "1418630",
+      "acquiredAt": "2022-04-04"
     },
     {
       "title": "DREDGE",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1562430"
+      "externalId": "1562430",
+      "acquiredAt": "2023-07-02"
     },
     {
       "title": "Drift (Over) Drive",
@@ -2679,7 +2821,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "534380"
+      "externalId": "534380",
+      "acquiredAt": "2022-06-30"
     },
     {
       "title": "Dying Light: Bad Blood",
@@ -2695,7 +2838,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3008130"
+      "externalId": "3008130",
+      "acquiredAt": "2025-09-18"
     },
     {
       "title": "Dying Light",
@@ -2707,11 +2851,20 @@
       "lastPlayedAt": "2024-07-25"
     },
     {
+      "title": "Dying Light",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "239140",
+      "acquiredAt": "2023-03-22"
+    },
+    {
       "title": "Dyson Sphere Program",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1366540"
+      "externalId": "1366540",
+      "acquiredAt": "2024-09-28"
     },
     {
       "title": "Eador. Masters of the Broken World",
@@ -2748,7 +2901,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3446240"
+      "externalId": "3446240",
+      "acquiredAt": "2026-03-28"
     },
     {
       "title": "El Matador",
@@ -2762,7 +2916,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1245620"
+      "externalId": "1245620",
+      "acquiredAt": "2022-02-24"
     },
     {
       "title": "ELDERBORN",
@@ -2850,14 +3005,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1203620"
+      "externalId": "1203620",
+      "acquiredAt": "2024-11-16"
     },
     {
       "title": "Escape From Duckov",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3167020"
+      "externalId": "3167020",
+      "acquiredAt": "2025-10-18"
     },
     {
       "title": "Escape This",
@@ -2889,7 +3046,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1065310"
+      "externalId": "1065310",
+      "acquiredAt": "2024-11-30"
     },
     {
       "title": "Evolvation",
@@ -2967,6 +3125,14 @@
       "externalId": "377160"
     },
     {
+      "title": "Fallout 4",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "377160",
+      "acquiredAt": "2020-08-22"
+    },
+    {
       "title": "Fallout Shelter",
       "platform": "steam",
       "account": "Steam-CN",
@@ -2987,7 +3153,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1250760"
+      "externalId": "1250760",
+      "acquiredAt": "2025-10-26"
     },
     {
       "title": "Far Cry 2",
@@ -2995,20 +3162,6 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "19900"
-    },
-    {
-      "title": "Far Cry 4",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "298110"
-    },
-    {
-      "title": "Far Cry 5",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "552520"
     },
     {
       "title": "Far Cry® 3",
@@ -3033,7 +3186,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1044720"
+      "externalId": "1044720",
+      "acquiredAt": "2024-12-21"
     },
     {
       "title": "Fearless Fantasy",
@@ -3047,7 +3201,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2506160"
+      "externalId": "2506160",
+      "acquiredAt": "2023-11-07"
     },
     {
       "title": "Fences 3",
@@ -3086,7 +3241,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3399960"
+      "externalId": "3399960",
+      "acquiredAt": "2026-02-13"
     },
     {
       "title": "Flappy Galaxy",
@@ -3112,6 +3268,14 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "654310"
+    },
+    {
+      "title": "For Honor - Public Test",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "654310",
+      "acquiredAt": "2023-12-02"
     },
     {
       "title": "FOR HONOR",
@@ -3163,7 +3327,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "323190"
+      "externalId": "323190",
+      "acquiredAt": "2023-07-08"
     },
     {
       "title": "Galactic Civilizations II: Ultimate Edition",
@@ -3209,21 +3374,24 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "704270"
+      "externalId": "704270",
+      "acquiredAt": "2021-12-06"
     },
     {
       "title": "Geometry Dash",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "322170"
+      "externalId": "322170",
+      "acquiredAt": "2020-07-31"
     },
     {
       "title": "Ghost of Tsushima DIRECTOR'S CUT",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2215430"
+      "externalId": "2215430",
+      "acquiredAt": "2025-06-26"
     },
     {
       "title": "Ghost Pirates of Vooju Island",
@@ -3237,7 +3405,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2144740"
+      "externalId": "2144740",
+      "acquiredAt": "2023-10-30"
     },
     {
       "title": "Ghostrunner Demo",
@@ -3253,7 +3422,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1139900"
+      "externalId": "1139900",
+      "acquiredAt": "2021-01-16"
     },
     {
       "title": "Gift To Humanity",
@@ -3298,14 +3468,16 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "1593500",
-      "playtimeMinutes": 42
+      "playtimeMinutes": 42,
+      "acquiredAt": "2022-10-02"
     },
     {
       "title": "Going Medieval",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1029780"
+      "externalId": "1029780",
+      "acquiredAt": "2026-03-19"
     },
     {
       "title": "Gone In November",
@@ -3330,7 +3502,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "881020"
+      "externalId": "881020",
+      "acquiredAt": "2024-02-17"
     },
     {
       "title": "Grand Theft Auto V Enhanced",
@@ -3360,7 +3533,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "815370"
+      "externalId": "815370",
+      "acquiredAt": "2025-02-19"
     },
     {
       "title": "GRID 2",
@@ -3385,7 +3559,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "962130"
+      "externalId": "962130",
+      "acquiredAt": "2023-02-15"
     },
     {
       "title": "Guacamelee! Super Turbo Championship Edition",
@@ -3417,7 +3592,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1217060"
+      "externalId": "1217060",
+      "acquiredAt": "2024-11-11"
     },
     {
       "title": "Guns of Icarus Alliance",
@@ -3458,7 +3634,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1145350"
+      "externalId": "1145350",
+      "acquiredAt": "2024-05-19"
     },
     {
       "title": "Hades",
@@ -3466,7 +3643,8 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "1145360",
-      "playtimeMinutes": 1344
+      "playtimeMinutes": 1344,
+      "acquiredAt": "2023-06-30"
     },
     {
       "title": "Halcyon 6: Lightspeed Edition",
@@ -3494,6 +3672,14 @@
       "externalId": "320",
       "playtimeMinutes": 4,
       "lastPlayedAt": "2017-04-15"
+    },
+    {
+      "title": "Half-Life 2: Deathmatch",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "320",
+      "acquiredAt": "2009-01-13"
     },
     {
       "title": "Half-Life 2: Update",
@@ -3555,6 +3741,14 @@
       "lastPlayedAt": "2026-05-30"
     },
     {
+      "title": "Half-Life",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "70",
+      "acquiredAt": "2023-11-18"
+    },
+    {
       "title": "Halo Infinite",
       "platform": "steam",
       "account": "Steam-CN",
@@ -3573,6 +3767,14 @@
       "lastPlayedAt": "2023-05-07"
     },
     {
+      "title": "Halo: The Master Chief Collection",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "976730",
+      "acquiredAt": "2021-12-24"
+    },
+    {
       "title": "Hammerting",
       "platform": "steam",
       "account": "Steam-CN",
@@ -3586,7 +3788,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "657200"
+      "externalId": "657200",
+      "acquiredAt": "2018-03-17"
     },
     {
       "title": "Hardspace: Shipbreaker",
@@ -3700,7 +3903,8 @@
       "ownership": "family_shared",
       "externalId": "553850",
       "playtimeMinutes": 180,
-      "lastPlayedAt": "2026-12-15"
+      "lastPlayedAt": "2026-12-15",
+      "acquiredAt": "2025-08-27"
     },
     {
       "title": "Helltaker",
@@ -3800,21 +4004,24 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "990080"
+      "externalId": "990080",
+      "acquiredAt": "2024-03-16"
     },
     {
       "title": "Hold Me Tight All Night, Onii-chan!",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3155290"
+      "externalId": "3155290",
+      "acquiredAt": "2025-09-13"
     },
     {
       "title": "Hollow Knight: Silksong",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1030300"
+      "externalId": "1030300",
+      "acquiredAt": "2025-12-23"
     },
     {
       "title": "Hollow Knight",
@@ -3822,7 +4029,8 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "367520",
-      "playtimeMinutes": 6
+      "playtimeMinutes": 6,
+      "acquiredAt": "2025-12-23"
     },
     {
       "title": "Home Darkness - Escape",
@@ -3854,7 +4062,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1151640"
+      "externalId": "1151640",
+      "acquiredAt": "2022-11-23"
     },
     {
       "title": "Hot Pool",
@@ -3911,7 +4120,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "843790"
+      "externalId": "843790",
+      "acquiredAt": "2020-09-05"
     },
     {
       "title": "Huawei VR2 driver",
@@ -3937,18 +4147,20 @@
       "lastPlayedAt": "2026-07-11"
     },
     {
+      "title": "Human Fall Flat",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "477160",
+      "acquiredAt": "2022-07-28"
+    },
+    {
       "title": "Hunt: Showdown 1896 (Test Server)",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "770720"
-    },
-    {
-      "title": "Hunt: Showdown 1896",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "594650"
+      "externalId": "770720",
+      "acquiredAt": "2024-12-15"
     },
     {
       "title": "Hydroactive",
@@ -3989,14 +4201,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "553640"
+      "externalId": "553640",
+      "acquiredAt": "2023-11-15"
     },
     {
       "title": "Idle Abyss Princesses",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "5335850"
+      "externalId": "5335850",
+      "acquiredAt": "2026-12-01"
     },
     {
       "title": "IGT Slots Paradise Garden",
@@ -4070,18 +4284,12 @@
       "lastPlayedAt": "2017-05-01"
     },
     {
-      "title": "Insurgency: Sandstorm Community Test Environment",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "887860"
-    },
-    {
       "title": "Insurgency: Sandstorm",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "581320"
+      "externalId": "581320",
+      "acquiredAt": "2021-11-28"
     },
     {
       "title": "Insurgency",
@@ -4127,7 +4335,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3883570"
+      "externalId": "3883570",
+      "acquiredAt": "2026-12-26"
     },
     {
       "title": "Iris and the giant",
@@ -4177,7 +4386,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "973810"
+      "externalId": "973810",
+      "acquiredAt": "2022-01-28"
     },
     {
       "title": "Jump! Jump! Jump!",
@@ -4220,7 +4430,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "531510"
+      "externalId": "531510",
+      "acquiredAt": "2021-11-21"
     },
     {
       "title": "Kabounce",
@@ -4327,28 +4538,32 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1771300"
+      "externalId": "1771300",
+      "acquiredAt": "2025-02-04"
     },
     {
       "title": "Kingdom Come: Deliverance",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "379430"
+      "externalId": "379430",
+      "acquiredAt": "2024-01-29"
     },
     {
       "title": "Kingdom Rush 5: Alliance TD",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2849080"
+      "externalId": "2849080",
+      "acquiredAt": "2025-12-22"
     },
     {
       "title": "Kingdom Two Crowns",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "701160"
+      "externalId": "701160",
+      "acquiredAt": "2023-04-01"
     },
     {
       "title": "Kingdom: Classic",
@@ -4435,6 +4650,14 @@
       "lastPlayedAt": "2023-03-05"
     },
     {
+      "title": "Left 4 Dead 2",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "550",
+      "acquiredAt": "2023-03-22"
+    },
+    {
       "title": "Left 4 Dead",
       "platform": "steam",
       "account": "Steam-CN",
@@ -4448,7 +4671,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1859910"
+      "externalId": "1859910",
+      "acquiredAt": "2025-09-05"
     },
     {
       "title": "LEGO® The Hobbit™",
@@ -4469,7 +4693,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1335830"
+      "externalId": "1335830",
+      "acquiredAt": "2025-06-26"
     },
     {
       "title": "Lethal League",
@@ -4485,7 +4710,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1627720"
+      "externalId": "1627720",
+      "acquiredAt": "2025-06-26"
     },
     {
       "title": "Life is Strange 2",
@@ -4638,28 +4864,32 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "50130"
+      "externalId": "50130",
+      "acquiredAt": "2021-05-02"
     },
     {
       "title": "Mafia II: Definitive Edition",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1030830"
+      "externalId": "1030830",
+      "acquiredAt": "2021-05-02"
     },
     {
       "title": "Mafia III: Definitive Edition",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "360430"
+      "externalId": "360430",
+      "acquiredAt": "2021-05-02"
     },
     {
       "title": "Mafia: Definitive Edition",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1030840"
+      "externalId": "1030840",
+      "acquiredAt": "2021-05-02"
     },
     {
       "title": "Mafia",
@@ -4673,7 +4903,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3562120"
+      "externalId": "3562120",
+      "acquiredAt": "2026-05-09"
     },
     {
       "title": "Magicka - Demo",
@@ -4767,7 +4998,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1129580"
+      "externalId": "1129580",
+      "acquiredAt": "2025-05-16"
     },
     {
       "title": "Melissa K. and the Heart of Gold Collector's Edition",
@@ -4822,6 +5054,14 @@
       "lastPlayedAt": "2023-03-14"
     },
     {
+      "title": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "287700",
+      "acquiredAt": "2022-06-27"
+    },
+    {
       "title": "Metro 2033 Redux",
       "platform": "steam",
       "account": "Steam-CN",
@@ -4865,7 +5105,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "241930"
+      "externalId": "241930",
+      "acquiredAt": "2024-02-27"
     },
     {
       "title": "Middle-earth™: Shadow of War™",
@@ -4875,11 +5116,20 @@
       "externalId": "356190"
     },
     {
+      "title": "Middle-earth™: Shadow of War™",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "356190",
+      "acquiredAt": "2024-02-27"
+    },
+    {
       "title": "Mind Over Magic",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1270580"
+      "externalId": "1270580",
+      "acquiredAt": "2025-02-24"
     },
     {
       "title": "Miner Mayhem",
@@ -4938,7 +5188,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2527500"
+      "externalId": "2527500",
+      "acquiredAt": "2024-12-18"
     },
     {
       "title": "Mission Of Hero",
@@ -4970,21 +5221,24 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1446780"
+      "externalId": "1446780",
+      "acquiredAt": "2023-05-08"
     },
     {
       "title": "Monster Hunter Wilds",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2246340"
+      "externalId": "2246340",
+      "acquiredAt": "2025-08-18"
     },
     {
       "title": "Monster Hunter: World",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "582010"
+      "externalId": "582010",
+      "acquiredAt": "2026-06-08"
     },
     {
       "title": "Monster Puzzle",
@@ -5000,7 +5254,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2742830"
+      "externalId": "2742830",
+      "acquiredAt": "2026-02-09"
     },
     {
       "title": "Moonlighter",
@@ -5030,7 +5285,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2584270"
+      "externalId": "2584270",
+      "acquiredAt": "2026-07-28"
     },
     {
       "title": "Motorama",
@@ -5046,7 +5302,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "261550"
+      "externalId": "261550",
+      "acquiredAt": "2024-04-17"
     },
     {
       "title": "Moving Out",
@@ -5083,6 +5340,14 @@
       "externalId": "774171",
       "playtimeMinutes": 124,
       "lastPlayedAt": "2024-11-03"
+    },
+    {
+      "title": "Muse Dash",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "774171",
+      "acquiredAt": "2023-06-29"
     },
     {
       "title": "Museum of Other Realities",
@@ -5128,21 +5393,24 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2338770"
+      "externalId": "2338770",
+      "acquiredAt": "2024-02-27"
     },
     {
       "title": "NBA 2K25",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2878980"
+      "externalId": "2878980",
+      "acquiredAt": "2025-06-30"
     },
     {
       "title": "Necesse",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1169040"
+      "externalId": "1169040",
+      "acquiredAt": "2026-12-09"
     },
     {
       "title": "NecroVisioN: Lost Company",
@@ -5156,7 +5424,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "899970"
+      "externalId": "899970",
+      "acquiredAt": "2022-08-04"
     },
     {
       "title": "NEKOPARA Vol. 0",
@@ -5168,32 +5437,44 @@
       "lastPlayedAt": "2023-03-14"
     },
     {
+      "title": "NEKOPARA Vol. 0",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "385800",
+      "acquiredAt": "2022-08-04"
+    },
+    {
       "title": "NEKOPARA Vol. 1",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "333600"
+      "externalId": "333600",
+      "acquiredAt": "2022-08-04"
     },
     {
       "title": "NEKOPARA Vol. 2",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "420110"
+      "externalId": "420110",
+      "acquiredAt": "2022-08-04"
     },
     {
       "title": "NEKOPARA Vol. 3",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "602520"
+      "externalId": "602520",
+      "acquiredAt": "2022-08-04"
     },
     {
       "title": "NEKOPARA Vol. 4",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1406990"
+      "externalId": "1406990",
+      "acquiredAt": "2022-08-04"
     },
     {
       "title": "Neon Abyss",
@@ -5274,35 +5555,40 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1809540"
+      "externalId": "1809540",
+      "acquiredAt": "2024-12-29"
     },
     {
       "title": "Nioh 2 – The Complete Edition",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1325200"
+      "externalId": "1325200",
+      "acquiredAt": "2024-04-26"
     },
     {
       "title": "Nioh 3",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3681010"
+      "externalId": "3681010",
+      "acquiredAt": "2026-02-06"
     },
     {
       "title": "Nioh: Complete Edition",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "485510"
+      "externalId": "485510",
+      "acquiredAt": "2020-03-08"
     },
     {
       "title": "No Man's Sky",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "275850"
+      "externalId": "275850",
+      "acquiredAt": "2023-11-26"
     },
     {
       "title": "No More Heroes 3",
@@ -5317,7 +5603,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2143680"
+      "externalId": "2143680",
+      "acquiredAt": "2025-10-26"
     },
     {
       "title": "Normality",
@@ -5342,7 +5629,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "466560"
+      "externalId": "466560",
+      "acquiredAt": "2024-08-27"
     },
     {
       "title": "Nosferatu: The Wrath of Malachi",
@@ -5367,14 +5655,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2614070"
+      "externalId": "2614070",
+      "acquiredAt": "2025-08-08"
     },
     {
       "title": "NUKITASHI",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2399220"
+      "externalId": "2399220",
+      "acquiredAt": "2025-08-08"
     },
     {
       "title": "Numba Deluxe",
@@ -5388,7 +5678,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2854740"
+      "externalId": "2854740",
+      "acquiredAt": "2025-08-31"
     },
     {
       "title": "Oddworld: Abe's Oddysee",
@@ -5438,7 +5729,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1057090"
+      "externalId": "1057090",
+      "acquiredAt": "2023-03-18"
     },
     {
       "title": "Orwell: Ignorance is Strength",
@@ -5468,6 +5760,14 @@
       "lastPlayedAt": "2021-06-29"
     },
     {
+      "title": "Outlast 2",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "414700",
+      "acquiredAt": "2021-12-27"
+    },
+    {
       "title": "Outlast",
       "platform": "steam",
       "account": "Steam-CN",
@@ -5475,6 +5775,14 @@
       "externalId": "238320",
       "playtimeMinutes": 532,
       "lastPlayedAt": "2021-03-20"
+    },
+    {
+      "title": "Outlast",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "238320",
+      "acquiredAt": "2021-12-27"
     },
     {
       "title": "Outrage",
@@ -5508,7 +5816,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "457140"
+      "externalId": "457140",
+      "acquiredAt": "2023-12-23"
     },
     {
       "title": "P5X",
@@ -5531,7 +5840,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1623730"
+      "externalId": "1623730",
+      "acquiredAt": "2026-07-12"
     },
     {
       "title": "Paradise Killer",
@@ -5565,14 +5875,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1184370"
-    },
-    {
-      "title": "Pavlov VR",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "555160"
+      "externalId": "1184370",
+      "acquiredAt": "2024-01-14"
     },
     {
       "title": "PAYDAY 2",
@@ -5582,6 +5886,14 @@
       "externalId": "218620",
       "playtimeMinutes": 339,
       "lastPlayedAt": "2018-06-15"
+    },
+    {
+      "title": "PAYDAY 2",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "218620",
+      "acquiredAt": "2023-04-08"
     },
     {
       "title": "Peaky Blinders: Mastermind",
@@ -5604,14 +5916,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1687950"
+      "externalId": "1687950",
+      "acquiredAt": "2022-11-29"
     },
     {
       "title": "Persona 5 Strikers",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1382330"
+      "externalId": "1382330",
+      "acquiredAt": "2023-07-02"
     },
     {
       "title": "Pester",
@@ -5648,14 +5962,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "4115450"
+      "externalId": "4115450",
+      "acquiredAt": "2026-08-25"
     },
     {
       "title": "Phasmophobia",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "739630"
+      "externalId": "739630",
+      "acquiredAt": "2022-10-30"
     },
     {
       "title": "PHAT STACKS",
@@ -5746,7 +6062,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "4456110"
+      "externalId": "4456110",
+      "acquiredAt": "2026-12-08"
     },
     {
       "title": "PLANETS OF WAR",
@@ -5820,6 +6137,14 @@
       "lastPlayedAt": "2022-07-13"
     },
     {
+      "title": "Portal 2",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "620",
+      "acquiredAt": "2018-07-05"
+    },
+    {
       "title": "Portal",
       "platform": "steam",
       "account": "Steam-CN",
@@ -5827,6 +6152,14 @@
       "externalId": "400",
       "playtimeMinutes": 891,
       "lastPlayedAt": "2022-07-13"
+    },
+    {
+      "title": "Portal",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "400",
+      "acquiredAt": "2010-10-20"
     },
     {
       "title": "POSTAL 2",
@@ -5883,7 +6216,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "4348910"
+      "externalId": "4348910",
+      "acquiredAt": "2026-11-09"
     },
     {
       "title": "Project Mercury",
@@ -5906,7 +6240,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "108600"
+      "externalId": "108600",
+      "acquiredAt": "2024-11-10"
     },
     {
       "title": "PROTOTYPE 2",
@@ -5954,6 +6289,22 @@
       "lastPlayedAt": "2022-04-15"
     },
     {
+      "title": "PUBG: BATTLEGROUNDS",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "578080",
+      "acquiredAt": "2017-08-29"
+    },
+    {
+      "title": "PUBG: Test Server",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "622590",
+      "acquiredAt": "2017-08-29"
+    },
+    {
       "title": "PulseCharge",
       "platform": "steam",
       "account": "Steam-CN",
@@ -5967,14 +6318,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1161590"
+      "externalId": "1161590",
+      "acquiredAt": "2023-11-03"
     },
     {
       "title": "Punch Club",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "394310"
+      "externalId": "394310",
+      "acquiredAt": "2023-11-03"
     },
     {
       "title": "Purgatory II",
@@ -6008,7 +6361,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "5282710"
+      "externalId": "5282710",
+      "acquiredAt": "2026-12-07"
     },
     {
       "title": "Quiplash",
@@ -6023,7 +6377,8 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "3241660",
-      "playtimeMinutes": 204
+      "playtimeMinutes": 204,
+      "acquiredAt": "2025-03-31"
     },
     {
       "title": "Rabiez: Epidemic",
@@ -6080,7 +6435,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "648800"
+      "externalId": "648800",
+      "acquiredAt": "2025-02-09"
     },
     {
       "title": "RageBall",
@@ -6158,7 +6514,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1282100"
+      "externalId": "1282100",
+      "acquiredAt": "2023-08-02"
     },
     {
       "title": "Remothered: Broken Porcelain ",
@@ -6192,28 +6549,32 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "952060"
+      "externalId": "952060",
+      "acquiredAt": "2026-04-06"
     },
     {
       "title": "Resident Evil 4",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2050650"
+      "externalId": "2050650",
+      "acquiredAt": "2026-07-28"
     },
     {
       "title": "Resident Evil 7 Biohazard",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "418370"
+      "externalId": "418370",
+      "acquiredAt": "2024-03-09"
     },
     {
       "title": "RESIDENT EVIL RESISTANCE",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "952070"
+      "externalId": "952070",
+      "acquiredAt": "2026-04-06"
     },
     {
       "title": "Retention",
@@ -6225,18 +6586,20 @@
       "lastPlayedAt": "2018-04-26"
     },
     {
-      "title": "Revenge on gold diggers",
+      "title": "Revenge on gold diggers ",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3350200"
+      "externalId": "3350200",
+      "acquiredAt": "2025-06-24"
     },
     {
       "title": "Richman10",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1162520"
+      "externalId": "1162520",
+      "acquiredAt": "2022-08-27"
     },
     {
       "title": "Ricochet",
@@ -6252,7 +6615,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1277930"
+      "externalId": "1277930",
+      "acquiredAt": "2023-03-18"
     },
     {
       "title": "Ring of Elysium",
@@ -6268,7 +6632,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "391220"
+      "externalId": "391220",
+      "acquiredAt": "2024-10-19"
     },
     {
       "title": "Rising Storm/Red Orchestra 2 Multiplayer",
@@ -6332,7 +6697,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2015270"
+      "externalId": "2015270",
+      "acquiredAt": "2024-04-25"
     },
     {
       "title": "Rover Rescue",
@@ -6362,7 +6728,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1374490"
+      "externalId": "1374490",
+      "acquiredAt": "2026-12-24"
     },
     {
       "title": "Russian SuperHero Dead Ivan",
@@ -6403,7 +6770,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "200060"
+      "externalId": "200060",
+      "acquiredAt": "2009-05-21"
     },
     {
       "title": "Saints Row 2",
@@ -6498,14 +6866,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "526870"
+      "externalId": "526870",
+      "acquiredAt": "2025-08-28"
     },
     {
       "title": "SCARLET NEXUS",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "775500"
+      "externalId": "775500",
+      "acquiredAt": "2023-03-17"
     },
     {
       "title": "School Years",
@@ -6522,18 +6892,12 @@
       "externalId": "465760"
     },
     {
-      "title": "SCUM",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "513710"
-    },
-    {
       "title": "Sea of Thieves",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1172620"
+      "externalId": "1172620",
+      "acquiredAt": "2023-06-06"
     },
     {
       "title": "SEGA Mega Drive & Genesis Classics",
@@ -6548,7 +6912,8 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "814380",
-      "playtimeMinutes": 1038
+      "playtimeMinutes": 1038,
+      "acquiredAt": "2021-12-23"
     },
     {
       "title": "Selfie: Sisters of the Amniotic Lens",
@@ -6564,7 +6929,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1144400"
+      "externalId": "1144400",
+      "acquiredAt": "2023-03-18"
     },
     {
       "title": "Serena",
@@ -6589,7 +6955,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "750920"
+      "externalId": "750920",
+      "acquiredAt": "2024-10-10"
     },
     {
       "title": "Shadow Warrior",
@@ -6630,7 +6997,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2444750"
+      "externalId": "2444750",
+      "acquiredAt": "2025-12-25"
     },
     {
       "title": "Shenmue III",
@@ -6683,7 +7051,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "289070"
+      "externalId": "289070",
+      "acquiredAt": "2024-08-31"
     },
     {
       "title": "Sierra Ops",
@@ -6763,7 +7132,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1989270"
+      "externalId": "1989270",
+      "acquiredAt": "2024-12-23"
     },
     {
       "title": "Sleeping Dogs: Definitive Edition",
@@ -6816,7 +7186,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "768200"
+      "externalId": "768200",
+      "acquiredAt": "2023-03-30"
     },
     {
       "title": "Snake Pass",
@@ -6848,7 +7219,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "312660"
+      "externalId": "312660",
+      "acquiredAt": "2023-11-07"
     },
     {
       "title": "Sniper Ghost Warrior Contracts",
@@ -6896,7 +7268,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1326470"
+      "externalId": "1326470",
+      "acquiredAt": "2023-02-23"
     },
     {
       "title": "SOS: Classic",
@@ -6917,7 +7290,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2646460"
+      "externalId": "2646460",
+      "acquiredAt": "2025-08-08"
     },
     {
       "title": "Space Beret",
@@ -7001,7 +7375,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "4433840"
+      "externalId": "4433840",
+      "acquiredAt": "2026-12-31"
     },
     {
       "title": "Starpoint Gemini 2",
@@ -7017,7 +7392,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2966320"
+      "externalId": "2966320",
+      "acquiredAt": "2026-02-13"
     },
     {
       "title": "State of Anarchy Complete: Master of Mayhem",
@@ -7042,7 +7418,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "495420"
+      "externalId": "495420",
+      "acquiredAt": "2021-11-01"
     },
     {
       "title": "Steam Heroes",
@@ -7079,7 +7456,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3489700"
+      "externalId": "3489700",
+      "acquiredAt": "2025-06-19"
     },
     {
       "title": "Stellar Warrior",
@@ -7095,7 +7473,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "281990"
+      "externalId": "281990",
+      "acquiredAt": "2023-06-24"
     },
     {
       "title": "Stick Fight: The Game",
@@ -7105,6 +7484,14 @@
       "externalId": "674940",
       "playtimeMinutes": 673,
       "lastPlayedAt": "2022-10-06"
+    },
+    {
+      "title": "Stick Fight: The Game",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "674940",
+      "acquiredAt": "2022-07-28"
     },
     {
       "title": "Stickman Destruction 2",
@@ -7138,7 +7525,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "312670"
+      "externalId": "312670",
+      "acquiredAt": "2023-11-01"
     },
     {
       "title": "Strange Night",
@@ -7154,7 +7542,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1364780"
+      "externalId": "1364780",
+      "acquiredAt": "2025-11-02"
     },
     {
       "title": "Streets of Rogue",
@@ -7170,14 +7559,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "848450"
+      "externalId": "848450",
+      "acquiredAt": "2022-10-08"
     },
     {
       "title": "Subnautica",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "264710"
+      "externalId": "264710",
+      "acquiredAt": "2018-06-08"
     },
     {
       "title": "Sudoku Universe",
@@ -7278,7 +7669,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "740130"
+      "externalId": "740130",
+      "acquiredAt": "2022-12-31"
     },
     {
       "title": "Tank Destroyer",
@@ -7337,7 +7729,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "105600"
+      "externalId": "105600",
+      "acquiredAt": "2025-08-13"
     },
     {
       "title": "TGV Voyages Train Simulator",
@@ -7469,7 +7862,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "306130"
+      "externalId": "306130",
+      "acquiredAt": "2019-12-29"
     },
     {
       "title": "The Elder Scrolls V: Skyrim Special Edition",
@@ -7479,6 +7873,14 @@
       "externalId": "489830",
       "playtimeMinutes": 2381,
       "lastPlayedAt": "2023-07-07"
+    },
+    {
+      "title": "The Elder Scrolls V: Skyrim Special Edition",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "489830",
+      "acquiredAt": "2022-01-28"
     },
     {
       "title": "The Emptiness Deluxe Edition",
@@ -7492,7 +7894,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "601430"
+      "externalId": "601430",
+      "acquiredAt": "2021-05-03"
     },
     {
       "title": "The Evil Within",
@@ -7502,6 +7905,14 @@
       "externalId": "268050",
       "playtimeMinutes": 349,
       "lastPlayedAt": "2021-02-16"
+    },
+    {
+      "title": "The Evil Within",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "268050",
+      "acquiredAt": "2022-02-01"
     },
     {
       "title": "THE FINALS PLAYTEST",
@@ -7524,7 +7935,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2680010"
+      "externalId": "2680010",
+      "acquiredAt": "2025-06-30"
     },
     {
       "title": "The Flame in the Flood",
@@ -7545,6 +7957,14 @@
       "lastPlayedAt": "2021-04-04"
     },
     {
+      "title": "The Forest",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "242760",
+      "acquiredAt": "2022-12-31"
+    },
+    {
       "title": "The God's Chain",
       "platform": "steam",
       "account": "Steam-CN",
@@ -7558,7 +7978,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2593370"
+      "externalId": "2593370",
+      "acquiredAt": "2024-06-11"
     },
     {
       "title": "The Jackbox Party Pack 2",
@@ -7574,7 +7995,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2753900"
+      "externalId": "2753900",
+      "acquiredAt": "2025-07-24"
     },
     {
       "title": "The Last Hope",
@@ -7590,7 +8012,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1888930"
+      "externalId": "1888930",
+      "acquiredAt": "2024-09-18"
     },
     {
       "title": "The LEGO® NINJAGO® Movie Video Game",
@@ -7613,14 +8036,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1920490"
+      "externalId": "1920490",
+      "acquiredAt": "2021-05-22"
     },
     {
       "title": "The Outer Worlds",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "578650"
+      "externalId": "578650",
+      "acquiredAt": "2021-05-22"
     },
     {
       "title": "The Red Solstice",
@@ -7636,7 +8061,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "838350"
+      "externalId": "838350",
+      "acquiredAt": "2026-03-26"
     },
     {
       "title": "The Spirit Underneath",
@@ -7695,7 +8121,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1449690"
+      "externalId": "1449690",
+      "acquiredAt": "2025-10-27"
     },
     {
       "title": "The Walking Dead",
@@ -7729,35 +8156,40 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "20920"
+      "externalId": "20920",
+      "acquiredAt": "2022-12-31"
     },
     {
       "title": "The Witcher 3: Wild Hunt — Remastered",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "292030"
+      "externalId": "292030",
+      "acquiredAt": "2022-12-31"
     },
     {
       "title": "The Witcher: Enhanced Edition",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "20900"
+      "externalId": "20900",
+      "acquiredAt": "2022-12-31"
     },
     {
       "title": "theHunter: Call of the Wild™",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "518790"
+      "externalId": "518790",
+      "acquiredAt": "2021-11-30"
     },
     {
       "title": "This War of Mine",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "282070"
+      "externalId": "282070",
+      "acquiredAt": "2022-06-09"
     },
     {
       "title": "Three Digits",
@@ -7794,7 +8226,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2581950"
+      "externalId": "2581950",
+      "acquiredAt": "2026-02-19"
     },
     {
       "title": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
@@ -7808,7 +8241,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1286680"
+      "externalId": "1286680",
+      "acquiredAt": "2023-07-02"
     },
     {
       "title": "Titan Quest Anniversary Edition",
@@ -7841,6 +8275,14 @@
       "lastPlayedAt": "2019-05-03"
     },
     {
+      "title": "Tom Clancy's Rainbow Six Siege - Test Server",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "623990",
+      "acquiredAt": "2022-03-08"
+    },
+    {
       "title": "Tom Clancy's Rainbow Six Siege",
       "platform": "steam",
       "account": "Steam-CN",
@@ -7857,6 +8299,14 @@
       "externalId": "203160",
       "playtimeMinutes": 1,
       "lastPlayedAt": "2018-02-09"
+    },
+    {
+      "title": "Tomb Raider",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "203160",
+      "acquiredAt": "2024-10-10"
     },
     {
       "title": "Total Extreme Wrestling 2010",
@@ -7884,14 +8334,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "594570"
+      "externalId": "594570",
+      "acquiredAt": "2022-11-23"
     },
     {
       "title": "Total War: WARHAMMER III",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1142710"
+      "externalId": "1142710",
+      "acquiredAt": "2024-10-31"
     },
     {
       "title": "Totally Accurate Battlegrounds",
@@ -7907,7 +8359,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3265060"
+      "externalId": "3265060",
+      "acquiredAt": "2025-12-20"
     },
     {
       "title": "Toy Tinker Simulator",
@@ -7976,7 +8429,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3446150"
+      "externalId": "3446150",
+      "acquiredAt": "2025-05-11"
     },
     {
       "title": "Turbo Pug DX",
@@ -8011,6 +8465,14 @@
       "externalId": "616560"
     },
     {
+      "title": "Ultimate Epic Battle Simulator",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "616560",
+      "acquiredAt": "2021-01-31"
+    },
+    {
       "title": "Ultimate Zombie Defense",
       "platform": "steam",
       "account": "Steam-CN",
@@ -8024,7 +8486,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1659420"
+      "externalId": "1659420",
+      "acquiredAt": "2024-02-06"
     },
     {
       "title": "Undertale",
@@ -8077,6 +8540,14 @@
       "lastPlayedAt": "2024-08-05"
     },
     {
+      "title": "Unturned",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "304930",
+      "acquiredAt": "2017-04-15"
+    },
+    {
       "title": "Uriel's Chasm 2: את",
       "platform": "steam",
       "account": "Steam-CN",
@@ -8099,7 +8570,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1604030"
+      "externalId": "1604030",
+      "acquiredAt": "2026-06-21"
     },
     {
       "title": "Valfaris",
@@ -8182,7 +8654,8 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "1669980",
-      "playtimeMinutes": 12
+      "playtimeMinutes": 12,
+      "acquiredAt": "2023-08-31"
     },
     {
       "title": "VRChat",
@@ -8243,21 +8716,24 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "15620"
+      "externalId": "15620",
+      "acquiredAt": "2010-10-31"
     },
     {
       "title": "Warhammer 40,000: Dawn of War II - Chaos Rising",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "20570"
+      "externalId": "20570",
+      "acquiredAt": "2010-10-31"
     },
     {
       "title": "Warhammer 40,000: Dawn of War II - Retribution",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "56400"
+      "externalId": "56400",
+      "acquiredAt": "2010-10-31"
     },
     {
       "title": "Warhammer 40,000: Gladius - Relics of War",
@@ -8271,7 +8747,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2186680"
+      "externalId": "2186680",
+      "acquiredAt": "2025-01-13"
     },
     {
       "title": "Warhammer 40,000: Space Marine - Anniversary Edition",
@@ -8287,7 +8764,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "3417590"
+      "externalId": "3417590",
+      "acquiredAt": "2025-01-18"
     },
     {
       "title": "Warhammer 40,000: Space Marine 2",
@@ -8295,7 +8773,8 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "2183900",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 192,
+      "acquiredAt": "2025-01-18"
     },
     {
       "title": "Warhammer Underworlds - Shadespire Edition",
@@ -8321,6 +8800,14 @@
       "externalId": "552500",
       "playtimeMinutes": 1,
       "lastPlayedAt": "2019-03-09"
+    },
+    {
+      "title": "Warhammer: Vermintide 2",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "family_shared",
+      "externalId": "552500",
+      "acquiredAt": "2022-11-05"
     },
     {
       "title": "Watch_Dogs 2",
@@ -8393,28 +8880,32 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "559650"
+      "externalId": "559650",
+      "acquiredAt": "2022-02-24"
     },
     {
       "title": "WitchSpring R",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1958220"
+      "externalId": "1958220",
+      "acquiredAt": "2025-09-05"
     },
     {
       "title": "Wolfenstein II: The New Colossus",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "612880"
+      "externalId": "612880",
+      "acquiredAt": "2022-01-01"
     },
     {
       "title": "Wolfenstein: Youngblood",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1056960"
+      "externalId": "1056960",
+      "acquiredAt": "2022-01-02"
     },
     {
       "title": "World of Mixed Martial Arts 3",
@@ -8438,7 +8929,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "699130"
+      "externalId": "699130",
+      "acquiredAt": "2022-09-16"
     },
     {
       "title": "Wrestling Spirit 3",
@@ -8522,7 +9014,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2194530"
+      "externalId": "2194530",
+      "acquiredAt": "2023-10-22"
     },
     {
       "title": "YYNote",
@@ -8581,7 +9074,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1189490"
+      "externalId": "1189490",
+      "acquiredAt": "2025-09-01"
     },
     {
       "title": "趣拼拼：肖像画 Pleasure Puzzle:Portrait",
@@ -8595,14 +9089,16 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "1468810"
+      "externalId": "1468810",
+      "acquiredAt": "2021-02-04"
     },
     {
       "title": "魔女的夜宴",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "family_shared",
-      "externalId": "2458530"
+      "externalId": "2458530",
+      "acquiredAt": "2023-07-21"
     },
     {
       "title": "Alien Swarm",
@@ -8741,7 +9237,7 @@
       "account": "Steam-US",
       "ownership": "owned",
       "externalId": "2507950",
-      "playtimeMinutes": 3054
+      "playtimeMinutes": 3051
     },
     {
       "title": "Divine Knockout (DKO)",
