@@ -1,0 +1,559 @@
+{
+  "source": "nintendo-switch",
+  "syncedAt": "2026-12-31T08:45:52.620Z",
+  "syncMode": "notion-migration",
+  "items": [
+    {
+      "title": "It Takes Two",
+      "platform": "nintendo-switch",
+      "account": "Switch-AR",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-10-19"
+    },
+    {
+      "title": "Shin chan: Me and the Professor on Summer Vacation The Endless Seven-Day Journey",
+      "platform": "nintendo-switch",
+      "account": "Switch-AR",
+      "ownership": "owned"
+    },
+    {
+      "title": ".Cat Milk",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "owned"
+    },
+    {
+      "title": "Assassin's Creed® The Rebel Collection",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "owned"
+    },
+    {
+      "title": "Brotato Nintendo Switch™ 2 Edition",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-08-29"
+    },
+    {
+      "title": "It Takes Two",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-10-19"
+    },
+    {
+      "title": "Just Dance® 2021",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "owned"
+    },
+    {
+      "title": "Overcooked! 2",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "owned"
+    },
+    {
+      "title": "Phoenix Wright: Ace Attorney Trilogy",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "owned"
+    },
+    {
+      "title": "Resident Evil Revelations 2",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "owned"
+    },
+    {
+      "title": "Ritual: Crown of Horns",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "owned"
+    },
+    {
+      "title": "THE HOUSE OF THE DEAD: Remake",
+      "platform": "nintendo-switch",
+      "account": "Switch-BR",
+      "ownership": "owned",
+      "acquiredAt": "2026-09-19",
+      "price": "R$11"
+    },
+    {
+      "title": "Brotato - Nintendo Switch 2 Edition",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-08-29"
+    },
+    {
+      "title": "Capcom Arcade Stadium",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "CRSED: F.O.A.D.",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Dauntless",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "DELTARUNE Chapter 1&2",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Nintendo Switch 版 Fortnite",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Paladins",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Pokémon Quest",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Realm Royale",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Recochoku",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Rocket League®",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Rogue Company",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "SMITE",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Super Bomberman R Online",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Taiko No Tatsujin Nintendo Switch Version!",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Warface: Clutch",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "Warframe for Nintendo Switch",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "カラオケJOYSOUND for Nintendo Switch",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "ニコニコ",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "光·遇",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "巫師3：狂獵 — 重製版",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-10-09"
+    },
+    {
+      "title": "荒野行動",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "躲避球特攻隊",
+      "platform": "nintendo-switch",
+      "account": "Switch-HK",
+      "ownership": "owned"
+    },
+    {
+      "title": "1-2-Switch",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "ARMS",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "Brotato - Nintendo Switch 2 Edition",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-08-05"
+    },
+    {
+      "title": "Diablo III: Eternal Collection",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "Nintendo Switch 運動",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "世界遊戲大全51",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "任天堂明星大亂鬥 特別版",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "你裁我剪！斯尼帕",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "卡比的美食節",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "咚奇剛 蕉力全開",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-08-04"
+    },
+    {
+      "title": "斯普拉遁 2",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "斯普拉遁 3",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "星露谷物語",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "歧路旅人",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "潛水員戴夫",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2025-07-26"
+    },
+    {
+      "title": "瑪利歐＋瘋狂兔子 王國之戰",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "瑪利歐賽車8 豪華版",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "瑪利歐賽車世界",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-08-04"
+    },
+    {
+      "title": "窟窿騎士",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "英雄不再",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "薩爾達傳說 曠野之息",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "薩爾達傳說 王國之淚",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "蘇菲的鍊金工房2 ～不可思議夢的鍊金術士～",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2025-08-01"
+    },
+    {
+      "title": "超級瑪利歐 奧德賽",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "超級瑪利歐派對 空前盛會",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "超級瑪利歐派對",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "集合啦！動物森友會",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2026-06-28"
+    },
+    {
+      "title": "霍格華茲的傳承",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned",
+      "acquiredAt": "2025-07-26"
+    },
+    {
+      "title": "黑帝斯",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
+      "title": "Catlord",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-12-07"
+    },
+    {
+      "title": "Creepy Tale",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "owned"
+    },
+    {
+      "title": "Cult of the Lamb – Nintendo Switch 2 Edition",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "owned"
+    },
+    {
+      "title": "Dave the Diver Switch 2 Edition",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "owned"
+    },
+    {
+      "title": "Death's Hangover",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-12-16"
+    },
+    {
+      "title": "Destropolis",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2022-12-08"
+    },
+    {
+      "title": "Exorder",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim"
+    },
+    {
+      "title": "Fall Guys",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "owned"
+    },
+    {
+      "title": "Good Night, Knight",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-12-16"
+    },
+    {
+      "title": "Graviter",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2021-12-08"
+    },
+    {
+      "title": "Hitman: Absolution - Nintendo Switch 2 Edition",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "owned"
+    },
+    {
+      "title": "It Takes Two",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-10-19"
+    },
+    {
+      "title": "Kickerinho World",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2021-12-07"
+    },
+    {
+      "title": "Make War",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "owned"
+    },
+    {
+      "title": "Nonograms Prophecy",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-12-15"
+    },
+    {
+      "title": "Pirates: All Aboard!",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim"
+    },
+    {
+      "title": "Powertris",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-12-14"
+    },
+    {
+      "title": "Rawr-Off",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-12-10"
+    },
+    {
+      "title": "REKT! High Octane Stunts",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-12-09"
+    },
+    {
+      "title": "Star Horizon",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "owned"
+    },
+    {
+      "title": "StrikeForce Kitty",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "owned"
+    },
+    {
+      "title": "Wreckin' Ball Adventure",
+      "platform": "nintendo-switch",
+      "account": "Switch-US",
+      "ownership": "free_claim",
+      "acquiredAt": "2026-12-11"
+    }
+  ]
+}

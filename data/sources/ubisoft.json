@@ -1,0 +1,25 @@
+{
+  "source": "ubisoft",
+  "syncedAt": "2026-12-31T08:45:52.620Z",
+  "syncMode": "notion-migration",
+  "items": [
+    {
+      "title": "Assassin's Creed Odyssey Gold Edition",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "acquiredAt": "2022-05-24",
+      "price": "CN¥54.50",
+      "note": "Ubisoft Store 購買記錄，PC 數字版，CN¥54.50，Completed。Ubisoft 用戶名 TheMarcusPierce，地區 China，"
+    },
+    {
+      "title": "Tom Clancy's The Division 2 Standard Edition",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "acquiredAt": "2020-02-12",
+      "price": "US$2.99",
+      "note": "Ubisoft Store 購買記錄，US$2.99，Completed。Ubisoft 用戶名 TheMarcusPierce，地區 China，"
+    }
+  ]
+}

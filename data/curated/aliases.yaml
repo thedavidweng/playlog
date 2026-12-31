@@ -1,0 +1,17 @@
+titleMerges:
+  Half-Life 1: Half-Life
+  Red Dead Redemption II: Red Dead Redemption 2
+  God of War (2018): God of War
+  Grand Theft Auto Online: Grand Theft Auto V
+  'Call of Duty: Modern Warfare II': 'Call of Duty: Modern Warfare II (2022)'
+  'PICO PARK:Classic Edition': 'PICO PARK: Classic Edition'
+  'Persona 5 The Phantom X (P5X) on Steam Deck (Steam OS)': 'Persona 5: The Phantom X'
+  GRID Legends Apple Store Demo Playthrough: GRID Legends
+playlistToGame:
+  'Intros, Outros & GMVs': null
+videoPrefixToGame:
+  'How to dump your NS2 cartridge': null
+  'How to Install Zenless Zone Zero': zenless-zone-zero
+  'Call of Duty: Modern Warfare 4 Beta': call-of-duty-modern-warfare-4
+  'Call of Duty: Black Ops 7': call-of-duty-black-ops-7
+videoIdToGame: {}

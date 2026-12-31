@@ -1,0 +1,62 @@
+name: Sync Sources
+
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sync-sources
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync Tier A sources
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+
+      - run: bun install --frozen-lockfile
+
+      - name: Run automated connectors via bws
+        env:
+          BWS_ACCESS_TOKEN: ${{ secrets.BWS_ACCESS_TOKEN }}
+          BWS_PROJECT_ID: ${{ vars.BWS_PROJECT_ID }}
+        run: |
+          if [ -z "${BWS_ACCESS_TOKEN}" ]; then
+            echo "BWS_ACCESS_TOKEN is not configured yet; running metadata sync only."
+            bun run cli sync metadata --limit 30
+            exit 0
+          fi
+
+          BWS_ARGS=()
+          if [ -n "${BWS_PROJECT_ID}" ]; then
+            BWS_ARGS=(--project-id "${BWS_PROJECT_ID}")
+          fi
+
+          mise x bitwarden-secrets-manager@latest -- \
+            bws run "${BWS_ARGS[@]}" -- bun run cli sync all --limit 30
+
+      - name: Validate data and PII boundary
+        run: mise run validate-data
+
+      - name: Commit updated snapshots
+        run: |
+          if git diff --quiet -- data/; then
+            echo "No data changes."
+            exit 0
+          fi
+          git config user.name "thedavidweng"
+          git config user.email "thedavidweng@users.noreply.github.com"
+          git add data/
+          git commit -m "chore(data): sync game library snapshots"
+          git push
