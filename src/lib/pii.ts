@@ -7,7 +7,7 @@ export interface PiiViolation {
 const EMAIL_RE = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g
 const MASKED_EMAIL_RE = /[a-zA-Z0-9]\*{2,}[a-zA-Z0-9]?@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g
 const ORDER_ID_RE =
-  /(?:订单|訂單|\border(?:\s*(?:id|no\.?|number|#))?)\s*[:：#]?\s*(?=[A-Z0-9-]*\d)[A-Z0-9-]{5,}/gi
+  /(?:订单|訂單|\border(?:\s*(?:id|no\.?|number|#))?)(?:\s*[:：#]\s*|\s+)(?=[A-Z0-9-]*\d)[A-Z0-9][A-Z0-9-]{4,}/gi
 const FAMILY_SHARE_PRIVATE_RE = /(?:共享者\s*[^，。,;；\n]+|家庭共享「[^」]+」)/g
 const USER_PATH_RE = /(?:\/Users|\/home)\/[a-zA-Z0-9._-]+\//g
 

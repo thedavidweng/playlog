@@ -26,7 +26,7 @@ type LibraryScope = 'core' | 'recorded' | 'all'
 type LibraryView = 'grid' | 'table'
 type SortKey = 'featured' | 'playtime' | 'recordings' | 'recent' | 'title'
 
-const CORE_OWNERSHIPS = new Set<Ownership>(['owned', 'physical', 'game_key_card'])
+const CORE_OWNERSHIPS = new Set<Ownership>(['owned', 'physical', 'game_key_card', 'dumped'])
 
 interface AppState {
   lang: Lang

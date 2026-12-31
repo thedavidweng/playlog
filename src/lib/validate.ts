@@ -10,6 +10,7 @@ export interface ValidationResult {
 }
 
 const PLATFORM_SET = new Set<string>(PLATFORMS)
+const SOURCE_SET = new Set<string>([...PLATFORMS, 'local-archive'])
 const OWNERSHIP_SET = new Set<string>(OWNERSHIPS)
 const STATUS_SET = new Set<string>(PLAY_STATUSES)
 
@@ -28,7 +29,7 @@ function assertRecord(
 function validateSourceFile(file: string, data: unknown, errors: string[]): void {
   const obj = assertRecord(data, file, errors)
   if (!obj) return
-  if (typeof obj.source !== 'string' || !PLATFORM_SET.has(obj.source)) {
+  if (typeof obj.source !== 'string' || !SOURCE_SET.has(obj.source)) {
     errors.push(`${file}: invalid source '${String(obj.source)}'`)
   }
   if (typeof obj.syncedAt !== 'string' || Number.isNaN(Date.parse(obj.syncedAt))) {
