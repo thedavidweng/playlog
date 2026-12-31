@@ -1,32 +1,45 @@
 {
-  "channelHandle": "@ChannelGWD",
+  "channelHandle": "@channelgwd",
   "channelId": "UCWbqCQfRhgs9BGisiivpLsw",
   "channelTitle": "Gaming with David",
-  "syncedAt": "2026-12-31T08:45:52.677Z",
+  "syncedAt": "2026-12-31T09:36:46.952Z",
   "playlists": [
     {
       "id": "PLwkg67EXj_JFEMD33lmroTr8aSc5fTYFX",
       "title": "a summer in the northeast of China",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFEMD33lmroTr8aSc5fTYFX",
-      "videoIds": ["vE7UvYPcF0w"]
+      "videoIds": [
+        "vE7UvYPcF0w"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFurievj5SyvMVVQpr9ENPA",
       "title": "A Way Out",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFurievj5SyvMVVQpr9ENPA",
-      "videoIds": ["8EYMtH2zdys", "2_EeKj_MNKM", "4QEivE_tXmY"]
+      "videoIds": [
+        "8EYMtH2zdys",
+        "2_EeKj_MNKM",
+        "4QEivE_tXmY"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFrs04lK1XpLkXNFGyk-Dwo",
       "title": "Ace Combat 6: Fires of Liberation",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFrs04lK1XpLkXNFGyk-Dwo",
-      "videoIds": ["Z1OXVqiXbUU", "m1bKvmmQZks"]
+      "videoIds": [
+        "Z1OXVqiXbUU",
+        "m1bKvmmQZks"
+      ]
     },
     {
       "id": "PLwkg67EXj_JG1CiSkHd1Nwcrf3zIrls2a",
       "title": "Ace Combat 7: Skies Unknown",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JG1CiSkHd1Nwcrf3zIrls2a",
-      "videoIds": ["MuCKlXIV0TY", "5NUxIOV7VwA", "bLIbO8I3HtM"]
+      "videoIds": [
+        "MuCKlXIV0TY",
+        "5NUxIOV7VwA",
+        "bLIbO8I3HtM"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs",
@@ -59,13 +72,19 @@
       "id": "PLwkg67EXj_JG_gmq04S63XZ0_VMXO3v-_",
       "title": "Another Crab's Treasure",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JG_gmq04S63XZ0_VMXO3v-_",
-      "videoIds": ["OGbZRokMOJg"]
+      "videoIds": [
+        "OGbZRokMOJg"
+      ]
     },
     {
       "id": "PLwkg67EXj_JGQVz3q1tdCmojNoUHoMgV0",
       "title": "ARC Raiders",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGQVz3q1tdCmojNoUHoMgV0",
-      "videoIds": ["J2HIEt9gTtI", "4u8Zlj4t_tY", "Z51GjJtGFrc"]
+      "videoIds": [
+        "J2HIEt9gTtI",
+        "4u8Zlj4t_tY",
+        "Z51GjJtGFrc"
+      ]
     },
     {
       "id": "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C",
@@ -205,7 +224,11 @@
       "id": "PLwkg67EXj_JGqnw81yOhDU7zlSTKFv_dB",
       "title": "Assassin's Creed: Liberation Remastered",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGqnw81yOhDU7zlSTKFv_dB",
-      "videoIds": ["owr5E531Cb0", "FpAXe7tih1Q", "rEsj1Ix8Yjs"]
+      "videoIds": [
+        "owr5E531Cb0",
+        "FpAXe7tih1Q",
+        "rEsj1Ix8Yjs"
+      ]
     },
     {
       "id": "PLeX7S8-kzq6s",
@@ -258,37 +281,52 @@
       "id": "PLwkg67EXj_JEz3R257HsRx4Txd1YFmoJw",
       "title": "Atomic Heart",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JEz3R257HsRx4Txd1YFmoJw",
-      "videoIds": ["74CQmcbrFW8"]
+      "videoIds": [
+        "74CQmcbrFW8"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFSghMRhoaEv58MjmLF27yZ",
       "title": "Beat Saber",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFSghMRhoaEv58MjmLF27yZ",
-      "videoIds": ["nfLSZ3b2V8Y"]
+      "videoIds": [
+        "nfLSZ3b2V8Y"
+      ]
     },
     {
       "id": "PLwkg67EXj_JEoAkseGfPbBOabN1VGy6Be",
       "title": "Black Myth: Wukong",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JEoAkseGfPbBOabN1VGy6Be",
-      "videoIds": ["nsJi0pmTjI8"]
+      "videoIds": [
+        "nsJi0pmTjI8"
+      ]
     },
     {
       "id": "PLwkg67EXj_JE05NwXlvf6ih4zrU-0jf_g",
       "title": "Brawl Stars",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JE05NwXlvf6ih4zrU-0jf_g",
-      "videoIds": ["tL-M0oHNrxY", "RXn6MoQe9Jo", "Sug-iXsEuvw"]
+      "videoIds": [
+        "tL-M0oHNrxY",
+        "RXn6MoQe9Jo",
+        "Sug-iXsEuvw"
+      ]
     },
     {
       "id": "PLwkg67EXj_JES3y7hXpvnbulafUqvSwVa",
       "title": "Broforce",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JES3y7hXpvnbulafUqvSwVa",
-      "videoIds": ["n7obE2kdaXg"]
+      "videoIds": [
+        "n7obE2kdaXg"
+      ]
     },
     {
       "id": "PLwkg67EXj_JHvRXTyhdCUrBuRZSImoSrH",
       "title": "Call of Duty 4: Modern Warfare",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHvRXTyhdCUrBuRZSImoSrH",
-      "videoIds": ["YMzoq7No5sE", "oq4S5fIAJH4"]
+      "videoIds": [
+        "YMzoq7No5sE",
+        "oq4S5fIAJH4"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V",
@@ -312,19 +350,30 @@
       "id": "PLVP0unQov1ew",
       "title": "Call of Duty: Black Ops 7",
       "url": "https://www.youtube.com/playlist?list=PLVP0unQov1ew",
-      "videoIds": ["mhUWMgJG_WU", "oNBategamRk", "7sqaGGDAZSc"]
+      "videoIds": [
+        "mhUWMgJG_WU",
+        "oNBategamRk",
+        "7sqaGGDAZSc"
+      ]
     },
     {
       "id": "PLwkg67EXj_JHtOS2EnccN3pbSjBYkajF8",
       "title": "Call of Duty: Black Ops Cold War",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHtOS2EnccN3pbSjBYkajF8",
-      "videoIds": ["bSdeXa9MyGs", "hcMdEjmLla8", "wnByxbLJWcM"]
+      "videoIds": [
+        "bSdeXa9MyGs",
+        "hcMdEjmLla8",
+        "wnByxbLJWcM"
+      ]
     },
     {
       "id": "PLwkg67EXj_JF149UomoF_ZwEFPlrtDtEB",
       "title": "Call of Duty: Infinite Warfare",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JF149UomoF_ZwEFPlrtDtEB",
-      "videoIds": ["fR_WbmFX3UE", "k9KpXz2s8HI"]
+      "videoIds": [
+        "fR_WbmFX3UE",
+        "k9KpXz2s8HI"
+      ]
     },
     {
       "id": "PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm",
@@ -390,139 +439,218 @@
       "id": "PLOup49Bz1zR4",
       "title": "Call of Duty: WWII",
       "url": "https://www.youtube.com/playlist?list=PLOup49Bz1zR4",
-      "videoIds": ["QcKA96FYBZY", "Vo2-780oRJk", "M17LfWmYfHs", "UlzsaYMapds"]
+      "videoIds": [
+        "QcKA96FYBZY",
+        "Vo2-780oRJk",
+        "M17LfWmYfHs",
+        "UlzsaYMapds"
+      ]
     },
     {
       "id": "PLwkg67EXj_JH9VgU315JAKG7hLnHTidJ0",
       "title": "Castle Crashers",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JH9VgU315JAKG7hLnHTidJ0",
-      "videoIds": ["_saouNR1Z-A", "zRy1iaeyxkw"]
+      "videoIds": [
+        "_saouNR1Z-A",
+        "zRy1iaeyxkw"
+      ]
     },
     {
       "id": "PLwkg67EXj_JG01527jvENHySTFIYlOaP4",
       "title": "Combat Master",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JG01527jvENHySTFIYlOaP4",
-      "videoIds": ["4V4fr-OcvoE"]
+      "videoIds": [
+        "4V4fr-OcvoE"
+      ]
     },
     {
       "id": "PLd3j_qP0vI_w",
       "title": "Crossy Road",
       "url": "https://www.youtube.com/playlist?list=PLd3j_qP0vI_w",
-      "videoIds": ["0o0gg3qpG5A"]
+      "videoIds": [
+        "0o0gg3qpG5A"
+      ]
     },
     {
       "id": "PLFP-bBMTK5Oc",
       "title": "Darkenstein 3D",
       "url": "https://www.youtube.com/playlist?list=PLFP-bBMTK5Oc",
-      "videoIds": ["6Gmls2fB5t8"]
+      "videoIds": [
+        "6Gmls2fB5t8"
+      ]
     },
     {
       "id": "PLwkg67EXj_JErASVt9SkySDWoD3mehpKC",
       "title": "DAVE THE DIVER",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JErASVt9SkySDWoD3mehpKC",
-      "videoIds": ["5SiaMmj4SKk", "KQVd31iBeSg", "INivYfmWuhQ", "-VdEIA7I5nA", "wlOY2XcSPyc"]
+      "videoIds": [
+        "5SiaMmj4SKk",
+        "KQVd31iBeSg",
+        "INivYfmWuhQ",
+        "-VdEIA7I5nA",
+        "wlOY2XcSPyc"
+      ]
     },
     {
       "id": "PLwkg67EXj_JH_u4ay8tulCjtKXRMWC2w6",
       "title": "Delta Force",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JH_u4ay8tulCjtKXRMWC2w6",
-      "videoIds": ["dCkzJP_YnkY", "3sLDMnaihek", "u6iHH7iMFUI"]
+      "videoIds": [
+        "dCkzJP_YnkY",
+        "3sLDMnaihek",
+        "u6iHH7iMFUI"
+      ]
     },
     {
       "id": "PLwkg67EXj_JEIjcxTmcabmCkXxIdthQcD",
       "title": "Destroy All Humans!",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JEIjcxTmcabmCkXxIdthQcD",
-      "videoIds": ["QSAeIYcztaQ"]
+      "videoIds": [
+        "QSAeIYcztaQ"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFFrjs4QcMUxJsYeKFwbN66",
       "title": "Disco Elysium",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFFrjs4QcMUxJsYeKFwbN66",
-      "videoIds": ["DKYeuzqLaUU"]
+      "videoIds": [
+        "DKYeuzqLaUU"
+      ]
     },
     {
       "id": "PLwkg67EXj_JEijl7c-BOvzSUEYgfVuDJu",
       "title": "Don't Starve Together",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JEijl7c-BOvzSUEYgfVuDJu",
-      "videoIds": ["claP15DNHP8"]
+      "videoIds": [
+        "claP15DNHP8"
+      ]
     },
     {
       "id": "PLDloHqv8KX6E",
       "title": "Dragon Quest XI: Echoes of an Elusive Age — Clips",
       "url": "https://www.youtube.com/playlist?list=PLDloHqv8KX6E",
-      "videoIds": ["jbO28Qqj12M", "_66BCHu7SNc", "PFVjmafq1ro"]
+      "videoIds": [
+        "jbO28Qqj12M",
+        "_66BCHu7SNc",
+        "PFVjmafq1ro"
+      ]
     },
     {
       "id": "PLwkg67EXj_JHgfm7cBDOvoZ2Beg07XkR9",
       "title": "Dungeons of Eternity",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHgfm7cBDOvoZ2Beg07XkR9",
-      "videoIds": ["tmKTSy-8RdQ", "vZoh3nODY-Q", "Cq-EbGGHO-A"]
+      "videoIds": [
+        "tmKTSy-8RdQ",
+        "vZoh3nODY-Q",
+        "Cq-EbGGHO-A"
+      ]
     },
     {
       "id": "PLLPNmq7OTtVc",
       "title": "Dying Light — Clips",
       "url": "https://www.youtube.com/playlist?list=PLLPNmq7OTtVc",
-      "videoIds": ["kJhawwOrysM", "kEegJ-lKi3U", "a6b8cuBTDRA"]
+      "videoIds": [
+        "kJhawwOrysM",
+        "kEegJ-lKi3U",
+        "a6b8cuBTDRA"
+      ]
     },
     {
       "id": "PLwkg67EXj_JE1mwVvEqfMeRKXoGfFDHe8",
       "title": "Eleven Table Tennis",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JE1mwVvEqfMeRKXoGfFDHe8",
-      "videoIds": ["xWL-WxD2iIg", "MHJ0Lhda1Tk", "DXE5ZJ1defU"]
+      "videoIds": [
+        "xWL-WxD2iIg",
+        "MHJ0Lhda1Tk",
+        "DXE5ZJ1defU"
+      ]
+    },
+    {
+      "id": "PLMkS_u530ppY",
+      "title": "Fall Guys: Ultimate Knockout",
+      "url": "https://www.youtube.com/playlist?list=PLMkS_u530ppY",
+      "videoIds": []
     },
     {
       "id": "PLwkg67EXj_JHt17swGisXlf5ZwMOgyCdu",
       "title": "Fortnite",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHt17swGisXlf5ZwMOgyCdu",
-      "videoIds": ["vIn2eeDNukI", "trdG0pxkNEY"]
+      "videoIds": [
+        "vIn2eeDNukI",
+        "trdG0pxkNEY"
+      ]
     },
     {
       "id": "PLwkg67EXj_JG2IlJms12GxnkW4H69suTY",
       "title": "Ghosts of Tabor",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JG2IlJms12GxnkW4H69suTY",
-      "videoIds": ["an0T0KpIfdA"]
+      "videoIds": [
+        "an0T0KpIfdA"
+      ]
     },
     {
       "id": "PLwkg67EXj_JHPknXmA8Tvw6y_JMih-2Dv",
       "title": "God of War (2018)",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHPknXmA8Tvw6y_JMih-2Dv",
-      "videoIds": ["o0cCOw_tJk8", "XzSs3_wBRYw", "Zgk4M0XWlY0"]
+      "videoIds": [
+        "o0cCOw_tJk8",
+        "XzSs3_wBRYw",
+        "Zgk4M0XWlY0"
+      ]
     },
     {
       "id": "PLwkg67EXj_JEMenxx9OlhnQQ4XkbziqW8",
       "title": "Gran Turismo 7",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JEMenxx9OlhnQQ4XkbziqW8",
-      "videoIds": ["jbooG8jnAYY", "QIGBfRgwmKw"]
+      "videoIds": [
+        "jbooG8jnAYY",
+        "QIGBfRgwmKw"
+      ]
     },
     {
       "id": "PLfQUcKXyG1Bs",
       "title": "Grand Theft Auto V",
       "url": "https://www.youtube.com/playlist?list=PLfQUcKXyG1Bs",
-      "videoIds": ["7yABWC9anE0"]
+      "videoIds": [
+        "7yABWC9anE0"
+      ]
     },
     {
       "id": "PLwkg67EXj_JGdA6QbOVpcHkX36WOb5-UI",
       "title": "Hades",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGdA6QbOVpcHkX36WOb5-UI",
-      "videoIds": ["-Cbdp_PHw-E", "1jXDM31VTT8"]
+      "videoIds": [
+        "-Cbdp_PHw-E",
+        "1jXDM31VTT8"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFqLNWlv2xZyZvELE0rUN0B",
       "title": "Half-Life 1",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFqLNWlv2xZyZvELE0rUN0B",
-      "videoIds": ["bU2IWGRlmyE", "zjNp2ISO830"]
+      "videoIds": [
+        "bU2IWGRlmyE",
+        "zjNp2ISO830"
+      ]
     },
     {
       "id": "PLYKg-ZmK7d2Q",
       "title": "Halo 5: Guardians",
       "url": "https://www.youtube.com/playlist?list=PLYKg-ZmK7d2Q",
-      "videoIds": ["iy_oeVjAgi0", "yqEnKZw_JaA"]
+      "videoIds": [
+        "iy_oeVjAgi0",
+        "yqEnKZw_JaA"
+      ]
     },
     {
       "id": "PLwkg67EXj_JH913qTizjCYPtCK7oq3Epr",
       "title": "Halo: Reach",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JH913qTizjCYPtCK7oq3Epr",
-      "videoIds": ["YlLCAyAXilg", "A0UHVLR73Ck", "3BUm_CCNlIc"]
+      "videoIds": [
+        "YlLCAyAXilg",
+        "A0UHVLR73Ck",
+        "3BUm_CCNlIc"
+      ]
     },
     {
       "id": "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW",
@@ -545,25 +673,39 @@
       "id": "PLwkg67EXj_JHfaEF91L0mP4D8jgwed7Ye",
       "title": "Helldivers 2",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHfaEF91L0mP4D8jgwed7Ye",
-      "videoIds": ["GY7w5oY9zJ8", "TbD-IYkYcdI", "_U8bVnaDQHU"]
+      "videoIds": [
+        "GY7w5oY9zJ8",
+        "TbD-IYkYcdI",
+        "_U8bVnaDQHU"
+      ]
     },
     {
       "id": "PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn",
       "title": "Hi-Fi RUSH",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn",
-      "videoIds": ["MJuD6TIc6HY", "oz3KeqFiSMM", "2Ifv6Ft1D_M", "JVLxi6rNfps"]
+      "videoIds": [
+        "MJuD6TIc6HY",
+        "oz3KeqFiSMM",
+        "2Ifv6Ft1D_M",
+        "JVLxi6rNfps"
+      ]
     },
     {
       "id": "PLwkg67EXj_JH2FsRYxnFAfVuZxdEfeKA7",
       "title": "Hogwarts Legacy",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JH2FsRYxnFAfVuZxdEfeKA7",
-      "videoIds": ["j3_pSLR0iIQ", "wXostDmI2pU"]
+      "videoIds": [
+        "j3_pSLR0iIQ",
+        "wXostDmI2pU"
+      ]
     },
     {
       "id": "PLcRFzeEWt1-0",
       "title": "Human Fall Flat",
       "url": "https://www.youtube.com/playlist?list=PLcRFzeEWt1-0",
-      "videoIds": ["jVfc5u7Ku-I"]
+      "videoIds": [
+        "jVfc5u7Ku-I"
+      ]
     },
     {
       "id": "PLAlYGe4v9Ln0",
@@ -591,31 +733,49 @@
       "id": "PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM",
       "title": "It Takes Two",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM",
-      "videoIds": ["APzbKL0hlSo", "jmcIHNNV06g", "pHRb83LtkAM", "RGxzrL4BSBM", "F1rWEyBNjgg"]
+      "videoIds": [
+        "APzbKL0hlSo",
+        "jmcIHNNV06g",
+        "pHRb83LtkAM",
+        "RGxzrL4BSBM",
+        "F1rWEyBNjgg"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFzmLShTsv7ibrvoExkE3T4",
       "title": "Job Simulator",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFzmLShTsv7ibrvoExkE3T4",
-      "videoIds": ["E7V7YYWSkck"]
+      "videoIds": [
+        "E7V7YYWSkck"
+      ]
     },
     {
       "id": "PLQ3eIdeSUee8",
       "title": "JoJo's Bizarre Adventure: All-Star Battle R — Clips",
       "url": "https://www.youtube.com/playlist?list=PLQ3eIdeSUee8",
-      "videoIds": ["MKj5SrhZEac", "aQjPt4mAcQE"]
+      "videoIds": [
+        "MKj5SrhZEac",
+        "aQjPt4mAcQE"
+      ]
     },
     {
       "id": "PLwkg67EXj_JETKohnzNueedjf8SGyMZFK",
       "title": "Just Dance",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JETKohnzNueedjf8SGyMZFK",
-      "videoIds": ["WsXduuqhks0", "D_mjQ3xbwlo"]
+      "videoIds": [
+        "WsXduuqhks0",
+        "D_mjQ3xbwlo"
+      ]
     },
     {
       "id": "PLwkg67EXj_JGKzk4_WSBwlHs-HMZATcDb",
       "title": "Keep Talking and Nobody Explodes",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGKzk4_WSBwlHs-HMZATcDb",
-      "videoIds": ["QdRVBQw0Exg", "z-UPKSmtinM", "iHOFTz6sr0g"]
+      "videoIds": [
+        "QdRVBQw0Exg",
+        "z-UPKSmtinM",
+        "iHOFTz6sr0g"
+      ]
     },
     {
       "id": "PLA7N4PxwoVgI",
@@ -646,19 +806,25 @@
       "id": "PLc0AWGZrdZ8I",
       "title": "Kirby's Dream Buffet",
       "url": "https://www.youtube.com/playlist?list=PLc0AWGZrdZ8I",
-      "videoIds": ["pUilrFo_mbQ"]
+      "videoIds": [
+        "pUilrFo_mbQ"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFZ_eOPbAYIpbS0KEXI2_Q_",
       "title": "Left 4 Dead",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFZ_eOPbAYIpbS0KEXI2_Q_",
-      "videoIds": ["D5-DCIRj740"]
+      "videoIds": [
+        "D5-DCIRj740"
+      ]
     },
     {
       "id": "PLwkg67EXj_JGECU8syPGxIs9nzp7kgjMb",
       "title": "LEGO Fortnite: Odyssey",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGECU8syPGxIs9nzp7kgjMb",
-      "videoIds": ["gCJNBxTxQB8"]
+      "videoIds": [
+        "gCJNBxTxQB8"
+      ]
     },
     {
       "id": "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15",
@@ -682,61 +848,88 @@
       "id": "PLN4fQrXT2rvU",
       "title": "Luigi's Mansion 3",
       "url": "https://www.youtube.com/playlist?list=PLN4fQrXT2rvU",
-      "videoIds": ["Zum1qcFn8nI", "93fafbIMBuE", "-geFpLXrVMQ", "3SrI4zVziSg"]
+      "videoIds": [
+        "Zum1qcFn8nI",
+        "93fafbIMBuE",
+        "-geFpLXrVMQ",
+        "3SrI4zVziSg"
+      ]
     },
     {
       "id": "PLwkg67EXj_JEew6NaC7YgGuuaUn3cDP-y",
       "title": "Mafia: Definitive Edition",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JEew6NaC7YgGuuaUn3cDP-y",
-      "videoIds": ["Wl2gFzpCoQA", "8kRbKxQWiqE", "cjlgoUpZaLM"]
+      "videoIds": [
+        "Wl2gFzpCoQA",
+        "8kRbKxQWiqE",
+        "cjlgoUpZaLM"
+      ]
     },
     {
       "id": "PLcLliZcsbqsM",
       "title": "Mario Kart World",
       "url": "https://www.youtube.com/playlist?list=PLcLliZcsbqsM",
-      "videoIds": ["c4eOfTQ6Rv8"]
+      "videoIds": [
+        "c4eOfTQ6Rv8"
+      ]
     },
     {
       "id": "PLwkg67EXj_JF7blM_TqYE47J1cY2GWXA6",
       "title": "Marvel Rivals",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JF7blM_TqYE47J1cY2GWXA6",
-      "videoIds": ["mROCEW7BRMk"]
+      "videoIds": [
+        "mROCEW7BRMk"
+      ]
     },
     {
       "id": "PLwkg67EXj_JH1kSrUHU4A4zJyUYFKafMl",
       "title": "Meta Horizon Worlds",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JH1kSrUHU4A4zJyUYFKafMl",
-      "videoIds": ["chesFphtYPY"]
+      "videoIds": [
+        "chesFphtYPY"
+      ]
     },
     {
       "id": "PLwkg67EXj_JG6WMzkanytEOAZOpXJTDHM",
       "title": "Midnight Club: Los Angeles",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JG6WMzkanytEOAZOpXJTDHM",
-      "videoIds": ["27qx3xz99LQ", "OaftHCOr-RU", "rM7tDKtmZIM"]
+      "videoIds": [
+        "27qx3xz99LQ",
+        "OaftHCOr-RU",
+        "rM7tDKtmZIM"
+      ]
     },
     {
       "id": "PLedrVSNP5PqY",
       "title": "Minecraft Dungeons",
       "url": "https://www.youtube.com/playlist?list=PLedrVSNP5PqY",
-      "videoIds": ["4D1ExsOlYt4"]
+      "videoIds": [
+        "4D1ExsOlYt4"
+      ]
     },
     {
       "id": "PLwkg67EXj_JHUd0lJEHKk-69-t5leOYol",
       "title": "Minecraft: Bedrock Edition",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHUd0lJEHKk-69-t5leOYol",
-      "videoIds": ["o8pE4eJx-ts"]
+      "videoIds": [
+        "o8pE4eJx-ts"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFooIwISccb8LrfNcyYzZP3",
       "title": "Mini Metro",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFooIwISccb8LrfNcyYzZP3",
-      "videoIds": ["A1TsleDpw_o"]
+      "videoIds": [
+        "A1TsleDpw_o"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFHFSweseodY68oFd_Pn4Ls",
       "title": "Mirror's Edge",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFHFSweseodY68oFd_Pn4Ls",
-      "videoIds": ["Vm8J3BgYfHM"]
+      "videoIds": [
+        "Vm8J3BgYfHM"
+      ]
     },
     {
       "id": "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv",
@@ -761,37 +954,58 @@
       "id": "PLNMA1R7NO27o",
       "title": "Nintendo Switch Sports — Clips",
       "url": "https://www.youtube.com/playlist?list=PLNMA1R7NO27o",
-      "videoIds": ["FuTicm-CnoM", "Y8veoh-OLZw", "TL1Shap4bv0", "ep4fCF4MoYI"]
+      "videoIds": [
+        "FuTicm-CnoM",
+        "Y8veoh-OLZw",
+        "TL1Shap4bv0",
+        "ep4fCF4MoYI"
+      ]
     },
     {
       "id": "PLwkg67EXj_JEgGQzvyL57KeJvBTpUtFhG",
       "title": "Overcooked!",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JEgGQzvyL57KeJvBTpUtFhG",
-      "videoIds": ["Kk2YXYeyzpg", "k-gvAH-FlME"]
+      "videoIds": [
+        "Kk2YXYeyzpg",
+        "k-gvAH-FlME"
+      ]
     },
     {
       "id": "PLBmcSWqjuMis",
       "title": "PICO PARK:Classic Edition",
       "url": "https://www.youtube.com/playlist?list=PLBmcSWqjuMis",
-      "videoIds": ["XM9gtIQt7qU"]
+      "videoIds": [
+        "XM9gtIQt7qU"
+      ]
     },
     {
       "id": "PLwkg67EXj_JHP42SRXDCoVmDlh2utYTlw",
       "title": "Pistol Whip",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHP42SRXDCoVmDlh2utYTlw",
-      "videoIds": ["K5wFW5GtmxI", "bMt40H4SqjM"]
+      "videoIds": [
+        "K5wFW5GtmxI",
+        "bMt40H4SqjM"
+      ]
     },
     {
       "id": "PLCwMog1Bf-OM",
       "title": "Pokémon Shining Pearl — Clips",
       "url": "https://www.youtube.com/playlist?list=PLCwMog1Bf-OM",
-      "videoIds": ["iA6orEGjWas", "1RX5djXwBj4", "guFqfmeCCnU", "rBtZ2027Ff0", "FEdlr8u8ivY"]
+      "videoIds": [
+        "iA6orEGjWas",
+        "1RX5djXwBj4",
+        "guFqfmeCCnU",
+        "rBtZ2027Ff0",
+        "FEdlr8u8ivY"
+      ]
     },
     {
       "id": "PLwkg67EXj_JH_vB0nWJXyPo0fl6h8tlHw",
       "title": "POPULATION: ONE",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JH_vB0nWJXyPo0fl6h8tlHw",
-      "videoIds": ["1wp4C5bbd3s"]
+      "videoIds": [
+        "1wp4C5bbd3s"
+      ]
     },
     {
       "id": "PLQZaIfb2kNu0",
@@ -844,49 +1058,79 @@
       "id": "PLVOyP--3kgjw",
       "title": "R.E.P.O.",
       "url": "https://www.youtube.com/playlist?list=PLVOyP--3kgjw",
-      "videoIds": ["TAx23bqwljA", "D2Pvc92ARKs", "ZGInYcIBfvA"]
+      "videoIds": [
+        "TAx23bqwljA",
+        "D2Pvc92ARKs",
+        "ZGInYcIBfvA"
+      ]
     },
     {
       "id": "PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv",
       "title": "Red Dead Redemption",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv",
-      "videoIds": ["7Dk3LoQC5nE", "yVSpNyOvVro", "rLhucrvhylw", "gRvXKpa2XX4"]
+      "videoIds": [
+        "7Dk3LoQC5nE",
+        "yVSpNyOvVro",
+        "rLhucrvhylw",
+        "gRvXKpa2XX4"
+      ]
     },
     {
       "id": "PLwkg67EXj_JHaLT2UvAYc4oqgXamakh1o",
       "title": "Red Dead Redemption II",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHaLT2UvAYc4oqgXamakh1o",
-      "videoIds": ["Y1M7CkY3TX0", "dbzYrvQVJao"]
+      "videoIds": [
+        "Y1M7CkY3TX0",
+        "dbzYrvQVJao"
+      ]
     },
     {
       "id": "PLXkW1lueV_Uo",
       "title": "Red Dead Redemption Remastered",
       "url": "https://www.youtube.com/playlist?list=PLXkW1lueV_Uo",
-      "videoIds": ["1dSKIlcX4dA", "nB1gMvNaYoA", "_voDW5XVlGY", "PTLBOsHgEZ8", "CvYWKqVHC68"]
+      "videoIds": [
+        "1dSKIlcX4dA",
+        "nB1gMvNaYoA",
+        "_voDW5XVlGY",
+        "PTLBOsHgEZ8",
+        "CvYWKqVHC68"
+      ]
     },
     {
       "id": "PLwkg67EXj_JGQwbeTnAzQgCJc8fm6t6r6",
       "title": "Red Matter",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGQwbeTnAzQgCJc8fm6t6r6",
-      "videoIds": ["fcKxkhi5A6M", "ZOAns2nT7OY", "bAex8lNSsg8"]
+      "videoIds": [
+        "fcKxkhi5A6M",
+        "ZOAns2nT7OY",
+        "bAex8lNSsg8"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFRgmUtbiCwjaTyPJwMiPOW",
       "title": "Red Matter 2",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFRgmUtbiCwjaTyPJwMiPOW",
-      "videoIds": ["IcapoHUaj2k", "Iw86r4iAJNU"]
+      "videoIds": [
+        "IcapoHUaj2k",
+        "Iw86r4iAJNU"
+      ]
     },
     {
       "id": "PLa-83FypR4-U",
       "title": "Remnant: From the Ashes — Clips",
       "url": "https://www.youtube.com/playlist?list=PLa-83FypR4-U",
-      "videoIds": ["8kokzIING9Y", "ocFdTZJ_IeI"]
+      "videoIds": [
+        "8kokzIING9Y",
+        "ocFdTZJ_IeI"
+      ]
     },
     {
       "id": "PLVoM2RkKoiq4",
       "title": "Rocket League",
       "url": "https://www.youtube.com/playlist?list=PLVoM2RkKoiq4",
-      "videoIds": ["LAXstmcfLFA"]
+      "videoIds": [
+        "LAXstmcfLFA"
+      ]
     },
     {
       "id": "PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt",
@@ -905,7 +1149,9 @@
       "id": "PLwkg67EXj_JGhY3xf_kQgizrX9t3e2im4",
       "title": "Skate Story",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGhY3xf_kQgizrX9t3e2im4",
-      "videoIds": ["7BVOihf8tFk"]
+      "videoIds": [
+        "7BVOihf8tFk"
+      ]
     },
     {
       "id": "PLSaCX9nHjmJQ",
@@ -919,6 +1165,12 @@
         "rpyGQUo3Cmk",
         "0aFBwNZXZ5Q"
       ]
+    },
+    {
+      "id": "PLSwtM9e_JLq0",
+      "title": "Splatoon 3 — Clips",
+      "url": "https://www.youtube.com/playlist?list=PLSwtM9e_JLq0",
+      "videoIds": []
     },
     {
       "id": "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu",
@@ -944,19 +1196,31 @@
       "id": "PLwkg67EXj_JHCJV0Mypk-8exoqmtQkc_Z",
       "title": "Super Mario Bros. Wonder",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JHCJV0Mypk-8exoqmtQkc_Z",
-      "videoIds": ["AyPdh4YrMK8", "c49Wb3UdyXs"]
+      "videoIds": [
+        "AyPdh4YrMK8",
+        "c49Wb3UdyXs"
+      ]
     },
     {
       "id": "PLFYCz36Jp5r8",
       "title": "Super Mario Galaxy",
       "url": "https://www.youtube.com/playlist?list=PLFYCz36Jp5r8",
-      "videoIds": ["51LEtJeYBsI", "OT6JKRrkG4A", "A_HKDK9CXK8", "nXy7eHCdBf0"]
+      "videoIds": [
+        "51LEtJeYBsI",
+        "OT6JKRrkG4A",
+        "A_HKDK9CXK8",
+        "nXy7eHCdBf0"
+      ]
     },
     {
       "id": "PLJiF29mzI-c0",
       "title": "Super Mario Galaxy 2",
       "url": "https://www.youtube.com/playlist?list=PLJiF29mzI-c0",
-      "videoIds": ["ohFOi4zs_gE", "bDTlTs1W7Ck", "_qQDbZ2mEBM"]
+      "videoIds": [
+        "ohFOi4zs_gE",
+        "bDTlTs1W7Ck",
+        "_qQDbZ2mEBM"
+      ]
     },
     {
       "id": "PLFj7H646fgsg",
@@ -1013,61 +1277,94 @@
       "id": "PLWzKfKH5jydo",
       "title": "The Binding of Isaac: Rebirth",
       "url": "https://www.youtube.com/playlist?list=PLWzKfKH5jydo",
-      "videoIds": ["WXSadEA9CvY", "R_Qzx5EZp9A"]
+      "videoIds": [
+        "WXSadEA9CvY",
+        "R_Qzx5EZp9A"
+      ]
     },
     {
       "id": "PLG14FPZSSaZM",
       "title": "THE HOUSE OF THE DEAD: Remake",
       "url": "https://www.youtube.com/playlist?list=PLG14FPZSSaZM",
-      "videoIds": ["ZCo_FZoQ9RY"]
+      "videoIds": [
+        "ZCo_FZoQ9RY"
+      ]
     },
     {
       "id": "PLaUmID7qNlVw",
       "title": "The Legend of Zelda: Breath of the Wild — Clips",
       "url": "https://www.youtube.com/playlist?list=PLaUmID7qNlVw",
-      "videoIds": ["8TNZrNqhrcE"]
+      "videoIds": [
+        "8TNZrNqhrcE"
+      ]
     },
     {
       "id": "PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u",
       "title": "The Lord of the Rings: Gollum",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u",
-      "videoIds": ["BdIIObz56uk", "paU7A7e8N4w", "nlDtdXzXZXA", "57X39NFXMO4"]
+      "videoIds": [
+        "BdIIObz56uk",
+        "paU7A7e8N4w",
+        "nlDtdXzXZXA",
+        "57X39NFXMO4"
+      ]
     },
     {
       "id": "PLdAiAHo5gaNY",
       "title": "The WereCleaner",
       "url": "https://www.youtube.com/playlist?list=PLdAiAHo5gaNY",
-      "videoIds": ["xcjh6GD_VjQ", "Ni4f4Qj0oTA", "jDBx6U2ZUgo"]
+      "videoIds": [
+        "xcjh6GD_VjQ",
+        "Ni4f4Qj0oTA",
+        "jDBx6U2ZUgo"
+      ]
     },
     {
       "id": "PLwkg67EXj_JH6lNw8YcWxJ-Lvfs4vEgPs",
       "title": "Titanfall 2",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JH6lNw8YcWxJ-Lvfs4vEgPs",
-      "videoIds": ["ESLXphN6EQM", "EL6_L3QgzD0", "jA0Gl4gR450"]
+      "videoIds": [
+        "ESLXphN6EQM",
+        "EL6_L3QgzD0",
+        "jA0Gl4gR450"
+      ]
     },
     {
       "id": "PLwkg67EXj_JGKwZDtFCTwv-lnmaVVShsP",
       "title": "Ultimate Chicken Horse",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JGKwZDtFCTwv-lnmaVVShsP",
-      "videoIds": ["SW0_BHDX7WM", "LTuEGYF0nc4", "5lkzXEK0cis"]
+      "videoIds": [
+        "SW0_BHDX7WM",
+        "LTuEGYF0nc4",
+        "5lkzXEK0cis"
+      ]
     },
     {
       "id": "PLGGjVcoG8gvU",
       "title": "Vampire Survivors",
       "url": "https://www.youtube.com/playlist?list=PLGGjVcoG8gvU",
-      "videoIds": ["opVuJ0G1OWQ", "V9kjpf9aAvU"]
+      "videoIds": [
+        "opVuJ0G1OWQ",
+        "V9kjpf9aAvU"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFewej9oA6k5X2TSRpflWgr",
       "title": "We Love Katamari Reroll + Royal Reverie",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFewej9oA6k5X2TSRpflWgr",
-      "videoIds": ["QH1QqauAzsw", "9zk0IdqVQBQ", "hAgeCb_8feI"]
+      "videoIds": [
+        "QH1QqauAzsw",
+        "9zk0IdqVQBQ",
+        "hAgeCb_8feI"
+      ]
     },
     {
       "id": "PLwkg67EXj_JFNY082QPmVGOSxZjLLfppe",
       "title": "XDefiant",
       "url": "https://www.youtube.com/playlist?list=PLwkg67EXj_JFNY082QPmVGOSxZjLLfppe",
-      "videoIds": ["7Wlf8yXToV4"]
+      "videoIds": [
+        "7Wlf8yXToV4"
+      ]
     },
     {
       "id": "PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ",
@@ -1091,6 +1388,7 @@
       "kind": "video",
       "durationSec": 5823,
       "recordedDate": "2026-12-21",
+      "publishedAt": "2026-12-22",
       "playlistIds": []
     },
     {
@@ -1100,6 +1398,7 @@
       "kind": "video",
       "durationSec": 9318,
       "recordedDate": "2026-12-21",
+      "publishedAt": "2026-12-22",
       "playlistIds": []
     },
     {
@@ -1109,6 +1408,7 @@
       "kind": "video",
       "durationSec": 6402,
       "recordedDate": "2026-12-20",
+      "publishedAt": "2026-12-20",
       "playlistIds": []
     },
     {
@@ -1118,6 +1418,7 @@
       "kind": "video",
       "durationSec": 2727,
       "recordedDate": "2026-12-20",
+      "publishedAt": "2026-12-20",
       "playlistIds": []
     },
     {
@@ -1127,6 +1428,7 @@
       "kind": "video",
       "durationSec": 10222,
       "recordedDate": "2026-12-17",
+      "publishedAt": "2026-12-17",
       "playlistIds": []
     },
     {
@@ -1136,6 +1438,7 @@
       "kind": "video",
       "durationSec": 1920,
       "recordedDate": "2026-12-12",
+      "publishedAt": "2026-12-12",
       "playlistIds": []
     },
     {
@@ -1145,6 +1448,7 @@
       "kind": "video",
       "durationSec": 6588,
       "recordedDate": "2026-12-09",
+      "publishedAt": "2026-12-12",
       "playlistIds": []
     },
     {
@@ -1154,6 +1458,16 @@
       "kind": "video",
       "durationSec": 13577,
       "recordedDate": "2026-12-02",
+      "publishedAt": "2026-12-03",
+      "playlistIds": []
+    },
+    {
+      "id": "Mq3DBAeYU1o",
+      "title": "How to dump your NS2 cartridge and play without it",
+      "url": "https://www.youtube.com/watch?v=Mq3DBAeYU1o",
+      "kind": "video",
+      "durationSec": 878,
+      "publishedAt": "2026-11-27",
       "playlistIds": []
     },
     {
@@ -1163,6 +1477,7 @@
       "kind": "video",
       "durationSec": 13368,
       "recordedDate": "2026-11-19",
+      "publishedAt": "2026-11-27",
       "playlistIds": []
     },
     {
@@ -1172,6 +1487,7 @@
       "kind": "video",
       "durationSec": 21046,
       "recordedDate": "2026-11-19",
+      "publishedAt": "2026-11-28",
       "playlistIds": []
     },
     {
@@ -1181,6 +1497,7 @@
       "kind": "video",
       "durationSec": 17881,
       "recordedDate": "2026-11-18",
+      "publishedAt": "2026-11-19",
       "playlistIds": []
     },
     {
@@ -1190,6 +1507,7 @@
       "kind": "video",
       "durationSec": 1366,
       "recordedDate": "2026-11-18",
+      "publishedAt": "2026-11-20",
       "playlistIds": []
     },
     {
@@ -1199,6 +1517,7 @@
       "kind": "video",
       "durationSec": 13357,
       "recordedDate": "2026-11-18",
+      "publishedAt": "2026-11-21",
       "playlistIds": []
     },
     {
@@ -1208,6 +1527,7 @@
       "kind": "video",
       "durationSec": 12160,
       "recordedDate": "2026-11-16",
+      "publishedAt": "2026-11-17",
       "playlistIds": []
     },
     {
@@ -1217,6 +1537,7 @@
       "kind": "video",
       "durationSec": 5462,
       "recordedDate": "2026-11-16",
+      "publishedAt": "2026-11-19",
       "playlistIds": []
     },
     {
@@ -1226,6 +1547,7 @@
       "kind": "video",
       "durationSec": 10763,
       "recordedDate": "2026-11-13",
+      "publishedAt": "2026-11-13",
       "playlistIds": []
     },
     {
@@ -1235,7 +1557,10 @@
       "kind": "video",
       "durationSec": 14699,
       "recordedDate": "2026-11-11",
-      "playlistIds": ["PLJiF29mzI-c0"]
+      "publishedAt": "2026-11-12",
+      "playlistIds": [
+        "PLJiF29mzI-c0"
+      ]
     },
     {
       "id": "bDTlTs1W7Ck",
@@ -1244,7 +1569,10 @@
       "kind": "video",
       "durationSec": 3820,
       "recordedDate": "2026-11-09",
-      "playlistIds": ["PLJiF29mzI-c0"]
+      "publishedAt": "2026-11-10",
+      "playlistIds": [
+        "PLJiF29mzI-c0"
+      ]
     },
     {
       "id": "_qQDbZ2mEBM",
@@ -1253,7 +1581,10 @@
       "kind": "video",
       "durationSec": 3152,
       "recordedDate": "2026-11-08",
-      "playlistIds": ["PLJiF29mzI-c0"]
+      "publishedAt": "2026-11-09",
+      "playlistIds": [
+        "PLJiF29mzI-c0"
+      ]
     },
     {
       "id": "51LEtJeYBsI",
@@ -1262,7 +1593,10 @@
       "kind": "video",
       "durationSec": 4976,
       "recordedDate": "2026-11-07",
-      "playlistIds": ["PLFYCz36Jp5r8"]
+      "publishedAt": "2026-11-09",
+      "playlistIds": [
+        "PLFYCz36Jp5r8"
+      ]
     },
     {
       "id": "AkfAsCduRug",
@@ -1271,6 +1605,7 @@
       "kind": "video",
       "durationSec": 7940,
       "recordedDate": "2026-10-28",
+      "publishedAt": "2026-10-29",
       "playlistIds": []
     },
     {
@@ -1280,7 +1615,10 @@
       "kind": "video",
       "durationSec": 11009,
       "recordedDate": "2026-10-28",
-      "playlistIds": ["PLFYCz36Jp5r8"]
+      "publishedAt": "2026-10-29",
+      "playlistIds": [
+        "PLFYCz36Jp5r8"
+      ]
     },
     {
       "id": "A_HKDK9CXK8",
@@ -1289,7 +1627,10 @@
       "kind": "video",
       "durationSec": 22832,
       "recordedDate": "2026-10-27",
-      "playlistIds": ["PLFYCz36Jp5r8"]
+      "publishedAt": "2026-10-28",
+      "playlistIds": [
+        "PLFYCz36Jp5r8"
+      ]
     },
     {
       "id": "c4eOfTQ6Rv8",
@@ -1298,7 +1639,10 @@
       "kind": "video",
       "durationSec": 3899,
       "recordedDate": "2026-10-27",
-      "playlistIds": ["PLcLliZcsbqsM"]
+      "publishedAt": "2026-10-28",
+      "playlistIds": [
+        "PLcLliZcsbqsM"
+      ]
     },
     {
       "id": "nXy7eHCdBf0",
@@ -1307,7 +1651,10 @@
       "kind": "video",
       "durationSec": 6081,
       "recordedDate": "2026-10-26",
-      "playlistIds": ["PLFYCz36Jp5r8"]
+      "publishedAt": "2026-10-27",
+      "playlistIds": [
+        "PLFYCz36Jp5r8"
+      ]
     },
     {
       "id": "QcKA96FYBZY",
@@ -1316,7 +1663,10 @@
       "kind": "video",
       "durationSec": 7521,
       "recordedDate": "2026-10-21",
-      "playlistIds": ["PLOup49Bz1zR4"]
+      "publishedAt": "2026-10-27",
+      "playlistIds": [
+        "PLOup49Bz1zR4"
+      ]
     },
     {
       "id": "M17LfWmYfHs",
@@ -1325,7 +1675,10 @@
       "kind": "video",
       "durationSec": 5978,
       "recordedDate": "2026-10-19",
-      "playlistIds": ["PLOup49Bz1zR4"]
+      "publishedAt": "2026-10-20",
+      "playlistIds": [
+        "PLOup49Bz1zR4"
+      ]
     },
     {
       "id": "Vo2-780oRJk",
@@ -1334,7 +1687,10 @@
       "kind": "video",
       "durationSec": 9625,
       "recordedDate": "2026-10-19",
-      "playlistIds": ["PLOup49Bz1zR4"]
+      "publishedAt": "2026-10-22",
+      "playlistIds": [
+        "PLOup49Bz1zR4"
+      ]
     },
     {
       "id": "UlzsaYMapds",
@@ -1343,7 +1699,21 @@
       "kind": "video",
       "durationSec": 4359,
       "recordedDate": "2026-10-17",
-      "playlistIds": ["PLOup49Bz1zR4"]
+      "publishedAt": "2026-10-19",
+      "playlistIds": [
+        "PLOup49Bz1zR4"
+      ]
+    },
+    {
+      "id": "vIn2eeDNukI",
+      "title": "Driving my new Tesla",
+      "url": "https://www.youtube.com/watch?v=vIn2eeDNukI",
+      "kind": "video",
+      "durationSec": 13,
+      "publishedAt": "2026-10-16",
+      "playlistIds": [
+        "PLwkg67EXj_JHt17swGisXlf5ZwMOgyCdu"
+      ]
     },
     {
       "id": "tmKTSy-8RdQ",
@@ -1352,7 +1722,10 @@
       "kind": "video",
       "durationSec": 522,
       "recordedDate": "2026-10-09",
-      "playlistIds": ["PLwkg67EXj_JHgfm7cBDOvoZ2Beg07XkR9"]
+      "publishedAt": "2025-10-10",
+      "playlistIds": [
+        "PLwkg67EXj_JHgfm7cBDOvoZ2Beg07XkR9"
+      ]
     },
     {
       "id": "RX5weCI-e0o",
@@ -1361,6 +1734,7 @@
       "kind": "video",
       "durationSec": 6352,
       "recordedDate": "2026-10-04",
+      "publishedAt": "2026-10-05",
       "playlistIds": []
     },
     {
@@ -1370,7 +1744,10 @@
       "kind": "video",
       "durationSec": 719,
       "recordedDate": "2026-09-25",
-      "playlistIds": ["PLwkg67EXj_JHgfm7cBDOvoZ2Beg07XkR9"]
+      "publishedAt": "2025-09-26",
+      "playlistIds": [
+        "PLwkg67EXj_JHgfm7cBDOvoZ2Beg07XkR9"
+      ]
     },
     {
       "id": "ZCo_FZoQ9RY",
@@ -1379,7 +1756,10 @@
       "kind": "video",
       "durationSec": 4159,
       "recordedDate": "2026-09-24",
-      "playlistIds": ["PLG14FPZSSaZM"]
+      "publishedAt": "2026-09-25",
+      "playlistIds": [
+        "PLG14FPZSSaZM"
+      ]
     },
     {
       "id": "jE88TMLZ9wo",
@@ -1388,7 +1768,10 @@
       "kind": "video",
       "durationSec": 14704,
       "recordedDate": "2026-09-21",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2026-09-23",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "9SX0qd1BqrA",
@@ -1397,7 +1780,10 @@
       "kind": "video",
       "durationSec": 16482,
       "recordedDate": "2026-09-20",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2026-09-22",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "ecvu7DBCXCM",
@@ -1406,7 +1792,10 @@
       "kind": "video",
       "durationSec": 10146,
       "recordedDate": "2026-09-20",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2026-09-22",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "EybbAtTazR0",
@@ -1415,7 +1804,10 @@
       "kind": "video",
       "durationSec": 6819,
       "recordedDate": "2026-09-20",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2026-09-22",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "Cq-EbGGHO-A",
@@ -1424,7 +1816,10 @@
       "kind": "video",
       "durationSec": 5017,
       "recordedDate": "2026-09-18",
-      "playlistIds": ["PLwkg67EXj_JHgfm7cBDOvoZ2Beg07XkR9"]
+      "publishedAt": "2025-09-19",
+      "playlistIds": [
+        "PLwkg67EXj_JHgfm7cBDOvoZ2Beg07XkR9"
+      ]
     },
     {
       "id": "FPbgD3UwdNI",
@@ -1433,7 +1828,10 @@
       "kind": "video",
       "durationSec": 5809,
       "recordedDate": "2026-09-18",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2026-09-21",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "Zum1qcFn8nI",
@@ -1442,7 +1840,10 @@
       "kind": "video",
       "durationSec": 10988,
       "recordedDate": "2026-09-18",
-      "playlistIds": ["PLN4fQrXT2rvU"]
+      "publishedAt": "2026-09-21",
+      "playlistIds": [
+        "PLN4fQrXT2rvU"
+      ]
     },
     {
       "id": "-geFpLXrVMQ",
@@ -1451,7 +1852,19 @@
       "kind": "stream",
       "durationSec": 4663,
       "recordedDate": "2026-09-16",
-      "playlistIds": ["PLN4fQrXT2rvU"]
+      "publishedAt": "2026-09-17",
+      "playlistIds": [
+        "PLN4fQrXT2rvU"
+      ]
+    },
+    {
+      "id": "8O8NoJsmPK8",
+      "title": "Luigi's Mansion 3 Pt. 2 2026-09-16",
+      "url": "https://www.youtube.com/watch?v=8O8NoJsmPK8",
+      "kind": "stream",
+      "recordedDate": "2026-09-16",
+      "publishedAt": "2026-09-18",
+      "playlistIds": []
     },
     {
       "id": "3SrI4zVziSg",
@@ -1460,7 +1873,10 @@
       "kind": "video",
       "durationSec": 12408,
       "recordedDate": "2026-09-15",
-      "playlistIds": ["PLN4fQrXT2rvU"]
+      "publishedAt": "2026-09-16",
+      "playlistIds": [
+        "PLN4fQrXT2rvU"
+      ]
     },
     {
       "id": "93fafbIMBuE",
@@ -1469,7 +1885,10 @@
       "kind": "video",
       "durationSec": 8276,
       "recordedDate": "2026-09-15",
-      "playlistIds": ["PLN4fQrXT2rvU"]
+      "publishedAt": "2026-09-19",
+      "playlistIds": [
+        "PLN4fQrXT2rvU"
+      ]
     },
     {
       "id": "kEDCcKADhbg",
@@ -1478,6 +1897,7 @@
       "kind": "video",
       "durationSec": 7361,
       "recordedDate": "2026-09-15",
+      "publishedAt": "2026-09-15",
       "playlistIds": []
     },
     {
@@ -1487,7 +1907,10 @@
       "kind": "video",
       "durationSec": 4590,
       "recordedDate": "2026-09-15",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2026-09-16",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "u-124Rj6Qkk",
@@ -1496,7 +1919,10 @@
       "kind": "video",
       "durationSec": 12175,
       "recordedDate": "2026-09-15",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2026-09-16",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "0o0gg3qpG5A",
@@ -1505,7 +1931,10 @@
       "kind": "video",
       "durationSec": 2658,
       "recordedDate": "2026-09-07",
-      "playlistIds": ["PLd3j_qP0vI_w"]
+      "publishedAt": "2026-09-07",
+      "playlistIds": [
+        "PLd3j_qP0vI_w"
+      ]
     },
     {
       "id": "oVu_15zICOE",
@@ -1514,6 +1943,7 @@
       "kind": "video",
       "durationSec": 2877,
       "recordedDate": "2026-09-06",
+      "publishedAt": "2026-09-07",
       "playlistIds": []
     },
     {
@@ -1523,7 +1953,10 @@
       "kind": "video",
       "durationSec": 5936,
       "recordedDate": "2026-08-29",
-      "playlistIds": ["PLDNGOzdgQGiI"]
+      "publishedAt": "2026-08-29",
+      "playlistIds": [
+        "PLDNGOzdgQGiI"
+      ]
     },
     {
       "id": "MbSVA1iHWSw",
@@ -1532,7 +1965,10 @@
       "kind": "video",
       "durationSec": 2002,
       "recordedDate": "2026-08-29",
-      "playlistIds": ["PLDNGOzdgQGiI"]
+      "publishedAt": "2026-08-29",
+      "playlistIds": [
+        "PLDNGOzdgQGiI"
+      ]
     },
     {
       "id": "QAerH0zsjrg",
@@ -1541,7 +1977,10 @@
       "kind": "video",
       "durationSec": 5801,
       "recordedDate": "2026-08-29",
-      "playlistIds": ["PLDNGOzdgQGiI"]
+      "publishedAt": "2026-08-29",
+      "playlistIds": [
+        "PLDNGOzdgQGiI"
+      ]
     },
     {
       "id": "UtyHWlHm1Tc",
@@ -1550,7 +1989,10 @@
       "kind": "video",
       "durationSec": 5685,
       "recordedDate": "2026-08-28",
-      "playlistIds": ["PLDNGOzdgQGiI"]
+      "publishedAt": "2026-08-29",
+      "playlistIds": [
+        "PLDNGOzdgQGiI"
+      ]
     },
     {
       "id": "4D1ExsOlYt4",
@@ -1559,7 +2001,10 @@
       "kind": "video",
       "durationSec": 2504,
       "recordedDate": "2026-08-25",
-      "playlistIds": ["PLedrVSNP5PqY"]
+      "publishedAt": "2026-08-29",
+      "playlistIds": [
+        "PLedrVSNP5PqY"
+      ]
     },
     {
       "id": "opVuJ0G1OWQ",
@@ -1568,7 +2013,10 @@
       "kind": "video",
       "durationSec": 1900,
       "recordedDate": "2026-08-25",
-      "playlistIds": ["PLGGjVcoG8gvU"]
+      "publishedAt": "2026-08-29",
+      "playlistIds": [
+        "PLGGjVcoG8gvU"
+      ]
     },
     {
       "id": "V9kjpf9aAvU",
@@ -1577,7 +2025,10 @@
       "kind": "video",
       "durationSec": 2606,
       "recordedDate": "2026-08-25",
-      "playlistIds": ["PLGGjVcoG8gvU"]
+      "publishedAt": "2026-08-29",
+      "playlistIds": [
+        "PLGGjVcoG8gvU"
+      ]
     },
     {
       "id": "A63yH7shh9w",
@@ -1586,7 +2037,10 @@
       "kind": "video",
       "durationSec": 1639,
       "recordedDate": "2026-08-24",
-      "playlistIds": ["PLDNGOzdgQGiI"]
+      "publishedAt": "2026-08-25",
+      "playlistIds": [
+        "PLDNGOzdgQGiI"
+      ]
     },
     {
       "id": "dgmCXOSC7e8",
@@ -1595,7 +2049,10 @@
       "kind": "video",
       "durationSec": 2846,
       "recordedDate": "2026-08-24",
-      "playlistIds": ["PLDNGOzdgQGiI"]
+      "publishedAt": "2026-08-25",
+      "playlistIds": [
+        "PLDNGOzdgQGiI"
+      ]
     },
     {
       "id": "nMkF3VRClpU",
@@ -1604,7 +2061,10 @@
       "kind": "video",
       "durationSec": 1165,
       "recordedDate": "2026-08-24",
-      "playlistIds": ["PLDNGOzdgQGiI"]
+      "publishedAt": "2026-08-24",
+      "playlistIds": [
+        "PLDNGOzdgQGiI"
+      ]
     },
     {
       "id": "oOQ5gVn-Wbo",
@@ -1613,6 +2073,7 @@
       "kind": "video",
       "durationSec": 3281,
       "recordedDate": "2026-08-23",
+      "publishedAt": "2026-08-23",
       "playlistIds": []
     },
     {
@@ -1622,7 +2083,10 @@
       "kind": "video",
       "durationSec": 12766,
       "recordedDate": "2026-08-21",
-      "playlistIds": ["PLYKg-ZmK7d2Q"]
+      "publishedAt": "2026-08-23",
+      "playlistIds": [
+        "PLYKg-ZmK7d2Q"
+      ]
     },
     {
       "id": "mhUWMgJG_WU",
@@ -1631,7 +2095,10 @@
       "kind": "video",
       "durationSec": 10601,
       "recordedDate": "2026-08-21",
-      "playlistIds": ["PLVP0unQov1ew"]
+      "publishedAt": "2026-08-22",
+      "playlistIds": [
+        "PLVP0unQov1ew"
+      ]
     },
     {
       "id": "oNBategamRk",
@@ -1640,7 +2107,10 @@
       "kind": "video",
       "durationSec": 10789,
       "recordedDate": "2026-08-21",
-      "playlistIds": ["PLVP0unQov1ew"]
+      "publishedAt": "2026-08-22",
+      "playlistIds": [
+        "PLVP0unQov1ew"
+      ]
     },
     {
       "id": "yqEnKZw_JaA",
@@ -1649,7 +2119,10 @@
       "kind": "video",
       "durationSec": 8801,
       "recordedDate": "2026-08-21",
-      "playlistIds": ["PLYKg-ZmK7d2Q"]
+      "publishedAt": "2026-08-23",
+      "playlistIds": [
+        "PLYKg-ZmK7d2Q"
+      ]
     },
     {
       "id": "7sqaGGDAZSc",
@@ -1658,7 +2131,10 @@
       "kind": "video",
       "durationSec": 7526,
       "recordedDate": "2026-08-20",
-      "playlistIds": ["PLVP0unQov1ew"]
+      "publishedAt": "2026-08-21",
+      "playlistIds": [
+        "PLVP0unQov1ew"
+      ]
     },
     {
       "id": "bN9FWZ1iKPE",
@@ -1667,6 +2143,7 @@
       "kind": "video",
       "durationSec": 3727,
       "recordedDate": "2026-08-20",
+      "publishedAt": "2026-08-21",
       "playlistIds": []
     },
     {
@@ -1676,6 +2153,7 @@
       "kind": "video",
       "durationSec": 944,
       "recordedDate": "2026-08-20",
+      "publishedAt": "2026-08-21",
       "playlistIds": []
     },
     {
@@ -1685,6 +2163,7 @@
       "kind": "video",
       "durationSec": 1444,
       "recordedDate": "2026-08-13",
+      "publishedAt": "2026-08-21",
       "playlistIds": []
     },
     {
@@ -1694,6 +2173,7 @@
       "kind": "video",
       "durationSec": 9311,
       "recordedDate": "2026-08-05",
+      "publishedAt": "2026-08-05",
       "playlistIds": []
     },
     {
@@ -1703,7 +2183,10 @@
       "kind": "video",
       "durationSec": 2438,
       "recordedDate": "2026-08-03",
-      "playlistIds": ["PLFP-bBMTK5Oc"]
+      "publishedAt": "2026-08-04",
+      "playlistIds": [
+        "PLFP-bBMTK5Oc"
+      ]
     },
     {
       "id": "WXSadEA9CvY",
@@ -1712,7 +2195,10 @@
       "kind": "video",
       "durationSec": 4153,
       "recordedDate": "2026-08-03",
-      "playlistIds": ["PLWzKfKH5jydo"]
+      "publishedAt": "2026-08-04",
+      "playlistIds": [
+        "PLWzKfKH5jydo"
+      ]
     },
     {
       "id": "4hw6M8l7Cog",
@@ -1721,6 +2207,7 @@
       "kind": "video",
       "durationSec": 5355,
       "recordedDate": "2026-07-31",
+      "publishedAt": "2026-08-01",
       "playlistIds": []
     },
     {
@@ -1730,6 +2217,7 @@
       "kind": "video",
       "durationSec": 2316,
       "recordedDate": "2026-07-31",
+      "publishedAt": "2026-08-01",
       "playlistIds": []
     },
     {
@@ -1739,6 +2227,7 @@
       "kind": "video",
       "durationSec": 5373,
       "recordedDate": "2026-07-31",
+      "publishedAt": "2026-08-01",
       "playlistIds": []
     },
     {
@@ -1748,7 +2237,10 @@
       "kind": "video",
       "durationSec": 7128,
       "recordedDate": "2026-07-29",
-      "playlistIds": ["PLXkW1lueV_Uo"]
+      "publishedAt": "2026-07-30",
+      "playlistIds": [
+        "PLXkW1lueV_Uo"
+      ]
     },
     {
       "id": "PTLBOsHgEZ8",
@@ -1757,7 +2249,10 @@
       "kind": "video",
       "durationSec": 8422,
       "recordedDate": "2026-07-28",
-      "playlistIds": ["PLXkW1lueV_Uo"]
+      "publishedAt": "2026-07-30",
+      "playlistIds": [
+        "PLXkW1lueV_Uo"
+      ]
     },
     {
       "id": "_voDW5XVlGY",
@@ -1766,7 +2261,10 @@
       "kind": "video",
       "durationSec": 19734,
       "recordedDate": "2026-07-27",
-      "playlistIds": ["PLXkW1lueV_Uo"]
+      "publishedAt": "2026-07-29",
+      "playlistIds": [
+        "PLXkW1lueV_Uo"
+      ]
     },
     {
       "id": "toJUuALYrwY",
@@ -1775,6 +2273,7 @@
       "kind": "video",
       "durationSec": 7154,
       "recordedDate": "2026-07-21",
+      "publishedAt": "2026-07-21",
       "playlistIds": []
     },
     {
@@ -1784,7 +2283,10 @@
       "kind": "stream",
       "durationSec": 4419,
       "recordedDate": "2026-07-20",
-      "playlistIds": ["PLVoM2RkKoiq4"]
+      "publishedAt": "2026-07-21",
+      "playlistIds": [
+        "PLVoM2RkKoiq4"
+      ]
     },
     {
       "id": "nB1gMvNaYoA",
@@ -1793,7 +2295,10 @@
       "kind": "video",
       "durationSec": 9511,
       "recordedDate": "2026-07-20",
-      "playlistIds": ["PLXkW1lueV_Uo"]
+      "publishedAt": "2026-07-21",
+      "playlistIds": [
+        "PLXkW1lueV_Uo"
+      ]
     },
     {
       "id": "pUilrFo_mbQ",
@@ -1802,7 +2307,10 @@
       "kind": "stream",
       "durationSec": 1897,
       "recordedDate": "2026-07-20",
-      "playlistIds": ["PLc0AWGZrdZ8I"]
+      "publishedAt": "2026-07-21",
+      "playlistIds": [
+        "PLc0AWGZrdZ8I"
+      ]
     },
     {
       "id": "1dSKIlcX4dA",
@@ -1811,7 +2319,10 @@
       "kind": "video",
       "durationSec": 9660,
       "recordedDate": "2026-07-19",
-      "playlistIds": ["PLXkW1lueV_Uo"]
+      "publishedAt": "2026-07-20",
+      "playlistIds": [
+        "PLXkW1lueV_Uo"
+      ]
     },
     {
       "id": "aTAKAgkIGGE",
@@ -1820,6 +2331,7 @@
       "kind": "video",
       "durationSec": 73,
       "recordedDate": "2026-07-14",
+      "publishedAt": "2026-07-15",
       "playlistIds": []
     },
     {
@@ -1829,6 +2341,7 @@
       "kind": "video",
       "durationSec": 1130,
       "recordedDate": "2026-07-14",
+      "publishedAt": "2026-07-15",
       "playlistIds": []
     },
     {
@@ -1838,7 +2351,10 @@
       "kind": "video",
       "durationSec": 4729,
       "recordedDate": "2026-07-11",
-      "playlistIds": ["PLcRFzeEWt1-0"]
+      "publishedAt": "2026-07-11",
+      "playlistIds": [
+        "PLcRFzeEWt1-0"
+      ]
     },
     {
       "id": "jDBx6U2ZUgo",
@@ -1847,7 +2363,10 @@
       "kind": "video",
       "durationSec": 3167,
       "recordedDate": "2026-07-10",
-      "playlistIds": ["PLdAiAHo5gaNY"]
+      "publishedAt": "2026-07-11",
+      "playlistIds": [
+        "PLdAiAHo5gaNY"
+      ]
     },
     {
       "id": "Ni4f4Qj0oTA",
@@ -1856,7 +2375,10 @@
       "kind": "video",
       "durationSec": 3695,
       "recordedDate": "2026-07-10",
-      "playlistIds": ["PLdAiAHo5gaNY"]
+      "publishedAt": "2026-07-11",
+      "playlistIds": [
+        "PLdAiAHo5gaNY"
+      ]
     },
     {
       "id": "R_Qzx5EZp9A",
@@ -1865,7 +2387,10 @@
       "kind": "video",
       "durationSec": 4947,
       "recordedDate": "2026-07-10",
-      "playlistIds": ["PLWzKfKH5jydo"]
+      "publishedAt": "2026-07-11",
+      "playlistIds": [
+        "PLWzKfKH5jydo"
+      ]
     },
     {
       "id": "xcjh6GD_VjQ",
@@ -1874,7 +2399,10 @@
       "kind": "video",
       "durationSec": 2969,
       "recordedDate": "2026-07-10",
-      "playlistIds": ["PLdAiAHo5gaNY"]
+      "publishedAt": "2026-07-11",
+      "playlistIds": [
+        "PLdAiAHo5gaNY"
+      ]
     },
     {
       "id": "XM9gtIQt7qU",
@@ -1883,7 +2411,10 @@
       "kind": "video",
       "durationSec": 4507,
       "recordedDate": "2026-07-10",
-      "playlistIds": ["PLBmcSWqjuMis"]
+      "publishedAt": "2026-07-11",
+      "playlistIds": [
+        "PLBmcSWqjuMis"
+      ]
     },
     {
       "id": "TAx23bqwljA",
@@ -1892,7 +2423,10 @@
       "kind": "video",
       "durationSec": 4285,
       "recordedDate": "2026-07-01",
-      "playlistIds": ["PLVOyP--3kgjw"]
+      "publishedAt": "2026-07-08",
+      "playlistIds": [
+        "PLVOyP--3kgjw"
+      ]
     },
     {
       "id": "D2Pvc92ARKs",
@@ -1901,7 +2435,10 @@
       "kind": "video",
       "durationSec": 2918,
       "recordedDate": "2026-06-27",
-      "playlistIds": ["PLVOyP--3kgjw"]
+      "publishedAt": "2026-06-28",
+      "playlistIds": [
+        "PLVOyP--3kgjw"
+      ]
     },
     {
       "id": "vV1UMKIhlmg",
@@ -1910,6 +2447,7 @@
       "kind": "video",
       "durationSec": 2409,
       "recordedDate": "2026-06-24",
+      "publishedAt": "2026-06-25",
       "playlistIds": []
     },
     {
@@ -1919,7 +2457,10 @@
       "kind": "video",
       "durationSec": 4089,
       "recordedDate": "2026-06-24",
-      "playlistIds": ["PLVOyP--3kgjw"]
+      "publishedAt": "2026-06-25",
+      "playlistIds": [
+        "PLVOyP--3kgjw"
+      ]
     },
     {
       "id": "n7obE2kdaXg",
@@ -1928,7 +2469,32 @@
       "kind": "stream",
       "durationSec": 6775,
       "recordedDate": "2026-06-17",
-      "playlistIds": ["PLwkg67EXj_JES3y7hXpvnbulafUqvSwVa"]
+      "publishedAt": "2026-06-18",
+      "playlistIds": [
+        "PLwkg67EXj_JES3y7hXpvnbulafUqvSwVa"
+      ]
+    },
+    {
+      "id": "bU2IWGRlmyE",
+      "title": "Half-Life 1 Pt. 2",
+      "url": "https://www.youtube.com/watch?v=bU2IWGRlmyE",
+      "kind": "video",
+      "durationSec": 11362,
+      "publishedAt": "2026-05-30",
+      "playlistIds": [
+        "PLwkg67EXj_JFqLNWlv2xZyZvELE0rUN0B"
+      ]
+    },
+    {
+      "id": "zjNp2ISO830",
+      "title": "Half-Life 1 Pt. 1",
+      "url": "https://www.youtube.com/watch?v=zjNp2ISO830",
+      "kind": "stream",
+      "durationSec": 5226,
+      "publishedAt": "2026-05-24",
+      "playlistIds": [
+        "PLwkg67EXj_JFqLNWlv2xZyZvELE0rUN0B"
+      ]
     },
     {
       "id": "zRy1iaeyxkw",
@@ -1937,7 +2503,10 @@
       "kind": "video",
       "durationSec": 5475,
       "recordedDate": "2026-05-15",
-      "playlistIds": ["PLwkg67EXj_JH9VgU315JAKG7hLnHTidJ0"]
+      "publishedAt": "2026-05-15",
+      "playlistIds": [
+        "PLwkg67EXj_JH9VgU315JAKG7hLnHTidJ0"
+      ]
     },
     {
       "id": "_saouNR1Z-A",
@@ -1946,7 +2515,10 @@
       "kind": "video",
       "durationSec": 9028,
       "recordedDate": "2026-03-22",
-      "playlistIds": ["PLwkg67EXj_JH9VgU315JAKG7hLnHTidJ0"]
+      "publishedAt": "2026-05-24",
+      "playlistIds": [
+        "PLwkg67EXj_JH9VgU315JAKG7hLnHTidJ0"
+      ]
     },
     {
       "id": "D5-DCIRj740",
@@ -1955,7 +2527,10 @@
       "kind": "video",
       "durationSec": 2313,
       "recordedDate": "2026-03-21",
-      "playlistIds": ["PLwkg67EXj_JFZ_eOPbAYIpbS0KEXI2_Q_"]
+      "publishedAt": "2026-03-23",
+      "playlistIds": [
+        "PLwkg67EXj_JFZ_eOPbAYIpbS0KEXI2_Q_"
+      ]
     },
     {
       "id": "claP15DNHP8",
@@ -1964,7 +2539,10 @@
       "kind": "video",
       "durationSec": 3910,
       "recordedDate": "2026-02-06",
-      "playlistIds": ["PLwkg67EXj_JEijl7c-BOvzSUEYgfVuDJu"]
+      "publishedAt": "2026-02-06",
+      "playlistIds": [
+        "PLwkg67EXj_JEijl7c-BOvzSUEYgfVuDJu"
+      ]
     },
     {
       "id": "1JeJOgPT4Wo",
@@ -1973,6 +2551,7 @@
       "kind": "video",
       "durationSec": 819,
       "recordedDate": "2025-12-26",
+      "publishedAt": "2025-12-26",
       "playlistIds": []
     },
     {
@@ -1982,7 +2561,10 @@
       "kind": "video",
       "durationSec": 17876,
       "recordedDate": "2025-12-16",
-      "playlistIds": ["PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM"]
+      "publishedAt": "2025-12-17",
+      "playlistIds": [
+        "PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM"
+      ]
     },
     {
       "id": "Kk2YXYeyzpg",
@@ -1991,7 +2573,10 @@
       "kind": "video",
       "durationSec": 2836,
       "recordedDate": "2025-12-16",
-      "playlistIds": ["PLwkg67EXj_JEgGQzvyL57KeJvBTpUtFhG"]
+      "publishedAt": "2025-12-17",
+      "playlistIds": [
+        "PLwkg67EXj_JEgGQzvyL57KeJvBTpUtFhG"
+      ]
     },
     {
       "id": "GY7w5oY9zJ8",
@@ -2000,7 +2585,10 @@
       "kind": "video",
       "durationSec": 2426,
       "recordedDate": "2025-12-04",
-      "playlistIds": ["PLwkg67EXj_JHfaEF91L0mP4D8jgwed7Ye"]
+      "publishedAt": "2026-05-30",
+      "playlistIds": [
+        "PLwkg67EXj_JHfaEF91L0mP4D8jgwed7Ye"
+      ]
     },
     {
       "id": "SW0_BHDX7WM",
@@ -2009,7 +2597,10 @@
       "kind": "video",
       "durationSec": 1077,
       "recordedDate": "2025-11-20",
-      "playlistIds": ["PLwkg67EXj_JGKwZDtFCTwv-lnmaVVShsP"]
+      "publishedAt": "2025-11-22",
+      "playlistIds": [
+        "PLwkg67EXj_JGKwZDtFCTwv-lnmaVVShsP"
+      ]
     },
     {
       "id": "feIU7FLVhu0",
@@ -2018,6 +2609,7 @@
       "kind": "video",
       "durationSec": 16295,
       "recordedDate": "2025-11-12",
+      "publishedAt": "2025-11-21",
       "playlistIds": []
     },
     {
@@ -2027,7 +2619,10 @@
       "kind": "video",
       "durationSec": 5270,
       "recordedDate": "2025-11-11",
-      "playlistIds": ["PLwkg67EXj_JHUd0lJEHKk-69-t5leOYol"]
+      "publishedAt": "2025-11-21",
+      "playlistIds": [
+        "PLwkg67EXj_JHUd0lJEHKk-69-t5leOYol"
+      ]
     },
     {
       "id": "bJbY4olG8T0",
@@ -2036,6 +2631,7 @@
       "kind": "video",
       "durationSec": 6022,
       "recordedDate": "2025-11-09",
+      "publishedAt": "2025-11-10",
       "playlistIds": []
     },
     {
@@ -2045,7 +2641,10 @@
       "kind": "video",
       "durationSec": 8923,
       "recordedDate": "2025-11-06",
-      "playlistIds": ["PLwkg67EXj_JGqnw81yOhDU7zlSTKFv_dB"]
+      "publishedAt": "2025-11-10",
+      "playlistIds": [
+        "PLwkg67EXj_JGqnw81yOhDU7zlSTKFv_dB"
+      ]
     },
     {
       "id": "FpAXe7tih1Q",
@@ -2054,7 +2653,10 @@
       "kind": "video",
       "durationSec": 10259,
       "recordedDate": "2025-11-05",
-      "playlistIds": ["PLwkg67EXj_JGqnw81yOhDU7zlSTKFv_dB"]
+      "publishedAt": "2025-11-07",
+      "playlistIds": [
+        "PLwkg67EXj_JGqnw81yOhDU7zlSTKFv_dB"
+      ]
     },
     {
       "id": "LTuEGYF0nc4",
@@ -2063,7 +2665,10 @@
       "kind": "video",
       "durationSec": 2810,
       "recordedDate": "2025-11-04",
-      "playlistIds": ["PLwkg67EXj_JGKwZDtFCTwv-lnmaVVShsP"]
+      "publishedAt": "2025-11-06",
+      "playlistIds": [
+        "PLwkg67EXj_JGKwZDtFCTwv-lnmaVVShsP"
+      ]
     },
     {
       "id": "rEsj1Ix8Yjs",
@@ -2072,7 +2677,10 @@
       "kind": "video",
       "durationSec": 6942,
       "recordedDate": "2025-11-04",
-      "playlistIds": ["PLwkg67EXj_JGqnw81yOhDU7zlSTKFv_dB"]
+      "publishedAt": "2025-11-06",
+      "playlistIds": [
+        "PLwkg67EXj_JGqnw81yOhDU7zlSTKFv_dB"
+      ]
     },
     {
       "id": "Z1OXVqiXbUU",
@@ -2081,7 +2689,10 @@
       "kind": "video",
       "durationSec": 14560,
       "recordedDate": "2025-11-04",
-      "playlistIds": ["PLwkg67EXj_JFrs04lK1XpLkXNFGyk-Dwo"]
+      "publishedAt": "2025-11-06",
+      "playlistIds": [
+        "PLwkg67EXj_JFrs04lK1XpLkXNFGyk-Dwo"
+      ]
     },
     {
       "id": "28j6kgzaxeQ",
@@ -2090,6 +2701,7 @@
       "kind": "video",
       "durationSec": 1182,
       "recordedDate": "2025-11-03",
+      "publishedAt": "2025-11-04",
       "playlistIds": []
     },
     {
@@ -2099,7 +2711,10 @@
       "kind": "video",
       "durationSec": 296,
       "recordedDate": "2025-11-03",
-      "playlistIds": ["PLwkg67EXj_JG01527jvENHySTFIYlOaP4"]
+      "publishedAt": "2025-11-04",
+      "playlistIds": [
+        "PLwkg67EXj_JG01527jvENHySTFIYlOaP4"
+      ]
     },
     {
       "id": "5lkzXEK0cis",
@@ -2108,7 +2723,10 @@
       "kind": "video",
       "durationSec": 2955,
       "recordedDate": "2025-11-03",
-      "playlistIds": ["PLwkg67EXj_JGKwZDtFCTwv-lnmaVVShsP"]
+      "publishedAt": "2025-11-04",
+      "playlistIds": [
+        "PLwkg67EXj_JGKwZDtFCTwv-lnmaVVShsP"
+      ]
     },
     {
       "id": "f__NKAdUD9w",
@@ -2117,6 +2735,7 @@
       "kind": "video",
       "durationSec": 1209,
       "recordedDate": "2025-11-03",
+      "publishedAt": "2025-11-04",
       "playlistIds": []
     },
     {
@@ -2126,6 +2745,7 @@
       "kind": "video",
       "durationSec": 1139,
       "recordedDate": "2025-11-03",
+      "publishedAt": "2025-11-04",
       "playlistIds": []
     },
     {
@@ -2135,7 +2755,10 @@
       "kind": "video",
       "durationSec": 3294,
       "recordedDate": "2025-10-31",
-      "playlistIds": ["PLwkg67EXj_JFrs04lK1XpLkXNFGyk-Dwo"]
+      "publishedAt": "2025-11-04",
+      "playlistIds": [
+        "PLwkg67EXj_JFrs04lK1XpLkXNFGyk-Dwo"
+      ]
     },
     {
       "id": "27qx3xz99LQ",
@@ -2144,7 +2767,10 @@
       "kind": "video",
       "durationSec": 4593,
       "recordedDate": "2025-10-30",
-      "playlistIds": ["PLwkg67EXj_JG6WMzkanytEOAZOpXJTDHM"]
+      "publishedAt": "2025-10-31",
+      "playlistIds": [
+        "PLwkg67EXj_JG6WMzkanytEOAZOpXJTDHM"
+      ]
     },
     {
       "id": "IcapoHUaj2k",
@@ -2153,7 +2779,10 @@
       "kind": "video",
       "durationSec": 2757,
       "recordedDate": "2025-10-28",
-      "playlistIds": ["PLwkg67EXj_JFRgmUtbiCwjaTyPJwMiPOW"]
+      "publishedAt": "2025-10-29",
+      "playlistIds": [
+        "PLwkg67EXj_JFRgmUtbiCwjaTyPJwMiPOW"
+      ]
     },
     {
       "id": "Iw86r4iAJNU",
@@ -2162,7 +2791,10 @@
       "kind": "video",
       "durationSec": 2757,
       "recordedDate": "2025-10-28",
-      "playlistIds": ["PLwkg67EXj_JFRgmUtbiCwjaTyPJwMiPOW"]
+      "publishedAt": "2025-10-29",
+      "playlistIds": [
+        "PLwkg67EXj_JFRgmUtbiCwjaTyPJwMiPOW"
+      ]
     },
     {
       "id": "OaftHCOr-RU",
@@ -2171,7 +2803,10 @@
       "kind": "video",
       "durationSec": 9030,
       "recordedDate": "2025-10-27",
-      "playlistIds": ["PLwkg67EXj_JG6WMzkanytEOAZOpXJTDHM"]
+      "publishedAt": "2025-10-28",
+      "playlistIds": [
+        "PLwkg67EXj_JG6WMzkanytEOAZOpXJTDHM"
+      ]
     },
     {
       "id": "rM7tDKtmZIM",
@@ -2180,7 +2815,10 @@
       "kind": "video",
       "durationSec": 6928,
       "recordedDate": "2025-10-27",
-      "playlistIds": ["PLwkg67EXj_JG6WMzkanytEOAZOpXJTDHM"]
+      "publishedAt": "2025-10-28",
+      "playlistIds": [
+        "PLwkg67EXj_JG6WMzkanytEOAZOpXJTDHM"
+      ]
     },
     {
       "id": "a1C-0roxDb8",
@@ -2189,6 +2827,7 @@
       "kind": "video",
       "durationSec": 9065,
       "recordedDate": "2025-10-22",
+      "publishedAt": "2025-10-24",
       "playlistIds": []
     },
     {
@@ -2198,6 +2837,7 @@
       "kind": "video",
       "durationSec": 1265,
       "recordedDate": "2025-10-22",
+      "publishedAt": "2025-10-26",
       "playlistIds": []
     },
     {
@@ -2207,6 +2847,7 @@
       "kind": "video",
       "durationSec": 5701,
       "recordedDate": "2025-10-21",
+      "publishedAt": "2025-10-22",
       "playlistIds": []
     },
     {
@@ -2216,6 +2857,7 @@
       "kind": "video",
       "durationSec": 2428,
       "recordedDate": "2025-10-21",
+      "publishedAt": "2025-10-22",
       "playlistIds": []
     },
     {
@@ -2225,6 +2867,7 @@
       "kind": "video",
       "durationSec": 21467,
       "recordedDate": "2025-10-21",
+      "publishedAt": "2025-10-23",
       "playlistIds": []
     },
     {
@@ -2234,7 +2877,10 @@
       "kind": "video",
       "durationSec": 1088,
       "recordedDate": "2025-10-18",
-      "playlistIds": ["PLwkg67EXj_JGQVz3q1tdCmojNoUHoMgV0"]
+      "publishedAt": "2025-10-18",
+      "playlistIds": [
+        "PLwkg67EXj_JGQVz3q1tdCmojNoUHoMgV0"
+      ]
     },
     {
       "id": "EZAXO-bd18k",
@@ -2243,6 +2889,7 @@
       "kind": "video",
       "durationSec": 1621,
       "recordedDate": "2025-10-18",
+      "publishedAt": "2025-10-19",
       "playlistIds": []
     },
     {
@@ -2252,6 +2899,7 @@
       "kind": "video",
       "durationSec": 3636,
       "recordedDate": "2025-10-18",
+      "publishedAt": "2025-10-18",
       "playlistIds": []
     },
     {
@@ -2261,7 +2909,10 @@
       "kind": "video",
       "durationSec": 4433,
       "recordedDate": "2025-10-18",
-      "playlistIds": ["PLwkg67EXj_JGQVz3q1tdCmojNoUHoMgV0"]
+      "publishedAt": "2025-10-19",
+      "playlistIds": [
+        "PLwkg67EXj_JGQVz3q1tdCmojNoUHoMgV0"
+      ]
     },
     {
       "id": "YPvbg-PKxKs",
@@ -2270,6 +2921,7 @@
       "kind": "video",
       "durationSec": 21329,
       "recordedDate": "2025-10-18",
+      "publishedAt": "2025-10-22",
       "playlistIds": []
     },
     {
@@ -2279,6 +2931,7 @@
       "kind": "video",
       "durationSec": 437,
       "recordedDate": "2025-10-17",
+      "publishedAt": "2025-10-18",
       "playlistIds": []
     },
     {
@@ -2288,6 +2941,7 @@
       "kind": "video",
       "durationSec": 1336,
       "recordedDate": "2025-10-17",
+      "publishedAt": "2025-10-18",
       "playlistIds": []
     },
     {
@@ -2297,7 +2951,10 @@
       "kind": "video",
       "durationSec": 2441,
       "recordedDate": "2025-10-17",
-      "playlistIds": ["PLwkg67EXj_JGQVz3q1tdCmojNoUHoMgV0"]
+      "publishedAt": "2025-10-18",
+      "playlistIds": [
+        "PLwkg67EXj_JGQVz3q1tdCmojNoUHoMgV0"
+      ]
     },
     {
       "id": "0lcHbbGlcuQ",
@@ -2306,6 +2963,7 @@
       "kind": "video",
       "durationSec": 8795,
       "recordedDate": "2025-10-16",
+      "publishedAt": "2025-10-17",
       "playlistIds": []
     },
     {
@@ -2315,7 +2973,10 @@
       "kind": "video",
       "durationSec": 2994,
       "recordedDate": "2025-10-16",
-      "playlistIds": ["PLwkg67EXj_JGhY3xf_kQgizrX9t3e2im4"]
+      "publishedAt": "2025-10-17",
+      "playlistIds": [
+        "PLwkg67EXj_JGhY3xf_kQgizrX9t3e2im4"
+      ]
     },
     {
       "id": "7K8Vl9tzxn4",
@@ -2324,6 +2985,7 @@
       "kind": "video",
       "durationSec": 1180,
       "recordedDate": "2025-10-16",
+      "publishedAt": "2025-10-17",
       "playlistIds": []
     },
     {
@@ -2333,7 +2995,10 @@
       "kind": "video",
       "durationSec": 2479,
       "recordedDate": "2025-10-16",
-      "playlistIds": ["PLwkg67EXj_JE05NwXlvf6ih4zrU-0jf_g"]
+      "publishedAt": "2025-10-17",
+      "playlistIds": [
+        "PLwkg67EXj_JE05NwXlvf6ih4zrU-0jf_g"
+      ]
     },
     {
       "id": "RXn6MoQe9Jo",
@@ -2342,7 +3007,10 @@
       "kind": "video",
       "durationSec": 1424,
       "recordedDate": "2025-10-15",
-      "playlistIds": ["PLwkg67EXj_JE05NwXlvf6ih4zrU-0jf_g"]
+      "publishedAt": "2025-10-17",
+      "playlistIds": [
+        "PLwkg67EXj_JE05NwXlvf6ih4zrU-0jf_g"
+      ]
     },
     {
       "id": "Sug-iXsEuvw",
@@ -2351,7 +3019,10 @@
       "kind": "video",
       "durationSec": 1696,
       "recordedDate": "2025-10-15",
-      "playlistIds": ["PLwkg67EXj_JE05NwXlvf6ih4zrU-0jf_g"]
+      "publishedAt": "2025-10-15",
+      "playlistIds": [
+        "PLwkg67EXj_JE05NwXlvf6ih4zrU-0jf_g"
+      ]
     },
     {
       "id": "5SiaMmj4SKk",
@@ -2360,7 +3031,10 @@
       "kind": "video",
       "durationSec": 3420,
       "recordedDate": "2025-10-13",
-      "playlistIds": ["PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"]
+      "publishedAt": "2025-10-14",
+      "playlistIds": [
+        "PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"
+      ]
     },
     {
       "id": "YMzoq7No5sE",
@@ -2369,7 +3043,10 @@
       "kind": "video",
       "durationSec": 3355,
       "recordedDate": "2025-10-13",
-      "playlistIds": ["PLwkg67EXj_JHvRXTyhdCUrBuRZSImoSrH"]
+      "publishedAt": "2025-10-14",
+      "playlistIds": [
+        "PLwkg67EXj_JHvRXTyhdCUrBuRZSImoSrH"
+      ]
     },
     {
       "id": "HbY1VAe4duc",
@@ -2378,6 +3055,7 @@
       "kind": "video",
       "durationSec": 11379,
       "recordedDate": "2025-10-12",
+      "publishedAt": "2025-10-14",
       "playlistIds": []
     },
     {
@@ -2387,7 +3065,10 @@
       "kind": "video",
       "durationSec": 3435,
       "recordedDate": "2025-10-12",
-      "playlistIds": ["PLwkg67EXj_JHvRXTyhdCUrBuRZSImoSrH"]
+      "publishedAt": "2025-10-14",
+      "playlistIds": [
+        "PLwkg67EXj_JHvRXTyhdCUrBuRZSImoSrH"
+      ]
     },
     {
       "id": "eanNTS2JncM",
@@ -2396,6 +3077,7 @@
       "kind": "video",
       "durationSec": 13119,
       "recordedDate": "2025-10-11",
+      "publishedAt": "2025-10-11",
       "playlistIds": []
     },
     {
@@ -2405,7 +3087,10 @@
       "kind": "video",
       "durationSec": 4182,
       "recordedDate": "2025-10-11",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2025-10-12",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "EJQJ3yzTHzY",
@@ -2414,6 +3099,7 @@
       "kind": "video",
       "durationSec": 19601,
       "recordedDate": "2025-10-08",
+      "publishedAt": "2025-10-09",
       "playlistIds": []
     },
     {
@@ -2423,6 +3109,7 @@
       "kind": "video",
       "durationSec": 3565,
       "recordedDate": "2025-10-07",
+      "publishedAt": "2025-10-09",
       "playlistIds": []
     },
     {
@@ -2432,6 +3119,7 @@
       "kind": "video",
       "durationSec": 7476,
       "recordedDate": "2025-10-07",
+      "publishedAt": "2025-10-08",
       "playlistIds": []
     },
     {
@@ -2441,6 +3129,7 @@
       "kind": "video",
       "durationSec": 14315,
       "recordedDate": "2025-10-05",
+      "publishedAt": "2025-10-06",
       "playlistIds": []
     },
     {
@@ -2450,7 +3139,10 @@
       "kind": "video",
       "durationSec": 24937,
       "recordedDate": "2025-10-03",
-      "playlistIds": ["PLwkg67EXj_JHaLT2UvAYc4oqgXamakh1o"]
+      "publishedAt": "2025-10-04",
+      "playlistIds": [
+        "PLwkg67EXj_JHaLT2UvAYc4oqgXamakh1o"
+      ]
     },
     {
       "id": "dbzYrvQVJao",
@@ -2459,7 +3151,10 @@
       "kind": "video",
       "durationSec": 33119,
       "recordedDate": "2025-10-01",
-      "playlistIds": ["PLwkg67EXj_JHaLT2UvAYc4oqgXamakh1o"]
+      "publishedAt": "2025-10-02",
+      "playlistIds": [
+        "PLwkg67EXj_JHaLT2UvAYc4oqgXamakh1o"
+      ]
     },
     {
       "id": "ESLXphN6EQM",
@@ -2468,7 +3163,10 @@
       "kind": "video",
       "durationSec": 1908,
       "recordedDate": "2025-10-01",
-      "playlistIds": ["PLwkg67EXj_JH6lNw8YcWxJ-Lvfs4vEgPs"]
+      "publishedAt": "2025-10-02",
+      "playlistIds": [
+        "PLwkg67EXj_JH6lNw8YcWxJ-Lvfs4vEgPs"
+      ]
     },
     {
       "id": "9xOPa2mRnns",
@@ -2477,6 +3175,7 @@
       "kind": "video",
       "durationSec": 3123,
       "recordedDate": "2025-09-30",
+      "publishedAt": "2025-10-01",
       "playlistIds": []
     },
     {
@@ -2486,7 +3185,10 @@
       "kind": "video",
       "durationSec": 23358,
       "recordedDate": "2025-09-30",
-      "playlistIds": ["PLwkg67EXj_JH6lNw8YcWxJ-Lvfs4vEgPs"]
+      "publishedAt": "2025-10-01",
+      "playlistIds": [
+        "PLwkg67EXj_JH6lNw8YcWxJ-Lvfs4vEgPs"
+      ]
     },
     {
       "id": "jA0Gl4gR450",
@@ -2495,7 +3197,10 @@
       "kind": "video",
       "durationSec": 3881,
       "recordedDate": "2025-09-30",
-      "playlistIds": ["PLwkg67EXj_JH6lNw8YcWxJ-Lvfs4vEgPs"]
+      "publishedAt": "2025-10-01",
+      "playlistIds": [
+        "PLwkg67EXj_JH6lNw8YcWxJ-Lvfs4vEgPs"
+      ]
     },
     {
       "id": "gCJNBxTxQB8",
@@ -2504,7 +3209,10 @@
       "kind": "video",
       "durationSec": 9179,
       "recordedDate": "2025-09-29",
-      "playlistIds": ["PLwkg67EXj_JGECU8syPGxIs9nzp7kgjMb"]
+      "publishedAt": "2025-09-30",
+      "playlistIds": [
+        "PLwkg67EXj_JGECU8syPGxIs9nzp7kgjMb"
+      ]
     },
     {
       "id": "k-gvAH-FlME",
@@ -2513,7 +3221,10 @@
       "kind": "video",
       "durationSec": 5037,
       "recordedDate": "2025-09-29",
-      "playlistIds": ["PLwkg67EXj_JEgGQzvyL57KeJvBTpUtFhG"]
+      "publishedAt": "2025-09-30",
+      "playlistIds": [
+        "PLwkg67EXj_JEgGQzvyL57KeJvBTpUtFhG"
+      ]
     },
     {
       "id": "trdG0pxkNEY",
@@ -2522,7 +3233,10 @@
       "kind": "video",
       "durationSec": 3465,
       "recordedDate": "2025-09-28",
-      "playlistIds": ["PLwkg67EXj_JHt17swGisXlf5ZwMOgyCdu"]
+      "publishedAt": "2025-09-30",
+      "playlistIds": [
+        "PLwkg67EXj_JHt17swGisXlf5ZwMOgyCdu"
+      ]
     },
     {
       "id": "chesFphtYPY",
@@ -2531,7 +3245,10 @@
       "kind": "video",
       "durationSec": 2778,
       "recordedDate": "2025-09-25",
-      "playlistIds": ["PLwkg67EXj_JH1kSrUHU4A4zJyUYFKafMl"]
+      "publishedAt": "2025-09-26",
+      "playlistIds": [
+        "PLwkg67EXj_JH1kSrUHU4A4zJyUYFKafMl"
+      ]
     },
     {
       "id": "H4bvtXjcu6A",
@@ -2540,6 +3257,7 @@
       "kind": "video",
       "durationSec": 312,
       "recordedDate": "2025-09-25",
+      "publishedAt": "2025-09-26",
       "playlistIds": []
     },
     {
@@ -2549,7 +3267,10 @@
       "kind": "video",
       "durationSec": 1324,
       "recordedDate": "2025-09-25",
-      "playlistIds": ["PLwkg67EXj_JE1mwVvEqfMeRKXoGfFDHe8"]
+      "publishedAt": "2025-09-26",
+      "playlistIds": [
+        "PLwkg67EXj_JE1mwVvEqfMeRKXoGfFDHe8"
+      ]
     },
     {
       "id": "K594wH4v7sM",
@@ -2558,6 +3279,7 @@
       "kind": "video",
       "durationSec": 2125,
       "recordedDate": "2025-09-24",
+      "publishedAt": "2025-09-24",
       "playlistIds": []
     },
     {
@@ -2567,7 +3289,10 @@
       "kind": "video",
       "durationSec": 1557,
       "recordedDate": "2025-09-22",
-      "playlistIds": ["PLwkg67EXj_JHP42SRXDCoVmDlh2utYTlw"]
+      "publishedAt": "2025-09-23",
+      "playlistIds": [
+        "PLwkg67EXj_JHP42SRXDCoVmDlh2utYTlw"
+      ]
     },
     {
       "id": "K5wFW5GtmxI",
@@ -2576,7 +3301,10 @@
       "kind": "video",
       "durationSec": 3004,
       "recordedDate": "2025-09-22",
-      "playlistIds": ["PLwkg67EXj_JHP42SRXDCoVmDlh2utYTlw"]
+      "publishedAt": "2025-09-23",
+      "playlistIds": [
+        "PLwkg67EXj_JHP42SRXDCoVmDlh2utYTlw"
+      ]
     },
     {
       "id": "fcKxkhi5A6M",
@@ -2585,7 +3313,10 @@
       "kind": "video",
       "durationSec": 3662,
       "recordedDate": "2025-09-21",
-      "playlistIds": ["PLwkg67EXj_JGQwbeTnAzQgCJc8fm6t6r6"]
+      "publishedAt": "2025-09-22",
+      "playlistIds": [
+        "PLwkg67EXj_JGQwbeTnAzQgCJc8fm6t6r6"
+      ]
     },
     {
       "id": "ZOAns2nT7OY",
@@ -2594,7 +3325,10 @@
       "kind": "video",
       "durationSec": 1544,
       "recordedDate": "2025-09-21",
-      "playlistIds": ["PLwkg67EXj_JGQwbeTnAzQgCJc8fm6t6r6"]
+      "publishedAt": "2025-09-22",
+      "playlistIds": [
+        "PLwkg67EXj_JGQwbeTnAzQgCJc8fm6t6r6"
+      ]
     },
     {
       "id": "bAex8lNSsg8",
@@ -2603,7 +3337,10 @@
       "kind": "video",
       "durationSec": 4275,
       "recordedDate": "2025-09-20",
-      "playlistIds": ["PLwkg67EXj_JGQwbeTnAzQgCJc8fm6t6r6"]
+      "publishedAt": "2025-09-21",
+      "playlistIds": [
+        "PLwkg67EXj_JGQwbeTnAzQgCJc8fm6t6r6"
+      ]
     },
     {
       "id": "bIMhqyzWaSY",
@@ -2612,6 +3349,7 @@
       "kind": "video",
       "durationSec": 408,
       "recordedDate": "2025-09-20",
+      "publishedAt": "2025-09-21",
       "playlistIds": []
     },
     {
@@ -2621,7 +3359,10 @@
       "kind": "video",
       "durationSec": 9206,
       "recordedDate": "2025-09-20",
-      "playlistIds": ["PLwkg67EXj_JH_u4ay8tulCjtKXRMWC2w6"]
+      "publishedAt": "2025-09-21",
+      "playlistIds": [
+        "PLwkg67EXj_JH_u4ay8tulCjtKXRMWC2w6"
+      ]
     },
     {
       "id": "DMWOwWgo6Rw",
@@ -2630,6 +3371,7 @@
       "kind": "video",
       "durationSec": 1254,
       "recordedDate": "2025-09-19",
+      "publishedAt": "2025-09-20",
       "playlistIds": []
     },
     {
@@ -2639,6 +3381,7 @@
       "kind": "video",
       "durationSec": 3761,
       "recordedDate": "2025-09-16",
+      "publishedAt": "2025-09-17",
       "playlistIds": []
     },
     {
@@ -2648,7 +3391,10 @@
       "kind": "video",
       "durationSec": 2158,
       "recordedDate": "2025-09-16",
-      "playlistIds": ["PLwkg67EXj_JHfaEF91L0mP4D8jgwed7Ye"]
+      "publishedAt": "2025-09-19",
+      "playlistIds": [
+        "PLwkg67EXj_JHfaEF91L0mP4D8jgwed7Ye"
+      ]
     },
     {
       "id": "1wp4C5bbd3s",
@@ -2657,7 +3403,10 @@
       "kind": "video",
       "durationSec": 1551,
       "recordedDate": "2025-09-15",
-      "playlistIds": ["PLwkg67EXj_JH_vB0nWJXyPo0fl6h8tlHw"]
+      "publishedAt": "2025-09-16",
+      "playlistIds": [
+        "PLwkg67EXj_JH_vB0nWJXyPo0fl6h8tlHw"
+      ]
     },
     {
       "id": "DXE5ZJ1defU",
@@ -2666,7 +3415,10 @@
       "kind": "video",
       "durationSec": 907,
       "recordedDate": "2025-09-15",
-      "playlistIds": ["PLwkg67EXj_JE1mwVvEqfMeRKXoGfFDHe8"]
+      "publishedAt": "2025-09-16",
+      "playlistIds": [
+        "PLwkg67EXj_JE1mwVvEqfMeRKXoGfFDHe8"
+      ]
     },
     {
       "id": "E7V7YYWSkck",
@@ -2675,7 +3427,10 @@
       "kind": "video",
       "durationSec": 2370,
       "recordedDate": "2025-09-15",
-      "playlistIds": ["PLwkg67EXj_JFzmLShTsv7ibrvoExkE3T4"]
+      "publishedAt": "2025-09-16",
+      "playlistIds": [
+        "PLwkg67EXj_JFzmLShTsv7ibrvoExkE3T4"
+      ]
     },
     {
       "id": "MHJ0Lhda1Tk",
@@ -2684,7 +3439,10 @@
       "kind": "video",
       "durationSec": 1083,
       "recordedDate": "2025-09-15",
-      "playlistIds": ["PLwkg67EXj_JE1mwVvEqfMeRKXoGfFDHe8"]
+      "publishedAt": "2025-09-16",
+      "playlistIds": [
+        "PLwkg67EXj_JE1mwVvEqfMeRKXoGfFDHe8"
+      ]
     },
     {
       "id": "nfLSZ3b2V8Y",
@@ -2693,7 +3451,10 @@
       "kind": "video",
       "durationSec": 1096,
       "recordedDate": "2025-09-15",
-      "playlistIds": ["PLwkg67EXj_JFSghMRhoaEv58MjmLF27yZ"]
+      "publishedAt": "2025-09-16",
+      "playlistIds": [
+        "PLwkg67EXj_JFSghMRhoaEv58MjmLF27yZ"
+      ]
     },
     {
       "id": "b6-VDtvODbk",
@@ -2702,6 +3463,7 @@
       "kind": "video",
       "durationSec": 12722,
       "recordedDate": "2025-09-13",
+      "publishedAt": "2025-09-14",
       "playlistIds": []
     },
     {
@@ -2711,6 +3473,7 @@
       "kind": "video",
       "durationSec": 11515,
       "recordedDate": "2025-09-13",
+      "publishedAt": "2025-09-14",
       "playlistIds": []
     },
     {
@@ -2720,7 +3483,10 @@
       "kind": "video",
       "durationSec": 40335,
       "recordedDate": "2025-09-12",
-      "playlistIds": ["PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv"]
+      "publishedAt": "2025-09-13",
+      "playlistIds": [
+        "PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv"
+      ]
     },
     {
       "id": "2vUxAj29Ms4",
@@ -2729,6 +3495,7 @@
       "kind": "video",
       "durationSec": 22151,
       "recordedDate": "2025-09-11",
+      "publishedAt": "2025-09-12",
       "playlistIds": []
     },
     {
@@ -2738,7 +3505,10 @@
       "kind": "video",
       "durationSec": 18301,
       "recordedDate": "2025-09-10",
-      "playlistIds": ["PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv"]
+      "publishedAt": "2025-09-12",
+      "playlistIds": [
+        "PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv"
+      ]
     },
     {
       "id": "gRvXKpa2XX4",
@@ -2747,7 +3517,10 @@
       "kind": "video",
       "durationSec": 8472,
       "recordedDate": "2025-09-09",
-      "playlistIds": ["PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv"]
+      "publishedAt": "2025-09-10",
+      "playlistIds": [
+        "PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv"
+      ]
     },
     {
       "id": "rLhucrvhylw",
@@ -2756,7 +3529,10 @@
       "kind": "video",
       "durationSec": 9727,
       "recordedDate": "2025-09-09",
-      "playlistIds": ["PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv"]
+      "publishedAt": "2025-09-10",
+      "playlistIds": [
+        "PLwkg67EXj_JEd0IdtSdPpwVVJQ2t91yUv"
+      ]
     },
     {
       "id": "SxeKxp4Imp8",
@@ -2765,6 +3541,7 @@
       "kind": "video",
       "durationSec": 3191,
       "recordedDate": "2025-09-09",
+      "publishedAt": "2025-09-10",
       "playlistIds": []
     },
     {
@@ -2774,7 +3551,10 @@
       "kind": "video",
       "durationSec": 5436,
       "recordedDate": "2025-09-07",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-09-08",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "h9HEHYdgWZg",
@@ -2783,6 +3563,7 @@
       "kind": "video",
       "durationSec": 11739,
       "recordedDate": "2025-09-04",
+      "publishedAt": "2025-09-06",
       "playlistIds": []
     },
     {
@@ -2792,7 +3573,10 @@
       "kind": "video",
       "durationSec": 1548,
       "recordedDate": "2025-09-03",
-      "playlistIds": ["PLwkg67EXj_JH_u4ay8tulCjtKXRMWC2w6"]
+      "publishedAt": "2025-09-06",
+      "playlistIds": [
+        "PLwkg67EXj_JH_u4ay8tulCjtKXRMWC2w6"
+      ]
     },
     {
       "id": "u6iHH7iMFUI",
@@ -2801,7 +3585,10 @@
       "kind": "video",
       "durationSec": 2139,
       "recordedDate": "2025-09-02",
-      "playlistIds": ["PLwkg67EXj_JH_u4ay8tulCjtKXRMWC2w6"]
+      "publishedAt": "2025-09-06",
+      "playlistIds": [
+        "PLwkg67EXj_JH_u4ay8tulCjtKXRMWC2w6"
+      ]
     },
     {
       "id": "4dKzwFDNRlg",
@@ -2810,7 +3597,10 @@
       "kind": "video",
       "durationSec": 2398,
       "recordedDate": "2025-08-03",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-08-04",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "PKQI1DQt-yo",
@@ -2819,7 +3609,10 @@
       "kind": "video",
       "durationSec": 2920,
       "recordedDate": "2025-08-03",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-08-04",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "_U8bVnaDQHU",
@@ -2828,7 +3621,10 @@
       "kind": "video",
       "durationSec": 3473,
       "recordedDate": "2025-08-01",
-      "playlistIds": ["PLwkg67EXj_JHfaEF91L0mP4D8jgwed7Ye"]
+      "publishedAt": "2025-08-04",
+      "playlistIds": [
+        "PLwkg67EXj_JHfaEF91L0mP4D8jgwed7Ye"
+      ]
     },
     {
       "id": "go2CROxPrg0",
@@ -2837,7 +3633,10 @@
       "kind": "video",
       "durationSec": 5156,
       "recordedDate": "2025-07-31",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-08-01",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "mRRBo2Fgja0",
@@ -2846,6 +3645,7 @@
       "kind": "video",
       "durationSec": 4842,
       "recordedDate": "2025-06-03",
+      "publishedAt": "2025-06-23",
       "playlistIds": []
     },
     {
@@ -2855,7 +3655,10 @@
       "kind": "video",
       "durationSec": 7229,
       "recordedDate": "2025-05-15",
-      "playlistIds": ["PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"]
+      "publishedAt": "2025-05-18",
+      "playlistIds": [
+        "PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"
+      ]
     },
     {
       "id": "Wz9N0cVHMQ8",
@@ -2864,7 +3667,10 @@
       "kind": "video",
       "durationSec": 1695,
       "recordedDate": "2025-05-15",
-      "playlistIds": ["PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"]
+      "publishedAt": "2025-05-18",
+      "playlistIds": [
+        "PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"
+      ]
     },
     {
       "id": "It_N575EkGw",
@@ -2873,7 +3679,10 @@
       "kind": "video",
       "durationSec": 8994,
       "recordedDate": "2025-05-14",
-      "playlistIds": ["PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"]
+      "publishedAt": "2025-05-16",
+      "playlistIds": [
+        "PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"
+      ]
     },
     {
       "id": "wWgSKsLQFCg",
@@ -2882,7 +3691,10 @@
       "kind": "video",
       "durationSec": 6103,
       "recordedDate": "2025-05-14",
-      "playlistIds": ["PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"]
+      "publishedAt": "2025-05-16",
+      "playlistIds": [
+        "PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"
+      ]
     },
     {
       "id": "HodHkl0lNeQ",
@@ -2891,6 +3703,7 @@
       "kind": "video",
       "durationSec": 1871,
       "recordedDate": "2025-05-09",
+      "publishedAt": "2025-05-16",
       "playlistIds": []
     },
     {
@@ -2900,7 +3713,10 @@
       "kind": "video",
       "durationSec": 11833,
       "recordedDate": "2025-05-07",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-05-08",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "zuQCriC8pkE",
@@ -2909,7 +3725,10 @@
       "kind": "video",
       "durationSec": 11879,
       "recordedDate": "2025-05-07",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-05-08",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "M1kiswTSVgQ",
@@ -2918,6 +3737,7 @@
       "kind": "video",
       "durationSec": 1913,
       "recordedDate": "2025-04-28",
+      "publishedAt": "2025-04-29",
       "playlistIds": []
     },
     {
@@ -2927,7 +3747,10 @@
       "kind": "video",
       "durationSec": 1704,
       "recordedDate": "2025-04-27",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-04-29",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "9eqadVjXue8",
@@ -2936,6 +3759,7 @@
       "kind": "video",
       "durationSec": 3177,
       "recordedDate": "2025-04-27",
+      "publishedAt": "2025-04-29",
       "playlistIds": []
     },
     {
@@ -2945,7 +3769,10 @@
       "kind": "video",
       "durationSec": 1518,
       "recordedDate": "2025-04-27",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-04-29",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "e_8fKt1m6pI",
@@ -2954,7 +3781,10 @@
       "kind": "video",
       "durationSec": 3782,
       "recordedDate": "2025-04-27",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-04-28",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "0bbeJXatyl0",
@@ -2963,7 +3793,10 @@
       "kind": "video",
       "durationSec": 3143,
       "recordedDate": "2025-04-12",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-04-12",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "7M0s0KFScTA",
@@ -2972,7 +3805,10 @@
       "kind": "video",
       "durationSec": 3048,
       "recordedDate": "2025-04-12",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-04-12",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "j48xGtFxVLc",
@@ -2981,7 +3817,10 @@
       "kind": "video",
       "durationSec": 1144,
       "recordedDate": "2025-04-12",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-04-12",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "GIQcli1wOVM",
@@ -2990,7 +3829,10 @@
       "kind": "video",
       "durationSec": 3091,
       "recordedDate": "2025-04-11",
-      "playlistIds": ["PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"]
+      "publishedAt": "2025-04-12",
+      "playlistIds": [
+        "PLwkg67EXj_JGjuL9VaAcEx-L5gwP0i5wu"
+      ]
     },
     {
       "id": "z-UPKSmtinM",
@@ -2999,7 +3841,10 @@
       "kind": "video",
       "durationSec": 2130,
       "recordedDate": "2025-02-15",
-      "playlistIds": ["PLwkg67EXj_JGKzk4_WSBwlHs-HMZATcDb"]
+      "publishedAt": "2025-02-23",
+      "playlistIds": [
+        "PLwkg67EXj_JGKzk4_WSBwlHs-HMZATcDb"
+      ]
     },
     {
       "id": "bSdeXa9MyGs",
@@ -3008,7 +3853,10 @@
       "kind": "video",
       "durationSec": 2404,
       "recordedDate": "2025-01-30",
-      "playlistIds": ["PLwkg67EXj_JHtOS2EnccN3pbSjBYkajF8"]
+      "publishedAt": "2025-02-23",
+      "playlistIds": [
+        "PLwkg67EXj_JHtOS2EnccN3pbSjBYkajF8"
+      ]
     },
     {
       "id": "ocM2YYdDWAw",
@@ -3017,7 +3865,10 @@
       "kind": "video",
       "durationSec": 6249,
       "recordedDate": "2025-01-25",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-26",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "jbooG8jnAYY",
@@ -3026,7 +3877,10 @@
       "kind": "video",
       "durationSec": 1494,
       "recordedDate": "2025-01-19",
-      "playlistIds": ["PLwkg67EXj_JEMenxx9OlhnQQ4XkbziqW8"]
+      "publishedAt": "2025-01-20",
+      "playlistIds": [
+        "PLwkg67EXj_JEMenxx9OlhnQQ4XkbziqW8"
+      ]
     },
     {
       "id": "-aTBkYgmomU",
@@ -3035,7 +3889,10 @@
       "kind": "video",
       "durationSec": 3203,
       "recordedDate": "2025-01-13",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-14",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "GbX_-iiqZm0",
@@ -3044,7 +3901,10 @@
       "kind": "video",
       "durationSec": 16459,
       "recordedDate": "2025-01-13",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-15",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "m3mDkHSE5No",
@@ -3053,7 +3913,10 @@
       "kind": "video",
       "durationSec": 14577,
       "recordedDate": "2025-01-13",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-14",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "v8azRIP4KWw",
@@ -3062,7 +3925,10 @@
       "kind": "video",
       "durationSec": 4017,
       "recordedDate": "2025-01-13",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-13",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "522esDCYWdc",
@@ -3071,7 +3937,10 @@
       "kind": "video",
       "durationSec": 13615,
       "recordedDate": "2025-01-12",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-13",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "oj_wBanOexE",
@@ -3080,7 +3949,10 @@
       "kind": "video",
       "durationSec": 4924,
       "recordedDate": "2025-01-12",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-13",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "YzcW3mu71eQ",
@@ -3089,7 +3961,10 @@
       "kind": "video",
       "durationSec": 27273,
       "recordedDate": "2025-01-11",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-12",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "UPMY72KvejA",
@@ -3098,7 +3973,10 @@
       "kind": "video",
       "durationSec": 21991,
       "recordedDate": "2025-01-02",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-03",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "QIGBfRgwmKw",
@@ -3107,7 +3985,10 @@
       "kind": "video",
       "durationSec": 971,
       "recordedDate": "2024-12-31",
-      "playlistIds": ["PLwkg67EXj_JEMenxx9OlhnQQ4XkbziqW8"]
+      "publishedAt": "2025-01-02",
+      "playlistIds": [
+        "PLwkg67EXj_JEMenxx9OlhnQQ4XkbziqW8"
+      ]
     },
     {
       "id": "KQVd31iBeSg",
@@ -3116,7 +3997,10 @@
       "kind": "video",
       "durationSec": 4076,
       "recordedDate": "2024-12-28",
-      "playlistIds": ["PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"]
+      "publishedAt": "2025-01-02",
+      "playlistIds": [
+        "PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"
+      ]
     },
     {
       "id": "7Wlf8yXToV4",
@@ -3125,7 +4009,10 @@
       "kind": "video",
       "durationSec": 8190,
       "recordedDate": "2024-12-23",
-      "playlistIds": ["PLwkg67EXj_JFNY082QPmVGOSxZjLLfppe"]
+      "publishedAt": "2024-12-24",
+      "playlistIds": [
+        "PLwkg67EXj_JFNY082QPmVGOSxZjLLfppe"
+      ]
     },
     {
       "id": "INivYfmWuhQ",
@@ -3134,7 +4021,10 @@
       "kind": "video",
       "durationSec": 5008,
       "recordedDate": "2024-12-23",
-      "playlistIds": ["PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"]
+      "publishedAt": "2024-12-24",
+      "playlistIds": [
+        "PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"
+      ]
     },
     {
       "id": "-VdEIA7I5nA",
@@ -3143,7 +4033,10 @@
       "kind": "video",
       "durationSec": 12288,
       "recordedDate": "2024-12-22",
-      "playlistIds": ["PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"]
+      "publishedAt": "2024-12-23",
+      "playlistIds": [
+        "PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"
+      ]
     },
     {
       "id": "iHOFTz6sr0g",
@@ -3152,7 +4045,10 @@
       "kind": "video",
       "durationSec": 6631,
       "recordedDate": "2024-12-22",
-      "playlistIds": ["PLwkg67EXj_JGKzk4_WSBwlHs-HMZATcDb"]
+      "publishedAt": "2024-12-23",
+      "playlistIds": [
+        "PLwkg67EXj_JGKzk4_WSBwlHs-HMZATcDb"
+      ]
     },
     {
       "id": "HQ8pRYRkIb0",
@@ -3161,7 +4057,10 @@
       "kind": "video",
       "durationSec": 4736,
       "recordedDate": "2024-12-21",
-      "playlistIds": ["PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"]
+      "publishedAt": "2024-12-23",
+      "playlistIds": [
+        "PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"
+      ]
     },
     {
       "id": "wlOY2XcSPyc",
@@ -3170,7 +4069,10 @@
       "kind": "video",
       "durationSec": 4009,
       "recordedDate": "2024-12-21",
-      "playlistIds": ["PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"]
+      "publishedAt": "2024-12-23",
+      "playlistIds": [
+        "PLwkg67EXj_JErASVt9SkySDWoD3mehpKC"
+      ]
     },
     {
       "id": "6stt6GeZC9I",
@@ -3179,6 +4081,7 @@
       "kind": "video",
       "durationSec": 1691,
       "recordedDate": "2024-12-20",
+      "publishedAt": "2024-12-21",
       "playlistIds": []
     },
     {
@@ -3188,7 +4091,10 @@
       "kind": "video",
       "durationSec": 1793,
       "recordedDate": "2024-12-20",
-      "playlistIds": ["PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"]
+      "publishedAt": "2024-12-23",
+      "playlistIds": [
+        "PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"
+      ]
     },
     {
       "id": "vE7UvYPcF0w",
@@ -3197,7 +4103,10 @@
       "kind": "video",
       "durationSec": 1067,
       "recordedDate": "2024-12-20",
-      "playlistIds": ["PLwkg67EXj_JFEMD33lmroTr8aSc5fTYFX"]
+      "publishedAt": "2024-12-23",
+      "playlistIds": [
+        "PLwkg67EXj_JFEMD33lmroTr8aSc5fTYFX"
+      ]
     },
     {
       "id": "S3KD0-So44w",
@@ -3206,7 +4115,10 @@
       "kind": "video",
       "durationSec": 3882,
       "recordedDate": "2024-12-18",
-      "playlistIds": ["PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"]
+      "publishedAt": "2024-12-23",
+      "playlistIds": [
+        "PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"
+      ]
     },
     {
       "id": "X9woVhH-eN8",
@@ -3215,7 +4127,10 @@
       "kind": "video",
       "durationSec": 1792,
       "recordedDate": "2024-12-18",
-      "playlistIds": ["PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"]
+      "publishedAt": "2024-12-23",
+      "playlistIds": [
+        "PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"
+      ]
     },
     {
       "id": "mROCEW7BRMk",
@@ -3224,7 +4139,10 @@
       "kind": "video",
       "durationSec": 2914,
       "recordedDate": "2024-12-17",
-      "playlistIds": ["PLwkg67EXj_JF7blM_TqYE47J1cY2GWXA6"]
+      "publishedAt": "2024-12-17",
+      "playlistIds": [
+        "PLwkg67EXj_JF7blM_TqYE47J1cY2GWXA6"
+      ]
     },
     {
       "id": "d93pcGnOpnU",
@@ -3233,7 +4151,10 @@
       "kind": "video",
       "durationSec": 1778,
       "recordedDate": "2024-12-16",
-      "playlistIds": ["PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"]
+      "publishedAt": "2024-12-17",
+      "playlistIds": [
+        "PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"
+      ]
     },
     {
       "id": "Qy31NAxRos8",
@@ -3242,7 +4163,10 @@
       "kind": "video",
       "durationSec": 8383,
       "recordedDate": "2024-12-15",
-      "playlistIds": ["PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"]
+      "publishedAt": "2024-12-17",
+      "playlistIds": [
+        "PLwkg67EXj_JFL_a-VJ3z6IXhvTXUW3txs"
+      ]
     },
     {
       "id": "DzW3Uugtb8U",
@@ -3251,6 +4175,7 @@
       "kind": "video",
       "durationSec": 1977,
       "recordedDate": "2024-11-16",
+      "publishedAt": "2025-05-03",
       "playlistIds": []
     },
     {
@@ -3260,7 +4185,10 @@
       "kind": "video",
       "durationSec": 11778,
       "recordedDate": "2024-11-01",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-11-02",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "9zk0IdqVQBQ",
@@ -3269,7 +4197,10 @@
       "kind": "video",
       "durationSec": 5853,
       "recordedDate": "2024-11-01",
-      "playlistIds": ["PLwkg67EXj_JFewej9oA6k5X2TSRpflWgr"]
+      "publishedAt": "2024-11-01",
+      "playlistIds": [
+        "PLwkg67EXj_JFewej9oA6k5X2TSRpflWgr"
+      ]
     },
     {
       "id": "QH1QqauAzsw",
@@ -3278,7 +4209,10 @@
       "kind": "video",
       "durationSec": 3173,
       "recordedDate": "2024-11-01",
-      "playlistIds": ["PLwkg67EXj_JFewej9oA6k5X2TSRpflWgr"]
+      "publishedAt": "2024-11-02",
+      "playlistIds": [
+        "PLwkg67EXj_JFewej9oA6k5X2TSRpflWgr"
+      ]
     },
     {
       "id": "P6HRr_sf9vw",
@@ -3287,7 +4221,10 @@
       "kind": "video",
       "durationSec": 7751,
       "recordedDate": "2024-10-31",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-10-31",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "QP3ia79luTA",
@@ -3296,7 +4233,10 @@
       "kind": "video",
       "durationSec": 3960,
       "recordedDate": "2024-10-31",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-10-31",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "SlRtOveMl4A",
@@ -3305,7 +4245,10 @@
       "kind": "video",
       "durationSec": 6620,
       "recordedDate": "2024-10-31",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-11-01",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "1Wn7qQnnWWU",
@@ -3314,7 +4257,10 @@
       "kind": "video",
       "durationSec": 9754,
       "recordedDate": "2024-10-28",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-10-31",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "hAgeCb_8feI",
@@ -3323,7 +4269,10 @@
       "kind": "video",
       "durationSec": 2120,
       "recordedDate": "2024-10-22",
-      "playlistIds": ["PLwkg67EXj_JFewej9oA6k5X2TSRpflWgr"]
+      "publishedAt": "2024-10-31",
+      "playlistIds": [
+        "PLwkg67EXj_JFewej9oA6k5X2TSRpflWgr"
+      ]
     },
     {
       "id": "KYAyOddQfRg",
@@ -3332,7 +4281,10 @@
       "kind": "video",
       "durationSec": 5777,
       "recordedDate": "2024-10-20",
-      "playlistIds": ["PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"]
+      "publishedAt": "2024-10-21",
+      "playlistIds": [
+        "PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"
+      ]
     },
     {
       "id": "kyDD7OQTvx4",
@@ -3341,7 +4293,10 @@
       "kind": "video",
       "durationSec": 3732,
       "recordedDate": "2024-10-20",
-      "playlistIds": ["PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"]
+      "publishedAt": "2024-10-21",
+      "playlistIds": [
+        "PLwkg67EXj_JEhZL97LStosV2_O0QKgDLt"
+      ]
     },
     {
       "id": "8kRbKxQWiqE",
@@ -3350,7 +4305,10 @@
       "kind": "video",
       "durationSec": 13388,
       "recordedDate": "2024-10-18",
-      "playlistIds": ["PLwkg67EXj_JEew6NaC7YgGuuaUn3cDP-y"]
+      "publishedAt": "2024-10-18",
+      "playlistIds": [
+        "PLwkg67EXj_JEew6NaC7YgGuuaUn3cDP-y"
+      ]
     },
     {
       "id": "Wl2gFzpCoQA",
@@ -3359,7 +4317,10 @@
       "kind": "video",
       "durationSec": 3810,
       "recordedDate": "2024-10-18",
-      "playlistIds": ["PLwkg67EXj_JEew6NaC7YgGuuaUn3cDP-y"]
+      "publishedAt": "2024-10-19",
+      "playlistIds": [
+        "PLwkg67EXj_JEew6NaC7YgGuuaUn3cDP-y"
+      ]
     },
     {
       "id": "-Cbdp_PHw-E",
@@ -3368,7 +4329,10 @@
       "kind": "video",
       "durationSec": 2232,
       "recordedDate": "2024-10-03",
-      "playlistIds": ["PLwkg67EXj_JGdA6QbOVpcHkX36WOb5-UI"]
+      "publishedAt": "2024-10-24",
+      "playlistIds": [
+        "PLwkg67EXj_JGdA6QbOVpcHkX36WOb5-UI"
+      ]
     },
     {
       "id": "1jXDM31VTT8",
@@ -3377,7 +4341,10 @@
       "kind": "video",
       "durationSec": 919,
       "recordedDate": "2024-10-03",
-      "playlistIds": ["PLwkg67EXj_JGdA6QbOVpcHkX36WOb5-UI"]
+      "publishedAt": "2024-10-24",
+      "playlistIds": [
+        "PLwkg67EXj_JGdA6QbOVpcHkX36WOb5-UI"
+      ]
     },
     {
       "id": "dzsoVSbLMnY",
@@ -3386,6 +4353,16 @@
       "kind": "video",
       "durationSec": 1991,
       "recordedDate": "2024-10-02",
+      "publishedAt": "2024-10-24",
+      "playlistIds": []
+    },
+    {
+      "id": "WiMYtX2h0pc",
+      "title": "狗日的大头 | #thedavidweng on #Twitch",
+      "url": "https://www.youtube.com/watch?v=WiMYtX2h0pc",
+      "kind": "video",
+      "durationSec": 30,
+      "publishedAt": "2024-09-30",
       "playlistIds": []
     },
     {
@@ -3395,6 +4372,7 @@
       "kind": "video",
       "durationSec": 3026,
       "recordedDate": "2024-09-30",
+      "publishedAt": "2024-10-01",
       "playlistIds": []
     },
     {
@@ -3404,7 +4382,10 @@
       "kind": "video",
       "durationSec": 9498,
       "recordedDate": "2024-09-29",
-      "playlistIds": ["PLwkg67EXj_JEoAkseGfPbBOabN1VGy6Be"]
+      "publishedAt": "2024-09-30",
+      "playlistIds": [
+        "PLwkg67EXj_JEoAkseGfPbBOabN1VGy6Be"
+      ]
     },
     {
       "id": "6FpZ956bwkA",
@@ -3413,6 +4394,7 @@
       "kind": "video",
       "durationSec": 4838,
       "recordedDate": "2024-09-08",
+      "publishedAt": "2024-09-09",
       "playlistIds": []
     },
     {
@@ -3422,7 +4404,10 @@
       "kind": "video",
       "durationSec": 27450,
       "recordedDate": "2024-09-08",
-      "playlistIds": ["PLwkg67EXj_JEew6NaC7YgGuuaUn3cDP-y"]
+      "publishedAt": "2024-09-10",
+      "playlistIds": [
+        "PLwkg67EXj_JEew6NaC7YgGuuaUn3cDP-y"
+      ]
     },
     {
       "id": "Nonwp8L4BaY",
@@ -3431,7 +4416,10 @@
       "kind": "video",
       "durationSec": 6942,
       "recordedDate": "2024-09-08",
-      "playlistIds": ["PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"]
+      "publishedAt": "2024-09-09",
+      "playlistIds": [
+        "PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"
+      ]
     },
     {
       "id": "oJlsuFPrPio",
@@ -3440,7 +4428,10 @@
       "kind": "video",
       "durationSec": 20047,
       "recordedDate": "2024-09-08",
-      "playlistIds": ["PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"]
+      "publishedAt": "2024-09-09",
+      "playlistIds": [
+        "PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"
+      ]
     },
     {
       "id": "3c9Fwe3jhos",
@@ -3449,7 +4440,10 @@
       "kind": "video",
       "durationSec": 1159,
       "recordedDate": "2024-09-07",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-09-08",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "qwYKvZPB6g4",
@@ -3458,7 +4452,10 @@
       "kind": "video",
       "durationSec": 8531,
       "recordedDate": "2024-09-07",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-09-08",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "--N4Y9lSgVk",
@@ -3467,7 +4464,10 @@
       "kind": "video",
       "durationSec": 12767,
       "recordedDate": "2024-09-06",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-09-08",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "aPqKA18G34s",
@@ -3476,7 +4476,10 @@
       "kind": "video",
       "durationSec": 7913,
       "recordedDate": "2024-09-06",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-09-08",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
     },
     {
       "id": "ufH-qAWXYT4",
@@ -3485,7 +4488,19 @@
       "kind": "video",
       "durationSec": 4186,
       "recordedDate": "2024-09-06",
-      "playlistIds": ["PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"]
+      "publishedAt": "2024-09-07",
+      "playlistIds": [
+        "PLwkg67EXj_JFtH_MeXjYk1W9UTgZ09R0V"
+      ]
+    },
+    {
+      "id": "qCGUGWl6es4",
+      "title": "GRID™ Legends Apple Store Demo Playthrough",
+      "url": "https://www.youtube.com/watch?v=qCGUGWl6es4",
+      "kind": "video",
+      "durationSec": 319,
+      "publishedAt": "2024-08-24",
+      "playlistIds": []
     },
     {
       "id": "A1TsleDpw_o",
@@ -3494,7 +4509,10 @@
       "kind": "video",
       "durationSec": 1159,
       "recordedDate": "2024-08-23",
-      "playlistIds": ["PLwkg67EXj_JFooIwISccb8LrfNcyYzZP3"]
+      "publishedAt": "2024-08-23",
+      "playlistIds": [
+        "PLwkg67EXj_JFooIwISccb8LrfNcyYzZP3"
+      ]
     },
     {
       "id": "DKYeuzqLaUU",
@@ -3503,7 +4521,10 @@
       "kind": "video",
       "durationSec": 967,
       "recordedDate": "2024-08-16",
-      "playlistIds": ["PLwkg67EXj_JFFrjs4QcMUxJsYeKFwbN66"]
+      "publishedAt": "2024-08-19",
+      "playlistIds": [
+        "PLwkg67EXj_JFFrjs4QcMUxJsYeKFwbN66"
+      ]
     },
     {
       "id": "o0cCOw_tJk8",
@@ -3512,7 +4533,10 @@
       "kind": "video",
       "durationSec": 6100,
       "recordedDate": "2024-08-16",
-      "playlistIds": ["PLwkg67EXj_JHPknXmA8Tvw6y_JMih-2Dv"]
+      "publishedAt": "2024-08-19",
+      "playlistIds": [
+        "PLwkg67EXj_JHPknXmA8Tvw6y_JMih-2Dv"
+      ]
     },
     {
       "id": "B5WsHMWFQto",
@@ -3521,7 +4545,10 @@
       "kind": "video",
       "durationSec": 6456,
       "recordedDate": "2024-08-12",
-      "playlistIds": ["PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"]
+      "publishedAt": "2024-08-13",
+      "playlistIds": [
+        "PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"
+      ]
     },
     {
       "id": "rE2X_aC-exo",
@@ -3530,7 +4557,10 @@
       "kind": "video",
       "durationSec": 4518,
       "recordedDate": "2024-08-12",
-      "playlistIds": ["PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"]
+      "publishedAt": "2024-08-13",
+      "playlistIds": [
+        "PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"
+      ]
     },
     {
       "id": "B-EAj-TZNrs",
@@ -3539,6 +4569,7 @@
       "kind": "video",
       "durationSec": 4200,
       "recordedDate": "2024-08-11",
+      "publishedAt": "2024-08-12",
       "playlistIds": []
     },
     {
@@ -3548,7 +4579,10 @@
       "kind": "video",
       "durationSec": 17537,
       "recordedDate": "2024-08-11",
-      "playlistIds": ["PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"]
+      "publishedAt": "2024-08-12",
+      "playlistIds": [
+        "PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"
+      ]
     },
     {
       "id": "t_ADYq-RCMY",
@@ -3557,7 +4591,10 @@
       "kind": "video",
       "durationSec": 3795,
       "recordedDate": "2024-08-11",
-      "playlistIds": ["PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"]
+      "publishedAt": "2024-08-12",
+      "playlistIds": [
+        "PLwkg67EXj_JGu-Mzr0tsupVRJbowmAnBJ"
+      ]
     },
     {
       "id": "lqv98UVXRAA",
@@ -3566,6 +4603,7 @@
       "kind": "video",
       "durationSec": 8136,
       "recordedDate": "2024-08-10",
+      "publishedAt": "2024-08-12",
       "playlistIds": []
     },
     {
@@ -3575,6 +4613,7 @@
       "kind": "video",
       "durationSec": 1494,
       "recordedDate": "2024-08-10",
+      "publishedAt": "2024-08-12",
       "playlistIds": []
     },
     {
@@ -3584,6 +4623,7 @@
       "kind": "video",
       "durationSec": 3942,
       "recordedDate": "2024-08-10",
+      "publishedAt": "2024-08-12",
       "playlistIds": []
     },
     {
@@ -3593,6 +4633,7 @@
       "kind": "video",
       "durationSec": 5310,
       "recordedDate": "2024-08-09",
+      "publishedAt": "2024-08-09",
       "playlistIds": []
     },
     {
@@ -3602,7 +4643,10 @@
       "kind": "video",
       "durationSec": 15066,
       "recordedDate": "2024-08-07",
-      "playlistIds": ["PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"]
+      "publishedAt": "2024-08-09",
+      "playlistIds": [
+        "PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"
+      ]
     },
     {
       "id": "yV6mp6gpGBA",
@@ -3611,7 +4655,10 @@
       "kind": "video",
       "durationSec": 23103,
       "recordedDate": "2024-08-07",
-      "playlistIds": ["PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"]
+      "publishedAt": "2024-08-09",
+      "playlistIds": [
+        "PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"
+      ]
     },
     {
       "id": "AKP36k-aZcQ",
@@ -3620,7 +4667,10 @@
       "kind": "video",
       "durationSec": 4071,
       "recordedDate": "2024-08-06",
-      "playlistIds": ["PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"]
+      "publishedAt": "2024-08-08",
+      "playlistIds": [
+        "PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"
+      ]
     },
     {
       "id": "eHOnpYQbAAE",
@@ -3629,7 +4679,10 @@
       "kind": "video",
       "durationSec": 5654,
       "recordedDate": "2024-08-06",
-      "playlistIds": ["PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"]
+      "publishedAt": "2024-08-08",
+      "playlistIds": [
+        "PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"
+      ]
     },
     {
       "id": "Z4Wvli0rb68",
@@ -3638,7 +4691,10 @@
       "kind": "video",
       "durationSec": 11961,
       "recordedDate": "2024-08-06",
-      "playlistIds": ["PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"]
+      "publishedAt": "2024-08-08",
+      "playlistIds": [
+        "PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"
+      ]
     },
     {
       "id": "ZrvlIA9pd18",
@@ -3647,7 +4703,10 @@
       "kind": "video",
       "durationSec": 4714,
       "recordedDate": "2024-08-06",
-      "playlistIds": ["PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"]
+      "publishedAt": "2024-08-08",
+      "playlistIds": [
+        "PLwkg67EXj_JHYfTezI4A75ROmxXdAmsKe"
+      ]
     },
     {
       "id": "hFoSiG_5t3k",
@@ -3656,6 +4715,7 @@
       "kind": "video",
       "durationSec": 3666,
       "recordedDate": "2024-08-05",
+      "publishedAt": "2024-08-07",
       "playlistIds": []
     },
     {
@@ -3665,6 +4725,7 @@
       "kind": "video",
       "durationSec": 6553,
       "recordedDate": "2024-08-03",
+      "publishedAt": "2024-08-04",
       "playlistIds": []
     },
     {
@@ -3674,6 +4735,7 @@
       "kind": "video",
       "durationSec": 6569,
       "recordedDate": "2024-08-03",
+      "publishedAt": "2024-08-04",
       "playlistIds": []
     },
     {
@@ -3683,7 +4745,10 @@
       "kind": "video",
       "durationSec": 11124,
       "recordedDate": "2024-08-02",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-03",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "uTqwRwnZbJc",
@@ -3692,6 +4757,7 @@
       "kind": "video",
       "durationSec": 2294,
       "recordedDate": "2024-08-02",
+      "publishedAt": "2024-08-03",
       "playlistIds": []
     },
     {
@@ -3701,7 +4767,10 @@
       "kind": "video",
       "durationSec": 2042,
       "recordedDate": "2024-08-02",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-03",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "Fzmi0sUUorI",
@@ -3710,7 +4779,10 @@
       "kind": "video",
       "durationSec": 8288,
       "recordedDate": "2024-08-01",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-02",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "JehUm9wPcaI",
@@ -3719,7 +4791,10 @@
       "kind": "video",
       "durationSec": 3263,
       "recordedDate": "2024-08-01",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-03",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "SAslfEL4jEY",
@@ -3728,7 +4803,10 @@
       "kind": "video",
       "durationSec": 27635,
       "recordedDate": "2024-08-01",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-03",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "cHFr4k7ocQ4",
@@ -3737,7 +4815,10 @@
       "kind": "video",
       "durationSec": 21083,
       "recordedDate": "2024-07-31",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-01",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "GqigYeGdMCw",
@@ -3746,7 +4827,10 @@
       "kind": "video",
       "durationSec": 4561,
       "recordedDate": "2024-07-31",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-01",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "71gnMcIQ88Y",
@@ -3755,7 +4839,10 @@
       "kind": "video",
       "durationSec": 8859,
       "recordedDate": "2024-07-30",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-01",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "XZfxG7PuDaQ",
@@ -3764,7 +4851,10 @@
       "kind": "video",
       "durationSec": 6056,
       "recordedDate": "2024-07-30",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-01",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "z0JTA7eeNrs",
@@ -3773,7 +4863,10 @@
       "kind": "video",
       "durationSec": 3910,
       "recordedDate": "2024-07-30",
-      "playlistIds": ["PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"]
+      "publishedAt": "2024-08-01",
+      "playlistIds": [
+        "PLwkg67EXj_JEgbUsOdf_R9TxKitViqxel"
+      ]
     },
     {
       "id": "cZQpn9obYKs",
@@ -3782,6 +4875,7 @@
       "kind": "video",
       "durationSec": 2773,
       "recordedDate": "2024-07-18",
+      "publishedAt": "2024-07-29",
       "playlistIds": []
     },
     {
@@ -3791,7 +4885,10 @@
       "kind": "video",
       "durationSec": 7940,
       "recordedDate": "2024-07-13",
-      "playlistIds": ["PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM"]
+      "publishedAt": "2024-07-28",
+      "playlistIds": [
+        "PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM"
+      ]
     },
     {
       "id": "_jXCZR03lu8",
@@ -3800,6 +4897,7 @@
       "kind": "video",
       "durationSec": 1328,
       "recordedDate": "2024-07-12",
+      "publishedAt": "2024-07-28",
       "playlistIds": []
     },
     {
@@ -3809,6 +4907,7 @@
       "kind": "video",
       "durationSec": 4607,
       "recordedDate": "2024-07-12",
+      "publishedAt": "2024-07-28",
       "playlistIds": []
     },
     {
@@ -3818,6 +4917,7 @@
       "kind": "video",
       "durationSec": 4697,
       "recordedDate": "2024-07-07",
+      "publishedAt": "2024-07-07",
       "playlistIds": []
     },
     {
@@ -3827,6 +4927,16 @@
       "kind": "video",
       "durationSec": 4750,
       "recordedDate": "2024-07-06",
+      "publishedAt": "2024-07-07",
+      "playlistIds": []
+    },
+    {
+      "id": "GL739XqDaVU",
+      "title": "How to Install Zenless Zone Zero on Steam Deck (Steam OS)",
+      "url": "https://www.youtube.com/watch?v=GL739XqDaVU",
+      "kind": "video",
+      "durationSec": 295,
+      "publishedAt": "2024-07-05",
       "playlistIds": []
     },
     {
@@ -3836,6 +4946,16 @@
       "kind": "video",
       "durationSec": 3413,
       "recordedDate": "2024-07-04",
+      "publishedAt": "2024-07-07",
+      "playlistIds": []
+    },
+    {
+      "id": "rqE5H0hyQyc",
+      "title": "Persona 5 The Phantom X (P5X) on Steam Deck (Steam OS)",
+      "url": "https://www.youtube.com/watch?v=rqE5H0hyQyc",
+      "kind": "video",
+      "durationSec": 394,
+      "publishedAt": "2024-07-04",
       "playlistIds": []
     },
     {
@@ -3845,6 +4965,7 @@
       "kind": "video",
       "durationSec": 3045,
       "recordedDate": "2024-07-03",
+      "publishedAt": "2024-07-04",
       "playlistIds": []
     },
     {
@@ -3854,6 +4975,7 @@
       "kind": "video",
       "durationSec": 2213,
       "recordedDate": "2024-07-03",
+      "publishedAt": "2024-07-04",
       "playlistIds": []
     },
     {
@@ -3863,7 +4985,10 @@
       "kind": "video",
       "durationSec": 12663,
       "recordedDate": "2024-07-03",
-      "playlistIds": ["PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM"]
+      "publishedAt": "2024-07-03",
+      "playlistIds": [
+        "PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM"
+      ]
     },
     {
       "id": "F1rWEyBNjgg",
@@ -3872,7 +4997,10 @@
       "kind": "video",
       "durationSec": 15917,
       "recordedDate": "2024-07-02",
-      "playlistIds": ["PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM"]
+      "publishedAt": "2024-07-03",
+      "playlistIds": [
+        "PLwkg67EXj_JGl4jP0AUKdxfd8s6v221NM"
+      ]
     },
     {
       "id": "odatPmRWKKs",
@@ -3881,6 +5009,7 @@
       "kind": "video",
       "durationSec": 15331,
       "recordedDate": "2024-07-02",
+      "publishedAt": "2024-07-03",
       "playlistIds": []
     },
     {
@@ -3890,6 +5019,7 @@
       "kind": "video",
       "durationSec": 908,
       "recordedDate": "2024-06-30",
+      "publishedAt": "2024-07-02",
       "playlistIds": []
     },
     {
@@ -3899,7 +5029,10 @@
       "kind": "video",
       "durationSec": 3267,
       "recordedDate": "2024-06-30",
-      "playlistIds": ["PLwkg67EXj_JHPknXmA8Tvw6y_JMih-2Dv"]
+      "publishedAt": "2024-07-01",
+      "playlistIds": [
+        "PLwkg67EXj_JHPknXmA8Tvw6y_JMih-2Dv"
+      ]
     },
     {
       "id": "Zgk4M0XWlY0",
@@ -3908,7 +5041,10 @@
       "kind": "video",
       "durationSec": 1160,
       "recordedDate": "2024-06-30",
-      "playlistIds": ["PLwkg67EXj_JHPknXmA8Tvw6y_JMih-2Dv"]
+      "publishedAt": "2024-07-01",
+      "playlistIds": [
+        "PLwkg67EXj_JHPknXmA8Tvw6y_JMih-2Dv"
+      ]
     },
     {
       "id": "sqOQnAzi-Kk",
@@ -3917,6 +5053,7 @@
       "kind": "video",
       "durationSec": 4920,
       "recordedDate": "2024-06-28",
+      "publishedAt": "2024-06-29",
       "playlistIds": []
     },
     {
@@ -3926,7 +5063,10 @@
       "kind": "video",
       "durationSec": 23695,
       "recordedDate": "2024-06-27",
-      "playlistIds": ["PLwkg67EXj_JF149UomoF_ZwEFPlrtDtEB"]
+      "publishedAt": "2024-06-29",
+      "playlistIds": [
+        "PLwkg67EXj_JF149UomoF_ZwEFPlrtDtEB"
+      ]
     },
     {
       "id": "k9KpXz2s8HI",
@@ -3935,7 +5075,10 @@
       "kind": "video",
       "durationSec": 7681,
       "recordedDate": "2024-06-27",
-      "playlistIds": ["PLwkg67EXj_JF149UomoF_ZwEFPlrtDtEB"]
+      "publishedAt": "2024-06-29",
+      "playlistIds": [
+        "PLwkg67EXj_JF149UomoF_ZwEFPlrtDtEB"
+      ]
     },
     {
       "id": "c4qPlXhaNhE",
@@ -3944,6 +5087,7 @@
       "kind": "video",
       "durationSec": 2845,
       "recordedDate": "2024-06-23",
+      "publishedAt": "2024-06-29",
       "playlistIds": []
     },
     {
@@ -3953,6 +5097,7 @@
       "kind": "video",
       "durationSec": 7781,
       "recordedDate": "2024-06-20",
+      "publishedAt": "2024-06-22",
       "playlistIds": []
     },
     {
@@ -3962,7 +5107,10 @@
       "kind": "video",
       "durationSec": 6315,
       "recordedDate": "2024-06-20",
-      "playlistIds": ["PLwkg67EXj_JFHFSweseodY68oFd_Pn4Ls"]
+      "publishedAt": "2024-06-22",
+      "playlistIds": [
+        "PLwkg67EXj_JFHFSweseodY68oFd_Pn4Ls"
+      ]
     },
     {
       "id": "bJgD7JaJKHU",
@@ -3971,6 +5119,7 @@
       "kind": "video",
       "durationSec": 1147,
       "recordedDate": "2024-06-18",
+      "publishedAt": "2024-06-22",
       "playlistIds": []
     },
     {
@@ -3980,6 +5129,7 @@
       "kind": "video",
       "durationSec": 6973,
       "recordedDate": "2024-06-18",
+      "publishedAt": "2024-06-22",
       "playlistIds": []
     },
     {
@@ -3989,6 +5139,7 @@
       "kind": "video",
       "durationSec": 5676,
       "recordedDate": "2024-06-18",
+      "publishedAt": "2024-06-22",
       "playlistIds": []
     },
     {
@@ -3998,6 +5149,7 @@
       "kind": "video",
       "durationSec": 4788,
       "recordedDate": "2024-06-16",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4007,6 +5159,7 @@
       "kind": "video",
       "durationSec": 4758,
       "recordedDate": "2024-06-16",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4016,6 +5169,7 @@
       "kind": "video",
       "durationSec": 3492,
       "recordedDate": "2024-06-16",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4025,6 +5179,7 @@
       "kind": "video",
       "durationSec": 911,
       "recordedDate": "2024-06-16",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4034,6 +5189,7 @@
       "kind": "video",
       "durationSec": 2404,
       "recordedDate": "2024-06-16",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4043,6 +5199,7 @@
       "kind": "video",
       "durationSec": 927,
       "recordedDate": "2024-06-16",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4052,7 +5209,10 @@
       "kind": "video",
       "durationSec": 2722,
       "recordedDate": "2024-06-16",
-      "playlistIds": ["PLwkg67EXj_JH913qTizjCYPtCK7oq3Epr"]
+      "publishedAt": "2024-06-18",
+      "playlistIds": [
+        "PLwkg67EXj_JH913qTizjCYPtCK7oq3Epr"
+      ]
     },
     {
       "id": "EiuTnHu5hLA",
@@ -4061,6 +5221,7 @@
       "kind": "video",
       "durationSec": 4533,
       "recordedDate": "2024-06-15",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4070,6 +5231,7 @@
       "kind": "video",
       "durationSec": 4758,
       "recordedDate": "2024-06-14",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4079,6 +5241,7 @@
       "kind": "video",
       "durationSec": 3200,
       "recordedDate": "2024-06-14",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4088,6 +5251,7 @@
       "kind": "video",
       "durationSec": 5557,
       "recordedDate": "2024-06-14",
+      "publishedAt": "2024-06-18",
       "playlistIds": []
     },
     {
@@ -4097,6 +5261,7 @@
       "kind": "video",
       "durationSec": 4528,
       "recordedDate": "2024-06-13",
+      "publishedAt": "2024-06-16",
       "playlistIds": []
     },
     {
@@ -4106,7 +5271,10 @@
       "kind": "video",
       "durationSec": 9801,
       "recordedDate": "2024-06-13",
-      "playlistIds": ["PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"]
+      "publishedAt": "2024-06-16",
+      "playlistIds": [
+        "PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"
+      ]
     },
     {
       "id": "JTBB6hEFd3w",
@@ -4115,7 +5283,10 @@
       "kind": "video",
       "durationSec": 20028,
       "recordedDate": "2024-06-13",
-      "playlistIds": ["PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"]
+      "publishedAt": "2024-06-14",
+      "playlistIds": [
+        "PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"
+      ]
     },
     {
       "id": "RodYAJs0TW4",
@@ -4124,6 +5295,7 @@
       "kind": "video",
       "durationSec": 3873,
       "recordedDate": "2024-06-13",
+      "publishedAt": "2024-06-16",
       "playlistIds": []
     },
     {
@@ -4133,7 +5305,10 @@
       "kind": "video",
       "durationSec": 8240,
       "recordedDate": "2024-06-12",
-      "playlistIds": ["PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"]
+      "publishedAt": "2024-06-14",
+      "playlistIds": [
+        "PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"
+      ]
     },
     {
       "id": "A0UHVLR73Ck",
@@ -4142,7 +5317,10 @@
       "kind": "video",
       "durationSec": 5784,
       "recordedDate": "2024-06-12",
-      "playlistIds": ["PLwkg67EXj_JH913qTizjCYPtCK7oq3Epr"]
+      "publishedAt": "2024-06-13",
+      "playlistIds": [
+        "PLwkg67EXj_JH913qTizjCYPtCK7oq3Epr"
+      ]
     },
     {
       "id": "FT1kfGmevzk",
@@ -4151,7 +5329,10 @@
       "kind": "video",
       "durationSec": 15512,
       "recordedDate": "2024-06-12",
-      "playlistIds": ["PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"]
+      "publishedAt": "2024-06-14",
+      "playlistIds": [
+        "PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"
+      ]
     },
     {
       "id": "PMcbpuZbSmg",
@@ -4160,7 +5341,10 @@
       "kind": "video",
       "durationSec": 194,
       "recordedDate": "2024-06-12",
-      "playlistIds": ["PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"]
+      "publishedAt": "2024-06-14",
+      "playlistIds": [
+        "PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"
+      ]
     },
     {
       "id": "3BUm_CCNlIc",
@@ -4169,7 +5353,10 @@
       "kind": "video",
       "durationSec": 8244,
       "recordedDate": "2024-06-11",
-      "playlistIds": ["PLwkg67EXj_JH913qTizjCYPtCK7oq3Epr"]
+      "publishedAt": "2024-06-13",
+      "playlistIds": [
+        "PLwkg67EXj_JH913qTizjCYPtCK7oq3Epr"
+      ]
     },
     {
       "id": "fESDpSQYLJs",
@@ -4178,7 +5365,10 @@
       "kind": "video",
       "durationSec": 224,
       "recordedDate": "2024-06-11",
-      "playlistIds": ["PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"]
+      "publishedAt": "2024-06-13",
+      "playlistIds": [
+        "PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"
+      ]
     },
     {
       "id": "K8MNpdoMasU",
@@ -4187,7 +5377,10 @@
       "kind": "video",
       "durationSec": 854,
       "recordedDate": "2024-06-11",
-      "playlistIds": ["PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"]
+      "publishedAt": "2024-06-13",
+      "playlistIds": [
+        "PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"
+      ]
     },
     {
       "id": "UdRp-g49TXk",
@@ -4196,7 +5389,10 @@
       "kind": "video",
       "durationSec": 15748,
       "recordedDate": "2024-06-11",
-      "playlistIds": ["PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"]
+      "publishedAt": "2024-06-13",
+      "playlistIds": [
+        "PLwkg67EXj_JHIvxTphnru0TFKEcvLffOm"
+      ]
     },
     {
       "id": "hcMdEjmLla8",
@@ -4205,7 +5401,10 @@
       "kind": "video",
       "durationSec": 15812,
       "recordedDate": "2024-06-10",
-      "playlistIds": ["PLwkg67EXj_JHtOS2EnccN3pbSjBYkajF8"]
+      "publishedAt": "2024-06-11",
+      "playlistIds": [
+        "PLwkg67EXj_JHtOS2EnccN3pbSjBYkajF8"
+      ]
     },
     {
       "id": "8EYMtH2zdys",
@@ -4214,7 +5413,10 @@
       "kind": "video",
       "durationSec": 8199,
       "recordedDate": "2024-06-09",
-      "playlistIds": ["PLwkg67EXj_JFurievj5SyvMVVQpr9ENPA"]
+      "publishedAt": "2024-06-09",
+      "playlistIds": [
+        "PLwkg67EXj_JFurievj5SyvMVVQpr9ENPA"
+      ]
     },
     {
       "id": "2_EeKj_MNKM",
@@ -4223,7 +5425,10 @@
       "kind": "video",
       "durationSec": 5836,
       "recordedDate": "2024-06-08",
-      "playlistIds": ["PLwkg67EXj_JFurievj5SyvMVVQpr9ENPA"]
+      "publishedAt": "2024-06-09",
+      "playlistIds": [
+        "PLwkg67EXj_JFurievj5SyvMVVQpr9ENPA"
+      ]
     },
     {
       "id": "4QEivE_tXmY",
@@ -4232,7 +5437,10 @@
       "kind": "video",
       "durationSec": 12809,
       "recordedDate": "2024-06-07",
-      "playlistIds": ["PLwkg67EXj_JFurievj5SyvMVVQpr9ENPA"]
+      "publishedAt": "2024-06-08",
+      "playlistIds": [
+        "PLwkg67EXj_JFurievj5SyvMVVQpr9ENPA"
+      ]
     },
     {
       "id": "mK1O6leDswg",
@@ -4241,7 +5449,10 @@
       "kind": "video",
       "durationSec": 6153,
       "recordedDate": "2024-06-06",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2024-06-08",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "hU2d-TNVhSM",
@@ -4250,7 +5461,10 @@
       "kind": "video",
       "durationSec": 5938,
       "recordedDate": "2024-06-01",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2024-06-08",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "yMo8yHfh7Uk",
@@ -4259,7 +5473,10 @@
       "kind": "video",
       "durationSec": 2757,
       "recordedDate": "2024-05-30",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2024-05-31",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "4xFEgdNaqbU",
@@ -4268,7 +5485,10 @@
       "kind": "video",
       "durationSec": 11468,
       "recordedDate": "2024-05-29",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2024-05-31",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "aAJkjvcCI9I",
@@ -4277,7 +5497,10 @@
       "kind": "video",
       "durationSec": 22988,
       "recordedDate": "2024-05-29",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2024-05-31",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "kEY16Nrg7oY",
@@ -4286,7 +5509,10 @@
       "kind": "video",
       "durationSec": 10097,
       "recordedDate": "2024-05-29",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2024-05-29",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "OGbZRokMOJg",
@@ -4295,7 +5521,10 @@
       "kind": "video",
       "durationSec": 5444,
       "recordedDate": "2024-05-29",
-      "playlistIds": ["PLwkg67EXj_JG_gmq04S63XZ0_VMXO3v-_"]
+      "publishedAt": "2024-05-29",
+      "playlistIds": [
+        "PLwkg67EXj_JG_gmq04S63XZ0_VMXO3v-_"
+      ]
     },
     {
       "id": "pLOZq2C6-wQ",
@@ -4304,6 +5533,7 @@
       "kind": "video",
       "durationSec": 1993,
       "recordedDate": "2024-05-16",
+      "publishedAt": "2024-05-20",
       "playlistIds": []
     },
     {
@@ -4313,7 +5543,10 @@
       "kind": "video",
       "durationSec": 13706,
       "recordedDate": "2024-05-16",
-      "playlistIds": ["PLwkg67EXj_JHtOS2EnccN3pbSjBYkajF8"]
+      "publishedAt": "2024-05-20",
+      "playlistIds": [
+        "PLwkg67EXj_JHtOS2EnccN3pbSjBYkajF8"
+      ]
     },
     {
       "id": "Wvo4YMtaCFU",
@@ -4322,7 +5555,10 @@
       "kind": "video",
       "durationSec": 6407,
       "recordedDate": "2024-05-16",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2024-05-20",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "q5iPmK7WuVA",
@@ -4331,7 +5567,10 @@
       "kind": "video",
       "durationSec": 7558,
       "recordedDate": "2024-05-14",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2024-05-15",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "tBpPs-Z8dIo",
@@ -4340,7 +5579,10 @@
       "kind": "video",
       "durationSec": 2701,
       "recordedDate": "2024-05-13",
-      "playlistIds": ["PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"]
+      "publishedAt": "2024-05-14",
+      "playlistIds": [
+        "PLwkg67EXj_JH33VyB98YKApMo5xiunI0C"
+      ]
     },
     {
       "id": "WKxXT8QTyeM",
@@ -4349,6 +5591,7 @@
       "kind": "video",
       "durationSec": 16418,
       "recordedDate": "2024-05-13",
+      "publishedAt": "2024-05-14",
       "playlistIds": []
     },
     {
@@ -4358,7 +5601,10 @@
       "kind": "video",
       "durationSec": 2512,
       "recordedDate": "2024-05-11",
-      "playlistIds": ["PLwkg67EXj_JHCJV0Mypk-8exoqmtQkc_Z"]
+      "publishedAt": "2024-05-14",
+      "playlistIds": [
+        "PLwkg67EXj_JHCJV0Mypk-8exoqmtQkc_Z"
+      ]
     },
     {
       "id": "c49Wb3UdyXs",
@@ -4367,7 +5613,10 @@
       "kind": "video",
       "durationSec": 295,
       "recordedDate": "2024-05-11",
-      "playlistIds": ["PLwkg67EXj_JHCJV0Mypk-8exoqmtQkc_Z"]
+      "publishedAt": "2024-05-14",
+      "playlistIds": [
+        "PLwkg67EXj_JHCJV0Mypk-8exoqmtQkc_Z"
+      ]
     },
     {
       "id": "D_mjQ3xbwlo",
@@ -4376,7 +5625,10 @@
       "kind": "video",
       "durationSec": 3301,
       "recordedDate": "2024-02-09",
-      "playlistIds": ["PLwkg67EXj_JETKohnzNueedjf8SGyMZFK"]
+      "publishedAt": "2024-02-11",
+      "playlistIds": [
+        "PLwkg67EXj_JETKohnzNueedjf8SGyMZFK"
+      ]
     },
     {
       "id": "WsXduuqhks0",
@@ -4385,7 +5637,10 @@
       "kind": "video",
       "durationSec": 5352,
       "recordedDate": "2024-02-03",
-      "playlistIds": ["PLwkg67EXj_JETKohnzNueedjf8SGyMZFK"]
+      "publishedAt": "2024-02-06",
+      "playlistIds": [
+        "PLwkg67EXj_JETKohnzNueedjf8SGyMZFK"
+      ]
     },
     {
       "id": "Rfy_6K8gomg",
@@ -4394,6 +5649,7 @@
       "kind": "video",
       "durationSec": 1255,
       "recordedDate": "2024-01-10",
+      "publishedAt": "2024-01-12",
       "playlistIds": []
     },
     {
@@ -4403,6 +5659,7 @@
       "kind": "video",
       "durationSec": 2098,
       "recordedDate": "2024-01-09",
+      "publishedAt": "2024-01-12",
       "playlistIds": []
     },
     {
@@ -4412,6 +5669,7 @@
       "kind": "video",
       "durationSec": 1140,
       "recordedDate": "2024-01-07",
+      "publishedAt": "2024-01-12",
       "playlistIds": []
     },
     {
@@ -4421,6 +5679,7 @@
       "kind": "video",
       "durationSec": 393,
       "recordedDate": "2024-01-07",
+      "publishedAt": "2024-01-12",
       "playlistIds": []
     },
     {
@@ -4430,6 +5689,7 @@
       "kind": "video",
       "durationSec": 2141,
       "recordedDate": "2024-01-07",
+      "publishedAt": "2024-01-07",
       "playlistIds": []
     },
     {
@@ -4439,6 +5699,7 @@
       "kind": "video",
       "durationSec": 1580,
       "recordedDate": "2024-01-07",
+      "publishedAt": "2024-01-07",
       "playlistIds": []
     },
     {
@@ -4448,7 +5709,10 @@
       "kind": "video",
       "durationSec": 30990,
       "recordedDate": "2024-01-03",
-      "playlistIds": ["PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"]
+      "publishedAt": "2025-01-04",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
     },
     {
       "id": "2Ifv6Ft1D_M",
@@ -4457,7 +5721,10 @@
       "kind": "video",
       "durationSec": 14044,
       "recordedDate": "2024-01-02",
-      "playlistIds": ["PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn"]
+      "publishedAt": "2024-01-02",
+      "playlistIds": [
+        "PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn"
+      ]
     },
     {
       "id": "ij4nRgy0KuI",
@@ -4466,6 +5733,7 @@
       "kind": "video",
       "durationSec": 2320,
       "recordedDate": "2024-01-02",
+      "publishedAt": "2024-01-07",
       "playlistIds": []
     },
     {
@@ -4475,7 +5743,10 @@
       "kind": "video",
       "durationSec": 11699,
       "recordedDate": "2024-01-02",
-      "playlistIds": ["PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn"]
+      "publishedAt": "2024-01-07",
+      "playlistIds": [
+        "PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn"
+      ]
     },
     {
       "id": "8YH9JbbbYmY",
@@ -4484,6 +5755,7 @@
       "kind": "video",
       "durationSec": 7045,
       "recordedDate": "2024-01-01",
+      "publishedAt": "2024-01-02",
       "playlistIds": []
     },
     {
@@ -4493,7 +5765,10 @@
       "kind": "video",
       "durationSec": 5993,
       "recordedDate": "2024-01-01",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2024-01-02",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "95O3B3bnjyw",
@@ -4502,6 +5777,7 @@
       "kind": "video",
       "durationSec": 3725,
       "recordedDate": "2023-13-02",
+      "publishedAt": "2023-12-03",
       "playlistIds": []
     },
     {
@@ -4511,7 +5787,10 @@
       "kind": "video",
       "durationSec": 16582,
       "recordedDate": "2023-12-31",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2024-01-02",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "r8F2Ak8g5dE",
@@ -4520,6 +5799,7 @@
       "kind": "video",
       "durationSec": 1650,
       "recordedDate": "2023-12-31",
+      "publishedAt": "2024-01-02",
       "playlistIds": []
     },
     {
@@ -4529,7 +5809,10 @@
       "kind": "video",
       "durationSec": 1994,
       "recordedDate": "2023-12-31",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2024-01-02",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "jinm3deuSiA",
@@ -4538,7 +5821,10 @@
       "kind": "video",
       "durationSec": 6826,
       "recordedDate": "2023-12-30",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2024-01-02",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "LTk_ly3-K0A",
@@ -4547,7 +5833,10 @@
       "kind": "video",
       "durationSec": 4479,
       "recordedDate": "2023-12-30",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2024-01-02",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "yTjnOiNc6js",
@@ -4556,7 +5845,10 @@
       "kind": "video",
       "durationSec": 9792,
       "recordedDate": "2023-12-30",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2024-01-02",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "Awqpe3NpGcs",
@@ -4565,6 +5857,7 @@
       "kind": "video",
       "durationSec": 1192,
       "recordedDate": "2023-12-29",
+      "publishedAt": "2024-01-02",
       "playlistIds": []
     },
     {
@@ -4574,7 +5867,10 @@
       "kind": "video",
       "durationSec": 27009,
       "recordedDate": "2023-12-28",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2023-12-29",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "3mG_8NJfWaA",
@@ -4583,7 +5879,10 @@
       "kind": "video",
       "durationSec": 18085,
       "recordedDate": "2023-12-27",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2023-12-28",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "74CQmcbrFW8",
@@ -4592,7 +5891,10 @@
       "kind": "video",
       "durationSec": 5435,
       "recordedDate": "2023-12-27",
-      "playlistIds": ["PLwkg67EXj_JEz3R257HsRx4Txd1YFmoJw"]
+      "publishedAt": "2023-12-28",
+      "playlistIds": [
+        "PLwkg67EXj_JEz3R257HsRx4Txd1YFmoJw"
+      ]
     },
     {
       "id": "N3KraGMweXE",
@@ -4601,7 +5903,10 @@
       "kind": "video",
       "durationSec": 15265,
       "recordedDate": "2023-12-27",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2023-12-28",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "oz3KeqFiSMM",
@@ -4610,7 +5915,10 @@
       "kind": "video",
       "durationSec": 4867,
       "recordedDate": "2023-12-27",
-      "playlistIds": ["PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn"]
+      "publishedAt": "2023-12-28",
+      "playlistIds": [
+        "PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn"
+      ]
     },
     {
       "id": "s-4doyZ-_aA",
@@ -4619,6 +5927,7 @@
       "kind": "video",
       "durationSec": 1885,
       "recordedDate": "2023-12-27",
+      "publishedAt": "2023-12-28",
       "playlistIds": []
     },
     {
@@ -4628,7 +5937,10 @@
       "kind": "video",
       "durationSec": 25208,
       "recordedDate": "2023-12-26",
-      "playlistIds": ["PLwkg67EXj_JG1CiSkHd1Nwcrf3zIrls2a"]
+      "publishedAt": "2023-12-29",
+      "playlistIds": [
+        "PLwkg67EXj_JG1CiSkHd1Nwcrf3zIrls2a"
+      ]
     },
     {
       "id": "mzX8mAvH0M0",
@@ -4637,6 +5949,7 @@
       "kind": "video",
       "durationSec": 24351,
       "recordedDate": "2023-12-26",
+      "publishedAt": "2023-12-29",
       "playlistIds": []
     },
     {
@@ -4646,6 +5959,7 @@
       "kind": "video",
       "durationSec": 853,
       "recordedDate": "2023-12-25",
+      "publishedAt": "2023-12-28",
       "playlistIds": []
     },
     {
@@ -4655,7 +5969,10 @@
       "kind": "video",
       "durationSec": 16297,
       "recordedDate": "2023-12-25",
-      "playlistIds": ["PLwkg67EXj_JG1CiSkHd1Nwcrf3zIrls2a"]
+      "publishedAt": "2023-12-25",
+      "playlistIds": [
+        "PLwkg67EXj_JG1CiSkHd1Nwcrf3zIrls2a"
+      ]
     },
     {
       "id": "2MAi15fQGwI",
@@ -4664,7 +5981,10 @@
       "kind": "video",
       "durationSec": 17288,
       "recordedDate": "2023-12-23",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2023-12-24",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "5JqIrxxc-ws",
@@ -4673,7 +5993,10 @@
       "kind": "video",
       "durationSec": 19393,
       "recordedDate": "2023-12-23",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2023-12-24",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "93QFl7pr-Wc",
@@ -4682,7 +6005,10 @@
       "kind": "video",
       "durationSec": 3691,
       "recordedDate": "2023-12-22",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2023-12-22",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "Gim8DwDbbrc",
@@ -4691,7 +6017,10 @@
       "kind": "video",
       "durationSec": 11192,
       "recordedDate": "2023-12-22",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2023-12-22",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "_s595UIcPVM",
@@ -4700,6 +6029,7 @@
       "kind": "video",
       "durationSec": 2898,
       "recordedDate": "2023-12-20",
+      "publishedAt": "2023-12-22",
       "playlistIds": []
     },
     {
@@ -4709,7 +6039,10 @@
       "kind": "video",
       "durationSec": 20449,
       "recordedDate": "2023-12-20",
-      "playlistIds": ["PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"]
+      "publishedAt": "2023-12-22",
+      "playlistIds": [
+        "PLwkg67EXj_JE_nUySn4O8jAVEwINm_Zpt"
+      ]
     },
     {
       "id": "5ujCute0-Fk",
@@ -4718,6 +6051,7 @@
       "kind": "video",
       "durationSec": 1013,
       "recordedDate": "2023-12-19",
+      "publishedAt": "2023-12-20",
       "playlistIds": []
     },
     {
@@ -4727,6 +6061,7 @@
       "kind": "video",
       "durationSec": 16737,
       "recordedDate": "2023-12-19",
+      "publishedAt": "2023-12-21",
       "playlistIds": []
     },
     {
@@ -4736,6 +6071,7 @@
       "kind": "video",
       "durationSec": 6123,
       "recordedDate": "2023-12-19",
+      "publishedAt": "2023-12-20",
       "playlistIds": []
     },
     {
@@ -4745,6 +6081,7 @@
       "kind": "video",
       "durationSec": 1366,
       "recordedDate": "2023-12-19",
+      "publishedAt": "2023-12-20",
       "playlistIds": []
     },
     {
@@ -4754,7 +6091,10 @@
       "kind": "video",
       "durationSec": 5160,
       "recordedDate": "2023-12-18",
-      "playlistIds": ["PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn"]
+      "publishedAt": "2023-12-19",
+      "playlistIds": [
+        "PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn"
+      ]
     },
     {
       "id": "1MtgEbkPfpk",
@@ -4763,6 +6103,7 @@
       "kind": "video",
       "durationSec": 4914,
       "recordedDate": "2023-12-15",
+      "publishedAt": "2023-12-16",
       "playlistIds": []
     },
     {
@@ -4772,6 +6113,7 @@
       "kind": "video",
       "durationSec": 4239,
       "recordedDate": "2023-12-15",
+      "publishedAt": "2023-12-15",
       "playlistIds": []
     },
     {
@@ -4781,6 +6123,7 @@
       "kind": "video",
       "durationSec": 3514,
       "recordedDate": "2023-12-15",
+      "publishedAt": "2023-12-15",
       "playlistIds": []
     },
     {
@@ -4790,6 +6133,7 @@
       "kind": "video",
       "durationSec": 3204,
       "recordedDate": "2023-12-15",
+      "publishedAt": "2023-12-16",
       "playlistIds": []
     },
     {
@@ -4799,6 +6143,7 @@
       "kind": "video",
       "durationSec": 6385,
       "recordedDate": "2023-12-15",
+      "publishedAt": "2023-12-15",
       "playlistIds": []
     },
     {
@@ -4808,6 +6153,7 @@
       "kind": "video",
       "durationSec": 770,
       "recordedDate": "2023-12-15",
+      "publishedAt": "2023-12-16",
       "playlistIds": []
     },
     {
@@ -4817,6 +6163,7 @@
       "kind": "video",
       "durationSec": 6817,
       "recordedDate": "2023-12-15",
+      "publishedAt": "2023-12-15",
       "playlistIds": []
     },
     {
@@ -4826,6 +6173,7 @@
       "kind": "video",
       "durationSec": 2221,
       "recordedDate": "2023-12-15",
+      "publishedAt": "2023-12-15",
       "playlistIds": []
     },
     {
@@ -4835,7 +6183,10 @@
       "kind": "video",
       "durationSec": 25446,
       "recordedDate": "2023-12-12",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2023-12-13",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "du_3YK8mwmc",
@@ -4844,6 +6195,7 @@
       "kind": "video",
       "durationSec": 959,
       "recordedDate": "2023-12-12",
+      "publishedAt": "2023-12-13",
       "playlistIds": []
     },
     {
@@ -4853,7 +6205,10 @@
       "kind": "video",
       "durationSec": 11279,
       "recordedDate": "2023-12-03",
-      "playlistIds": ["PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"]
+      "publishedAt": "2023-12-03",
+      "playlistIds": [
+        "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
+      ]
     },
     {
       "id": "IN0DWoFcO8Y",
@@ -4862,6 +6217,7 @@
       "kind": "video",
       "durationSec": 2357,
       "recordedDate": "2023-12-03",
+      "publishedAt": "2023-12-04",
       "playlistIds": []
     },
     {
@@ -4871,6 +6227,7 @@
       "kind": "video",
       "durationSec": 12218,
       "recordedDate": "2023-12-03",
+      "publishedAt": "2023-12-04",
       "playlistIds": []
     },
     {
@@ -4880,6 +6237,7 @@
       "kind": "video",
       "durationSec": 4525,
       "recordedDate": "2023-12-02",
+      "publishedAt": "2023-12-03",
       "playlistIds": []
     },
     {
@@ -4889,6 +6247,7 @@
       "kind": "video",
       "durationSec": 5604,
       "recordedDate": "2023-12-02",
+      "publishedAt": "2023-12-02",
       "playlistIds": []
     },
     {
@@ -4898,6 +6257,7 @@
       "kind": "video",
       "durationSec": 1011,
       "recordedDate": "2023-11-30",
+      "publishedAt": "2023-12-02",
       "playlistIds": []
     },
     {
@@ -4907,6 +6267,7 @@
       "kind": "video",
       "durationSec": 2014,
       "recordedDate": "2023-11-29",
+      "publishedAt": "2023-12-02",
       "playlistIds": []
     },
     {
@@ -4916,6 +6277,7 @@
       "kind": "video",
       "durationSec": 2536,
       "recordedDate": "2023-11-28",
+      "publishedAt": "2023-11-29",
       "playlistIds": []
     },
     {
@@ -4925,6 +6287,7 @@
       "kind": "video",
       "durationSec": 968,
       "recordedDate": "2023-11-27",
+      "publishedAt": "2023-11-28",
       "playlistIds": []
     },
     {
@@ -4934,6 +6297,7 @@
       "kind": "video",
       "durationSec": 1437,
       "recordedDate": "2023-11-27",
+      "publishedAt": "2023-11-28",
       "playlistIds": []
     },
     {
@@ -4943,6 +6307,7 @@
       "kind": "video",
       "durationSec": 2708,
       "recordedDate": "2023-11-27",
+      "publishedAt": "2023-11-28",
       "playlistIds": []
     },
     {
@@ -4952,6 +6317,7 @@
       "kind": "video",
       "durationSec": 3791,
       "recordedDate": "2023-11-27",
+      "publishedAt": "2023-11-28",
       "playlistIds": []
     },
     {
@@ -4961,6 +6327,7 @@
       "kind": "video",
       "durationSec": 2112,
       "recordedDate": "2023-11-25",
+      "publishedAt": "2023-11-28",
       "playlistIds": []
     },
     {
@@ -4970,6 +6337,7 @@
       "kind": "video",
       "durationSec": 4438,
       "recordedDate": "2023-11-25",
+      "publishedAt": "2023-11-28",
       "playlistIds": []
     },
     {
@@ -4979,6 +6347,7 @@
       "kind": "video",
       "durationSec": 11280,
       "recordedDate": "2023-02-10",
+      "publishedAt": "2024-02-11",
       "playlistIds": []
     },
     {
@@ -4988,6 +6357,7 @@
       "kind": "video",
       "durationSec": 880,
       "recordedDate": "2023-02-03",
+      "publishedAt": "2024-02-06",
       "playlistIds": []
     },
     {
@@ -4997,6 +6367,7 @@
       "kind": "video",
       "durationSec": 6905,
       "recordedDate": "2023-02-02",
+      "publishedAt": "2024-02-06",
       "playlistIds": []
     },
     {
@@ -5006,7 +6377,10 @@
       "kind": "video",
       "durationSec": 10888,
       "recordedDate": "2023-02-01",
-      "playlistIds": ["PLwkg67EXj_JH2FsRYxnFAfVuZxdEfeKA7"]
+      "publishedAt": "2024-02-02",
+      "playlistIds": [
+        "PLwkg67EXj_JH2FsRYxnFAfVuZxdEfeKA7"
+      ]
     },
     {
       "id": "j3_pSLR0iIQ",
@@ -5015,7 +6389,10 @@
       "kind": "video",
       "durationSec": 7531,
       "recordedDate": "2023-01-22",
-      "playlistIds": ["PLwkg67EXj_JH2FsRYxnFAfVuZxdEfeKA7"]
+      "publishedAt": "2024-01-23",
+      "playlistIds": [
+        "PLwkg67EXj_JH2FsRYxnFAfVuZxdEfeKA7"
+      ]
     },
     {
       "id": "4_Aw2ptZJCs",
@@ -5024,7 +6401,10 @@
       "kind": "video",
       "durationSec": 2227,
       "recordedDate": "2023-01-19",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-20",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "9VITtrj9j4U",
@@ -5033,7 +6413,10 @@
       "kind": "video",
       "durationSec": 2146,
       "recordedDate": "2023-01-19",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-20",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "EsN8MJiqp4s",
@@ -5042,7 +6425,10 @@
       "kind": "video",
       "durationSec": 5031,
       "recordedDate": "2023-01-19",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-20",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "okQ3GXvtOzI",
@@ -5051,7 +6437,10 @@
       "kind": "video",
       "durationSec": 9451,
       "recordedDate": "2023-01-19",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-20",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "3UHsXRUkgoY",
@@ -5060,7 +6449,10 @@
       "kind": "video",
       "durationSec": 1554,
       "recordedDate": "2023-01-18",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-20",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "I5DCz9id_R8",
@@ -5069,7 +6461,10 @@
       "kind": "video",
       "durationSec": 10440,
       "recordedDate": "2023-01-18",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-20",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "Ibc_sxlD0co",
@@ -5078,7 +6473,10 @@
       "kind": "video",
       "durationSec": 6188,
       "recordedDate": "2023-01-16",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-17",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "G_h9Y1JF1ag",
@@ -5087,7 +6485,10 @@
       "kind": "video",
       "durationSec": 10586,
       "recordedDate": "2023-01-15",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-17",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "ApCsunwwCJI",
@@ -5096,7 +6497,10 @@
       "kind": "video",
       "durationSec": 9541,
       "recordedDate": "2023-01-14",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-15",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "Le2VCkC3sGU",
@@ -5105,7 +6509,10 @@
       "kind": "video",
       "durationSec": 10807,
       "recordedDate": "2023-01-14",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-15",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "4WHZ-tPmVKw",
@@ -5114,7 +6521,10 @@
       "kind": "video",
       "durationSec": 1760,
       "recordedDate": "2023-01-13",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-15",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "57X39NFXMO4",
@@ -5123,7 +6533,10 @@
       "kind": "video",
       "durationSec": 2711,
       "recordedDate": "2023-01-13",
-      "playlistIds": ["PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u"]
+      "publishedAt": "2024-01-14",
+      "playlistIds": [
+        "PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u"
+      ]
     },
     {
       "id": "mnYOeRmZ3Fs",
@@ -5132,7 +6545,10 @@
       "kind": "video",
       "durationSec": 2308,
       "recordedDate": "2023-01-13",
-      "playlistIds": ["PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"]
+      "publishedAt": "2024-01-15",
+      "playlistIds": [
+        "PLwkg67EXj_JGopH7Ki_366qH3LZIegLNv"
+      ]
     },
     {
       "id": "QSAeIYcztaQ",
@@ -5141,7 +6557,10 @@
       "kind": "video",
       "durationSec": 6573,
       "recordedDate": "2023-01-13",
-      "playlistIds": ["PLwkg67EXj_JEIjcxTmcabmCkXxIdthQcD"]
+      "publishedAt": "2024-01-14",
+      "playlistIds": [
+        "PLwkg67EXj_JEIjcxTmcabmCkXxIdthQcD"
+      ]
     },
     {
       "id": "nlDtdXzXZXA",
@@ -5150,7 +6569,10 @@
       "kind": "video",
       "durationSec": 13529,
       "recordedDate": "2023-01-07",
-      "playlistIds": ["PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u"]
+      "publishedAt": "2024-01-12",
+      "playlistIds": [
+        "PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u"
+      ]
     },
     {
       "id": "paU7A7e8N4w",
@@ -5159,7 +6581,10 @@
       "kind": "video",
       "durationSec": 28836,
       "recordedDate": "2023-01-05",
-      "playlistIds": ["PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u"]
+      "publishedAt": "2024-01-07",
+      "playlistIds": [
+        "PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u"
+      ]
     },
     {
       "id": "BdIIObz56uk",
@@ -5168,7 +6593,10 @@
       "kind": "video",
       "durationSec": 4303,
       "recordedDate": "2023-01-04",
-      "playlistIds": ["PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u"]
+      "publishedAt": "2024-01-07",
+      "playlistIds": [
+        "PLwkg67EXj_JGkJW-Lo3tcdsj9U98p-z5u"
+      ]
     },
     {
       "id": "bLIbO8I3HtM",
@@ -5177,7 +6605,10 @@
       "kind": "video",
       "durationSec": 15588,
       "recordedDate": "2023-01-03",
-      "playlistIds": ["PLwkg67EXj_JG1CiSkHd1Nwcrf3zIrls2a"]
+      "publishedAt": "2024-01-07",
+      "playlistIds": [
+        "PLwkg67EXj_JG1CiSkHd1Nwcrf3zIrls2a"
+      ]
     },
     {
       "id": "y6ROZFG27pE",
@@ -5186,63 +6617,8 @@
       "kind": "video",
       "durationSec": 1708,
       "recordedDate": "2023-01-03",
+      "publishedAt": "2024-01-07",
       "playlistIds": []
-    },
-    {
-      "id": "bU2IWGRlmyE",
-      "title": "Half-Life 1 Pt. 2",
-      "url": "https://www.youtube.com/watch?v=bU2IWGRlmyE",
-      "kind": "video",
-      "durationSec": 11362,
-      "playlistIds": ["PLwkg67EXj_JFqLNWlv2xZyZvELE0rUN0B"]
-    },
-    {
-      "id": "GL739XqDaVU",
-      "title": "How to Install Zenless Zone Zero on Steam Deck (Steam OS)",
-      "url": "https://www.youtube.com/watch?v=GL739XqDaVU",
-      "kind": "video",
-      "durationSec": 295,
-      "playlistIds": []
-    },
-    {
-      "id": "Mq3DBAeYU1o",
-      "title": "How to dump your NS2 cartridge and play without it",
-      "url": "https://www.youtube.com/watch?v=Mq3DBAeYU1o",
-      "kind": "video",
-      "durationSec": 878,
-      "playlistIds": []
-    },
-    {
-      "id": "qCGUGWl6es4",
-      "title": "GRID™ Legends Apple Store Demo Playthrough",
-      "url": "https://www.youtube.com/watch?v=qCGUGWl6es4",
-      "kind": "video",
-      "durationSec": 319,
-      "playlistIds": []
-    },
-    {
-      "id": "rqE5H0hyQyc",
-      "title": "Persona 5 The Phantom X (P5X) on Steam Deck (Steam OS)",
-      "url": "https://www.youtube.com/watch?v=rqE5H0hyQyc",
-      "kind": "video",
-      "durationSec": 394,
-      "playlistIds": []
-    },
-    {
-      "id": "vIn2eeDNukI",
-      "title": "Driving my new Tesla",
-      "url": "https://www.youtube.com/watch?v=vIn2eeDNukI",
-      "kind": "video",
-      "durationSec": 13,
-      "playlistIds": ["PLwkg67EXj_JHt17swGisXlf5ZwMOgyCdu"]
-    },
-    {
-      "id": "zjNp2ISO830",
-      "title": "Half-Life 1 Pt. 1",
-      "url": "https://www.youtube.com/watch?v=zjNp2ISO830",
-      "kind": "stream",
-      "durationSec": 5226,
-      "playlistIds": ["PLwkg67EXj_JFqLNWlv2xZyZvELE0rUN0B"]
     }
   ]
 }

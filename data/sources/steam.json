@@ -1,6 +1,6 @@
 {
   "source": "steam",
-  "syncedAt": "2026-12-31T09:08:40.779Z",
+  "syncedAt": "2026-12-31T09:36:34.801Z",
   "syncMode": "ci",
   "items": [
     {
@@ -553,7 +553,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "508290",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 220,
+      "lastPlayedAt": "2021-02-28"
     },
     {
       "title": "10 Second Ninja X",
@@ -589,8 +590,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "223850",
-      "playtimeMinutes": 2700,
-      "lastPlayedAt": "2026-12-15"
+      "playtimeMinutes": 2701,
+      "lastPlayedAt": "2026-12-16"
     },
     {
       "title": "7 Days to Die",
@@ -612,7 +613,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "503820",
-      "playtimeMinutes": 150
+      "playtimeMinutes": 150,
+      "lastPlayedAt": "2017-04-18"
     },
     {
       "title": "A grande bagunça espacial - The big space mess",
@@ -620,7 +622,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "449220",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 243,
+      "lastPlayedAt": "2018-06-06"
     },
     {
       "title": "A Story About My Uncle",
@@ -628,7 +631,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "278360",
-      "playtimeMinutes": 258
+      "playtimeMinutes": 257,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "A.I.M.2 Clan Wars",
@@ -666,7 +670,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "333300",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 365,
+      "lastPlayedAt": "2022-01-30"
     },
     {
       "title": "Aegis Defenders",
@@ -695,7 +700,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "226840",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 365,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "Ageless",
@@ -703,7 +709,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1210150",
-      "playtimeMinutes": 186
+      "playtimeMinutes": 187,
+      "lastPlayedAt": "2021-03-27"
     },
     {
       "title": "AI Limit",
@@ -718,7 +725,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "438020",
-      "playtimeMinutes": 252
+      "playtimeMinutes": 251,
+      "lastPlayedAt": "2017-12-21"
     },
     {
       "title": "Aimlabs",
@@ -726,7 +734,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "714010",
-      "playtimeMinutes": 90
+      "playtimeMinutes": 90,
+      "lastPlayedAt": "2022-12-22"
     },
     {
       "title": "Alan Wake",
@@ -734,14 +743,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "108710",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 222,
+      "lastPlayedAt": "2017-05-23"
     },
     {
       "title": "Alan Wake's American Nightmare",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "202750"
+      "externalId": "202750",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2017-11-26"
     },
     {
       "title": "Alex Hunter - Lord of the Mind",
@@ -749,7 +761,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "266940",
-      "playtimeMinutes": 564
+      "playtimeMinutes": 566,
+      "lastPlayedAt": "2018-03-18"
     },
     {
       "title": "All Guns On Deck",
@@ -757,7 +770,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "315330",
-      "playtimeMinutes": 36
+      "playtimeMinutes": 38,
+      "lastPlayedAt": "2019-05-25"
     },
     {
       "title": "Alter Ego",
@@ -779,7 +793,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "270880",
-      "playtimeMinutes": 492
+      "playtimeMinutes": 494,
+      "lastPlayedAt": "2024-12-21"
     },
     {
       "title": "Amnesia: A Machine for Pigs",
@@ -793,7 +808,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "508380"
+      "externalId": "508380",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2017-05-16"
     },
     {
       "title": "Amnesia: The Dark Descent",
@@ -815,7 +832,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "410210",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 210,
+      "lastPlayedAt": "2017-05-15"
     },
     {
       "title": "Ancestors: The Humankind Odyssey",
@@ -837,7 +855,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "113400",
-      "playtimeMinutes": 24
+      "playtimeMinutes": 24,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Aperture Desk Job",
@@ -845,7 +864,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1902490",
-      "playtimeMinutes": 120
+      "playtimeMinutes": 119,
+      "lastPlayedAt": "2026-06-25"
     },
     {
       "title": "Apex Legends",
@@ -853,7 +873,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1172470",
-      "playtimeMinutes": 2736
+      "playtimeMinutes": 2739,
+      "lastPlayedAt": "2023-12-03"
     },
     {
       "title": "AppGameKit Classic",
@@ -867,7 +888,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "763090"
+      "externalId": "763090",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Aragami 2",
@@ -882,7 +905,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "2427520",
-      "playtimeMinutes": 144
+      "playtimeMinutes": 141,
+      "lastPlayedAt": "2025-10-19"
     },
     {
       "title": "ARC Raiders",
@@ -904,7 +928,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "530700",
-      "playtimeMinutes": 24
+      "playtimeMinutes": 22,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "ARK: Survival Ascended",
@@ -960,7 +985,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "778840"
+      "externalId": "778840",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Artifact Classic",
@@ -989,7 +1016,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "507490",
-      "playtimeMinutes": 276
+      "playtimeMinutes": 274,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "Assassin's Creed Brotherhood",
@@ -997,7 +1025,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "48190",
-      "playtimeMinutes": 2808
+      "playtimeMinutes": 2805,
+      "lastPlayedAt": "2022-07-20"
     },
     {
       "title": "Assassin's Creed Revelations",
@@ -1005,7 +1034,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "201870",
-      "playtimeMinutes": 24
+      "playtimeMinutes": 23,
+      "lastPlayedAt": "2022-07-20"
     },
     {
       "title": "Assassin's Creed Unity",
@@ -1013,7 +1043,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "289650",
-      "playtimeMinutes": 3108
+      "playtimeMinutes": 3105,
+      "lastPlayedAt": "2023-12-18"
     },
     {
       "title": "Asterigos: Curse of the Stars",
@@ -1049,7 +1080,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "533820",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 223,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Atonement: Scourge of Time",
@@ -1057,7 +1089,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "385070",
-      "playtimeMinutes": 228
+      "playtimeMinutes": 229,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Autobahn Police Simulator",
@@ -1072,7 +1105,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "484900",
-      "playtimeMinutes": 216
+      "playtimeMinutes": 216,
+      "lastPlayedAt": "2021-06-09"
     },
     {
       "title": "Avowed",
@@ -1087,7 +1121,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "204300",
-      "playtimeMinutes": 546
+      "playtimeMinutes": 546,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "AX:EL",
@@ -1095,7 +1130,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "319830",
-      "playtimeMinutes": 216
+      "playtimeMinutes": 219,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Back to Bed",
@@ -1103,7 +1139,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "308040",
-      "playtimeMinutes": 198
+      "playtimeMinutes": 199,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Bacteria",
@@ -1111,7 +1148,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "448470",
-      "playtimeMinutes": 762
+      "playtimeMinutes": 760,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Baldur's Gate 3",
@@ -1128,7 +1166,7 @@
       "externalId": "2062430"
     },
     {
-      "title": "Banishers: Ghosts of New Eden - Complete Edition",
+      "title": "Banishers: Ghosts of New Eden",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
@@ -1148,7 +1186,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1611740",
-      "playtimeMinutes": 486
+      "playtimeMinutes": 487,
+      "lastPlayedAt": "2023-03-05"
     },
     {
       "title": "BattleBlock Theater",
@@ -1156,7 +1195,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "238460",
-      "playtimeMinutes": 276
+      "playtimeMinutes": 278,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Beast of Reincarnation",
@@ -1177,7 +1217,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "475550"
+      "externalId": "475550",
+      "playtimeMinutes": 2,
+      "lastPlayedAt": "2018-02-09"
     },
     {
       "title": "Between Two Castles - Digital Edition",
@@ -1255,7 +1297,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "514660",
-      "playtimeMinutes": 570
+      "playtimeMinutes": 570,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Black Desert (Retired)",
@@ -1299,7 +1342,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "507380",
-      "playtimeMinutes": 534
+      "playtimeMinutes": 537,
+      "lastPlayedAt": "2018-04-11"
     },
     {
       "title": "Blackout Z: Slaughterhouse Edition",
@@ -1321,7 +1365,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "336420",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 222,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Bloop",
@@ -1335,7 +1380,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "722080"
+      "externalId": "722080",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Bomber Crew",
@@ -1343,7 +1390,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "537800",
-      "playtimeMinutes": 288
+      "playtimeMinutes": 288,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "Boomerang Fu",
@@ -1351,7 +1399,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "965680",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 366,
+      "lastPlayedAt": "2021-02-16"
     },
     {
       "title": "Border Pioneer",
@@ -1366,7 +1415,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "49520",
-      "playtimeMinutes": 774
+      "playtimeMinutes": 775,
+      "lastPlayedAt": "2019-05-25"
     },
     {
       "title": "Borderlands 3",
@@ -1381,7 +1431,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "285800",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 243,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "Breathedge",
@@ -1403,7 +1454,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "274190",
-      "playtimeMinutes": 6462
+      "playtimeMinutes": 6464,
+      "lastPlayedAt": "2026-06-18"
     },
     {
       "title": "BROKE PROTOCOL",
@@ -1411,7 +1463,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "696370",
-      "playtimeMinutes": 396
+      "playtimeMinutes": 395,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "Broken Dreams",
@@ -1419,7 +1472,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "444480",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 222,
+      "lastPlayedAt": "2017-04-30"
     },
     {
       "title": "Brütal Legend",
@@ -1427,7 +1481,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "225260",
-      "playtimeMinutes": 426
+      "playtimeMinutes": 428,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Bunny Guys!",
@@ -1456,7 +1511,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "7940",
-      "playtimeMinutes": 2166
+      "playtimeMinutes": 2167,
+      "lastPlayedAt": "2026-05-25"
     },
     {
       "title": "Call of Duty: Black Ops",
@@ -1480,7 +1536,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "10190",
-      "playtimeMinutes": 1062
+      "playtimeMinutes": 1064,
+      "lastPlayedAt": "2025-10-14"
     },
     {
       "title": "Call of Duty: Modern Warfare 2 (2009)",
@@ -1488,7 +1545,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "10180",
-      "playtimeMinutes": 1032
+      "playtimeMinutes": 1035,
+      "lastPlayedAt": "2025-10-14"
     },
     {
       "title": "Call of Duty®: Modern Warfare® 3 (2011) - Multiplayer",
@@ -1496,7 +1554,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "42690",
-      "playtimeMinutes": 1032
+      "playtimeMinutes": 1030,
+      "lastPlayedAt": "2021-08-13"
     },
     {
       "title": "Call of Duty®: Modern Warfare® 3 (2011)",
@@ -1504,7 +1563,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "42680",
-      "playtimeMinutes": 1032
+      "playtimeMinutes": 1031,
+      "lastPlayedAt": "2025-10-13"
     },
     {
       "title": "Call of Duty®: Modern Warfare® 4 - Beta",
@@ -1512,7 +1572,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "4783780",
-      "playtimeMinutes": 114
+      "playtimeMinutes": 113,
+      "lastPlayedAt": "2026-08-25"
     },
     {
       "title": "Call of Duty®: Modern Warfare®",
@@ -1520,7 +1581,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "2000950",
-      "playtimeMinutes": 108
+      "playtimeMinutes": 109,
+      "lastPlayedAt": "2026-05-23"
     },
     {
       "title": "Call of Duty®",
@@ -1528,7 +1590,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1938090",
-      "playtimeMinutes": 1116
+      "playtimeMinutes": 1118,
+      "lastPlayedAt": "2023-12-19"
     },
     {
       "title": "Call of Juarez Gunslinger",
@@ -1543,7 +1606,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "3020",
-      "playtimeMinutes": 132
+      "playtimeMinutes": 134,
+      "lastPlayedAt": "2018-06-07"
     },
     {
       "title": "Canyon Capers",
@@ -1551,7 +1615,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "275490",
-      "playtimeMinutes": 276
+      "playtimeMinutes": 277,
+      "lastPlayedAt": "2017-09-09"
     },
     {
       "title": "Capcom Arcade 2nd Stadium",
@@ -1566,7 +1631,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1515950",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 192,
+      "lastPlayedAt": "2022-12-14"
     },
     {
       "title": "Captain Whiskers: Incremental Seas",
@@ -1588,7 +1654,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "204360",
-      "playtimeMinutes": 4272
+      "playtimeMinutes": 4271,
+      "lastPlayedAt": "2026-05-15"
     },
     {
       "title": "Cataegis : The White Wind",
@@ -1596,14 +1663,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "344130",
-      "playtimeMinutes": 342
+      "playtimeMinutes": 341,
+      "lastPlayedAt": "2018-09-14"
     },
     {
       "title": "Chaos Domain",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "287100"
+      "externalId": "287100",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-09-14"
     },
     {
       "title": "Chernobyl Commando",
@@ -1625,7 +1695,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "292570",
-      "playtimeMinutes": 282
+      "playtimeMinutes": 281,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Chowderchu",
@@ -1633,7 +1704,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "431740",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 190,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Christmas Race 2",
@@ -1648,7 +1720,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "539440",
-      "playtimeMinutes": 564
+      "playtimeMinutes": 566,
+      "lastPlayedAt": "2018-04-11"
     },
     {
       "title": "Cities: Skylines",
@@ -1663,7 +1736,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "412170",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 223,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Clash of Castle",
@@ -1678,7 +1752,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "416040",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 192,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Clickdraw Clicker",
@@ -1686,7 +1761,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "541370",
-      "playtimeMinutes": 186
+      "playtimeMinutes": 186,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Clicker Heroes",
@@ -1694,7 +1770,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "363970",
-      "playtimeMinutes": 6
+      "playtimeMinutes": 8,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Close To The Sun",
@@ -1702,7 +1779,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "968870",
-      "playtimeMinutes": 228
+      "playtimeMinutes": 226,
+      "lastPlayedAt": "2021-07-26"
     },
     {
       "title": "Cobi Treasure Deluxe",
@@ -1731,7 +1809,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "940710",
-      "playtimeMinutes": 294
+      "playtimeMinutes": 292,
+      "lastPlayedAt": "2021-06-09"
     },
     {
       "title": "Combat Master",
@@ -1739,7 +1818,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "2281730",
-      "playtimeMinutes": 552
+      "playtimeMinutes": 553,
+      "lastPlayedAt": "2025-11-04"
     },
     {
       "title": "Comic Book Hero: The Greatest Cape",
@@ -1754,7 +1834,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "231430",
-      "playtimeMinutes": 276
+      "playtimeMinutes": 275,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "Conan Exiles - Public Beta Client",
@@ -1783,7 +1864,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "367670",
-      "playtimeMinutes": 9402
+      "playtimeMinutes": 9400,
+      "lastPlayedAt": "2025-09-30"
     },
     {
       "title": "Cooking Academy Fire and Knives",
@@ -1805,7 +1887,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "473560",
-      "playtimeMinutes": 186
+      "playtimeMinutes": 186,
+      "lastPlayedAt": "2017-06-03"
     },
     {
       "title": "Counter-Strike 2",
@@ -1813,7 +1896,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "730",
-      "playtimeMinutes": 14388
+      "playtimeMinutes": 14391,
+      "lastPlayedAt": "2023-07-07"
     },
     {
       "title": "Counter-Strike: Condition Zero Deleted Scenes",
@@ -1834,7 +1918,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "240"
+      "externalId": "240",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Counter-Strike",
@@ -1842,7 +1928,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "10",
-      "playtimeMinutes": 1038
+      "playtimeMinutes": 1038,
+      "lastPlayedAt": "2021-08-13"
     },
     {
       "title": "Cowboy Escape",
@@ -1857,7 +1944,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "384300",
-      "playtimeMinutes": 80742
+      "playtimeMinutes": 80740,
+      "lastPlayedAt": "2022-03-27"
     },
     {
       "title": "Crab Dub",
@@ -1865,7 +1953,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "539450",
-      "playtimeMinutes": 558
+      "playtimeMinutes": 558,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Crackhead",
@@ -1873,7 +1962,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "554530",
-      "playtimeMinutes": 120
+      "playtimeMinutes": 122,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Crazy Flasher Series 2021",
@@ -1888,7 +1978,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "203770",
-      "playtimeMinutes": 528
+      "playtimeMinutes": 528,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Cry of Fear",
@@ -1896,7 +1987,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "223710",
-      "playtimeMinutes": 42
+      "playtimeMinutes": 40,
+      "lastPlayedAt": "2020-08-24"
     },
     {
       "title": "CRYPTARK",
@@ -1918,7 +2010,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "349500",
-      "playtimeMinutes": 156
+      "playtimeMinutes": 159,
+      "lastPlayedAt": "2017-04-16"
     },
     {
       "title": "Cuphead",
@@ -1934,7 +2027,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "454690",
-      "playtimeMinutes": 660
+      "playtimeMinutes": 659,
+      "lastPlayedAt": "2018-04-11"
     },
     {
       "title": "Cyber Hook",
@@ -1963,7 +2057,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "490980",
-      "playtimeMinutes": 540
+      "playtimeMinutes": 541,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "DARK SOULS™ III",
@@ -1978,7 +2073,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "292370",
-      "playtimeMinutes": 312
+      "playtimeMinutes": 309,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Darkenstein 3D",
@@ -1986,7 +2082,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "2195910",
-      "playtimeMinutes": 42
+      "playtimeMinutes": 40,
+      "lastPlayedAt": "2026-08-04"
     },
     {
       "title": "Darkest Dungeon® II",
@@ -2015,7 +2112,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "329000",
-      "playtimeMinutes": 318
+      "playtimeMinutes": 319,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Data Hacker: Initiation",
@@ -2023,7 +2121,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "311860",
-      "playtimeMinutes": 336
+      "playtimeMinutes": 334,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Data Hacker: Reboot",
@@ -2031,7 +2130,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "331790",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 222,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "DAVE THE DIVER",
@@ -2039,7 +2139,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1868140",
-      "playtimeMinutes": 438
+      "playtimeMinutes": 438,
+      "lastPlayedAt": "2025-10-17"
     },
     {
       "title": "Day of Defeat: Source",
@@ -2047,7 +2148,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "300",
-      "playtimeMinutes": 120
+      "playtimeMinutes": 118,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Day of Defeat",
@@ -2055,7 +2157,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "30",
-      "playtimeMinutes": 312
+      "playtimeMinutes": 310,
+      "lastPlayedAt": "2022-06-20"
     },
     {
       "title": "Days Gone",
@@ -2105,7 +2208,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "438030",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 193,
+      "lastPlayedAt": "2017-05-01"
     },
     {
       "title": "Deadlock",
@@ -2113,7 +2217,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1422450",
-      "playtimeMinutes": 48
+      "playtimeMinutes": 51,
+      "lastPlayedAt": "2024-10-01"
     },
     {
       "title": "Deadly Animal Duel",
@@ -2121,7 +2226,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "587790",
-      "playtimeMinutes": 624
+      "playtimeMinutes": 626,
+      "lastPlayedAt": "2018-04-17"
     },
     {
       "title": "Deadly Days",
@@ -2129,7 +2235,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "740080",
-      "playtimeMinutes": 336
+      "playtimeMinutes": 334,
+      "lastPlayedAt": "2022-01-30"
     },
     {
       "title": "Deadzone: Rogue",
@@ -2158,7 +2265,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "453850",
-      "playtimeMinutes": 234
+      "playtimeMinutes": 232,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Death and Taxes",
@@ -2168,11 +2276,13 @@
       "externalId": "1166290"
     },
     {
-      "title": "Death penalty: Beginning",
+      "title": "Death penalty: Beginning ",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "570380"
+      "externalId": "570380",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2017-04-27"
     },
     {
       "title": "DEATH STRANDING DIRECTOR'S CUT",
@@ -2208,7 +2318,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "534010",
-      "playtimeMinutes": 522
+      "playtimeMinutes": 520,
+      "lastPlayedAt": "2018-04-21"
     },
     {
       "title": "Deiland",
@@ -2216,6 +2327,15 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "760620"
+    },
+    {
+      "title": "Delta Force",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "owned",
+      "externalId": "2507950",
+      "playtimeMinutes": 16,
+      "lastPlayedAt": "2025-01-28"
     },
     {
       "title": "DEPLOYMENT",
@@ -2230,7 +2350,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "292910",
-      "playtimeMinutes": 318
+      "playtimeMinutes": 319,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "Deponia",
@@ -2245,7 +2366,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "274940",
-      "playtimeMinutes": 216
+      "playtimeMinutes": 218,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Desert Thunder",
@@ -2267,7 +2389,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "563120",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 194,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Despair",
@@ -2275,7 +2398,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "368990",
-      "playtimeMinutes": 156
+      "playtimeMinutes": 159,
+      "lastPlayedAt": "2017-04-16"
     },
     {
       "title": "Destiny 2",
@@ -2283,7 +2407,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1085660",
-      "playtimeMinutes": 1110
+      "playtimeMinutes": 1108,
+      "lastPlayedAt": "2020-01-16"
     },
     {
       "title": "Detroit: Become Human",
@@ -2333,7 +2458,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "310560",
-      "playtimeMinutes": 396
+      "playtimeMinutes": 394,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "DiRT Showdown",
@@ -2341,14 +2467,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "201700",
-      "playtimeMinutes": 36
+      "playtimeMinutes": 34,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Disco Elysium",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "632470"
+      "externalId": "632470",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2024-08-14"
     },
     {
       "title": "Divide by Sheep",
@@ -2377,7 +2506,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "220440",
-      "playtimeMinutes": 198
+      "playtimeMinutes": 198,
+      "lastPlayedAt": "2022-10-06"
     },
     {
       "title": "Doki Doki Literature Club Plus!",
@@ -2392,7 +2522,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "698780",
-      "playtimeMinutes": 840
+      "playtimeMinutes": 841,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Don't Starve Together",
@@ -2400,7 +2531,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "322330",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 273,
+      "lastPlayedAt": "2026-02-06"
     },
     {
       "title": "Don't Starve",
@@ -2408,7 +2540,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "219740",
-      "playtimeMinutes": 18
+      "playtimeMinutes": 21,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "DOOM Eternal",
@@ -2423,7 +2556,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "379720",
-      "playtimeMinutes": 924
+      "playtimeMinutes": 926,
+      "lastPlayedAt": "2022-10-06"
     },
     {
       "title": "Double Action: Boogaloo",
@@ -2431,7 +2565,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "317360",
-      "playtimeMinutes": 24
+      "playtimeMinutes": 26,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Draft Day Sports College Basketball 3",
@@ -2495,7 +2630,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "447920",
-      "playtimeMinutes": 516
+      "playtimeMinutes": 515,
+      "lastPlayedAt": "2018-04-21"
     },
     {
       "title": "Driver Booster 5 for Steam",
@@ -2503,7 +2639,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "735360",
-      "playtimeMinutes": 2874
+      "playtimeMinutes": 2871,
+      "lastPlayedAt": "2018-08-10"
     },
     {
       "title": "Driver Booster for Steam",
@@ -2511,7 +2648,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "920490",
-      "playtimeMinutes": 1134
+      "playtimeMinutes": 1134,
+      "lastPlayedAt": "2019-05-21"
     },
     {
       "title": "Drones, The Human Condition",
@@ -2533,7 +2671,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "463220",
-      "playtimeMinutes": 144
+      "playtimeMinutes": 146,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Dying Light 2: Reloaded Edition",
@@ -2548,7 +2687,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "766370",
-      "playtimeMinutes": 174
+      "playtimeMinutes": 174,
+      "lastPlayedAt": "2021-02-27"
     },
     {
       "title": "Dying Light: The Beast",
@@ -2563,7 +2703,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "239140",
-      "playtimeMinutes": 3720
+      "playtimeMinutes": 3719,
+      "lastPlayedAt": "2024-07-25"
     },
     {
       "title": "Dyson Sphere Program",
@@ -2578,7 +2719,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "232050",
-      "playtimeMinutes": 522
+      "playtimeMinutes": 520,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "EARTH DEFENSE FORCE 4.1  The Shadow of New Despair",
@@ -2628,7 +2770,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "727850",
-      "playtimeMinutes": 318
+      "playtimeMinutes": 317,
+      "lastPlayedAt": "2022-01-31"
     },
     {
       "title": "Elements II: Hearts of Light",
@@ -2636,7 +2779,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "448640",
-      "playtimeMinutes": 168
+      "playtimeMinutes": 170,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Elements: Soul of Fire",
@@ -2644,7 +2788,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "340650",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 222,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "ELEX",
@@ -2652,7 +2797,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "411300",
-      "playtimeMinutes": 198
+      "playtimeMinutes": 197,
+      "lastPlayedAt": "2021-04-17"
     },
     {
       "title": "ENDLESS Space™ - Definitive Edition",
@@ -2660,7 +2806,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "208140",
-      "playtimeMinutes": 402
+      "playtimeMinutes": 403,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "ENDLESS Space™ 2",
@@ -2668,7 +2815,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "392110",
-      "playtimeMinutes": 360
+      "playtimeMinutes": 363,
+      "lastPlayedAt": "2021-02-17"
     },
     {
       "title": "Energy Balance",
@@ -2676,7 +2824,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "375010",
-      "playtimeMinutes": 630
+      "playtimeMinutes": 629,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Energy Cycle",
@@ -2684,7 +2833,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "415960",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 191,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Enigmoon",
@@ -2692,7 +2842,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "406090",
-      "playtimeMinutes": 246
+      "playtimeMinutes": 244,
+      "lastPlayedAt": "2017-04-19"
     },
     {
       "title": "Enshrouded",
@@ -2714,7 +2865,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "467370",
-      "playtimeMinutes": 120
+      "playtimeMinutes": 121,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Euro Truck Simulator 2",
@@ -2722,7 +2874,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "227300",
-      "playtimeMinutes": 168
+      "playtimeMinutes": 166,
+      "lastPlayedAt": "2023-01-28"
     },
     {
       "title": "Eurofighter Typhoon",
@@ -2744,7 +2897,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "510840",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 333,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "Evolve Stage 2",
@@ -2752,7 +2906,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "273350",
-      "playtimeMinutes": 618
+      "playtimeMinutes": 620,
+      "lastPlayedAt": "2018-07-16"
     },
     {
       "title": "F1 2015",
@@ -2760,7 +2915,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "286570",
-      "playtimeMinutes": 510
+      "playtimeMinutes": 510,
+      "lastPlayedAt": "2018-09-14"
     },
     {
       "title": "F1 2018",
@@ -2782,7 +2938,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1097150",
-      "playtimeMinutes": 540
+      "playtimeMinutes": 538,
+      "lastPlayedAt": "2022-05-17"
     },
     {
       "title": "Fall of Civilization",
@@ -2790,7 +2947,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "467010",
-      "playtimeMinutes": 162
+      "playtimeMinutes": 163,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Fallout 3 - Game of the Year Edition",
@@ -2798,7 +2956,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "22370",
-      "playtimeMinutes": 804
+      "playtimeMinutes": 804,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Fallout 4",
@@ -2813,7 +2972,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "588430",
-      "playtimeMinutes": 522
+      "playtimeMinutes": 524,
+      "lastPlayedAt": "2023-03-13"
     },
     {
       "title": "Fallout",
@@ -2856,7 +3016,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "220240",
-      "playtimeMinutes": 90
+      "playtimeMinutes": 89,
+      "lastPlayedAt": "2018-06-16"
     },
     {
       "title": "Farnham Fables",
@@ -2864,7 +3025,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "463110",
-      "playtimeMinutes": 570
+      "playtimeMinutes": 568,
+      "lastPlayedAt": "2018-04-17"
     },
     {
       "title": "Farthest Frontier",
@@ -2893,7 +3055,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "607380",
-      "playtimeMinutes": 6
+      "playtimeMinutes": 3,
+      "lastPlayedAt": "2022-06-18"
     },
     {
       "title": "Figment",
@@ -2908,7 +3071,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "400510",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 195,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Fireside Feelings",
@@ -2929,7 +3093,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "720480"
+      "externalId": "720480",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Fly and Destroy",
@@ -2937,7 +3103,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "508180",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 208,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "For Honor - Public Test",
@@ -2952,14 +3119,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "304390",
-      "playtimeMinutes": 1140
+      "playtimeMinutes": 1142,
+      "lastPlayedAt": "2021-01-17"
     },
     {
       "title": "Formless Adventure",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "666260"
+      "externalId": "666260",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Fort Triumph",
@@ -2967,7 +3137,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "612570",
-      "playtimeMinutes": 432
+      "playtimeMinutes": 432,
+      "lastPlayedAt": "2022-01-31"
     },
     {
       "title": "Fortified",
@@ -2975,7 +3146,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "334210",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 195,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "FRAMED Collection",
@@ -2983,7 +3155,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "322450",
-      "playtimeMinutes": 372
+      "playtimeMinutes": 373,
+      "lastPlayedAt": "2022-12-14"
     },
     {
       "title": "Frostpunk",
@@ -3005,7 +3178,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "273770",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 190,
+      "lastPlayedAt": "2017-09-09"
     },
     {
       "title": "Gamecraft",
@@ -3027,7 +3201,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "4000",
-      "playtimeMinutes": 3882
+      "playtimeMinutes": 3880,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Generation Zero®",
@@ -3070,7 +3245,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1249200",
-      "playtimeMinutes": 132
+      "playtimeMinutes": 134,
+      "lastPlayedAt": "2021-01-09"
     },
     {
       "title": "Ghostrunner",
@@ -3105,7 +3281,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "730760"
+      "externalId": "730760",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "GOAT OF DUTY",
@@ -3135,7 +3313,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "507390",
-      "playtimeMinutes": 564
+      "playtimeMinutes": 566,
+      "lastPlayedAt": "2018-04-18"
     },
     {
       "title": "Goose Goose Duck",
@@ -3143,7 +3322,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1568590",
-      "playtimeMinutes": 24
+      "playtimeMinutes": 24,
+      "lastPlayedAt": "2021-11-15"
     },
     {
       "title": "Granblue Fantasy: Relink",
@@ -3165,7 +3345,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "271590",
-      "playtimeMinutes": 3564
+      "playtimeMinutes": 3563,
+      "lastPlayedAt": "2023-02-24"
     },
     {
       "title": "Gravity Circuit",
@@ -3187,7 +3368,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "44350",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 267,
+      "lastPlayedAt": "2021-01-17"
     },
     {
       "title": "Grimm",
@@ -3195,7 +3377,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "252150",
-      "playtimeMinutes": 180
+      "playtimeMinutes": 182,
+      "lastPlayedAt": "2019-05-25"
     },
     {
       "title": "Grounded",
@@ -3217,14 +3400,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "385080",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 299,
+      "lastPlayedAt": "2017-05-01"
     },
     {
       "title": "Gun-Running War Dogs",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "678820"
+      "externalId": "678820",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Gunfire Reborn",
@@ -3239,7 +3425,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "608800",
-      "playtimeMinutes": 54
+      "playtimeMinutes": 56,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Guns of Icarus Online",
@@ -3247,7 +3434,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "209080",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 301,
+      "lastPlayedAt": "2017-11-10"
     },
     {
       "title": "Gunspell: Steam Edition",
@@ -3262,7 +3450,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "365450",
-      "playtimeMinutes": 450
+      "playtimeMinutes": 449,
+      "lastPlayedAt": "2021-10-07"
     },
     {
       "title": "Hades II",
@@ -3285,7 +3474,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "651660",
-      "playtimeMinutes": 504
+      "playtimeMinutes": 504,
+      "lastPlayedAt": "2018-04-21"
     },
     {
       "title": "Halcyon 6: Starbase Commander (CLASSIC)",
@@ -3293,7 +3483,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "371200",
-      "playtimeMinutes": 702
+      "playtimeMinutes": 703,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Half-Life 2: Deathmatch",
@@ -3301,7 +3492,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "320",
-      "playtimeMinutes": 6
+      "playtimeMinutes": 4,
+      "lastPlayedAt": "2017-04-15"
     },
     {
       "title": "Half-Life 2: Update",
@@ -3309,7 +3501,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "290930",
-      "playtimeMinutes": 804
+      "playtimeMinutes": 804,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Half-Life 2",
@@ -3317,7 +3510,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "220",
-      "playtimeMinutes": 1056
+      "playtimeMinutes": 1055,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Half-Life Deathmatch: Source",
@@ -3325,7 +3519,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "360",
-      "playtimeMinutes": 6
+      "playtimeMinutes": 5,
+      "lastPlayedAt": "2016-07-08"
     },
     {
       "title": "Half-Life: Blue Shift",
@@ -3339,7 +3534,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "50"
+      "externalId": "50",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2017-04-23"
     },
     {
       "title": "Half-Life: Source",
@@ -3354,7 +3551,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "70",
-      "playtimeMinutes": 420
+      "playtimeMinutes": 418,
+      "lastPlayedAt": "2026-05-30"
     },
     {
       "title": "Halo Infinite",
@@ -3362,7 +3560,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1240440",
-      "playtimeMinutes": 3408
+      "playtimeMinutes": 3408,
+      "lastPlayedAt": "2023-12-04"
     },
     {
       "title": "Halo: The Master Chief Collection",
@@ -3370,7 +3569,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "976730",
-      "playtimeMinutes": 10506
+      "playtimeMinutes": 10504,
+      "lastPlayedAt": "2023-05-07"
     },
     {
       "title": "Hammerting",
@@ -3378,7 +3578,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "760650",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 365,
+      "lastPlayedAt": "2022-01-31"
     },
     {
       "title": "Hand Simulator",
@@ -3400,7 +3601,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "260550",
-      "playtimeMinutes": 594
+      "playtimeMinutes": 597,
+      "lastPlayedAt": "2018-04-18"
     },
     {
       "title": "Head Shot",
@@ -3408,7 +3610,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "485310",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 211,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Headsnatchers",
@@ -3430,7 +3633,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "394360",
-      "playtimeMinutes": 2058
+      "playtimeMinutes": 2058,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Heaven Forest - VR MMO",
@@ -3438,7 +3642,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "476480",
-      "playtimeMinutes": 360
+      "playtimeMinutes": 359,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Heaven Forest NIGHTS",
@@ -3446,7 +3651,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "360970",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 192,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Heaven Island - VR MMO",
@@ -3454,7 +3660,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "400250",
-      "playtimeMinutes": 282
+      "playtimeMinutes": 282,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Heaven Island Life",
@@ -3462,7 +3669,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "422100",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 190,
+      "lastPlayedAt": "2017-05-15"
     },
     {
       "title": "Heaven's Vault",
@@ -3500,7 +3708,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1289310",
-      "playtimeMinutes": 174
+      "playtimeMinutes": 171,
+      "lastPlayedAt": "2020-07-11"
     },
     {
       "title": "Hero Quest: Tower Conflict",
@@ -3508,7 +3717,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "453820",
-      "playtimeMinutes": 204
+      "playtimeMinutes": 204,
+      "lastPlayedAt": "2017-05-01"
     },
     {
       "title": "Heroes of the Three Kingdoms",
@@ -3522,7 +3732,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "283880"
+      "externalId": "283880",
+      "playtimeMinutes": 2,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Hexoscope",
@@ -3530,7 +3742,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "495780",
-      "playtimeMinutes": 564
+      "playtimeMinutes": 562,
+      "lastPlayedAt": "2018-04-18"
     },
     {
       "title": "High On Racing",
@@ -3538,7 +3751,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "362610",
-      "playtimeMinutes": 126
+      "playtimeMinutes": 125,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Hiiro",
@@ -3546,7 +3760,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "464960",
-      "playtimeMinutes": 570
+      "playtimeMinutes": 568,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "HITMAN World of Assassination",
@@ -3568,7 +3783,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "863550",
-      "playtimeMinutes": 6
+      "playtimeMinutes": 4,
+      "lastPlayedAt": "2021-03-26"
     },
     {
       "title": "HITMAN™",
@@ -3576,7 +3792,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "236870",
-      "playtimeMinutes": 1836
+      "playtimeMinutes": 1839,
+      "lastPlayedAt": "2022-02-16"
     },
     {
       "title": "Hogwarts Legacy",
@@ -3619,7 +3836,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "55100"
+      "externalId": "55100",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "HonkaiImpact 3rd",
@@ -3627,7 +3846,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1671200",
-      "playtimeMinutes": 108
+      "playtimeMinutes": 106,
+      "lastPlayedAt": "2022-04-04"
     },
     {
       "title": "Horizon Zero Dawn™ Complete Edition",
@@ -3649,7 +3869,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "274170",
-      "playtimeMinutes": 18
+      "playtimeMinutes": 19,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Hotline Miami",
@@ -3657,7 +3878,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "219150",
-      "playtimeMinutes": 174
+      "playtimeMinutes": 173,
+      "lastPlayedAt": "2022-10-06"
     },
     {
       "title": "Hotshot Racing",
@@ -3672,7 +3894,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "286500",
-      "playtimeMinutes": 552
+      "playtimeMinutes": 552,
+      "lastPlayedAt": "2018-04-18"
     },
     {
       "title": "House of 1000 Doors: The Palm of Zoroaster Collector's Edition",
@@ -3680,7 +3903,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "302120",
-      "playtimeMinutes": 564
+      "playtimeMinutes": 567,
+      "lastPlayedAt": "2018-04-19"
     },
     {
       "title": "How long can human beings exist",
@@ -3709,7 +3933,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "477160",
-      "playtimeMinutes": 702
+      "playtimeMinutes": 704,
+      "lastPlayedAt": "2026-07-11"
     },
     {
       "title": "Hunt: Showdown 1896 (Test Server)",
@@ -3738,7 +3963,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "515470",
-      "playtimeMinutes": 216
+      "playtimeMinutes": 218,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Hyperdrive Massacre",
@@ -3746,7 +3972,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "402390",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 273,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "Hyposphere",
@@ -3754,7 +3981,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "461880",
-      "playtimeMinutes": 660
+      "playtimeMinutes": 660,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "ICEY",
@@ -3790,7 +4018,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "391660",
-      "playtimeMinutes": 288
+      "playtimeMinutes": 285,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Indiana Jones and the Great Circle",
@@ -3805,14 +4034,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "583490",
-      "playtimeMinutes": 198
+      "playtimeMinutes": 197,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Infinity Escape",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "761110"
+      "externalId": "761110",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Infinity Trip",
@@ -3834,7 +4066,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "467000",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 221,
+      "lastPlayedAt": "2017-05-01"
     },
     {
       "title": "Insurgency: Sandstorm Community Test Environment",
@@ -3856,7 +4089,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "222880",
-      "playtimeMinutes": 216
+      "playtimeMinutes": 217,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "International Snooker",
@@ -3885,7 +4119,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "423710",
-      "playtimeMinutes": 246
+      "playtimeMinutes": 248,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Invokyr",
@@ -3900,7 +4135,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1127610",
-      "playtimeMinutes": 642
+      "playtimeMinutes": 640,
+      "lastPlayedAt": "2021-02-18"
     },
     {
       "title": "It Takes Two Friend's Pass",
@@ -3908,7 +4144,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1504980",
-      "playtimeMinutes": 18
+      "playtimeMinutes": 18,
+      "lastPlayedAt": "2022-12-05"
     },
     {
       "title": "It's Spring Again",
@@ -3916,7 +4153,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "434210",
-      "playtimeMinutes": 570
+      "playtimeMinutes": 568,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Jagged Alliance Gold",
@@ -3931,7 +4169,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "323580",
-      "playtimeMinutes": 216
+      "playtimeMinutes": 217,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Journey To The Savage Planet",
@@ -3945,7 +4184,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "761100"
+      "externalId": "761100",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Just Cause 2",
@@ -3953,7 +4194,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "8190",
-      "playtimeMinutes": 6
+      "playtimeMinutes": 4,
+      "lastPlayedAt": "2019-02-02"
     },
     {
       "title": "Just Cause 3",
@@ -3961,7 +4203,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "225540",
-      "playtimeMinutes": 1452
+      "playtimeMinutes": 1451,
+      "lastPlayedAt": "2020-11-29"
     },
     {
       "title": "Just Hero",
@@ -3969,7 +4212,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "527760",
-      "playtimeMinutes": 564
+      "playtimeMinutes": 563,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Just Shapes & Beats",
@@ -4005,7 +4249,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "370910",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 273,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "Keep Talking and Nobody Explodes",
@@ -4013,7 +4258,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "341800",
-      "playtimeMinutes": 480
+      "playtimeMinutes": 480,
+      "lastPlayedAt": "2025-10-14"
     },
     {
       "title": "KHOLAT",
@@ -4021,7 +4267,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "343710",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 333,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "Kill It With Fire",
@@ -4029,7 +4276,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1179210",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 365,
+      "lastPlayedAt": "2022-01-31"
     },
     {
       "title": "Killer is Dead",
@@ -4037,14 +4285,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "261110",
-      "playtimeMinutes": 216
+      "playtimeMinutes": 219,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Killing Floor Mod: Defence Alliance 2",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "35420"
+      "externalId": "35420",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-03-18"
     },
     {
       "title": "Killing Floor",
@@ -4052,7 +4303,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1250",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 272,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "King Arthur - The Role-playing Wargame Demo",
@@ -4067,7 +4319,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "203350",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 366,
+      "lastPlayedAt": "2022-01-31"
     },
     {
       "title": "Kingdom Come: Deliverance II",
@@ -4103,7 +4356,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "368230",
-      "playtimeMinutes": 624
+      "playtimeMinutes": 624,
+      "lastPlayedAt": "2018-04-19"
     },
     {
       "title": "Konung 2",
@@ -4117,14 +4371,18 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "435010"
+      "externalId": "435010",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Lab 03 Yrinth",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "742010"
+      "externalId": "742010",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Lara Croft and the Guardian of Light",
@@ -4139,7 +4397,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "289690",
-      "playtimeMinutes": 120
+      "playtimeMinutes": 120,
+      "lastPlayedAt": "2021-03-20"
     },
     {
       "title": "Laser League: World Arena Playtest",
@@ -4154,7 +4413,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "331980",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 223,
+      "lastPlayedAt": "2021-07-26"
     },
     {
       "title": "Layers of Fear (2016)",
@@ -4162,7 +4422,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "391720",
-      "playtimeMinutes": 570
+      "playtimeMinutes": 568,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Left 4 Dead 2",
@@ -4170,7 +4431,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "550",
-      "playtimeMinutes": 342
+      "playtimeMinutes": 340,
+      "lastPlayedAt": "2023-03-05"
     },
     {
       "title": "Left 4 Dead",
@@ -4178,7 +4440,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "500",
-      "playtimeMinutes": 6654
+      "playtimeMinutes": 6655,
+      "lastPlayedAt": "2026-03-22"
     },
     {
       "title": "Legend of Mortal",
@@ -4214,7 +4477,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "261180",
-      "playtimeMinutes": 510
+      "playtimeMinutes": 508,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Lies of P",
@@ -4250,7 +4514,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "424840",
-      "playtimeMinutes": 378
+      "playtimeMinutes": 380,
+      "lastPlayedAt": "2021-01-20"
     },
     {
       "title": "Liveza: Death of the Earth",
@@ -4258,7 +4523,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "463100",
-      "playtimeMinutes": 534
+      "playtimeMinutes": 532,
+      "lastPlayedAt": "2018-04-20"
     },
     {
       "title": "Living Legends: The Frozen Fear Collection",
@@ -4273,7 +4539,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "518800",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 243,
+      "lastPlayedAt": "2017-05-23"
     },
     {
       "title": "Loot Hero DX",
@@ -4281,7 +4548,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "294040",
-      "playtimeMinutes": 60
+      "playtimeMinutes": 58,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Lords Of The Fallen",
@@ -4289,7 +4557,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "265300",
-      "playtimeMinutes": 180
+      "playtimeMinutes": 179,
+      "lastPlayedAt": "2018-06-08"
     },
     {
       "title": "Lossless Scaling",
@@ -4318,7 +4587,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "444460",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 221,
+      "lastPlayedAt": "2017-05-02"
     },
     {
       "title": "Lovecraft's Untold Stories",
@@ -4326,7 +4596,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "871420",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 302,
+      "lastPlayedAt": "2021-02-16"
     },
     {
       "title": "Lup",
@@ -4334,7 +4605,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "412600",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 210,
+      "lastPlayedAt": "2017-05-24"
     },
     {
       "title": "Machine Made: Rebirth",
@@ -4342,7 +4614,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "485390",
-      "playtimeMinutes": 1080
+      "playtimeMinutes": 1082,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Mad Max",
@@ -4357,7 +4630,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "513610",
-      "playtimeMinutes": 510
+      "playtimeMinutes": 512,
+      "lastPlayedAt": "2018-03-18"
     },
     {
       "title": "Mafia II (Classic)",
@@ -4428,7 +4702,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "357900",
-      "playtimeMinutes": 528
+      "playtimeMinutes": 530,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Manhunter",
@@ -4450,7 +4725,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "860950",
-      "playtimeMinutes": 534
+      "playtimeMinutes": 534,
+      "lastPlayedAt": "2021-01-20"
     },
     {
       "title": "Mark of the Ninja",
@@ -4458,7 +4734,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "214560",
-      "playtimeMinutes": 282
+      "playtimeMinutes": 281,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Marvel Rivals",
@@ -4466,7 +4743,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "2767030",
-      "playtimeMinutes": 84
+      "playtimeMinutes": 84,
+      "lastPlayedAt": "2024-12-21"
     },
     {
       "title": "Mata Hari",
@@ -4481,7 +4759,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "644570",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 300,
+      "lastPlayedAt": "2020-05-01"
     },
     {
       "title": "Medieval Dynasty",
@@ -4496,7 +4775,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "321150",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 237,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Men of War",
@@ -4510,7 +4790,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "661120"
+      "externalId": "661120",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Merger 3D",
@@ -4518,7 +4800,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "527750",
-      "playtimeMinutes": 624
+      "playtimeMinutes": 625,
+      "lastPlayedAt": "2018-04-21"
     },
     {
       "title": "METAL GEAR SOLID V: GROUND ZEROES",
@@ -4526,7 +4809,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "311340",
-      "playtimeMinutes": 6204
+      "playtimeMinutes": 6204,
+      "lastPlayedAt": "2023-07-07"
     },
     {
       "title": "METAL GEAR SOLID V: THE PHANTOM PAIN",
@@ -4534,14 +4818,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "287700",
-      "playtimeMinutes": 8286
+      "playtimeMinutes": 8288,
+      "lastPlayedAt": "2023-03-14"
     },
     {
       "title": "Metro 2033 Redux",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "286690"
+      "externalId": "286690",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-02-09"
     },
     {
       "title": "Metro 2033",
@@ -4563,7 +4850,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "412020",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 193,
+      "lastPlayedAt": "2021-07-26"
     },
     {
       "title": "Metro: Last Light Complete Edition",
@@ -4599,7 +4887,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "402850",
-      "playtimeMinutes": 186
+      "playtimeMinutes": 184,
+      "lastPlayedAt": "2017-04-17"
     },
     {
       "title": "Mini Metro",
@@ -4607,14 +4896,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "287980",
-      "playtimeMinutes": 564
+      "playtimeMinutes": 567,
+      "lastPlayedAt": "2024-08-23"
     },
     {
       "title": "Minion Masters",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "489520"
+      "externalId": "489520",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2019-03-09"
     },
     {
       "title": "Mirage: Arcane Warfare",
@@ -4622,7 +4914,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "368420",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 240,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Mirror",
@@ -4630,7 +4923,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "644560",
-      "playtimeMinutes": 450
+      "playtimeMinutes": 452,
+      "lastPlayedAt": "2021-01-20"
     },
     {
       "title": "Mirror's Edge™ Catalyst",
@@ -4658,7 +4952,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "600420"
+      "externalId": "600420",
+      "playtimeMinutes": 2,
+      "lastPlayedAt": "2019-05-25"
     },
     {
       "title": "Monaco",
@@ -4666,7 +4962,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "113020",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 239,
+      "lastPlayedAt": "2018-02-09"
     },
     {
       "title": "MONSTER HUNTER RISE",
@@ -4695,7 +4992,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "493700",
-      "playtimeMinutes": 186
+      "playtimeMinutes": 184,
+      "lastPlayedAt": "2017-09-12"
     },
     {
       "title": "Monster Train 2",
@@ -4717,7 +5015,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "269470",
-      "playtimeMinutes": 618
+      "playtimeMinutes": 616,
+      "lastPlayedAt": "2020-02-15"
     },
     {
       "title": "Mortal Kombat 11",
@@ -4738,7 +5037,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "327010"
+      "externalId": "327010",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Mount & Blade II: Bannerlord",
@@ -4753,7 +5054,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "996770",
-      "playtimeMinutes": 588
+      "playtimeMinutes": 586,
+      "lastPlayedAt": "2021-02-17"
     },
     {
       "title": "Multimirror",
@@ -4761,7 +5063,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "533860",
-      "playtimeMinutes": 228
+      "playtimeMinutes": 228,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Murderous Pursuits",
@@ -4769,7 +5072,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "638070",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 333,
+      "lastPlayedAt": "2021-01-20"
     },
     {
       "title": "Muse Dash",
@@ -4777,7 +5081,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "774171",
-      "playtimeMinutes": 126
+      "playtimeMinutes": 124,
+      "lastPlayedAt": "2024-11-03"
     },
     {
       "title": "Museum of Other Realities",
@@ -4792,7 +5097,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "344790",
-      "playtimeMinutes": 534
+      "playtimeMinutes": 532,
+      "lastPlayedAt": "2018-03-18"
     },
     {
       "title": "Narita Boy",
@@ -4814,7 +5120,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1089350",
-      "playtimeMinutes": 96
+      "playtimeMinutes": 95,
+      "lastPlayedAt": "2022-12-27"
     },
     {
       "title": "NBA 2K24",
@@ -4857,7 +5164,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "385800",
-      "playtimeMinutes": 3036
+      "playtimeMinutes": 3037,
+      "lastPlayedAt": "2023-03-14"
     },
     {
       "title": "NEKOPARA Vol. 1",
@@ -4893,7 +5201,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "788100",
-      "playtimeMinutes": 372
+      "playtimeMinutes": 373,
+      "lastPlayedAt": "2022-01-31"
     },
     {
       "title": "Neon Hardcorps",
@@ -4901,7 +5210,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "454200",
-      "playtimeMinutes": 144
+      "playtimeMinutes": 143,
+      "lastPlayedAt": "2017-04-16"
     },
     {
       "title": "Neon Space",
@@ -4909,7 +5219,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "468490",
-      "playtimeMinutes": 216
+      "playtimeMinutes": 214,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Neon White",
@@ -4932,7 +5243,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "575840",
-      "playtimeMinutes": 528
+      "playtimeMinutes": 528,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Nigate Tale Playtest",
@@ -4954,7 +5266,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "383840",
-      "playtimeMinutes": 372
+      "playtimeMinutes": 372,
+      "lastPlayedAt": "2022-01-31"
     },
     {
       "title": "Nine Sols",
@@ -5012,7 +5325,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "400370",
-      "playtimeMinutes": 204
+      "playtimeMinutes": 204,
+      "lastPlayedAt": "2017-09-13"
     },
     {
       "title": "NORTH",
@@ -5020,7 +5334,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "461890",
-      "playtimeMinutes": 498
+      "playtimeMinutes": 498,
+      "lastPlayedAt": "2018-04-21"
     },
     {
       "title": "Northgard: Definitive Edition",
@@ -5035,7 +5350,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "283290",
-      "playtimeMinutes": 180
+      "playtimeMinutes": 180,
+      "lastPlayedAt": "2021-03-07"
     },
     {
       "title": "Not For Broadcast",
@@ -5043,7 +5359,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1147550",
-      "playtimeMinutes": 324
+      "playtimeMinutes": 326,
+      "lastPlayedAt": "2022-02-04"
     },
     {
       "title": "NUKITASHI 2",
@@ -5079,7 +5396,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "15700",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 192,
+      "lastPlayedAt": "2017-09-21"
     },
     {
       "title": "Odysseus Kosmos and his Robot Quest - Episode 1",
@@ -5094,7 +5412,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "319760",
-      "playtimeMinutes": 198
+      "playtimeMinutes": 198,
+      "lastPlayedAt": "2021-02-27"
     },
     {
       "title": "Operation Breakout®",
@@ -5102,7 +5421,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "546660",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 330,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Orbt XL",
@@ -5110,7 +5430,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "615610",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 212,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Ori and the Will of the Wisps",
@@ -5125,7 +5446,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "633060",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 364,
+      "lastPlayedAt": "2022-02-04"
     },
     {
       "title": "Orwell",
@@ -5133,7 +5455,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "491950",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 272,
+      "lastPlayedAt": "2021-01-20"
     },
     {
       "title": "Outlast 2",
@@ -5141,7 +5464,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "414700",
-      "playtimeMinutes": 174
+      "playtimeMinutes": 176,
+      "lastPlayedAt": "2021-06-29"
     },
     {
       "title": "Outlast",
@@ -5149,7 +5473,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "238320",
-      "playtimeMinutes": 534
+      "playtimeMinutes": 532,
+      "lastPlayedAt": "2021-03-20"
     },
     {
       "title": "Outrage",
@@ -5157,7 +5482,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "457820",
-      "playtimeMinutes": 174
+      "playtimeMinutes": 176,
+      "lastPlayedAt": "2019-02-02"
     },
     {
       "title": "Outward",
@@ -5165,7 +5491,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "794260",
-      "playtimeMinutes": 354
+      "playtimeMinutes": 355,
+      "lastPlayedAt": "2021-02-16"
     },
     {
       "title": "Overcast - Walden and the Werewolf",
@@ -5173,7 +5500,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "293180",
-      "playtimeMinutes": 138
+      "playtimeMinutes": 140,
+      "lastPlayedAt": "2017-04-23"
     },
     {
       "title": "Oxygen Not Included",
@@ -5188,7 +5516,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "3604320",
-      "playtimeMinutes": 180
+      "playtimeMinutes": 179,
+      "lastPlayedAt": "2025-08-01"
     },
     {
       "title": "Paladins - Public Test",
@@ -5210,7 +5539,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1160220",
-      "playtimeMinutes": 468
+      "playtimeMinutes": 465,
+      "lastPlayedAt": "2022-02-04"
     },
     {
       "title": "Parkan 2",
@@ -5218,7 +5548,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "289400",
-      "playtimeMinutes": 282
+      "playtimeMinutes": 284,
+      "lastPlayedAt": "2022-02-04"
     },
     {
       "title": "Parvaneh: Legacy of the Light's Guardians",
@@ -5226,7 +5557,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "353990",
-      "playtimeMinutes": 258
+      "playtimeMinutes": 261,
+      "lastPlayedAt": "2017-09-14"
     },
     {
       "title": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
@@ -5248,7 +5580,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "218620",
-      "playtimeMinutes": 342
+      "playtimeMinutes": 339,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Peaky Blinders: Mastermind",
@@ -5262,7 +5595,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "346290"
+      "externalId": "346290",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2017-04-25"
     },
     {
       "title": "Persona 5 Royal",
@@ -5284,7 +5619,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "354920",
-      "playtimeMinutes": 216
+      "playtimeMinutes": 218,
+      "lastPlayedAt": "2017-09-14"
     },
     {
       "title": "Pesterquest",
@@ -5327,7 +5663,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "556160",
-      "playtimeMinutes": 252
+      "playtimeMinutes": 250,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "PICO PARK:Classic Edition",
@@ -5335,7 +5672,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "461040",
-      "playtimeMinutes": 72
+      "playtimeMinutes": 75,
+      "lastPlayedAt": "2026-07-11"
     },
     {
       "title": "Pixel Car",
@@ -5350,7 +5688,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "344230",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 207,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Pixel Puzzles 2: Space",
@@ -5358,7 +5697,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "355920",
-      "playtimeMinutes": 276
+      "playtimeMinutes": 278,
+      "lastPlayedAt": "2017-09-15"
     },
     {
       "title": "Pixel Puzzles Illustrations & Anime Jigsaw Puzzles",
@@ -5380,7 +5720,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "284950",
-      "playtimeMinutes": 288
+      "playtimeMinutes": 287,
+      "lastPlayedAt": "2017-09-18"
     },
     {
       "title": "Pixel Puzzles: UndeadZ",
@@ -5388,7 +5729,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "285010",
-      "playtimeMinutes": 264
+      "playtimeMinutes": 264,
+      "lastPlayedAt": "2017-09-16"
     },
     {
       "title": "Planet Alcatraz",
@@ -5396,7 +5738,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "289420",
-      "playtimeMinutes": 360
+      "playtimeMinutes": 363,
+      "lastPlayedAt": "2022-02-04"
     },
     {
       "title": "Planet No More",
@@ -5410,7 +5753,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "656140"
+      "externalId": "656140",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Polyball",
@@ -5432,7 +5777,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "444490",
-      "playtimeMinutes": 282
+      "playtimeMinutes": 284,
+      "lastPlayedAt": "2017-12-15"
     },
     {
       "title": "Pony Island",
@@ -5454,7 +5800,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "349730",
-      "playtimeMinutes": 372
+      "playtimeMinutes": 374,
+      "lastPlayedAt": "2021-06-09"
     },
     {
       "title": "Portal 2 Sixense Perceptual Pack",
@@ -5469,7 +5816,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "620",
-      "playtimeMinutes": 972
+      "playtimeMinutes": 975,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Portal",
@@ -5477,7 +5825,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "400",
-      "playtimeMinutes": 888
+      "playtimeMinutes": 891,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "POSTAL 2",
@@ -5485,7 +5834,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "223470",
-      "playtimeMinutes": 234
+      "playtimeMinutes": 232,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "POSTAL Redux",
@@ -5493,7 +5843,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "401680",
-      "playtimeMinutes": 516
+      "playtimeMinutes": 518,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "POSTAL",
@@ -5508,7 +5859,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "292620",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 212,
+      "lastPlayedAt": "2017-09-16"
     },
     {
       "title": "Princess Remedy In A Heap of Trouble",
@@ -5523,7 +5875,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "490220",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 302,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Probably Stolen",
@@ -5545,7 +5898,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "454890",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 223,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Project Zomboid",
@@ -5560,7 +5914,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "115320",
-      "playtimeMinutes": 5058
+      "playtimeMinutes": 5058,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Prototype",
@@ -5568,7 +5923,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "10150",
-      "playtimeMinutes": 4710
+      "playtimeMinutes": 4712,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Psichodelya",
@@ -5576,7 +5932,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "301680",
-      "playtimeMinutes": 228
+      "playtimeMinutes": 227,
+      "lastPlayedAt": "2017-09-16"
     },
     {
       "title": "Psychonauts",
@@ -5584,7 +5941,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "3830",
-      "playtimeMinutes": 288
+      "playtimeMinutes": 288,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "PUBG: BATTLEGROUNDS",
@@ -5592,7 +5950,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "578080",
-      "playtimeMinutes": 42
+      "playtimeMinutes": 41,
+      "lastPlayedAt": "2022-04-15"
     },
     {
       "title": "PulseCharge",
@@ -5600,7 +5959,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "438010",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 222,
+      "lastPlayedAt": "2017-05-02"
     },
     {
       "title": "Punch Club 2: Fast Forward",
@@ -5622,7 +5982,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "576120",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 272,
+      "lastPlayedAt": "2021-01-20"
     },
     {
       "title": "Purgatory",
@@ -5630,7 +5991,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "473470",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 221,
+      "lastPlayedAt": "2017-05-02"
     },
     {
       "title": "Puzzle Galaxies",
@@ -5638,7 +6000,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "463710",
-      "playtimeMinutes": 552
+      "playtimeMinutes": 553,
+      "lastPlayedAt": "2018-04-26"
     },
     {
       "title": "Quiet Bloom",
@@ -5668,7 +6031,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "448630",
-      "playtimeMinutes": 264
+      "playtimeMinutes": 262,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "RACE 07: Andy Priaulx Crowne Plaza Raceway",
@@ -5683,7 +6047,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "292380",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 209,
+      "lastPlayedAt": "2017-09-18"
     },
     {
       "title": "RADical ROACH Remastered",
@@ -5691,7 +6056,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "301750",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 331,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Radical Spectrum: Volume 1",
@@ -5699,7 +6065,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "486150",
-      "playtimeMinutes": 264
+      "playtimeMinutes": 262,
+      "lastPlayedAt": "2017-05-02"
     },
     {
       "title": "Radical Spectrum: Volume 2",
@@ -5728,7 +6095,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "559210",
-      "playtimeMinutes": 528
+      "playtimeMinutes": 530,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Rampage Ragdoll",
@@ -5750,7 +6118,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "4019420",
-      "playtimeMinutes": 72
+      "playtimeMinutes": 75,
+      "lastPlayedAt": "2025-10-17"
     },
     {
       "title": "Red Death",
@@ -5758,7 +6127,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "591560",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 191,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Red Wings",
@@ -5780,7 +6150,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "228300",
-      "playtimeMinutes": 144
+      "playtimeMinutes": 146,
+      "lastPlayedAt": "2018-07-25"
     },
     {
       "title": "Remnant II",
@@ -5790,19 +6161,22 @@
       "externalId": "1282100"
     },
     {
-      "title": "Remothered: Broken Porcelain",
+      "title": "Remothered: Broken Porcelain ",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1142390",
-      "playtimeMinutes": 306
+      "playtimeMinutes": 307,
+      "lastPlayedAt": "2021-06-09"
     },
     {
       "title": "Renegade Grounds: Episode 1",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "661670"
+      "externalId": "661670",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Reset 1-1",
@@ -5810,7 +6184,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "491650",
-      "playtimeMinutes": 264
+      "playtimeMinutes": 266,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Resident Evil 3",
@@ -5846,7 +6221,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "339470",
-      "playtimeMinutes": 558
+      "playtimeMinutes": 556,
+      "lastPlayedAt": "2018-04-26"
     },
     {
       "title": "Revenge on gold diggers",
@@ -5867,7 +6243,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "60"
+      "externalId": "60",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2017-04-23"
     },
     {
       "title": "Riddle Joker",
@@ -5882,7 +6260,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "755790",
-      "playtimeMinutes": 60
+      "playtimeMinutes": 58,
+      "lastPlayedAt": "2022-03-28"
     },
     {
       "title": "Rise of the Tomb Raider",
@@ -5897,7 +6276,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "35450",
-      "playtimeMinutes": 288
+      "playtimeMinutes": 290,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Robowars",
@@ -5905,7 +6285,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "285090",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 208,
+      "lastPlayedAt": "2017-09-16"
     },
     {
       "title": "Rock of Ages 3: Make & Break",
@@ -5913,7 +6294,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1101360",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 240,
+      "lastPlayedAt": "2021-06-26"
     },
     {
       "title": "Röki",
@@ -5921,7 +6303,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1067540",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 364,
+      "lastPlayedAt": "2022-02-01"
     },
     {
       "title": "Rollerdrome",
@@ -5964,7 +6347,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "363890",
-      "playtimeMinutes": 306
+      "playtimeMinutes": 308,
+      "lastPlayedAt": "2017-09-20"
     },
     {
       "title": "RPG Maker VX Ace",
@@ -5986,7 +6370,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "527770",
-      "playtimeMinutes": 522
+      "playtimeMinutes": 520,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "RUSSIAPHOBIA",
@@ -5994,7 +6379,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1184160",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 303,
+      "lastPlayedAt": "2022-02-04"
     },
     {
       "title": "Rusty Lake Hotel",
@@ -6009,7 +6395,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "302510",
-      "playtimeMinutes": 348
+      "playtimeMinutes": 349,
+      "lastPlayedAt": "2021-07-20"
     },
     {
       "title": "Sacred 2: Fallen Angel (EU)",
@@ -6031,7 +6418,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "55230",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 193,
+      "lastPlayedAt": "2019-05-25"
     },
     {
       "title": "Sakura Agent",
@@ -6039,7 +6427,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "575510",
-      "playtimeMinutes": 246
+      "playtimeMinutes": 248,
+      "lastPlayedAt": "2021-07-26"
     },
     {
       "title": "Sakura Gamer",
@@ -6047,7 +6436,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "685680",
-      "playtimeMinutes": 282
+      "playtimeMinutes": 282,
+      "lastPlayedAt": "2021-07-27"
     },
     {
       "title": "Sakura Sadist",
@@ -6055,7 +6445,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "813700",
-      "playtimeMinutes": 306
+      "playtimeMinutes": 305,
+      "lastPlayedAt": "2021-07-27"
     },
     {
       "title": "Sakura Shrine Girls",
@@ -6063,7 +6454,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "517000",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 223,
+      "lastPlayedAt": "2021-07-26"
     },
     {
       "title": "Sakura Space",
@@ -6071,7 +6463,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "521500",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 193,
+      "lastPlayedAt": "2021-07-26"
     },
     {
       "title": "SAMOLIOTIK",
@@ -6079,7 +6472,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "449680",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 210,
+      "lastPlayedAt": "2017-04-27"
     },
     {
       "title": "Sanctum 2",
@@ -6087,7 +6481,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "210770",
-      "playtimeMinutes": 288
+      "playtimeMinutes": 285,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Satellite Reign",
@@ -6095,7 +6490,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "268870",
-      "playtimeMinutes": 762
+      "playtimeMinutes": 764,
+      "lastPlayedAt": "2018-04-26"
     },
     {
       "title": "Satisfactory",
@@ -6160,7 +6556,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "287140",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 210,
+      "lastPlayedAt": "2017-09-16"
     },
     {
       "title": "Senren＊Banka",
@@ -6174,7 +6571,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "272060"
+      "externalId": "272060",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2017-04-24"
     },
     {
       "title": "Serial Cleaner",
@@ -6182,7 +6581,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "522210",
-      "playtimeMinutes": 456
+      "playtimeMinutes": 454,
+      "lastPlayedAt": "2021-01-20"
     },
     {
       "title": "Shadow of the Tomb Raider",
@@ -6197,7 +6597,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "233130",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 238,
+      "lastPlayedAt": "2018-05-25"
     },
     {
       "title": "Shadowrun Returns",
@@ -6205,7 +6606,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "234650",
-      "playtimeMinutes": 156
+      "playtimeMinutes": 155,
+      "lastPlayedAt": "2018-06-23"
     },
     {
       "title": "Shadows 2: Perfidia",
@@ -6213,7 +6615,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "606330",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 221,
+      "lastPlayedAt": "2018-02-09"
     },
     {
       "title": "Shadows: Price For Our Sins",
@@ -6256,7 +6659,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "285050",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 332,
+      "lastPlayedAt": "2017-09-16"
     },
     {
       "title": "Sid Meier's Civilization III: Complete",
@@ -6271,7 +6675,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "8930",
-      "playtimeMinutes": 288
+      "playtimeMinutes": 287,
+      "lastPlayedAt": "2021-10-29"
     },
     {
       "title": "Sid Meier's Civilization VI",
@@ -6286,7 +6691,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "364210",
-      "playtimeMinutes": 1092
+      "playtimeMinutes": 1094,
+      "lastPlayedAt": "2022-02-01"
     },
     {
       "title": "Simple Story - Alex",
@@ -6315,7 +6721,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "204880",
-      "playtimeMinutes": 426
+      "playtimeMinutes": 424,
+      "lastPlayedAt": "2021-01-21"
     },
     {
       "title": "Skate Story Demo",
@@ -6323,7 +6730,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "2312660",
-      "playtimeMinutes": 120
+      "playtimeMinutes": 119,
+      "lastPlayedAt": "2025-10-17"
     },
     {
       "title": "Skillshot City",
@@ -6331,7 +6739,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "308600",
-      "playtimeMinutes": 318
+      "playtimeMinutes": 316,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "Skully",
@@ -6346,7 +6755,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "513620",
-      "playtimeMinutes": 546
+      "playtimeMinutes": 548,
+      "lastPlayedAt": "2018-04-26"
     },
     {
       "title": "Slay the Princess — The Pristine Cut",
@@ -6361,7 +6771,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "307690",
-      "playtimeMinutes": 420
+      "playtimeMinutes": 423,
+      "lastPlayedAt": "2020-07-08"
     },
     {
       "title": "Slingshot people",
@@ -6369,7 +6780,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "542340",
-      "playtimeMinutes": 42
+      "playtimeMinutes": 44,
+      "lastPlayedAt": "2017-05-23"
     },
     {
       "title": "SLUDGE LIFE",
@@ -6412,7 +6824,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "544330",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 272,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "Snares of Ruin",
@@ -6427,7 +6840,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "388050",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 328,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Sniper Elite 4",
@@ -6449,7 +6863,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "244930",
-      "playtimeMinutes": 120
+      "playtimeMinutes": 122,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "SNOWFLAKE TATTOO",
@@ -6457,7 +6872,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "355430",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 209,
+      "lastPlayedAt": "2017-09-16"
     },
     {
       "title": "So Many Cubes",
@@ -6465,7 +6881,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "513590",
-      "playtimeMinutes": 276
+      "playtimeMinutes": 274,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Sonic CD",
@@ -6508,7 +6925,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "547960",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 211,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Space Legends: At the Edge of the Universe",
@@ -6523,7 +6941,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "50300",
-      "playtimeMinutes": 180
+      "playtimeMinutes": 183,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Spelunky",
@@ -6531,7 +6950,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "239350",
-      "playtimeMinutes": 666
+      "playtimeMinutes": 666,
+      "lastPlayedAt": "2024-07-25"
     },
     {
       "title": "Spin Rush",
@@ -6539,14 +6959,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "528660",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 212,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Spinning Around",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "749670"
+      "externalId": "749670",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Star Wolves",
@@ -6560,7 +6983,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "367540"
+      "externalId": "367540",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2017-07-28"
     },
     {
       "title": "Starbound",
@@ -6568,7 +6993,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "211820",
-      "playtimeMinutes": 558
+      "playtimeMinutes": 561,
+      "lastPlayedAt": "2017-09-08"
     },
     {
       "title": "Starlit Archive: Idle Collector",
@@ -6583,7 +7009,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "236150",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 238,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Starsand Island",
@@ -6598,7 +7025,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "576130",
-      "playtimeMinutes": 252
+      "playtimeMinutes": 254,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "State of Anarchy",
@@ -6606,7 +7034,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "463210",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 192,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "State of Decay 2",
@@ -6621,7 +7050,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "341160",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 300,
+      "lastPlayedAt": "2017-09-17"
     },
     {
       "title": "SteamWorld Dig",
@@ -6656,7 +7086,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "761130"
+      "externalId": "761130",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Stellaris",
@@ -6671,14 +7103,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "674940",
-      "playtimeMinutes": 672
+      "playtimeMinutes": 673,
+      "lastPlayedAt": "2022-10-06"
     },
     {
       "title": "Stickman Destruction 2",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "761660"
+      "externalId": "761660",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Stickman Jetpack",
@@ -6686,7 +7121,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "764490",
-      "playtimeMinutes": 36
+      "playtimeMinutes": 38,
+      "lastPlayedAt": "2019-05-25"
     },
     {
       "title": "Stories: The Path of Destinies",
@@ -6694,7 +7130,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "439190",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 194,
+      "lastPlayedAt": "2018-06-10"
     },
     {
       "title": "Strange Brigade",
@@ -6709,7 +7146,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "496640",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 332,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "Street Fighter™ 6",
@@ -6724,7 +7162,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "512900",
-      "playtimeMinutes": 762
+      "playtimeMinutes": 764,
+      "lastPlayedAt": "2020-08-26"
     },
     {
       "title": "Subnautica: Below Zero",
@@ -6746,7 +7185,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "733070",
-      "playtimeMinutes": 276
+      "playtimeMinutes": 277,
+      "lastPlayedAt": "2022-02-04"
     },
     {
       "title": "SUPER PEOPLE",
@@ -6768,7 +7208,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "464920",
-      "playtimeMinutes": 390
+      "playtimeMinutes": 387,
+      "lastPlayedAt": "2021-07-19"
     },
     {
       "title": "Sven Co-op",
@@ -6776,7 +7217,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "225840",
-      "playtimeMinutes": 60
+      "playtimeMinutes": 59,
+      "lastPlayedAt": "2023-05-08"
     },
     {
       "title": "Swag and Sorcery",
@@ -6784,7 +7226,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "929010",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 303,
+      "lastPlayedAt": "2022-01-31"
     },
     {
       "title": "SweatShop",
@@ -6792,7 +7235,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "496680",
-      "playtimeMinutes": 516
+      "playtimeMinutes": 516,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "SWINE HD Remaster",
@@ -6842,7 +7286,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "603190",
-      "playtimeMinutes": 162
+      "playtimeMinutes": 160,
+      "lastPlayedAt": "2017-06-04"
     },
     {
       "title": "Tap Heroes",
@@ -6850,7 +7295,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "371570",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 209,
+      "lastPlayedAt": "2017-09-17"
     },
     {
       "title": "Team Fortress 2",
@@ -6858,14 +7304,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "440",
-      "playtimeMinutes": 42
+      "playtimeMinutes": 42,
+      "lastPlayedAt": "2017-09-02"
     },
     {
       "title": "Team Fortress Classic",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "20"
+      "externalId": "20",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2017-09-02"
     },
     {
       "title": "Tell Me Why",
@@ -6880,7 +7329,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "449760",
-      "playtimeMinutes": 204
+      "playtimeMinutes": 202,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Terraria",
@@ -6902,7 +7352,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "354860",
-      "playtimeMinutes": 378
+      "playtimeMinutes": 379,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "The Archotek Project",
@@ -6924,7 +7375,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "250900",
-      "playtimeMinutes": 186
+      "playtimeMinutes": 189,
+      "lastPlayedAt": "2026-08-04"
     },
     {
       "title": "The Bureau: XCOM Declassified",
@@ -6932,14 +7384,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "65930",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 328,
+      "lastPlayedAt": "2017-12-16"
     },
     {
       "title": "The Crew 2",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "646910"
+      "externalId": "646910",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2019-04-27"
     },
     {
       "title": "The Culling Of The Cows",
@@ -6947,7 +7402,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "297020",
-      "playtimeMinutes": 312
+      "playtimeMinutes": 310,
+      "lastPlayedAt": "2017-09-17"
     },
     {
       "title": "The Dark Stone from Mebara",
@@ -6955,14 +7411,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "346950",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 212,
+      "lastPlayedAt": "2017-12-10"
     },
     {
       "title": "The Darkness II",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "67370"
+      "externalId": "67370",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-03-18"
     },
     {
       "title": "The Deed",
@@ -6977,7 +7436,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "400240",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 210,
+      "lastPlayedAt": "2017-06-09"
     },
     {
       "title": "The Descendant",
@@ -6985,7 +7445,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "351940",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 212,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "The Dream Machine",
@@ -7000,7 +7461,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "412290",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 268,
+      "lastPlayedAt": "2018-03-03"
     },
     {
       "title": "The Elder Scrolls Online",
@@ -7015,7 +7477,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "489830",
-      "playtimeMinutes": 2382
+      "playtimeMinutes": 2381,
+      "lastPlayedAt": "2023-07-07"
     },
     {
       "title": "The Emptiness Deluxe Edition",
@@ -7037,7 +7500,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "268050",
-      "playtimeMinutes": 348
+      "playtimeMinutes": 349,
+      "lastPlayedAt": "2021-02-16"
     },
     {
       "title": "THE FINALS PLAYTEST",
@@ -7052,7 +7516,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "2073850",
-      "playtimeMinutes": 150
+      "playtimeMinutes": 149,
+      "lastPlayedAt": "2023-12-20"
     },
     {
       "title": "The First Berserker: Khazan",
@@ -7067,7 +7532,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "318600",
-      "playtimeMinutes": 120
+      "playtimeMinutes": 120,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "The Forest",
@@ -7075,7 +7541,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "242760",
-      "playtimeMinutes": 840
+      "playtimeMinutes": 838,
+      "lastPlayedAt": "2021-04-04"
     },
     {
       "title": "The God's Chain",
@@ -7083,7 +7550,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "504490",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 210,
+      "lastPlayedAt": "2017-04-18"
     },
     {
       "title": "The Hungry Lamb: Traveling in the Late Ming Dynasty",
@@ -7098,7 +7566,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "397460",
-      "playtimeMinutes": 150
+      "playtimeMinutes": 150,
+      "lastPlayedAt": "2024-12-30"
     },
     {
       "title": "The King is Watching",
@@ -7113,7 +7582,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "522570",
-      "playtimeMinutes": 150
+      "playtimeMinutes": 150,
+      "lastPlayedAt": "2017-09-02"
     },
     {
       "title": "The Last of Us™ Part I",
@@ -7135,7 +7605,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "360890",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 222,
+      "lastPlayedAt": "2017-05-02"
     },
     {
       "title": "The Outer Worlds: Spacer's Choice Edition",
@@ -7157,7 +7628,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "265590",
-      "playtimeMinutes": 516
+      "playtimeMinutes": 516,
+      "lastPlayedAt": "2018-04-25"
     },
     {
       "title": "The Scroll of Taiwu : Beyond The Dome",
@@ -7172,7 +7644,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "562240",
-      "playtimeMinutes": 156
+      "playtimeMinutes": 155,
+      "lastPlayedAt": "2017-04-18"
     },
     {
       "title": "The Surge 2",
@@ -7180,7 +7653,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "644830",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 273,
+      "lastPlayedAt": "2022-01-30"
     },
     {
       "title": "The Surge",
@@ -7188,7 +7662,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "378540",
-      "playtimeMinutes": 336
+      "playtimeMinutes": 338,
+      "lastPlayedAt": "2022-02-16"
     },
     {
       "title": "The Tiny Bang Story",
@@ -7196,7 +7671,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "96000",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 272,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "The Town of Light",
@@ -7204,7 +7680,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "433100",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 194,
+      "lastPlayedAt": "2021-07-26"
     },
     {
       "title": "The Uncertain: Last Quiet Day",
@@ -7226,14 +7703,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "207610",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 213,
+      "lastPlayedAt": "2021-02-28"
     },
     {
       "title": "The Warrior Of Treasures",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "768060"
+      "externalId": "768060",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2021-02-28"
     },
     {
       "title": "The Wild Eight",
@@ -7241,7 +7721,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "526160",
-      "playtimeMinutes": 330
+      "playtimeMinutes": 333,
+      "lastPlayedAt": "2021-02-16"
     },
     {
       "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
@@ -7284,7 +7765,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "390570",
-      "playtimeMinutes": 258
+      "playtimeMinutes": 261,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Ticket to Ride: First Journey",
@@ -7294,7 +7776,7 @@
       "externalId": "600430"
     },
     {
-      "title": "Time Lock VR 1",
+      "title": "Time Lock VR 1 ",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
@@ -7355,7 +7837,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "460930",
-      "playtimeMinutes": 2040
+      "playtimeMinutes": 2038,
+      "lastPlayedAt": "2019-05-03"
     },
     {
       "title": "Tom Clancy's Rainbow Six Siege",
@@ -7363,14 +7846,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "359550",
-      "playtimeMinutes": 228
+      "playtimeMinutes": 230,
+      "lastPlayedAt": "2017-08-26"
     },
     {
       "title": "Tomb Raider",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "203160"
+      "externalId": "203160",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-02-09"
     },
     {
       "title": "Total Extreme Wrestling 2010",
@@ -7413,7 +7899,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "823130",
-      "playtimeMinutes": 6
+      "playtimeMinutes": 3,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Touhou Dystopian",
@@ -7448,7 +7935,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "749990"
+      "externalId": "749990",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Trine 4: The Nightmare Prince",
@@ -7456,7 +7945,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "690640",
-      "playtimeMinutes": 300
+      "playtimeMinutes": 302,
+      "lastPlayedAt": "2021-02-16"
     },
     {
       "title": "True Bliss",
@@ -7471,7 +7961,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "521340",
-      "playtimeMinutes": 30
+      "playtimeMinutes": 32,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Truffle Saga",
@@ -7493,7 +7984,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "513780",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 211,
+      "lastPlayedAt": "2017-09-17"
     },
     {
       "title": "Twisted Lands Trilogy Collector's Edition",
@@ -7508,7 +8000,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "371330",
-      "playtimeMinutes": 180
+      "playtimeMinutes": 178,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Ultimate Epic Battle Simulator",
@@ -7523,7 +8016,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1035510",
-      "playtimeMinutes": 48
+      "playtimeMinutes": 47,
+      "lastPlayedAt": "2021-02-27"
     },
     {
       "title": "UNCHARTED™: Legacy of Thieves Collection",
@@ -7538,7 +8032,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "391540",
-      "playtimeMinutes": 996
+      "playtimeMinutes": 993,
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Unforgiving Trials: The Darkest Crusade",
@@ -7546,7 +8041,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "489220",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 272,
+      "lastPlayedAt": "2017-05-25"
     },
     {
       "title": "Unforgiving Trials: The Space Crusade",
@@ -7554,7 +8050,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "535760",
-      "playtimeMinutes": 156
+      "playtimeMinutes": 158,
+      "lastPlayedAt": "2017-04-16"
     },
     {
       "title": "UNLOVED",
@@ -7576,7 +8073,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "304930",
-      "playtimeMinutes": 4062
+      "playtimeMinutes": 4059,
+      "lastPlayedAt": "2024-08-05"
     },
     {
       "title": "Uriel's Chasm 2: את",
@@ -7584,7 +8082,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "414580",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 210,
+      "lastPlayedAt": "2017-09-17"
     },
     {
       "title": "Uriel's Chasm",
@@ -7592,7 +8091,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "292630",
-      "playtimeMinutes": 210
+      "playtimeMinutes": 211,
+      "lastPlayedAt": "2017-09-17"
     },
     {
       "title": "V Rising",
@@ -7614,7 +8114,15 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "790820",
-      "playtimeMinutes": 426
+      "playtimeMinutes": 428,
+      "lastPlayedAt": "2021-02-17"
+    },
+    {
+      "title": "Vampire Party",
+      "platform": "steam",
+      "account": "Steam-CN",
+      "ownership": "owned",
+      "externalId": "5711280"
     },
     {
       "title": "Vaultbreakers",
@@ -7628,14 +8136,18 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "652550"
+      "externalId": "652550",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Viking's drakkars",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "825610"
+      "externalId": "825610",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Vindictive Drive",
@@ -7643,7 +8155,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "507400",
-      "playtimeMinutes": 492
+      "playtimeMinutes": 491,
+      "lastPlayedAt": "2018-04-21"
     },
     {
       "title": "Viscera Cleanup Detail: Shadow Warrior",
@@ -7651,7 +8164,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "255520",
-      "playtimeMinutes": 6
+      "playtimeMinutes": 3,
+      "lastPlayedAt": "2017-08-07"
     },
     {
       "title": "VITATIO 2",
@@ -7659,7 +8173,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "586380",
-      "playtimeMinutes": 228
+      "playtimeMinutes": 226,
+      "lastPlayedAt": "2017-06-24"
     },
     {
       "title": "Volcano Princess",
@@ -7675,7 +8190,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "438100",
-      "playtimeMinutes": 3828
+      "playtimeMinutes": 3830,
+      "lastPlayedAt": "2023-03-14"
     },
     {
       "title": "VTube Studio",
@@ -7683,7 +8199,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1325860",
-      "playtimeMinutes": 18
+      "playtimeMinutes": 21,
+      "lastPlayedAt": "2025-02-09"
     },
     {
       "title": "Wallpaper Engine",
@@ -7691,7 +8208,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "431960",
-      "playtimeMinutes": 3834
+      "playtimeMinutes": 3835,
+      "lastPlayedAt": "2022-06-18"
     },
     {
       "title": "Warface: Clutch",
@@ -7699,7 +8217,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "291480",
-      "playtimeMinutes": 18
+      "playtimeMinutes": 17,
+      "lastPlayedAt": "2017-08-07"
     },
     {
       "title": "Warframe",
@@ -7707,7 +8226,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "230410",
-      "playtimeMinutes": 6090
+      "playtimeMinutes": 6090,
+      "lastPlayedAt": "2022-04-18"
     },
     {
       "title": "Warfront Defenders",
@@ -7715,7 +8235,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "412210",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 242,
+      "lastPlayedAt": "2021-01-18"
     },
     {
       "title": "Warhammer 40,000: Dawn of War II - Anniversary Edition",
@@ -7758,7 +8279,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "55150",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 368,
+      "lastPlayedAt": "2021-01-19"
     },
     {
       "title": "Warhammer 40,000: Space Marine 2 - Public Test Server",
@@ -7788,14 +8310,17 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "235540",
-      "playtimeMinutes": 366
+      "playtimeMinutes": 364,
+      "lastPlayedAt": "2022-01-30"
     },
     {
       "title": "Warhammer: Vermintide 2",
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "552500"
+      "externalId": "552500",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2019-03-09"
     },
     {
       "title": "Watch_Dogs 2",
@@ -7803,7 +8328,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "447040",
-      "playtimeMinutes": 9594
+      "playtimeMinutes": 9596,
+      "lastPlayedAt": "2025-02-16"
     },
     {
       "title": "Watch_Dogs",
@@ -7811,7 +8337,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "243470",
-      "playtimeMinutes": 4770
+      "playtimeMinutes": 4768,
+      "lastPlayedAt": "2023-04-23"
     },
     {
       "title": "We Are The Dwarves",
@@ -7819,7 +8346,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "395570",
-      "playtimeMinutes": 306
+      "playtimeMinutes": 304,
+      "lastPlayedAt": "2022-01-30"
     },
     {
       "title": "Weird Park Trilogy",
@@ -7834,7 +8362,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1342620",
-      "playtimeMinutes": 192
+      "playtimeMinutes": 192,
+      "lastPlayedAt": "2021-03-13"
     },
     {
       "title": "West of Dead",
@@ -7849,7 +8378,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "431940",
-      "playtimeMinutes": 186
+      "playtimeMinutes": 187,
+      "lastPlayedAt": "2021-03-27"
     },
     {
       "title": "Will Glow the Wisp",
@@ -7891,7 +8421,8 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "344800"
+      "externalId": "344800",
+      "lastPlayedAt": "2021-02-18"
     },
     {
       "title": "World of Warships",
@@ -7899,7 +8430,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "552990",
-      "playtimeMinutes": 240
+      "playtimeMinutes": 243,
+      "lastPlayedAt": "2022-01-31"
     },
     {
       "title": "World War Z",
@@ -7942,7 +8474,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "268500",
-      "playtimeMinutes": 552
+      "playtimeMinutes": 553,
+      "lastPlayedAt": "2022-03-14"
     },
     {
       "title": "XCOM: Chimera Squad",
@@ -7957,7 +8490,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "1088710",
-      "playtimeMinutes": 738
+      "playtimeMinutes": 739,
+      "lastPlayedAt": "2023-07-22"
     },
     {
       "title": "Yakuza 4 Remastered",
@@ -7980,7 +8514,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "270550",
-      "playtimeMinutes": 444
+      "playtimeMinutes": 446,
+      "lastPlayedAt": "2018-06-11"
     },
     {
       "title": "Yog-Sothoth's Yard",
@@ -7995,7 +8530,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "847890",
-      "playtimeMinutes": 150
+      "playtimeMinutes": 149,
+      "lastPlayedAt": "2018-08-20"
     },
     {
       "title": "Z Steel Soldiers",
@@ -8003,7 +8539,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "275510",
-      "playtimeMinutes": 270
+      "playtimeMinutes": 273,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Zombie Army Trilogy",
@@ -8011,7 +8548,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "301640",
-      "playtimeMinutes": 222
+      "playtimeMinutes": 222,
+      "lastPlayedAt": "2019-05-25"
     },
     {
       "title": "Zombie Driver HD",
@@ -8025,7 +8563,9 @@
       "platform": "steam",
       "account": "Steam-CN",
       "ownership": "owned",
-      "externalId": "739410"
+      "externalId": "739410",
+      "playtimeMinutes": 1,
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Zup! 3",
@@ -8033,7 +8573,8 @@
       "account": "Steam-CN",
       "ownership": "owned",
       "externalId": "575640",
-      "playtimeMinutes": 228
+      "playtimeMinutes": 226,
+      "lastPlayedAt": "2017-05-16"
     },
     {
       "title": "觅长生",
