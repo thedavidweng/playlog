@@ -123,17 +123,52 @@ export async function syncSteamFamily(dataDir: string): Promise<void> {
 }
 
 export async function authSteamFamily(): Promise<void> {
-  const session = new LoginSession(EAuthTokenPlatformType.MobileApp)
-  const start = await session.startWithQR()
-  console.log('Open this URL in Steam Mobile or convert to QR to approve login:')
-  console.log(start.qrChallengeUrl)
-  await new Promise<void>((resolve, reject) => {
-    session.on('authenticated', () => {
-      console.log('\nSave this value into BWS project Games as STEAM_FAMILY_REFRESH_TOKEN:')
-      console.log(session.refreshToken)
-      resolve()
+  const readline = await import('node:readline/promises')
+  const rl = readline.createInterface({ input: process.stdin, output: process.stdout })
+  try {
+    const accountName = (await rl.question('Steam account name: ')).trim()
+    const password = (await rl.question('Steam password: ')).trim()
+    const steamGuardCode = (
+      await rl.question('Steam Guard 5-char code (from 2FAS / steamguard-cli): ')
+    )
+      .trim()
+      .toUpperCase()
+    if (!accountName || !password) {
+      throw new Error('Steam account name and password are required')
+    }
+
+    const session = new LoginSession(EAuthTokenPlatformType.MobileApp)
+    const start = await session.startWithCredentials({
+      accountName,
+      password,
+      steamGuardCode: steamGuardCode || undefined,
     })
-    session.on('error', reject)
-    session.on('timeout', () => reject(new Error('QR login timed out')))
-  })
+
+    if (start.actionRequired) {
+      const code = (await rl.question('Enter Steam Guard code: ')).trim().toUpperCase()
+      await session.submitSteamGuardCode(code)
+    }
+
+    await new Promise<void>((resolve, reject) => {
+      session.on('authenticated', () => {
+        resolve()
+      })
+      session.on('error', reject)
+      session.on('timeout', () => reject(new Error('Steam login timed out')))
+    })
+
+    if (!session.refreshToken) {
+      throw new Error('Authenticated but no refreshToken returned')
+    }
+
+    const persisted = await persistBwsSecret('STEAM_FAMILY_REFRESH_TOKEN', session.refreshToken)
+    if (persisted) {
+      console.log('Saved STEAM_FAMILY_REFRESH_TOKEN via configured secret store.')
+    } else {
+      console.log('\nSave this value as STEAM_FAMILY_REFRESH_TOKEN (BWS + GitHub Secrets):')
+      console.log(session.refreshToken)
+    }
+  } finally {
+    rl.close()
+  }
 }
