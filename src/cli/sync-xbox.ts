@@ -23,7 +23,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
   }
   const account = process.env.XBOX_ACCOUNT_LABEL || 'David-Main'
 
-  const res = await fetch('https://xbl.io/api/v2/player/titleHistory', {
+  const res = await fetch('https://api.xbl.io/v2/player/titleHistory', {
     headers: {
       'X-Authorization': apiKey,
       Accept: 'application/json',
