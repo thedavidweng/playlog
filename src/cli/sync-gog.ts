@@ -136,6 +136,11 @@ export async function authGog(code?: string): Promise<void> {
     throw new Error(`GOG code exchange failed: ${res.status}`)
   }
   const tokens = (await res.json()) as GogTokenResponse
-  console.log('Save this value into BWS project Games as GOG_REFRESH_TOKEN:')
-  console.log(tokens.refresh_token)
+  const persisted = await persistBwsSecret('GOG_REFRESH_TOKEN', tokens.refresh_token)
+  if (persisted) {
+    console.log('Saved GOG_REFRESH_TOKEN via configured secret store(s).')
+  } else {
+    console.log('Save this value into BWS project Games as GOG_REFRESH_TOKEN:')
+    console.log(tokens.refresh_token)
+  }
 }
