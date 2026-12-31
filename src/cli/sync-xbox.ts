@@ -7,6 +7,7 @@ import type { SourceCopy, SourceSnapshot } from '../types'
 interface OpenXblTitle {
   titleId?: string
   name?: string
+  type?: string
   titleHistory?: {
     lastTimePlayed?: string
   }
@@ -14,6 +15,9 @@ interface OpenXblTitle {
 
 interface OpenXblResponse {
   titles?: OpenXblTitle[]
+  content?: {
+    titles?: OpenXblTitle[]
+  }
 }
 
 export async function syncXbox(dataDir: string): Promise<void> {
@@ -27,6 +31,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
     headers: {
       'X-Authorization': apiKey,
       Accept: 'application/json',
+      'Accept-Language': 'en-US',
     },
   })
   if (!res.ok) {
@@ -34,6 +39,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
   }
 
   const data = (await res.json()) as OpenXblResponse
+  const titles = data.content?.titles ?? data.titles ?? []
   const outPath = join(dataDir, 'sources/xbox.json')
 
   const existing: SourceCopy[] = (await Bun.file(outPath).exists())
@@ -46,8 +52,8 @@ export async function syncXbox(dataDir: string): Promise<void> {
   }
 
   let updated = 0
-  for (const title of data.titles ?? []) {
-    if (!title.name) continue
+  for (const title of titles) {
+    if (!title.name || (title.type && title.type !== 'Game')) continue
     const lastPlayedAt = title.titleHistory?.lastTimePlayed?.slice(0, 10)
     const norm = normalizeKey(title.name)
     const prev = byNorm.get(norm)
