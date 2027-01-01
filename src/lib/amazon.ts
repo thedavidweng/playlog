@@ -6,12 +6,15 @@ export interface NileBundle {
   files: Record<string, string>
 }
 
-interface NileLogin {
+export interface NileLogin {
   tokens: { bearer: { refresh_token: string } }
 }
 
 // nile encrypts its login with AES-256-CBC under sha256(user id), and the IV with AES-ECB.
-function readNileLogin({ files }: NileBundle): NileLogin {
+// A first login may still be nile's plain user.json.
+export function readNileLogin(stored: NileBundle | NileLogin): NileLogin {
+  if ('tokens' in stored) return stored
+  const { files } = stored
   const file = (match: (name: string) => boolean) => {
     const name = Object.keys(files).find(match)
     if (!name) throw new Error('AMAZON_NILE_USER_JSON is missing a nile login file')
@@ -30,12 +33,12 @@ function readNileLogin({ files }: NileBundle): NileLogin {
 }
 
 /** The refresh token does not rotate, so nile's own login stays valid. */
-export async function fetchAmazonAccessToken(bundle: NileBundle): Promise<string> {
+export async function fetchAmazonAccessToken(stored: NileBundle | NileLogin): Promise<string> {
   const res = await fetch('https://api.amazon.com/auth/token', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      source_token: readNileLogin(bundle).tokens.bearer.refresh_token,
+      source_token: readNileLogin(stored).tokens.bearer.refresh_token,
       source_token_type: 'refresh_token',
       requested_token_type: 'access_token',
       app_name: 'AGSLauncher for Windows',

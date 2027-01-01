@@ -1,7 +1,7 @@
 import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
-import { fetchAmazonAccessToken, type NileBundle } from '../lib/amazon'
+import { fetchAmazonAccessToken, type NileBundle, type NileLogin } from '../lib/amazon'
 import { cleanTitle, normalizeKey } from '../lib/slug'
 import { readSnapshot } from '../lib/snapshot'
 import type { SourceCopy, SourceSnapshot } from '../types'
@@ -182,7 +182,7 @@ export async function syncLuna(dataDir: string): Promise<void> {
 
   const login = process.env.AMAZON_NILE_USER_JSON
   const plays = login
-    ? await fetchPlays(await fetchAmazonAccessToken(JSON.parse(login) as NileBundle))
+    ? await fetchPlays(await fetchAmazonAccessToken(JSON.parse(login) as NileBundle | NileLogin))
     : []
   for (const [norm, date] of datePlays(plays, new Date())) {
     const copy = byNorm.get(norm)
