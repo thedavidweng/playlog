@@ -69,20 +69,20 @@
       "lastPlayedAt": "2023-12-19"
     },
     {
-      "title": "Dead Space 2",
-      "platform": "ea",
-      "account": "TheMarcusPierce",
-      "ownership": "owned",
-      "externalId": "OFB-EAST:55619",
-      "acquiredAt": "2022-05-12"
-    },
-    {
       "title": "Dead Space",
       "platform": "ea",
       "account": "TheMarcusPierce",
       "ownership": "free_claim",
       "externalId": "OFB-EAST:109547519",
       "acquiredAt": "2018-02-14"
+    },
+    {
+      "title": "Dead Space 2",
+      "platform": "ea",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "OFB-EAST:55619",
+      "acquiredAt": "2022-05-12"
     },
     {
       "title": "Dragon Age: Inquisition",

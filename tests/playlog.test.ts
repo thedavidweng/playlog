@@ -21,6 +21,7 @@ import {
   stripEdition,
   toSlug,
 } from '../src/lib/slug'
+import { readItems, writeItems } from '../src/lib/snapshot'
 import { parseIsoDurationSeconds } from '../src/lib/time'
 import { validateDataDir } from '../src/lib/validate'
 import { toTimeToBeat } from '../src/metadata/completion-times'
@@ -679,4 +680,18 @@ describe('playlog.yaml', () => {
     expect(order).toEqual(['alone', 'first', 'second'])
     expect(failed).toEqual(['first'])
   })
+})
+
+test('a snapshot lists a game before its sequels and editions', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'playlog-order-'))
+  const copy = { platform: 'steam', account: 'A', ownership: 'owned' } as const
+  try {
+    await writeItems(dir, 'steam', [
+      { ...copy, title: 'Hades II', externalId: '2' },
+      { ...copy, title: 'Hades', externalId: '1' },
+    ])
+    expect((await readItems(dir, 'steam')).map((i) => i.title)).toEqual(['Hades', 'Hades II'])
+  } finally {
+    await rm(dir, { recursive: true, force: true })
+  }
 })

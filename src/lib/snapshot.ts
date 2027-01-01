@@ -26,12 +26,17 @@ export async function writeItems(
   items: SourceCopy[],
   syncMode: SyncMode = 'ci',
 ): Promise<void> {
-  const key = (i: SourceCopy) => `${i.account}:${i.title}:${i.externalId ?? ''}`
   const snapshot: SourceSnapshot = {
     source,
     syncedAt: new Date().toISOString(),
     syncMode,
-    items: items.toSorted((a, b) => key(a).localeCompare(key(b))),
+    // Order matters: the first copy of a game gives it its cover.
+    items: items.toSorted(
+      (a, b) =>
+        a.account.localeCompare(b.account) ||
+        a.title.localeCompare(b.title) ||
+        (a.externalId ?? '').localeCompare(b.externalId ?? ''),
+    ),
   }
   await writeJson(pathOf(dataDir, source), snapshot)
 }

@@ -143,16 +143,6 @@
       "coverUrl": "https://m.exophase.com/nintendo/games/m/131j50e.png?f5e87661a3399b5e22064dca981e84fe"
     },
     {
-      "title": "Super Mario Galaxy 2",
-      "platform": "nintendo-switch",
-      "account": "Switch-Exophase",
-      "ownership": "owned",
-      "playtimeMinutes": 204,
-      "externalId": "exophase:860957",
-      "lastPlayedAt": "2026-11-09",
-      "coverUrl": "https://m.exophase.com/nintendo/games/m/j6e0g14.png?e30f0d7bb3b912954a9f20a7091bb4f7"
-    },
-    {
       "title": "Super Mario Galaxy",
       "platform": "nintendo-switch",
       "account": "Switch-Exophase",
@@ -161,6 +151,16 @@
       "externalId": "exophase:860760",
       "lastPlayedAt": "2026-11-08",
       "coverUrl": "https://m.exophase.com/nintendo/games/m/7057145.png?84358d43397bc6e66f915d173a05f273"
+    },
+    {
+      "title": "Super Mario Galaxy 2",
+      "platform": "nintendo-switch",
+      "account": "Switch-Exophase",
+      "ownership": "owned",
+      "playtimeMinutes": 204,
+      "externalId": "exophase:860957",
+      "lastPlayedAt": "2026-11-09",
+      "coverUrl": "https://m.exophase.com/nintendo/games/m/j6e0g14.png?e30f0d7bb3b912954a9f20a7091bb4f7"
     },
     {
       "title": "Brotato - Nintendo Switch 2 Edition",
@@ -473,17 +473,17 @@
       "ownership": "owned"
     },
     {
+      "title": "超級瑪利歐派對",
+      "platform": "nintendo-switch",
+      "account": "Switch-JP",
+      "ownership": "owned"
+    },
+    {
       "title": "超級瑪利歐派對 空前盛會",
       "platform": "nintendo-switch",
       "account": "Switch-JP",
       "ownership": "owned",
       "acquiredAt": "2026-06-28"
-    },
-    {
-      "title": "超級瑪利歐派對",
-      "platform": "nintendo-switch",
-      "account": "Switch-JP",
-      "ownership": "owned"
     },
     {
       "title": "集合啦！動物森友會",

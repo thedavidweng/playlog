@@ -348,6 +348,17 @@
       "coverUrl": "https://m.media-amazon.com/images/I/81iDD9OyvSL._PIGameNightGameLogo,BottomRight,0,0_.png"
     },
     {
+      "title": "Fortnite",
+      "platform": "amazon-luna",
+      "account": "Amazon Luna Standard",
+      "ownership": "subscription",
+      "note": "Included with Amazon Prime (Luna Standard)",
+      "externalId": "amzn1.adg.product.090330b3-1fe1-49a8-99e7-8b24f5f55227",
+      "storeUrl": "https://luna.amazon.com/game/fortnite",
+      "coverUrl": "https://m.media-amazon.com/images/I/91eAQBXXgiL.png",
+      "lastPlayedAt": "2025-09-23"
+    },
+    {
       "title": "Fortnite Battle Royale",
       "platform": "amazon-luna",
       "account": "Amazon Luna Standard",
@@ -376,17 +387,6 @@
       "externalId": "amzn1.adg.product.54511a5f-3754-4f1c-a460-a47e613d6e60",
       "storeUrl": "https://luna.amazon.com/game/fortnite-save-the-world/B0GFW2CQHT",
       "coverUrl": "https://m.media-amazon.com/images/I/91DOmeTASwL.png"
-    },
-    {
-      "title": "Fortnite",
-      "platform": "amazon-luna",
-      "account": "Amazon Luna Standard",
-      "ownership": "subscription",
-      "note": "Included with Amazon Prime (Luna Standard)",
-      "externalId": "amzn1.adg.product.090330b3-1fe1-49a8-99e7-8b24f5f55227",
-      "storeUrl": "https://luna.amazon.com/game/fortnite",
-      "coverUrl": "https://m.media-amazon.com/images/I/91eAQBXXgiL.png",
-      "lastPlayedAt": "2025-09-23"
     },
     {
       "title": "Garfield Kart 2 - All You Can Drift",

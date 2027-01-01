@@ -19,6 +19,21 @@
       "playtimeMinutes": 110
     },
     {
+      "title": "Call of Duty®",
+      "platform": "xbox",
+      "account": "MP6421",
+      "ownership": "owned",
+      "lastPlayedAt": "2026-12-21",
+      "externalId": "2001700854",
+      "playtimeMinutes": 9688
+    },
+    {
+      "title": "Call of Duty®: Black Ops Cold War",
+      "platform": "xbox",
+      "account": "MP6421",
+      "ownership": "owned"
+    },
+    {
       "title": "Call of Duty®: Black Ops Cold War - Xbox Series X|S",
       "platform": "xbox",
       "account": "MP6421",
@@ -26,12 +41,6 @@
       "externalId": "1790482525",
       "lastPlayedAt": "2026-01-01",
       "playtimeMinutes": 666
-    },
-    {
-      "title": "Call of Duty®: Black Ops Cold War",
-      "platform": "xbox",
-      "account": "MP6421",
-      "ownership": "owned"
     },
     {
       "title": "Call of Duty®: Modern Warfare® II",
@@ -46,15 +55,6 @@
       "platform": "xbox",
       "account": "MP6421",
       "ownership": "owned"
-    },
-    {
-      "title": "Call of Duty®",
-      "platform": "xbox",
-      "account": "MP6421",
-      "ownership": "owned",
-      "lastPlayedAt": "2026-12-21",
-      "externalId": "2001700854",
-      "playtimeMinutes": 9688
     },
     {
       "title": "Costume Quest",
@@ -102,13 +102,13 @@
       "ownership": "owned"
     },
     {
-      "title": "Enlisted Xbox One",
+      "title": "Enlisted",
       "platform": "xbox",
       "account": "MP6421",
       "ownership": "owned"
     },
     {
-      "title": "Enlisted",
+      "title": "Enlisted Xbox One",
       "platform": "xbox",
       "account": "MP6421",
       "ownership": "owned"
@@ -173,13 +173,13 @@
       "ownership": "owned"
     },
     {
-      "title": "Life is Strange 2 - Episode 1",
+      "title": "Life Is Strange",
       "platform": "xbox",
       "account": "MP6421",
       "ownership": "owned"
     },
     {
-      "title": "Life Is Strange",
+      "title": "Life is Strange 2 - Episode 1",
       "platform": "xbox",
       "account": "MP6421",
       "ownership": "owned"
@@ -233,15 +233,6 @@
       "playtimeMinutes": 0
     },
     {
-      "title": "Red Dead Redemption 2",
-      "platform": "xbox",
-      "account": "MP6421",
-      "ownership": "owned",
-      "externalId": "591405932",
-      "lastPlayedAt": "2025-10-13",
-      "playtimeMinutes": 1569
-    },
-    {
       "title": "Red Dead Redemption",
       "platform": "xbox",
       "account": "MP6421",
@@ -249,6 +240,15 @@
       "externalId": "1414793259",
       "lastPlayedAt": "2026-07-29",
       "playtimeMinutes": 3379
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "platform": "xbox",
+      "account": "MP6421",
+      "ownership": "owned",
+      "externalId": "591405932",
+      "lastPlayedAt": "2025-10-13",
+      "playtimeMinutes": 1569
     },
     {
       "title": "Red Faction Guerrilla Re-Mars-tered",
