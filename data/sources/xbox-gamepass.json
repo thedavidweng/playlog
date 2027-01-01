@@ -1,6 +1,6 @@
 {
   "source": "xbox-gamepass",
-  "syncedAt": "2027-01-01T08:51:18.991Z",
+  "syncedAt": "2027-01-01T09:25:13.983Z",
   "syncMode": "ci",
   "items": [
     {
@@ -265,16 +265,6 @@
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9N5JRWWGMS1R",
       "note": "Active on Game Pass (Console / PC)",
       "coverUrl": "https://store-images.s-microsoft.com/image/apps.52261.14036931078975578.35527dd4-bd1c-43d9-90ff-3a801a47df6a.d5645ab8-82fd-46e0-b961-9fc179d12fe4"
-    },
-    {
-      "title": "Arkheron (Game Preview)",
-      "platform": "xbox",
-      "account": "Xbox Game Pass",
-      "ownership": "subscription",
-      "externalId": "9NFZHXPSB473",
-      "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NFZHXPSB473",
-      "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6"
     },
     {
       "title": "Army of Two",
@@ -1032,16 +1022,6 @@
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C3B1V55CDL0C",
       "note": "Active on Game Pass (Console / PC)",
       "coverUrl": "https://store-images.s-microsoft.com/image/apps.44479.65958767407690020.c0f7064f-3dc4-44c1-9837-958c058c8066.9bf68a73-e86c-4f88-88f7-412730dfa372"
-    },
-    {
-      "title": "Brews & Bastards",
-      "platform": "xbox",
-      "account": "Xbox Game Pass",
-      "ownership": "subscription",
-      "externalId": "9PPR10S4JNLV",
-      "storeUrl": "https://www.xbox.com/en-US/games/store/_/9PPR10S4JNLV",
-      "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.14613.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.26399773-5c9d-4d31-8da9-d108685b8918"
     },
     {
       "title": "Broken Age",
@@ -2806,16 +2786,6 @@
       "coverUrl": "https://store-images.s-microsoft.com/image/apps.36495.69068534869269909.2e5bd713-07e4-4ab3-ab98-5c3b344e3c50.7fc40118-7e50-42c3-babd-cbb2ec401a15"
     },
     {
-      "title": "FINAL FANTASY",
-      "platform": "xbox",
-      "account": "Xbox Game Pass",
-      "ownership": "subscription",
-      "externalId": "9P20JCF7BV93",
-      "storeUrl": "https://www.xbox.com/en-US/games/store/_/9P20JCF7BV93",
-      "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.23611.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.cbf04c64-743e-4e15-b8da-11792dce36b6"
-    },
-    {
       "title": "FINAL FANTASY II",
       "platform": "xbox",
       "account": "Xbox Game Pass",
@@ -3641,16 +3611,6 @@
       "coverUrl": "https://store-images.s-microsoft.com/image/apps.18291.14501332661010356.1878bbae-b86e-4579-a4ee-b6e5b6f9498a.006155a7-c92b-46e3-8067-ae5260091bde"
     },
     {
-      "title": "House Flipper",
-      "platform": "xbox",
-      "account": "Xbox Game Pass",
-      "ownership": "subscription",
-      "externalId": "9NBFGKQLMV33",
-      "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NBFGKQLMV33",
-      "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.37810.13518543789452586.33e180bb-4f0b-4a39-b1c8-cde6206c1eb3.10ce0025-264d-4dfc-bf77-75601b68ec7e"
-    },
-    {
       "title": "Human Fall Flat",
       "platform": "xbox",
       "account": "Xbox Game Pass",
@@ -3949,16 +3909,6 @@
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9PB301R051CQ",
       "note": "Active on Game Pass (PC)",
       "coverUrl": "https://store-images.s-microsoft.com/image/apps.18996.14127010465288187.f9de4a96-0ee4-4da3-bf66-d4132b38c599.caf661a7-e0b3-492d-b91b-63627e47283e"
-    },
-    {
-      "title": "Legend of Mana",
-      "platform": "xbox",
-      "account": "Xbox Game Pass",
-      "ownership": "subscription",
-      "externalId": "9P2S2QVRB97N",
-      "storeUrl": "https://www.xbox.com/en-US/games/store/_/9P2S2QVRB97N",
-      "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.48887.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.a687bfc3-c900-4f53-8b7f-d6db8207d4e3"
     },
     {
       "title": "Legends of Runeterra",
@@ -4795,16 +4745,6 @@
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9P7SL78VHVMF",
       "note": "Active on Game Pass (Console / PC)",
       "coverUrl": "https://store-images.s-microsoft.com/image/apps.14840.14101239125163632.01de9600-be68-4ca2-ad44-3bd38be94a52.fc5d1cb8-3a43-4499-a7e7-024c7e199eb7"
-    },
-    {
-      "title": "Nickelodeon All-Star Brawl 2",
-      "platform": "xbox",
-      "account": "Xbox Game Pass",
-      "ownership": "subscription",
-      "externalId": "9PN0LC4CNLPT",
-      "storeUrl": "https://www.xbox.com/en-US/games/store/_/9PN0LC4CNLPT",
-      "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.31475.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.7e8f6172-8fe3-4dca-9c2e-ccd81356e743"
     },
     {
       "title": "Nine Sols",
@@ -7258,16 +7198,6 @@
       "coverUrl": "https://store-images.s-microsoft.com/image/apps.15233.71395082567433528.16735f42-b6d7-4b47-87c2-5eb0e8defe49.5d1340c2-87f3-479f-9675-f148d93d1599"
     },
     {
-      "title": "TRIALS of MANA",
-      "platform": "xbox",
-      "account": "Xbox Game Pass",
-      "ownership": "subscription",
-      "externalId": "9NHMR19TS1M0",
-      "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NHMR19TS1M0",
-      "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.21389.13622716626834505.51a4c546-2c71-4cf1-810d-52c49148a319.07dde7e0-8844-465f-97dc-aae2a3c5e235"
-    },
-    {
       "title": "Trials of the Blood Dragon",
       "platform": "xbox",
       "account": "Xbox Game Pass",
@@ -7449,16 +7379,6 @@
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NSM674QVLBS",
       "note": "Active on Game Pass (Console / PC)",
       "coverUrl": "https://store-images.s-microsoft.com/image/apps.4785.14360936962313275.d2dd0342-a5b1-4e46-bd2a-9de7360ee291.605b9a5b-6b36-460e-9675-d7e9ad499773"
-    },
-    {
-      "title": "Visions of Mana",
-      "platform": "xbox",
-      "account": "Xbox Game Pass",
-      "ownership": "subscription",
-      "externalId": "9NJ5WV40PD08",
-      "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NJ5WV40PD08",
-      "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.38758.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.f2f0d7e2-8d7d-4aeb-8582-e16db8121630"
     },
     {
       "title": "Viva Piñata",

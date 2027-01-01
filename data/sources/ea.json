@@ -1,6 +1,6 @@
 {
   "source": "ea",
-  "syncedAt": "2027-01-01T08:51:17.301Z",
+  "syncedAt": "2027-01-01T09:25:11.718Z",
   "syncMode": "ci",
   "items": [
     {
@@ -74,7 +74,8 @@
       "account": "TheMarcusPierce",
       "ownership": "free_claim",
       "externalId": "OFB-EAST:109547519",
-      "acquiredAt": "2018-02-14"
+      "acquiredAt": "2018-02-14",
+      "playtimeMinutes": 2
     },
     {
       "title": "Dead Space 2",

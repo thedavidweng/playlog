@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:52:10.116Z",
+  "updatedAt": "2027-01-01T09:26:46.158Z",
   "games": {
     "007-first-light": {
       "titleEn": "007 First Light",
@@ -22086,7 +22086,13 @@
     },
     "legend-of-mana": {
       "titleEn": "Legend of Mana",
-      "titleZh": "玛娜传奇"
+      "titleZh": "玛娜传奇",
+      "links": {
+        "hltb": "5230",
+        "pcgamingwiki": "Legend_of_Mana",
+        "igdb": "legend-of-mana",
+        "wikipedia": "Legend_of_Mana"
+      }
     },
     "legend-of-mortal": {
       "titleEn": "Legend of Mortal",
