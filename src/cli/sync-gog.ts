@@ -29,8 +29,6 @@ export async function syncGog(dataDir: string): Promise<void> {
   if (!refreshToken) {
     throw new Error('GOG_REFRESH_TOKEN is required')
   }
-  const account = process.env.GOG_ACCOUNT_LABEL || 'David-Main'
-
   const tokenUrl =
     `https://auth.gog.com/token?client_id=${GOG_CLIENT_ID}&client_secret=${GOG_CLIENT_SECRET}` +
     `&grant_type=refresh_token&refresh_token=${encodeURIComponent(refreshToken)}`
@@ -44,6 +42,15 @@ export async function syncGog(dataDir: string): Promise<void> {
   }
 
   const headers = { Authorization: `Bearer ${tokens.access_token}` }
+  let account = process.env.GOG_ACCOUNT_LABEL?.trim() || ''
+  if (!account) {
+    const userRes = await fetch('https://embed.gog.com/userData.json', { headers })
+    if (userRes.ok) {
+      const userData = (await userRes.json()) as { username?: string }
+      account = userData.username?.trim() || ''
+    }
+  }
+  if (!account) account = 'GOG'
   const products: GogFilteredProduct[] = []
   let page = 1
   let totalPages = 1
@@ -87,7 +94,7 @@ export async function syncGog(dataDir: string): Promise<void> {
     seenIds.add(id)
     const prev = byId.get(id)
     if (prev) {
-      synced.push({ ...prev, title })
+      synced.push({ ...prev, title, account })
       seenTitles.add(title.toLowerCase())
       continue
     }

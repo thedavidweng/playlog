@@ -55,14 +55,6 @@ const ACCOUNT_MAP: Record<string, string> = {
   'Steam-AR': 'Steam-AR',
   'Steam-TR': 'Steam-TR',
   TheMarcusPierce: 'TheMarcusPierce',
-  'thedavidweng+jp@gmail.com (JP)': 'Switch-JP',
-  'thedavidweng+hk@gmail.com (HK)': 'Switch-HK',
-  'thedavidweng+us@gmail.com (US)': 'Switch-US',
-  'thedavidweng+br@gmail.com (BR)': 'Switch-BR',
-  'thedavidweng+ar@gmail.com (AR)': 'Switch-AR',
-  'David (t*****g@gmail.com)': 'Luna-Main',
-  'marcuspierce@pm.me': 'MarcusPierce',
-  'thedavidweng@gmail.com': 'David-Main',
 }
 
 function readText(items?: NotionRichText[]): string {
