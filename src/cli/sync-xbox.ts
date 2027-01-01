@@ -1,6 +1,7 @@
 import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
+import { runPool } from '../lib/pool'
 import { normalizeKey } from '../lib/slug'
 import type { SourceCopy, SourceSnapshot } from '../types'
 
@@ -20,46 +21,21 @@ interface OpenXblResponse {
   }
 }
 
-interface XboxAccount {
-  profileUsers?: Array<{ id?: string; settings?: Array<{ id?: string; value?: string }> }>
-}
-
-interface XboxStatsResponse {
-  content?: XboxStatsResponse
-  statlistscollection?: Array<{
-    stats?: Array<{ name?: string; titleid?: string; value?: string | number }>
-  }>
+interface XboxTitleStats {
+  content?: {
+    statlistscollection?: Array<{ stats?: Array<{ name?: string; value?: string }> }>
+  }
 }
 
 async function fetchMinutesPlayed(
-  xuid: string,
-  titleIds: string[],
+  titleId: string,
   headers: Record<string, string>,
-): Promise<Map<string, number>> {
-  const minutes = new Map<string, number>()
-  for (let i = 0; i < titleIds.length; i += 100) {
-    const batch = titleIds.slice(i, i + 100)
-    const res = await fetch('https://api.xbl.io/v2/player/stats', {
-      method: 'POST',
-      headers: { ...headers, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        arrangebyfield: 'xuid',
-        xuids: [xuid],
-        groups: batch.map((titleId) => ({ name: 'Hero', titleId })),
-        stats: batch.map((titleId) => ({ name: 'MinutesPlayed', titleId })),
-      }),
-    })
-    if (!res.ok) throw new Error(`OpenXBL player stats failed: ${res.status}`)
-    const data = (await res.json()) as XboxStatsResponse
-    const lists = data.content?.statlistscollection ?? data.statlistscollection ?? []
-    for (const stat of lists.flatMap((l) => l.stats ?? [])) {
-      const value = Number(stat.value)
-      if (stat.name === 'MinutesPlayed' && stat.titleid && value > 0) {
-        minutes.set(stat.titleid, value)
-      }
-    }
-  }
-  return minutes
+): Promise<number> {
+  const res = await fetch(`https://api.xbl.io/v2/achievements/stats/${titleId}`, { headers })
+  if (!res.ok) throw new Error(`OpenXBL title stats failed: ${res.status}`)
+  const data = (await res.json()) as XboxTitleStats
+  const stats = data.content?.statlistscollection?.flatMap((l) => l.stats ?? []) ?? []
+  return Number(stats.find((s) => s.name === 'MinutesPlayed')?.value ?? 0)
 }
 
 export async function syncXbox(dataDir: string): Promise<void> {
@@ -79,13 +55,15 @@ export async function syncXbox(dataDir: string): Promise<void> {
   if (!res.ok) {
     throw new Error(`OpenXBL API failed: ${res.status}`)
   }
-  if (!acctRes.ok) throw new Error(`OpenXBL account failed: ${acctRes.status}`)
-  const acctData = (await acctRes.json()) as XboxAccount & { content?: XboxAccount }
-  const profile = (acctData.content?.profileUsers ?? acctData.profileUsers)?.[0]
-  if (!profile?.id) throw new Error('OpenXBL account response has no XUID')
-  const gamertag =
-    process.env.XBOX_ACCOUNT_LABEL?.trim() ||
-    profile.settings?.find((s) => s.id === 'Gamertag')?.value?.trim()
+  let gamertag = process.env.XBOX_ACCOUNT_LABEL?.trim() || ''
+  if (!gamertag && acctRes.ok) {
+    const acctData = (await acctRes.json()) as {
+      content?: { profileUsers?: Array<{ settings?: Array<{ id?: string; value?: string }> }> }
+      profileUsers?: Array<{ settings?: Array<{ id?: string; value?: string }> }>
+    }
+    const users = acctData.content?.profileUsers ?? acctData.profileUsers ?? []
+    gamertag = users[0]?.settings?.find((s) => s.id === 'Gamertag')?.value?.trim() ?? ''
+  }
 
   const data = (await res.json()) as OpenXblResponse
   const titles = data.content?.titles ?? data.titles ?? []
@@ -103,31 +81,30 @@ export async function syncXbox(dataDir: string): Promise<void> {
     byNorm.set(normalizeKey(item.title), { ...item, ...(gamertag ? { account: gamertag } : {}) })
   }
 
-  const minutesPlayed = await fetchMinutesPlayed(
-    profile.id,
-    titles.flatMap((t) => (t.titleId ? [t.titleId] : [])),
-    xblHeaders,
-  )
-
+  const played: Array<{ copy: SourceCopy; titleId: string }> = []
   let updated = 0
-  let unmatchedPlayed = 0
   for (const title of titles) {
     if (!title.name || (title.type && title.type !== 'Game')) continue
     const lastPlayedAt = title.titleHistory?.lastTimePlayed?.slice(0, 10)
     const norm = normalizeKey(title.name)
     const prev = byNorm.get(norm)
     if (prev) {
-      if (title.titleId) prev.externalId = title.titleId
+      if (title.titleId) {
+        prev.externalId = title.titleId
+        played.push({ copy: prev, titleId: title.titleId })
+      }
       if (lastPlayedAt && (!prev.lastPlayedAt || lastPlayedAt > prev.lastPlayedAt)) {
         prev.lastPlayedAt = lastPlayedAt
       }
-      const minutes = minutesPlayed.get(title.titleId ?? '')
-      if (minutes) prev.playtimeMinutes = minutes
       updated += 1
-    } else if (minutesPlayed.has(title.titleId ?? '')) {
-      unmatchedPlayed += 1
     }
   }
+
+  // OpenXBL allows 150 requests an hour, so only library titles that were launched are queried.
+  await runPool(played, 4, async ({ copy, titleId }) => {
+    const minutes = await fetchMinutesPlayed(titleId, xblHeaders)
+    if (minutes > (copy.playtimeMinutes ?? 0)) copy.playtimeMinutes = minutes
+  })
 
   const items = [...byNorm.values()].sort((a, b) =>
     `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
@@ -145,6 +122,6 @@ export async function syncXbox(dataDir: string): Promise<void> {
   await mkdir(join(dataDir, 'sources'), { recursive: true })
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
   console.log(
-    `synced xbox: ${items.length} total (${updated} titles updated from OpenXBL, ${minutesPlayed.size} with playtime, ${unmatchedPlayed} of those not in the library)`,
+    `synced xbox: ${items.length} total (${updated} titles updated from OpenXBL, ${items.filter((i) => i.playtimeMinutes).length} with playtime)`,
   )
 }

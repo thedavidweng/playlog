@@ -203,7 +203,10 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
       },
     )
     if (!res.ok) {
-      const err = (await res.json().catch(() => ({}))) as { errorCode?: number; errorContext?: string }
+      const err = (await res.json().catch(() => ({}))) as {
+        errorCode?: number
+        errorContext?: string
+      }
       statNames.add(`HTTP ${res.status} ${err.errorCode} ${err.errorContext}`)
       return
     }
