@@ -16,6 +16,7 @@ import { syncGamePass } from './sync-gamepass'
 import { authGog, syncGog } from './sync-gog'
 import { syncIgdb } from './sync-igdb'
 import { syncLinks } from './sync-links'
+import { syncLinux } from './sync-linux'
 import { syncLuna } from './sync-luna'
 import { syncMeta } from './sync-meta'
 import { syncMetadata } from './sync-metadata'
@@ -162,6 +163,7 @@ async function main(): Promise<void> {
         youtube: () => syncYouTube(DATA_DIR, getFlag(rest, '--from-raw')),
         metadata: () => syncMetadata(DATA_DIR, Number(getFlag(rest, '--limit') ?? 60)),
         links: () => syncLinks(DATA_DIR),
+        linux: () => syncLinux(DATA_DIR),
         igdb: () => syncIgdb(DATA_DIR),
       }
 
@@ -268,6 +270,7 @@ async function main(): Promise<void> {
             syncMetadata(DATA_DIR, Number(getFlag(rest, '--limit') ?? 30)),
           ),
           await runOptionalSync('links', true, '', () => syncLinks(DATA_DIR)),
+          await runOptionalSync('linux', true, '', () => syncLinux(DATA_DIR)),
           await runOptionalSync(
             'igdb',
             Boolean(process.env.TWITCH_CLIENT_ID && process.env.TWITCH_CLIENT_SECRET),
@@ -324,7 +327,7 @@ async function main(): Promise<void> {
     }
     default: {
       console.error(
-        'Commands: build | validate | unmatched [--json] | auth <steam-family|gog> | sync <all|steam|steam-family|xbox|psn|epic|gog|amazon|switch|youtube|metadata|links|igdb> | import <source> <file> | migrate-notion <file>',
+        'Commands: build | validate | unmatched [--json] | auth <steam-family|gog> | sync <all|steam|steam-family|xbox|psn|epic|gog|amazon|switch|youtube|metadata|links|linux|igdb> | import <source> <file> | migrate-notion <file>',
       )
       process.exit(1)
     }

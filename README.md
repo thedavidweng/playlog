@@ -23,14 +23,14 @@ Instead of maintaining a flat Notion table where platform IDs, playtime, and scr
 | Steam owned & recent | Official Steam Web API + `IStoreBrowseService` | Owned library, playtime, hashed CDN covers, and localized titles |
 | Steam Family Sharing | [`DoctorMcKay/node-steam-session`](https://github.com/DoctorMcKay/node-steam-session) | `IFamilyGroupsService` shared library sync with local Steam Guard TOTP bootstrap |
 | Xbox Game Pass rotation | Microsoft Game Pass Catalog API (`catalog.gamepass.com` + `displaycatalog.mp.microsoft.com`) | Zero-auth daily active catalog sync with official covers and Xbox Store verification links |
-| Xbox play history | [OpenXBL](https://xbl.io/) | Last-played updates for Xbox titles |
+| Xbox play history | [OpenXBL](https://xbl.io/) | Last-played dates and playtime for Xbox titles |
 | PlayStation (PSN) | [`achievements-app/psn-api`](https://github.com/achievements-app/psn-api) | Played titles, playtime, and auto-rotated refresh tokens |
-| Epic Games Store | [`derrod/legendary`](https://github.com/derrod/legendary) (`legendary-gl`) | Multi-account headless Epic library sync (filtering non-game UE/Fab assets) with official covers |
-| GOG | GOG Galaxy OAuth + `embed.gog.com` | Paginated owned library sync with auto-rotated refresh tokens |
+| Epic Games Store | [`derrod/legendary`](https://github.com/derrod/legendary) (`legendary-gl`) | Multi-account headless Epic library sync (filtering non-game UE/Fab assets) with official covers and playtime |
+| GOG | GOG Galaxy OAuth + `embed.gog.com` | Paginated owned library and playtime sync with auto-rotated refresh tokens |
 | Amazon Games App | [`imLinguin/nile`](https://github.com/imLinguin/nile) | Headless Amazon Games delivery library sync |
 | Amazon Luna | Amazon Luna Standard Catalog API | Zero-auth active cloud catalog sync with official vertical covers |
 | Nintendo Switch | Nintendo OAuth (`session_token`) + Savanna Virtual Game Cards + `znej` Play Activity | Multi-region digital library and playtime sync in CI |
-| Ubisoft Connect | Ubisoft Services GraphQL (`AllGames`) | Owned library sync with automatic session rotation |
+| Ubisoft Connect | Ubisoft Services GraphQL (`AllGames`) | Owned library and playtime sync with automatic session rotation |
 | EA App | EA Juno GraphQL (`ownedGameProducts` + `recentGames`) | Owned library and playtime sync (local browser session or cookie JSON) |
 | Apple Game Center & Switch playtime | [Exophase](https://www.exophase.com/) public JSON API (`uvx --with curl_cffi`) | Local-CLI sync for iOS / Apple Arcade games and achievements (Apple does not track cumulative playtime) plus primary Switch playtime enrichment |
 | Meta Quest / Rift | Oculus GraphQL (`graph.oculus.com/graphql`) | Optional owned VR library sync |
@@ -38,6 +38,7 @@ Instead of maintaining a flat Notion table where platform IDs, playtime, and scr
 | YouTube `@ChannelGWD` | YouTube Data API v3 + [`eat-pray-ai/yutu`](https://github.com/eat-pray-ai/yutu) | Full public and unlisted video and playlist indexing |
 | Non-Steam cover art | [SteamGridDB API v2](https://www.steamgriddb.com/) + [Libretro Thumbnails](https://thumbnails.libretro.com/) | Vertical covers and console box art across `psp`, `ps1`–`ps5`, `n64`, `wii`, `wii-u`, `meta-quest`, and `ios` |
 | Database links | [Wikidata Query Service](https://query.wikidata.org/) | Exact HowLongToBeat, PCGamingWiki, IGDB, and Wikipedia entries per game |
+| Linux support | [ProtonDB](https://www.protondb.com/) + Steam `IStoreBrowseService` | Proton tier, report count, native builds, and Steam Deck rating per game |
 | Completion times | [IGDB API](https://api-docs.igdb.com/) (`game_time_to_beats`) | Main story, extras, and completionist averages (HowLongToBeat forbids automated collection, so it is linked, not copied) |
 | Secrets & token rotation | [Bitwarden Secrets Manager (`bws`)](https://bitwarden.com/products/secrets-manager/) | Runtime secret injection and OAuth refresh token write-back |
 
@@ -69,6 +70,7 @@ bun run cli sync gamepass     # refresh active Xbox Game Pass catalog & store li
 bun run cli sync luna         # refresh active Amazon Luna Standard cloud catalog
 bun run cli sync exophase     # local-cli sync for Apple Game Center (ios.json) & Switch playtime
 bun run cli sync youtube      # sync public + unlisted @ChannelGWD videos and playlists
+bun run cli sync linux        # refresh Proton tiers and Steam Deck ratings
 bun run cli sync links        # look up database entries for games without links
 bun run cli sync igdb         # refresh completion times (needs TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET)
 bun run cli audit-claims      # reconcile Prime/Luna claims against delivery stores

@@ -22,6 +22,8 @@ export function databaseLinks(game: CatalogGame): DatabaseLink[] {
 
   if (appId) add('SteamDB', 'SteamDB', `https://steamdb.info/app/${appId}/`)
 
+  if (appId) add('ProtonDB', 'ProtonDB', `https://www.protondb.com/app/${appId}`)
+
   if (ids.pcgamingwiki) {
     const page = encodeURI(ids.pcgamingwiki).replaceAll('?', '%3F')
     add('PCGamingWiki', 'PCGW', `https://www.pcgamingwiki.com/wiki/${page}`)

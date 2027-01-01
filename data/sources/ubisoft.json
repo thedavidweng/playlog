@@ -1,6 +1,6 @@
 {
   "source": "ubisoft",
-  "syncedAt": "2027-01-01T00:32:29.961Z",
+  "syncedAt": "2027-01-01T01:25:58.292Z",
   "syncMode": "ci",
   "items": [
     {
@@ -22,7 +22,8 @@
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "cef8b16c-9250-45e8-8867-09f8b6f13489"
+      "externalId": "cef8b16c-9250-45e8-8867-09f8b6f13489",
+      "playtimeMinutes": 537
     },
     {
       "title": "Assassin's Creed IV Black Flag",
@@ -36,14 +37,16 @@
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "1d5e4680-e410-432c-af6d-c50d7024ddd0"
+      "externalId": "1d5e4680-e410-432c-af6d-c50d7024ddd0",
+      "playtimeMinutes": 2068
     },
     {
       "title": "Assassin's Creed Origins",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "bfd34091-6af6-4029-873b-ba7e036464fa"
+      "externalId": "bfd34091-6af6-4029-873b-ba7e036464fa",
+      "playtimeMinutes": 111
     },
     {
       "title": "Assassin's Creed Revelations",
@@ -57,7 +60,8 @@
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "9676c860-e256-4d60-b39a-26d114b125c3"
+      "externalId": "9676c860-e256-4d60-b39a-26d114b125c3",
+      "playtimeMinutes": 178
     },
     {
       "title": "Assassin's Creed The Rebel Collection",
@@ -85,7 +89,8 @@
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "18558d9c-a673-4197-a3dd-a2773d3236a8"
+      "externalId": "18558d9c-a673-4197-a3dd-a2773d3236a8",
+      "playtimeMinutes": 102
     },
     {
       "title": "Far Cry 3 Blood Dragon",
@@ -99,28 +104,32 @@
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "882ad5b5-f549-44a1-a434-c465d22fe4bf"
+      "externalId": "882ad5b5-f549-44a1-a434-c465d22fe4bf",
+      "playtimeMinutes": 494
     },
     {
       "title": "Ghost Recon Breakpoint",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "e5af8b3f-a867-4ed4-8804-229b50c9bb1f"
+      "externalId": "e5af8b3f-a867-4ed4-8804-229b50c9bb1f",
+      "playtimeMinutes": 19
     },
     {
       "title": "Ghost Recon Wildlands",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "429a8e76-f469-4b2e-9d74-c1b35ee0ddad"
+      "externalId": "429a8e76-f469-4b2e-9d74-c1b35ee0ddad",
+      "playtimeMinutes": 1681
     },
     {
       "title": "Just Dance",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "1da01a17-3bc7-4b5d-aedd-70a0915089b0"
+      "externalId": "1da01a17-3bc7-4b5d-aedd-70a0915089b0",
+      "playtimeMinutes": 452
     },
     {
       "title": "Just Dance 2022",
@@ -148,7 +157,8 @@
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "a20f75db-9175-4df6-b1b3-ba42e291166c"
+      "externalId": "a20f75db-9175-4df6-b1b3-ba42e291166c",
+      "playtimeMinutes": 76
     },
     {
       "title": "The Crew",
@@ -162,21 +172,24 @@
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "0d2ae42d-4c27-4cb7-af6c-2099062302bb"
+      "externalId": "0d2ae42d-4c27-4cb7-af6c-2099062302bb",
+      "playtimeMinutes": 10
     },
     {
       "title": "Tom Clancy's The Division",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "6edd234a-abff-4e90-9aab-b9b9c6e49ff7"
+      "externalId": "6edd234a-abff-4e90-9aab-b9b9c6e49ff7",
+      "playtimeMinutes": 105
     },
     {
       "title": "Trials Rising",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "362c7c19-4792-4876-9cf9-2bc13f5e3746"
+      "externalId": "362c7c19-4792-4876-9cf9-2bc13f5e3746",
+      "playtimeMinutes": 17
     },
     {
       "title": "UNO",
@@ -197,14 +210,16 @@
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "8c8d9b22-498c-45e6-80da-7cd22787c9b3"
+      "externalId": "8c8d9b22-498c-45e6-80da-7cd22787c9b3",
+      "playtimeMinutes": 5444
     },
     {
       "title": "XDefiant",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
-      "externalId": "e3014688-25dd-4a03-ae5a-82e80eb5053c"
+      "externalId": "e3014688-25dd-4a03-ae5a-82e80eb5053c",
+      "playtimeMinutes": 127
     }
   ]
 }

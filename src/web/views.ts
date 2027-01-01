@@ -16,11 +16,13 @@ import {
 } from './format'
 import {
   type Copy,
+  DECK_LABELS,
   displayActivityGameTitle,
   displayGameTitle,
   type Lang,
   OWNERSHIP_LABELS,
   PLATFORM_LABELS,
+  PROTON_LABELS,
   secondaryGameTitle,
   STAGE_LABELS,
   SYNC_MODE_LABELS,
@@ -30,6 +32,7 @@ import { coverThumbUrl, databaseLinks } from './links'
 import {
   type Holding,
   isOwningCopy,
+  knownTime,
   matchesFilter,
   progressOf,
   RECENT_DAYS,
@@ -49,6 +52,7 @@ export interface LibraryState {
   platform: Platform | 'all'
   holding: Holding
   account: string
+  linux: 'all' | 'runs'
   sort: SortKey
 }
 
@@ -58,6 +62,7 @@ export const DEFAULT_LIBRARY: LibraryState = {
   platform: 'all',
   holding: 'mine',
   account: 'all',
+  linux: 'all',
   sort: 'recent',
 }
 
@@ -153,11 +158,10 @@ function platformSummary(game: CatalogGame, lang: Lang): string {
 }
 
 function timeLabel(game: CatalogGame, lang: Lang): string {
-  if (game.playtimeMinutes > 0) return formatHours(game.playtimeMinutes, lang)
-  if (game.recordingDurationSec > 0) {
-    return UI_COPY[lang].hoursRecorded(formatHours(game.recordingDurationSec / 60, lang))
-  }
-  return ''
+  const { minutes, isRecorded } = knownTime(game)
+  if (minutes === 0) return ''
+  const hours = formatHours(minutes, lang)
+  return isRecorded ? UI_COPY[lang].hoursRecorded(hours) : hours
 }
 
 function progressMarkup(game: CatalogGame, lang: Lang): string {
@@ -165,7 +169,7 @@ function progressMarkup(game: CatalogGame, lang: Lang): string {
   if (!progress) return ''
   const copy = UI_COPY[lang]
   const main = formatHours(progress.mainMinutes, lang)
-  if (game.playtimeMinutes === 0) return `<p class="muted num">${esc(copy.mainOnly(main))}</p>`
+  if (knownTime(game).minutes === 0) return `<p class="muted num">${esc(copy.mainOnly(main))}</p>`
   const text =
     progress.remainingMinutes > 0
       ? copy.mainLeft(main, formatHours(progress.remainingMinutes, lang))
@@ -358,7 +362,7 @@ function sortGames(games: CatalogGame[], ctx: ViewContext): CatalogGame[] {
   const timeLeft = (g: CatalogGame) => progressOf(g)?.remainingMinutes ?? Number.POSITIVE_INFINITY
   const compare: Record<SortKey, (a: CatalogGame, b: CatalogGame) => number> = {
     recent: byRecent,
-    playtime: (a, b) => b.playtimeMinutes - a.playtimeMinutes,
+    playtime: (a, b) => knownTime(b).minutes - knownTime(a).minutes,
     shortest: (a, b) => {
       const left = timeLeft(a)
       const right = timeLeft(b)
@@ -443,7 +447,10 @@ export function renderLibraryBody(ctx: ViewContext): string {
   ]
   if (catalog.games.some((g) => progressOf(g))) sorts.splice(2, 0, ['shortest', copy.sortShortest])
   const isFiltered =
-    library.platform !== 'all' || library.holding !== 'mine' || library.account !== 'all'
+    library.platform !== 'all' ||
+    library.holding !== 'mine' ||
+    library.account !== 'all' ||
+    library.linux !== 'all'
 
   const layoutButton = (id: 'grid' | 'list', label: string) =>
     `<button type="button" class="icon-btn" id="layout-${id}" data-layout="${id}" aria-pressed="${layout === id}" aria-label="${esc(label)}" title="${esc(label)}">${ICONS[id]}</button>`
@@ -467,6 +474,10 @@ export function renderLibraryBody(ctx: ViewContext): string {
         ${select('sort', copy.sortAria, library.sort, 'recent', sorts)}
         ${select('holding', copy.filterHolding, library.holding, 'mine', holdings)}
         ${select('account', copy.filterAccount, library.account, 'all', [['all', copy.anyAccount], ...[...accounts].sort().map((a): [string, string] => [a, a])])}
+        ${select('linux', copy.filterLinux, library.linux, 'all', [
+          ['all', copy.anySystem],
+          ['runs', copy.runsOnLinux],
+        ])}
         ${isFiltered ? `<button type="button" class="text-link" data-clear>${esc(copy.clearFilters)}</button>` : ''}
       </div>
       <div class="layout" role="group" aria-label="${esc(copy.viewAria)}">
@@ -643,6 +654,16 @@ export function renderGame(game: CatalogGame, ctx: ViewContext): string {
     copies.length > 0
       ? `<section><h3>${esc(title)}</h3><ul class="copies">${copies.map((c) => copyRow(c, game, ctx, copy)).join('')}</ul></section>`
       : ''
+  const { linux } = game
+  const linuxFacts = linux
+    ? [
+        linux.native ? copy.linuxNative : '',
+        linux.proton && linux.proton !== 'native'
+          ? copy.linuxProton(PROTON_LABELS[lang][linux.proton], linux.reports ?? 0)
+          : '',
+        linux.deck ? copy.linuxDeck(DECK_LABELS[lang][linux.deck]) : '',
+      ].filter(Boolean)
+    : []
   const facts = [
     STAGE_LABELS[lang][stageOf(game, now)],
     game.releaseYear ? String(game.releaseYear) : '',
@@ -671,6 +692,11 @@ export function renderGame(game: CatalogGame, ctx: ViewContext): string {
           .map((l) => external(l.url, esc(l.isSearch ? copy.searchOn(l.name) : l.name), 'btn'))
           .join('')}</div>
       </section>
+      ${
+        linux
+          ? `<section><h3>Linux</h3><ul>${(linuxFacts.length > 0 ? linuxFacts : [copy.linuxUnknown]).map((f) => `<li class="num">${esc(f)}</li>`).join('')}</ul></section>`
+          : ''
+      }
       ${copyList(copy.owned, owned)}
       ${copyList(copy.available, available)}
       ${game.copies.length === 0 ? `<p class="muted">${esc(copy.notOwned)}</p>` : ''}

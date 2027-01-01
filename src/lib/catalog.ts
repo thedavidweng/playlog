@@ -101,6 +101,20 @@ export interface BuildCatalogResult {
   unmatchedVideos: Array<{ id: string; title: string; candidate: string; playlists: string[] }>
 }
 
+function sumPlaytime(copies: SourceCopy[]): number {
+  return copies.reduce((sum, c) => sum + (c.playtimeMinutes ?? 0), 0)
+}
+
+// Ubisoft games bought on Steam or Epic still run through Ubisoft Connect, so both sides time the
+// same sessions. Only the larger side counts.
+export function withoutUbisoftOverlap(copies: SourceCopy[]): SourceCopy[] {
+  const ubisoft = copies.filter((c) => c.platform === 'ubisoft')
+  const stores = copies.filter((c) => c.platform === 'steam' || c.platform === 'epic')
+  if (sumPlaytime(ubisoft) === 0 || sumPlaytime(stores) === 0) return copies
+  const smaller = sumPlaytime(ubisoft) > sumPlaytime(stores) ? stores : ubisoft
+  return copies.filter((c) => !smaller.includes(c))
+}
+
 export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult> {
   const sourcesDir = join(dataDir, 'sources')
   const curated = await readOptionalYaml<CuratedGamesFile>(join(dataDir, 'curated/games.yaml'), {
@@ -482,9 +496,10 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       acc.copies.length > 0 ? choosePrimaryOwnership(acc.copies) : 'recorded_only'
     ownershipCounts[primaryOwnership] += 1
 
-    const playtimeMinutes = acc.copies.reduce((sum, c) => sum + (c.playtimeMinutes ?? 0), 0)
+    const timedCopies = withoutUbisoftOverlap(acc.copies)
+    const playtimeMinutes = sumPlaytime(timedCopies)
     if (!curatedEntry?.tags?.includes('utility')) {
-      for (const c of acc.copies) {
+      for (const c of timedCopies) {
         const copyKey = `${c.platform}:${c.account}:${c.externalId ?? c.title}`
         if (countedCopies.has(copyKey)) continue
         countedCopies.add(copyKey)
@@ -549,6 +564,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       releaseYear: meta?.releaseYear,
       links: meta?.links,
       timeToBeat: meta?.timeToBeat,
+      linux: meta?.linux,
       genres: meta?.genres ?? [],
       recordings,
       playlists: Array.from(acc.playlists.values()).sort((a, b) => b.videoCount - a.videoCount),

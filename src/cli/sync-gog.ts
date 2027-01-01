@@ -2,6 +2,7 @@ import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
 import { persistBwsSecret } from '../lib/bws'
+import { runPool } from '../lib/pool'
 import type { SourceCopy, SourceSnapshot } from '../types'
 
 const GOG_CLIENT_ID = '46899977096215655'
@@ -11,6 +12,12 @@ const GOG_REDIRECT_URI = 'https://embed.gog.com/on_login_success?origin=client'
 interface GogTokenResponse {
   access_token: string
   refresh_token: string
+  user_id: string
+}
+
+interface GogSessionsResponse {
+  time_sum?: number
+  last_session_date?: number
 }
 
 interface GogFilteredProduct {
@@ -114,6 +121,20 @@ export async function syncGog(dataDir: string): Promise<void> {
     newlyAdded += 1
   }
 
+  await runPool(synced, 8, async (copy) => {
+    const res = await fetch(
+      `https://gameplay.gog.com/games/${copy.externalId}/users/${tokens.user_id}/sessions`,
+      { headers },
+    )
+    if (!res.ok) throw new Error(`GOG playtime fetch failed: ${res.status}`)
+    const played = (await res.json()) as GogSessionsResponse
+    if (!played.time_sum) return
+    copy.playtimeMinutes = played.time_sum
+    if (played.last_session_date) {
+      copy.lastPlayedAt = new Date(played.last_session_date * 1000).toISOString().slice(0, 10)
+    }
+  })
+
   const keptLegacy = withoutId.filter((i) => !seenTitles.has(i.title.toLowerCase()))
   const merged = [...synced, ...keptLegacy].sort((a, b) =>
     `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
@@ -130,7 +151,7 @@ export async function syncGog(dataDir: string): Promise<void> {
   await mkdir(join(dataDir, 'sources'), { recursive: true })
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
   console.log(
-    `synced gog: ${synced.length} games across ${totalPages} page(s) (${newlyAdded} new, total ${merged.length})`,
+    `synced gog: ${synced.length} games across ${totalPages} page(s) (${newlyAdded} new, ${synced.filter((i) => i.playtimeMinutes).length} with playtime, total ${merged.length})`,
   )
 }
 
