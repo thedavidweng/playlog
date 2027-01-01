@@ -121,7 +121,7 @@ describe('catalog assembly and validation', () => {
             {
               title: 'Hades - Complete Edition',
               platform: 'epic',
-              account: 'David-Main',
+              account: 'Account-A',
               ownership: 'free_claim',
             },
           ],
@@ -203,7 +203,7 @@ describe('catalog assembly and validation', () => {
             {
               title: "Assassin's Creed Rogue",
               platform: 'xbox',
-              account: 'David-Main',
+              account: 'Account-A',
               ownership: 'subscription',
             },
           ],

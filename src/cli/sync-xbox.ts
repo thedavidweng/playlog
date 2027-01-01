@@ -25,15 +25,26 @@ export async function syncXbox(dataDir: string): Promise<void> {
   if (!apiKey) {
     throw new Error('OPENXBL_API_KEY is required for Xbox CI sync')
   }
-  const res = await fetch('https://api.xbl.io/v2/player/titleHistory', {
-    headers: {
-      'X-Authorization': apiKey,
-      Accept: 'application/json',
-      'Accept-Language': 'en-US',
-    },
-  })
+  const xblHeaders = {
+    'X-Authorization': apiKey,
+    Accept: 'application/json',
+    'Accept-Language': 'en-US',
+  }
+  const [res, acctRes] = await Promise.all([
+    fetch('https://api.xbl.io/v2/player/titleHistory', { headers: xblHeaders }),
+    fetch('https://api.xbl.io/v2/account', { headers: xblHeaders }),
+  ])
   if (!res.ok) {
     throw new Error(`OpenXBL API failed: ${res.status}`)
+  }
+  let gamertag = process.env.XBOX_ACCOUNT_LABEL?.trim() || ''
+  if (!gamertag && acctRes.ok) {
+    const acctData = (await acctRes.json()) as {
+      content?: { profileUsers?: Array<{ settings?: Array<{ id?: string; value?: string }> }> }
+      profileUsers?: Array<{ settings?: Array<{ id?: string; value?: string }> }>
+    }
+    const users = acctData.content?.profileUsers ?? acctData.profileUsers ?? []
+    gamertag = users[0]?.settings?.find((s) => s.id === 'Gamertag')?.value?.trim() ?? ''
   }
 
   const data = (await res.json()) as OpenXblResponse
@@ -49,7 +60,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
   const byNorm = new Map<string, SourceCopy>()
   for (const item of existing) {
     if (item.ownership === 'subscription') continue
-    byNorm.set(normalizeKey(item.title), { ...item })
+    byNorm.set(normalizeKey(item.title), { ...item, ...(gamertag ? { account: gamertag } : {}) })
   }
 
   let updated = 0
