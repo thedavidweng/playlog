@@ -516,7 +516,14 @@ describe('database connectors', () => {
   })
 
   test('converts IGDB seconds to minutes', () => {
-    expect(toTimeToBeat({ game_id: 1, hastily: 36_000 })?.main).toBe(600)
-    expect(toTimeToBeat({ game_id: 1 })).toBeUndefined()
+    expect(toTimeToBeat({ game_id: 1, count: 3, hastily: 36_000 })?.main).toBe(600)
+    expect(toTimeToBeat({ game_id: 1, count: 3 })).toBeUndefined()
+  })
+
+  test('ignores IGDB times from too few players or in an impossible order', () => {
+    expect(toTimeToBeat({ game_id: 1, count: 2, hastily: 36_000 })).toBeUndefined()
+    expect(
+      toTimeToBeat({ game_id: 1, count: 9, hastily: 36_000, completely: 18_000 }),
+    ).toBeUndefined()
   })
 })
