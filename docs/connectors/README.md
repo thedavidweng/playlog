@@ -9,23 +9,28 @@ Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](.
 | Steam owned & recent | `ci` | Official Steam Web API + public profile | `data/sources/steam.json` | `STEAM_API_KEY`, `STEAM_ACCOUNT_MAP_JSON` | Static |
 | Steam Family Sharing | `ci` | `steam-session` (`IFamilyGroupsService`) | `data/sources/steam.json` (`family_shared`) | `STEAM_FAMILY_REFRESH_TOKEN` | Auto-renewed & written back |
 | Xbox Game Pass (live) | `ci` | Microsoft Game Pass Catalog API | `data/sources/xbox-gamepass.json` | None (public API) | None |
-| Xbox play history | `ci` | OpenXBL (`xbl.io`) | `data/sources/xbox.json` | `OPENXBL_API_KEY` | Static |
+| Xbox play history | `ci` | OpenXBL (`xbl.io`) title history + per-title `MinutesPlayed` | `data/sources/xbox.json` | `OPENXBL_API_KEY` | Static |
 | PlayStation (PSN) | `ci` | `psn-api` (`getUserPlayedGames`) | `data/sources/playstation.json` | `PSN_AUTH_JSON` | Auto-rotated (~60d NPSSO re-seed) |
-| Epic Games Store | `ci` | `legendary-gl` (`uvx`, 60s request timeout) | `data/sources/epic.json` | `EPIC_LEGENDARY_ACCOUNTS_JSON` | Auto-rotated & written back |
-| GOG | `ci` | GOG Galaxy OAuth + `embed.gog.com` | `data/sources/gog.json` | `GOG_REFRESH_TOKEN` | Auto-rotated & written back |
+| Epic Games Store | `ci` | `legendary-gl` (`uvx`, 60s request timeout) + launcher playtime endpoint | `data/sources/epic.json` | `EPIC_LEGENDARY_ACCOUNTS_JSON` | Auto-rotated & written back |
+| GOG | `ci` | GOG Galaxy OAuth + `embed.gog.com` + `gameplay.gog.com` sessions | `data/sources/gog.json` | `GOG_REFRESH_TOKEN` | Auto-rotated & written back |
 | Amazon Games App | `ci` | `imLinguin/nile` (`mise` prebuilt) | `data/sources/amazon-games.json` | `AMAZON_NILE_USER_JSON` | Auto-rotated & written back |
 | Amazon Luna (live) | `ci` | Amazon Luna Standard Catalog API | `data/sources/amazon-luna.json` | None (public API) | None |
 | Nintendo Switch | `ci` | Nintendo OAuth `session_token` + Savanna Virtual Game Cards + `znej` Play Activity | `data/sources/nintendo-switch.json` | `NINTENDO_ACCOUNTS_JSON` | 2-year non-rotating `session_token` |
-| Ubisoft Connect | `ci` | Ubisoft Services GraphQL (`AllGames`) | `data/sources/ubisoft.json` | `UBISOFT_AUTH_JSON` | Auto-rotated & written back |
+| Ubisoft Connect | `ci` | Ubisoft Services GraphQL (`AllGames`) + per-game `statscard` playtime | `data/sources/ubisoft.json` | `UBISOFT_AUTH_JSON` | Auto-rotated & written back |
 | RetroAchievements | `ci` | Official RetroAchievements Web API | `data/sources/retro.json` | `RETROACHIEVEMENTS_API_KEY`, `RETROACHIEVEMENTS_USERNAME` | Static |
 | YouTube `@ChannelGWD` | `ci` | YouTube Data API v3 (OAuth / `yutu`) | `data/sources/youtube-gwd.json` | `YOUTUBE_OAUTH_JSON` (or `YOUTUBE_API_KEY`) | Long-lived OAuth refresh token |
 | Cover & title metadata | `ci` | Steam `IStoreBrowseService` + SteamGridDB v2 + Libretro Thumbnails | `data/metadata/games-meta.json` | `STEAMGRIDDB_API_KEY` (optional) | Static |
 | Database links | `ci` | Wikidata Query Service | `data/metadata/games-meta.json` (`links`) | None (public API) | None |
+| Linux support | `ci` | ProtonDB summaries (weekly per game) + Steam `IStoreBrowseService` Deck rating | `data/metadata/games-meta.json` (`linux`) | None (public API) | None |
 | Completion times | `ci` | IGDB `game_time_to_beats` | `data/metadata/games-meta.json` (`timeToBeat`) | `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET` (skipped when unset) | Static |
 | Apple Game Center & Switch playtime | `local-cli` | Exophase public JSON API (`uvx --with curl_cffi`) | `data/sources/ios.json` (+ enriches `nintendo-switch.json`) | `EXOPHASE_PLAYER_ID` (in `bws` only; Cloudflare blocks Azure CI IPs) | Static public ID |
 | EA App | `local-browser` | EA Juno GraphQL (`ownedGameProducts` + `recentGames`) | `data/sources/ea.json` | `EA_AUTH_COOKIES_JSON` (optional) or local browser session | Browser session |
 | Meta Quest / Rift (optional) | `local-browser` | Oculus GraphQL (`graph.oculus.com/graphql`) | `data/sources/meta-quest.json` | `META_OCULUS_TOKEN` (optional) | Browser session |
 | Dumped console archives | `local-cli` | Local archive import (`psp`, `ps1`–`ps5`, `n64`, `wii`, `wii-u`, `ios`) | `data/sources/local-archive.json` | None | On-demand |
+
+## Platforms Without Playtime
+
+Epic, GOG, Xbox, and Ubisoft only report time played through their own launcher or console. Amazon Games, Amazon Luna, Apple, Meta Quest, and dumped console games have no playtime source here. For those, the site shows the total length of the linked `@ChannelGWD` recordings, labelled as recorded time.
 
 ## Free-Game Claimer Reconciliation
 

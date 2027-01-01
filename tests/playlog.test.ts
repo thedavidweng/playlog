@@ -12,7 +12,7 @@ import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
 import { playtimeFromStats } from '../src/cli/sync-ubisoft'
 import { parseIsoDurationSeconds } from '../src/lib/bws'
-import { buildCatalog } from '../src/lib/catalog'
+import { buildCatalog, withoutUbisoftOverlap } from '../src/lib/catalog'
 import { scanTextForPii, scrubNote } from '../src/lib/pii'
 import {
   extractDateFromTitle,
@@ -477,6 +477,19 @@ describe('database connectors', () => {
     })
     const rows = [row('Commodore 64'), row('PlayStation Portable')]
     expect(onOwnedPlatform(rows, [game])).toEqual([row('PlayStation Portable')])
+  })
+
+  test('does not add Ubisoft time on top of the same sessions timed by Steam', () => {
+    const copy = (platform: 'steam' | 'ubisoft' | 'xbox', playtimeMinutes: number) => ({
+      title: 'For Honor',
+      platform,
+      account: 'A',
+      ownership: 'owned' as const,
+      playtimeMinutes,
+    })
+    const [steam, ubisoft, xbox] = [copy('steam', 1142), copy('ubisoft', 494), copy('xbox', 5)]
+    expect(withoutUbisoftOverlap([steam, ubisoft, xbox])).toEqual([steam, xbox])
+    expect(withoutUbisoftOverlap([ubisoft, xbox])).toEqual([ubisoft, xbox])
   })
 
   test('reads Ubisoft totals without counting activity timers', () => {
