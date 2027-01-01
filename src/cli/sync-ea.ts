@@ -18,7 +18,14 @@ const EA_CLIENT_ID = 'EAX-JUNO-CLIENT'
 interface EaAuthCookies {
   remid?: string
   sid?: string
+  /** Device ID the login is bound to; EA rejects the other two without it. */
+  _nx_mpcid?: string
 }
+
+const cookieHeader = (cookies: EaAuthCookies): string =>
+  Object.entries(cookies)
+    .map(([name, value]) => `${name}=${value}`)
+    .join('; ')
 
 interface EaEntitlementItem {
   id?: string
@@ -79,10 +86,7 @@ function updateCookiesFromHeaders(cookies: EaAuthCookies, headers: Headers): boo
 async function exchangeCookiesForAccessToken(
   cookies: EaAuthCookies,
 ): Promise<{ accessToken: string; cookiesChanged: boolean }> {
-  const cookieParts: string[] = []
-  if (cookies.remid) cookieParts.push(`remid=${cookies.remid}`)
-  if (cookies.sid) cookieParts.push(`sid=${cookies.sid}`)
-  if (cookieParts.length === 0) {
+  if (!cookies.remid && !cookies.sid) {
     throw new Error('EA_AUTH_COOKIES_JSON must include remid and/or sid')
   }
 
@@ -92,17 +96,12 @@ async function exchangeCookiesForAccessToken(
     const res = await fetch(url, {
       redirect: 'manual',
       headers: {
-        Cookie: cookieParts.join('; '),
+        Cookie: cookieHeader(cookies),
         'User-Agent':
           'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
       },
     })
-    if (updateCookiesFromHeaders(cookies, res.headers)) {
-      cookiesChanged = true
-      cookieParts.length = 0
-      if (cookies.remid) cookieParts.push(`remid=${cookies.remid}`)
-      if (cookies.sid) cookieParts.push(`sid=${cookies.sid}`)
-    }
+    if (updateCookiesFromHeaders(cookies, res.headers)) cookiesChanged = true
     const location = res.headers.get('location')
     if (!location) {
       throw new Error(`EA silent auth did not redirect (HTTP ${res.status}); session expired`)
