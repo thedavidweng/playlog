@@ -14,6 +14,9 @@ const EA_SILENT_AUTH_URL =
 
 const EA_GRAPHQL_URL = 'https://service-aggregation-layer.juno.ea.com/graphql'
 const EA_CLIENT_ID = 'EAX-JUNO-CLIENT'
+// Juno GraphQL drops the connection for clients without a browser user agent.
+const EA_UA =
+  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
 
 interface EaAuthCookies {
   remid?: string
@@ -97,8 +100,7 @@ async function exchangeCookiesForAccessToken(
       redirect: 'manual',
       headers: {
         Cookie: cookieHeader(cookies),
-        'User-Agent':
-          'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+        'User-Agent': EA_UA,
       },
     })
     if (updateCookiesFromHeaders(cookies, res.headers)) cookiesChanged = true
@@ -124,6 +126,7 @@ async function eaGraphql<T>(accessToken: string, query: string): Promise<T> {
     headers: {
       Authorization: `Bearer ${accessToken}`,
       'x-client-id': EA_CLIENT_ID,
+      'User-Agent': EA_UA,
       Accept: 'application/json',
     },
   })
