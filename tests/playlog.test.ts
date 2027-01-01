@@ -182,11 +182,16 @@ describe('catalog assembly and validation', () => {
   })
 
   test('builds an empty catalog when a fork has no data yet', async () => {
-    const dir = join(tmpdir(), 'playlog-no-data')
-    expect((await validateDataDir(dir)).errors).toEqual([])
-    const { catalog } = await buildCatalog(dir)
-    expect(catalog.games).toEqual([])
-    expect(catalog.channel).toBeUndefined()
+    const parent = await mkdtemp(join(tmpdir(), 'playlog-empty-'))
+    try {
+      const dir = join(parent, 'data')
+      expect((await validateDataDir(dir)).errors).toEqual([])
+      const { catalog } = await buildCatalog(dir)
+      expect(catalog.games).toEqual([])
+      expect(catalog.channel).toBeUndefined()
+    } finally {
+      await rm(parent, { recursive: true, force: true })
+    }
   })
 
   test('expands bundles across platforms and attributes Switch 30s clips', async () => {

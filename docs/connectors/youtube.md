@@ -6,7 +6,7 @@ Indexes public and unlisted videos, livestreams, and playlists from your YouTube
 
 Required `bws` / GitHub Actions key (choose one):
 - `YOUTUBE_OAUTH_JSON` (recommended): OAuth credentials (`{"client_id":...,"client_secret":...,"refresh_token":...}`) so unlisted recordings sync alongside public uploads in CI.
-- `YOUTUBE_API_KEY`: read-only API key restricted to YouTube Data API v3 (public uploads only). Also set the `YOUTUBE_CHANNEL_ID` repository variable to your channel ID (`UC...`).
+- `YOUTUBE_API_KEY`: read-only API key restricted to YouTube Data API v3 (public uploads only). Also set the `YOUTUBE_CHANNEL_ID` repository variable to your channel ID (`UC...`), and export it in your shell for local runs.
 
 Run locally with `bws` (`BWS_ACCESS_TOKEN` exported per `docs/agents/environment.md`):
 
