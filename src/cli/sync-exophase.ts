@@ -20,7 +20,7 @@ interface ExophaseGame {
 }
 
 const NON_GAME_APPLE = new Set(['apple news'])
-const NON_GAME_SWITCH_RE = /\b(demo|beta|trial|splatfest world premiere)\b|체험판|体験版/i
+const NON_GAME_SWITCH_RE = /\b(demo|beta|trial)\b|체험판|体験版/i
 
 const FETCH_EXOPHASE_PY = `
 import json, sys

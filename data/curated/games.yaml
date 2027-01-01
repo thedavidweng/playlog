@@ -316,6 +316,9 @@ games:
   call-of-duty:
     tags:
       - endless
+  call-of-duty-warzone:
+    tags:
+      - endless
   call-of-duty-mobile:
     tags:
       - endless

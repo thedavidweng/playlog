@@ -18,7 +18,7 @@ Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](.
 | Nintendo Switch | `ci` | Nintendo OAuth `session_token` + Savanna Virtual Game Cards + `znej` Play Activity | `data/sources/nintendo-switch.json` | `NINTENDO_ACCOUNTS_JSON` | 2-year non-rotating `session_token` |
 | Ubisoft Connect | `ci` | Ubisoft Services GraphQL (`AllGames`) + per-game `statscard` playtime | `data/sources/ubisoft.json` | `UBISOFT_AUTH_JSON` | Auto-rotated & written back |
 | RetroAchievements | `ci` | Official RetroAchievements Web API | `data/sources/retro.json` | `RETROACHIEVEMENTS_API_KEY`, `RETROACHIEVEMENTS_USERNAME` | Static |
-| YouTube `@ChannelGWD` | `ci` | YouTube Data API v3 (OAuth / `yutu`) | `data/sources/youtube-gwd.json` | `YOUTUBE_OAUTH_JSON` (or `YOUTUBE_API_KEY`) | Long-lived OAuth refresh token |
+| YouTube | `ci` | YouTube Data API v3 (OAuth / `yutu`) | `data/sources/youtube.json` | `YOUTUBE_OAUTH_JSON` (or `YOUTUBE_API_KEY` with the `YOUTUBE_CHANNEL_ID` variable) | Long-lived OAuth refresh token |
 | Cover & title metadata | `ci` | Steam `IStoreBrowseService` + SteamGridDB v2 + Libretro Thumbnails | `data/metadata/games-meta.json` | `STEAMGRIDDB_API_KEY` (optional) | Static |
 | Database links | `ci` | Wikidata Query Service | `data/metadata/games-meta.json` (`links`) | None (public API) | None |
 | Linux support | `ci` | ProtonDB summaries (weekly per game) + Steam `IStoreBrowseService` Deck rating | `data/metadata/games-meta.json` (`linux`) | None (public API) | None |
@@ -30,7 +30,7 @@ Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](.
 
 ## Platforms Without Playtime
 
-Epic, GOG, Xbox, and Ubisoft only report time played through their own launcher or console. Amazon Games, Amazon Luna, Apple, Meta Quest, and dumped console games have no playtime source here. For those, the site shows the total length of the linked `@ChannelGWD` recordings, labelled as recorded time. A game that was played but has neither shows "No data", never zero hours.
+Epic, GOG, Xbox, and Ubisoft only report time played through their own launcher or console. Amazon Games, Amazon Luna, Apple, Meta Quest, and dumped console games have no playtime source here. For those, the site shows the total length of the linked recordings, labelled as recorded time. A game that was played but has neither shows "No data", never zero hours.
 
 ## Free-Game Claimer Reconciliation
 
@@ -82,5 +82,5 @@ Follow `thedavidweng/home` (`docs/agents/environment.md`):
 
 - [Steam (API + Family Sharing + Public Profile)](steam.md)
 - [Xbox (OpenXBL + Public Profile)](xbox.md)
-- [YouTube @ChannelGWD](youtube.md)
+- [YouTube](youtube.md)
 - [Local CLI & Browser Connectors (Exophase / Archives)](local-browser.md)
