@@ -5,24 +5,29 @@
 
 ## Context
 
-Tracking owned games across 8+ storefronts (Steam, Epic, GOG, Nintendo Switch, Xbox, PlayStation, Amazon Luna, EA, Ubisoft) in Notion caused schema collapse: platform IDs, playtime hours, prices, and sync provenance were packed into unstructured notes, cross-platform duplicates could not be merged, and refreshing data required ad-hoc local scripts with no durable history or CI automation.
+Tracking owned games across 10+ storefronts and console platforms (Steam, Epic, GOG, Nintendo Switch, Xbox, PlayStation, Amazon Games, Amazon Luna, EA, Ubisoft, Meta Quest, iOS, and dumped console archives) in Notion caused schema collapse. Platform IDs, playtime hours, prices, and sync provenance piled up inside unstructured notes, cross-platform duplicates could not be merged, and refreshing data required ad-hoc scripts with no durable history or CI automation.
 
 ## Decision
 
 1. **Git as source of truth with strict layer separation**:
    - `data/sources/*.json`: machine-owned snapshots, sorted deterministically for clean diffs.
-   - `data/curated/*.yaml`: human/agent-owned state (status, ratings, reviews, physical copies, alias rules, diary entries). Connectors never modify `curated/`.
-   - `data/metadata/games-meta.json`: incremental cover-art cache so CI never re-fetches known games.
-   - `public/data/catalog.json`: derived artifact built at deploy/dev time and gitignored.
-2. **Unified TypeScript + Bun + Vite toolchain**: one runtime for sync CLIs, schema/PII validation, tests, and the static GitHub Pages frontend.
-3. **Three-tier connector taxonomy** (`docs/connectors/README.md`):
-   - Tier A (CI scheduled via `bws`): Steam Web API, YouTube `@ChannelGWD`, metadata cache.
-   - Tier B (Local CLI): Epic (`legendary`), GOG, Steam Family Sharing.
-   - Tier C (Local browser via `ego-browser` + `bw` vault logins): Nintendo Switch regional accounts, Amazon Luna, EA, Ubisoft, PlayStation.
-4. **Least-privilege secrets via `bws`**: GitHub Actions receives a single read-only `BWS_ACCESS_TOKEN` scoped to a dedicated `Games` project in Bitwarden Secrets Manager. Human credentials stay exclusively in the Bitwarden vault (`bw`).
-5. **Enforced public privacy gate**: `mise run validate-data` blocks emails, order IDs, family-share friends' handles, and local paths before push or merge.
+   - `data/curated/*.yaml`: human- and agent-owned state (status, ratings, reviews, physical copies, `copyOverrides`, alias rules, diary entries). Connectors never modify `curated/`.
+   - `data/metadata/games-meta.json`: incremental cover-art and localization cache so CI never re-fetches known games.
+   - `public/data/catalog.json`: derived artifact built at deploy or dev time and gitignored.
+2. **Concrete hardware platforms only**:
+   - Every game targets its concrete platform (`psp`, `ps1`–`ps5`, `n64`, `wii`, `wii-u`, `nintendo-switch`, `meta-quest`, `ios`, and PC storefronts) instead of umbrella buckets like `retro`.
+3. **Unified TypeScript + Bun + Vite toolchain**:
+   - One runtime handles sync CLIs, schema and PII validation, tests, and the static GitHub Pages frontend, delegating to mature upstream CLIs (`legendary-gl`, `nile`, `curl_cffi`) via `mise` and `uvx` only where upstream owns the protocol.
+4. **Three explicit sync modes** (`docs/connectors/README.md`):
+   - `ci` (scheduled GitHub Actions): Steam (owned + Family Sharing), Xbox (OpenXBL + Game Pass), PlayStation (PSN), Epic, GOG, Amazon Games, Amazon Luna, Nintendo Switch (OAuth Virtual Game Cards + Play Activity), Ubisoft, RetroAchievements, YouTube `@ChannelGWD`, and cover/title metadata.
+   - `local-cli` (on-demand local CLI): Exophase public JSON sync for Apple Game Center (`ios.json`) and primary Switch playtime enrichment (Cloudflare blocks Azure datacenter CI IPs), plus local console dump archives (`local-archive.json`).
+   - `local-browser` (interactive browser session via `ego-browser` + Bitwarden vault): EA App (`sync-ea.ts`) and any fallback manual import.
+5. **Least-privilege secrets via `bws`**:
+   - Runtime machine secrets stay in Bitwarden Secrets Manager (`bws`) and GitHub Actions Repository Secrets. Human website passwords stay exclusively in the Bitwarden vault (`bw`).
+6. **Enforced public privacy gate**:
+   - `mise run validate-data` and `scripts/check-conventions.sh` block emails, order IDs, family-share friends' handles, and machine-specific paths before push or merge.
 
 ## Consequences
 
-- Future Notion migrations (books, links, lyrics, groceries) can reuse this exact `sources/` + `curated/` + `docs/connectors/` + static dashboard layout without building an over-abstracted generic framework.
-- Adding a new game platform only requires adding one JSON file in `data/sources/` and one runbook in `docs/connectors/`.
+- Every `data/sources/*.json` file is backed by a repeatable API, CLI, or browser capture with zero Notion migration snapshots left in the catalog.
+- Adding a new storefront or console platform only requires one snapshot file under `data/sources/` and one runbook entry under `docs/connectors/`.
