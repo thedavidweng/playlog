@@ -105,16 +105,13 @@ function sumPlaytime(copies: SourceCopy[]): number {
   return copies.reduce((sum, c) => sum + (c.playtimeMinutes ?? 0), 0)
 }
 
-const PUBLISHER_LAUNCHERS = new Set<Platform>(['ubisoft', 'ea'])
-const STORES = new Set<Platform>(['steam', 'epic', 'xbox'])
-
-// Ubisoft and EA games from Steam, Epic or Game Pass still run through the publisher's launcher, so
-// both sides time the same sessions. Only the larger side counts.
-export function withoutLauncherOverlap(copies: SourceCopy[]): SourceCopy[] {
-  const launchers = copies.filter((c) => PUBLISHER_LAUNCHERS.has(c.platform))
-  const stores = copies.filter((c) => STORES.has(c.platform))
-  if (sumPlaytime(launchers) === 0 || sumPlaytime(stores) === 0) return copies
-  const smaller = sumPlaytime(launchers) > sumPlaytime(stores) ? stores : launchers
+// Ubisoft times each account's sessions on every store and console, so Steam, Epic and Xbox time is
+// already part of its total. Only the larger side counts. EA App times PC only.
+export function withoutUbisoftOverlap(copies: SourceCopy[]): SourceCopy[] {
+  const ubisoft = copies.filter((c) => c.platform === 'ubisoft')
+  const others = copies.filter((c) => ['steam', 'epic', 'xbox'].includes(c.platform))
+  if (sumPlaytime(ubisoft) === 0 || sumPlaytime(others) === 0) return copies
+  const smaller = sumPlaytime(ubisoft) > sumPlaytime(others) ? others : ubisoft
   return copies.filter((c) => !smaller.includes(c))
 }
 
@@ -503,7 +500,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       acc.copies.length > 0 ? choosePrimaryOwnership(acc.copies) : 'recorded_only'
     ownershipCounts[primaryOwnership] += 1
 
-    const timedCopies = withoutLauncherOverlap(acc.copies)
+    const timedCopies = withoutUbisoftOverlap(acc.copies)
     const playtimeMinutes = sumPlaytime(timedCopies)
     if (!curatedEntry?.tags?.includes('utility')) {
       for (const c of timedCopies) {

@@ -10,6 +10,7 @@ interface OpenXblTitle {
   titleId?: string
   name?: string
   type?: string
+  devices?: string[]
   titleHistory?: {
     lastTimePlayed?: string
   }
@@ -94,6 +95,8 @@ export async function syncXbox(dataDir: string): Promise<void> {
   let updated = 0
   for (const title of titles) {
     if (!title.name || (title.type && title.type !== 'Game')) continue
+    // Win32 is Game Bar noticing a copy from another PC store: no minutes, and not an Xbox session.
+    if (title.devices?.every((d) => d === 'Win32')) continue
     const lastPlayedAt = title.titleHistory?.lastTimePlayed?.slice(0, 10) ?? ''
     const norm = normalizeKey(title.name)
     const owned = byNorm.get(norm)
@@ -118,7 +121,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
       await fetchMinutesPlayed(titleId, xblHeaders),
       copy.playtimeMinutes ?? 0,
     )
-    // Without minutes the launch may only be Game Bar noticing another store's copy.
+    // Game Pass copies only count as played once Xbox reports minutes.
     if (copy.ownership === 'subscription' && copy.playtimeMinutes > 0 && lastPlayedAt) {
       copy.lastPlayedAt = lastPlayedAt
     }

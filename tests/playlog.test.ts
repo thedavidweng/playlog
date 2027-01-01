@@ -13,7 +13,7 @@ import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
 import { playtimeFromStats } from '../src/cli/sync-ubisoft'
 import { parseIsoDurationSeconds } from '../src/lib/bws'
-import { buildCatalog, withoutLauncherOverlap } from '../src/lib/catalog'
+import { buildCatalog, withoutUbisoftOverlap } from '../src/lib/catalog'
 import { scanTextForPii, scrubNote } from '../src/lib/pii'
 import {
   extractDateFromTitle,
@@ -481,7 +481,7 @@ describe('database connectors', () => {
     expect(onOwnedPlatform(rows, [game])).toEqual([row('PlayStation Portable')])
   })
 
-  test('does not add launcher time on top of the same sessions timed by a store', () => {
+  test('counts Ubisoft sessions once, and EA PC and Xbox console sessions separately', () => {
     const copy = (platform: Platform, playtimeMinutes: number) => ({
       title: 'Titanfall 2',
       platform,
@@ -491,9 +491,9 @@ describe('database connectors', () => {
     })
     const [steam, ubisoft] = [copy('steam', 1142), copy('ubisoft', 494)]
     const [ea, xbox, ps] = [copy('ea', 1581), copy('xbox', 499), copy('playstation', 5)]
-    expect(withoutLauncherOverlap([steam, ubisoft, ps])).toEqual([steam, ps])
-    expect(withoutLauncherOverlap([ea, xbox, ps])).toEqual([ea, ps])
-    expect(withoutLauncherOverlap([ubisoft, ps])).toEqual([ubisoft, ps])
+    expect(withoutUbisoftOverlap([steam, ubisoft, ps])).toEqual([steam, ps])
+    expect(withoutUbisoftOverlap([xbox, ubisoft])).toEqual([xbox])
+    expect(withoutUbisoftOverlap([ea, xbox])).toEqual([ea, xbox])
   })
 
   test('keeps Game Pass playtime across syncs and after a title leaves', () => {
