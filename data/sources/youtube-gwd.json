@@ -2,7 +2,7 @@
   "channelHandle": "@channelgwd",
   "channelId": "UCWbqCQfRhgs9BGisiivpLsw",
   "channelTitle": "Gaming with David",
-  "syncedAt": "2027-01-01T06:39:14.922Z",
+  "syncedAt": "2027-01-01T08:13:45.888Z",
   "playlists": [
     {
       "id": "PLwkg67EXj_JFEMD33lmroTr8aSc5fTYFX",
@@ -1387,6 +1387,7 @@
       "url": "https://www.youtube.com/watch?v=fXYY3mxxw44",
       "kind": "video",
       "privacyStatus": "public",
+      "durationSec": 6058,
       "recordedDate": "2026-12-31",
       "publishedAt": "2027-01-01",
       "playlistIds": []
