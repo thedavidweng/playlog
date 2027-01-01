@@ -6,6 +6,7 @@ import { join } from 'node:path'
 import { renderGamesCsv } from '../src/cli/export-csv'
 import { toTimeToBeat } from '../src/cli/sync-igdb'
 import { collectLinks, onOwnedPlatform } from '../src/cli/sync-links'
+import { toLinuxSupport } from '../src/cli/sync-linux'
 import { mapRaAwardToStatus } from '../src/cli/sync-retroachievements'
 import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
@@ -22,7 +23,7 @@ import { validateDataDir } from '../src/lib/validate'
 import type { CatalogGame } from '../src/types'
 import { displayActivityGameTitle, displayGameTitle, secondaryGameTitle } from '../src/web/i18n'
 import { databaseLinks } from '../src/web/links'
-import { matchesFilter, progressOf, searchRank, stageOf } from '../src/web/stage'
+import { knownTime, matchesFilter, progressOf, searchRank, stageOf } from '../src/web/stage'
 
 describe('slug and title parsing', () => {
   test('strips edition suffixes and normalizes slugs', () => {
@@ -405,6 +406,16 @@ describe('library browsing', () => {
     expect(progressOf({ ...game, tags: ['endless'] })).toBeUndefined()
   })
 
+  test('falls back to recorded footage when platform playtime is missing or too short', () => {
+    const footage = { recordingDurationSec: 36_000 }
+    expect(knownTime(makeGame(footage))).toEqual({ minutes: 600, isRecorded: true })
+    expect(knownTime(makeGame({ ...footage, playtimeMinutes: 60 })).isRecorded).toBe(true)
+    expect(knownTime(makeGame({ ...footage, playtimeMinutes: 590 }))).toEqual({
+      minutes: 590,
+      isRecorded: false,
+    })
+  })
+
   test('searches by Chinese title, initials and across subscriptions', () => {
     const game = makeGame({
       title: 'Grand Theft Auto V',
@@ -422,7 +433,13 @@ describe('library browsing', () => {
     expect(searchRank(game, 'gta')).toBeGreaterThan(0)
     expect(searchRank(game, '猎车手')).toBeGreaterThan(0)
     expect(searchRank(game, 'halo')).toBe(0)
-    const filter = { holding: 'mine', platform: 'all', account: 'all', query: '' } as const
+    const filter = {
+      holding: 'mine',
+      platform: 'all',
+      account: 'all',
+      linux: 'all',
+      query: '',
+    } as const
     expect(matchesFilter(game, filter)).toBe(false)
     expect(matchesFilter(game, { ...filter, query: 'gta' })).toBe(true)
   })
@@ -459,6 +476,16 @@ describe('database connectors', () => {
     })
     const rows = [row('Commodore 64'), row('PlayStation Portable')]
     expect(onOwnedPlatform(rows, [game])).toEqual([row('PlayStation Portable')])
+  })
+
+  test('combines Steam and ProtonDB data', () => {
+    expect(
+      toLinuxSupport(
+        { steamos_linux: true, steam_deck_compat_category: 3 },
+        { proton: 'gold', reports: 7 },
+      ),
+    ).toEqual({ native: true, proton: 'gold', reports: 7, deck: 'verified' })
+    expect(toLinuxSupport({}, {})).toEqual({})
   })
 
   test('converts IGDB seconds to minutes', () => {

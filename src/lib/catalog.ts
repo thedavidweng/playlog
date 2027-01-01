@@ -549,6 +549,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       releaseYear: meta?.releaseYear,
       links: meta?.links,
       timeToBeat: meta?.timeToBeat,
+      linux: meta?.linux,
       genres: meta?.genres ?? [],
       recordings,
       playlists: Array.from(acc.playlists.values()).sort((a, b) => b.videoCount - a.videoCount),

@@ -52,6 +52,26 @@ export function isOwningCopy(copy: SourceCopy): boolean {
   return OWNING.has(copy.ownership)
 }
 
+export interface KnownTime {
+  minutes: number
+  isRecorded: boolean
+}
+
+/** Platform playtime, or recorded footage when that is missing or clearly shorter than what was filmed. */
+export function knownTime(game: CatalogGame): KnownTime {
+  const recorded = game.recordingDurationSec / 60
+  const isRecorded = recorded > game.playtimeMinutes * 1.1
+  return { minutes: isRecorded ? recorded : game.playtimeMinutes, isRecorded }
+}
+
+const PROTON_RUNS = new Set(['native', 'platinum', 'gold'])
+
+export function runsOnLinux(game: CatalogGame): boolean {
+  const linux = game.linux
+  if (!linux) return false
+  return Boolean(linux.native) || PROTON_RUNS.has(linux.proton ?? '')
+}
+
 export interface Progress {
   mainMinutes: number
   remainingMinutes: number
@@ -61,10 +81,11 @@ export interface Progress {
 export function progressOf(game: CatalogGame): Progress | undefined {
   const main = game.timeToBeat?.main
   if (!main || game.tags.includes('endless')) return undefined
+  const { minutes } = knownTime(game)
   return {
     mainMinutes: main,
-    remainingMinutes: Math.max(0, main - game.playtimeMinutes),
-    ratio: Math.min(1, game.playtimeMinutes / main),
+    remainingMinutes: Math.max(0, main - minutes),
+    ratio: Math.min(1, minutes / main),
   }
 }
 
@@ -74,6 +95,7 @@ export interface LibraryFilter {
   holding: Holding
   platform: Platform | 'all'
   account: string
+  linux: 'all' | 'runs'
   query: string
 }
 
@@ -128,6 +150,7 @@ export function searchRank(game: CatalogGame, query: string): number {
 
 export function matchesFilter(game: CatalogGame, f: LibraryFilter): boolean {
   if (searchRank(game, f.query) === 0) return false
+  if (f.linux === 'runs' && !runsOnLinux(game)) return false
   const holding = f.query.trim() && f.holding === 'mine' ? 'all' : f.holding
   if (holding === 'recorded' && game.recordings.length === 0) return false
 

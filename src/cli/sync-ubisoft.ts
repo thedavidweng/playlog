@@ -196,12 +196,15 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
           Authorization: `Ubi_v1 t=${auth.ticket}`,
           'Ubi-AppId': UBISOFT_APP_ID,
           'Ubi-SessionId': String(auth.sessionId),
+          'Ubi-RequestedPlatformType': 'uplay',
+          'Ubi-LocaleCode': 'en-GB',
           'User-Agent': UBISOFT_UA,
         },
       },
     )
     if (!res.ok) {
-      statNames.add(`HTTP ${res.status}`)
+      const err = (await res.json().catch(() => ({}))) as { errorCode?: number; errorContext?: string }
+      statNames.add(`HTTP ${res.status} ${err.errorCode} ${err.errorContext}`)
       return
     }
     const card = (await res.json()) as {

@@ -161,6 +161,16 @@ export interface TimeToBeat {
   complete?: number
 }
 
+export type ProtonTier = 'native' | 'platinum' | 'gold' | 'silver' | 'bronze' | 'borked'
+export type DeckStatus = 'verified' | 'playable' | 'unsupported'
+
+export interface LinuxSupport {
+  native?: boolean
+  proton?: ProtonTier
+  reports?: number
+  deck?: DeckStatus
+}
+
 export interface GameMetadata {
   titleEn?: string
   titleZh?: string
@@ -172,6 +182,7 @@ export interface GameMetadata {
   developer?: string
   links?: GameLinks
   timeToBeat?: TimeToBeat
+  linux?: LinuxSupport
 }
 
 export interface MetadataCacheFile {
@@ -220,6 +231,7 @@ export interface CatalogGame {
   releaseYear?: number
   links?: GameLinks
   timeToBeat?: TimeToBeat
+  linux?: LinuxSupport
   genres: string[]
   recordings: CatalogRecording[]
   playlists: CatalogPlaylist[]
