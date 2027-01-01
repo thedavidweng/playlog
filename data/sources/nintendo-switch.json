@@ -1,6 +1,6 @@
 {
   "source": "nintendo-switch",
-  "syncedAt": "2027-01-01T00:30:26.609Z",
+  "syncedAt": "2027-01-01T00:32:31.033Z",
   "syncMode": "ci",
   "items": [
     {
@@ -108,9 +108,9 @@
       "externalId": "010088401495e000",
       "playtimeMinutes": 72,
       "lastPlayedAt": "2026-09-25",
+      "coverUrl": "https://m.exophase.com/nintendo/games/m/406455d.png?4f6095aaf07bfa9d43905eab95819fc8",
       "acquiredAt": "2026-09-19",
-      "price": "R$11",
-      "coverUrl": "https://m.exophase.com/nintendo/games/m/406455d.png?4f6095aaf07bfa9d43905eab95819fc8"
+      "price": "R$11"
     },
     {
       "title": "Brotato",
