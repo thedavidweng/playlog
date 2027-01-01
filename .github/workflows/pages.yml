@@ -65,7 +65,7 @@ jobs:
           fi
 
   deploy:
-    if: needs.build.outputs.superseded != 'true'
+    if: needs.build.result == 'success' && needs.build.outputs.superseded != 'true'
     name: Deploy to GitHub Pages
     needs: build
     runs-on: ubuntu-slim
