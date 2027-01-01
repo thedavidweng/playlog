@@ -9,7 +9,7 @@ Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](.
 | Steam owned & recent | `ci` | Official Steam Web API + public profile | `data/sources/steam.json` | `STEAM_API_KEY`, `STEAM_ACCOUNT_MAP_JSON` | Static |
 | Steam Family Sharing | `ci` | `steam-session` (`IFamilyGroupsService`) | `data/sources/steam.json` (`family_shared`) | `STEAM_FAMILY_REFRESH_TOKEN` | Auto-renewed & written back |
 | Xbox Game Pass (live) | `ci` | Microsoft Game Pass Catalog API | `data/sources/xbox-gamepass.json` | None (public API) | None |
-| Xbox play history | `ci` | OpenXBL (`xbl.io`) title history + per-title `MinutesPlayed` | `data/sources/xbox.json` | `OPENXBL_API_KEY` | Static |
+| Xbox play history | `ci` | OpenXBL (`xbl.io`) title history + per-title `MinutesPlayed`, including Game Pass (only new sessions, at most 120 requests per run) | `data/sources/xbox.json` | `OPENXBL_API_KEY` | Static |
 | PlayStation (PSN) | `ci` | `psn-api` (`getUserPlayedGames`) | `data/sources/playstation.json` | `PSN_AUTH_JSON` | Auto-rotated (~60d NPSSO re-seed) |
 | Epic Games Store | `ci` | `legendary-gl` (`uvx`, 60s request timeout) + launcher playtime endpoint | `data/sources/epic.json` | `EPIC_LEGENDARY_ACCOUNTS_JSON` | Auto-rotated & written back |
 | GOG | `ci` | GOG Galaxy OAuth + `embed.gog.com` + `gameplay.gog.com` sessions | `data/sources/gog.json` | `GOG_REFRESH_TOKEN` | Auto-rotated & written back |

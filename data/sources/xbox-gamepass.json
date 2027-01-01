@@ -41,7 +41,9 @@
       "externalId": "BWVBNCMF22ZK",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BWVBNCMF22ZK",
       "note": "Active on Game Pass (Console / EA Play)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.57565.71718434425658872.697ca9fd-3b48-4708-b6bf-b97acc67c244.88890908-dcdf-4b03-8e73-4a10af21f949"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.57565.71718434425658872.697ca9fd-3b48-4708-b6bf-b97acc67c244.88890908-dcdf-4b03-8e73-4a10af21f949",
+      "playtimeMinutes": 540,
+      "lastPlayedAt": "2024-06-09"
     },
     {
       "title": "Abiotic Factor",
@@ -151,7 +153,8 @@
       "externalId": "BSNZHRCKC13J",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BSNZHRCKC13J",
       "note": "Active on Game Pass (Console / EA Play)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.8749.69866126975118433.0c8a5df6-972a-47b6-b4f0-58fcd7df8087.dfdac4ef-2796-4aa5-b35a-68cd8165bea5"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.8749.69866126975118433.0c8a5df6-972a-47b6-b4f0-58fcd7df8087.dfdac4ef-2796-4aa5-b35a-68cd8165bea5",
+      "playtimeMinutes": 0
     },
     {
       "title": "Among Us",
@@ -341,7 +344,8 @@
       "externalId": "9PGMNX4HG2C7",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9PGMNX4HG2C7",
       "note": "Active on Game Pass (PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.2419.14182493191097406.7e77106d-bcfc-475c-afe3-bd8477990762.d6955c36-8647-49db-8a51-b905e3c817d2"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.2419.14182493191097406.7e77106d-bcfc-475c-afe3-bd8477990762.d6955c36-8647-49db-8a51-b905e3c817d2",
+      "playtimeMinutes": 0
     },
     {
       "title": "Assassin's Creed Chronicles – Trilogy",
@@ -411,7 +415,8 @@
       "externalId": "BRKMHZX1RCF2",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BRKMHZX1RCF2",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.52808.69748098540497451.a03a4b64-603b-49b8-8644-4924ac7f3076.9ce9e6d0-f086-4b7e-a6fc-a75551e5d0d5"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.52808.69748098540497451.a03a4b64-603b-49b8-8644-4924ac7f3076.9ce9e6d0-f086-4b7e-a6fc-a75551e5d0d5",
+      "playtimeMinutes": 0
     },
     {
       "title": "Assassin's Creed IV Black Flag - Gold Edition",
@@ -431,7 +436,9 @@
       "externalId": "9NZCJF5VF1NV",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NZCJF5VF1NV",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.51627.14478378080353577.d9dde1a0-41ed-4026-93ef-d3e32de2f685.3a37ac18-73a3-42f9-813e-fefef8ef07e5"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.51627.14478378080353577.d9dde1a0-41ed-4026-93ef-d3e32de2f685.3a37ac18-73a3-42f9-813e-fefef8ef07e5",
+      "playtimeMinutes": 1061,
+      "lastPlayedAt": "2023-12-20"
     },
     {
       "title": "Assassin's Creed Odyssey",
@@ -461,7 +468,8 @@
       "externalId": "9MZG3KH0PVZC",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9MZG3KH0PVZC",
       "note": "Active on Game Pass (PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.38310.13875414365680118.dc1c62ca-becf-4817-a707-13cb603d2f0b.a24e17fd-0005-4b48-9be3-ccc6ed074e41"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.38310.13875414365680118.dc1c62ca-becf-4817-a707-13cb603d2f0b.a24e17fd-0005-4b48-9be3-ccc6ed074e41",
+      "playtimeMinutes": 0
     },
     {
       "title": "Assassin's Creed Rogue",
@@ -471,7 +479,8 @@
       "externalId": "9NV01PJJLXN2",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NV01PJJLXN2",
       "note": "Active on Game Pass (PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.64519.14404228666643357.00fb5d81-62c1-41da-81f3-9d5832ec99ad.0f872158-7c7e-4ca0-a891-d4cab48f0e6d"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.64519.14404228666643357.00fb5d81-62c1-41da-81f3-9d5832ec99ad.0f872158-7c7e-4ca0-a891-d4cab48f0e6d",
+      "playtimeMinutes": 0
     },
     {
       "title": "Assassin's Creed Rogue Remastered",
@@ -491,7 +500,8 @@
       "externalId": "BXVQ8M4J9HNM",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BXVQ8M4J9HNM",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.39552.63309362003335928.f979bcb8-9f41-424d-b922-00373875de81.a189499b-ad97-483a-907e-2958172ccdb6"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.39552.63309362003335928.f979bcb8-9f41-424d-b922-00373875de81.a189499b-ad97-483a-907e-2958172ccdb6",
+      "playtimeMinutes": 0
     },
     {
       "title": "Assassin's Creed The Ezio Collection",
@@ -511,7 +521,8 @@
       "externalId": "BRQH27C9RGXS",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BRQH27C9RGXS",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.51396.69296710537599543.9e7afb5a-8195-4e25-bfc8-08e94d687949.fc8b8b4a-70e0-4d84-a5c8-a91fd9773feb"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.51396.69296710537599543.9e7afb5a-8195-4e25-bfc8-08e94d687949.fc8b8b4a-70e0-4d84-a5c8-a91fd9773feb",
+      "playtimeMinutes": 0
     },
     {
       "title": "Assassin's Creed Valhalla",
@@ -521,7 +532,9 @@
       "externalId": "9P4NJFH17MRT",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9P4NJFH17MRT",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.1547.14585440003614248.9f7109bf-73f7-4bc7-ba61-1eeb006d905a.75930d81-6e85-436d-9b61-1279b8dd9b31"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.1547.14585440003614248.9f7109bf-73f7-4bc7-ba61-1eeb006d905a.75930d81-6e85-436d-9b61-1279b8dd9b31",
+      "playtimeMinutes": 3,
+      "lastPlayedAt": "2024-05-30"
     },
     {
       "title": "ASTRONEER",
@@ -541,7 +554,9 @@
       "externalId": "9N9QJG4S82B5",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9N9QJG4S82B5",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.63545.13532281981722910.c73fcb29-e2af-4599-b241-4a8bde2d732c.76656ba3-0068-4f3f-a1da-c78cbc798b87"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.63545.13532281981722910.c73fcb29-e2af-4599-b241-4a8bde2d732c.76656ba3-0068-4f3f-a1da-c78cbc798b87",
+      "playtimeMinutes": 119,
+      "lastPlayedAt": "2026-10-04"
     },
     {
       "title": "Avowed Standard Edition",
@@ -671,7 +686,8 @@
       "externalId": "BRN6BHDHB58J",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BRN6BHDHB58J",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.64861.69271430660548627.c90235de-725c-43d6-b777-19f7f75295cc.d39dba01-0270-4979-9e55-0b094c6c17b5"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.64861.69271430660548627.c90235de-725c-43d6-b777-19f7f75295cc.d39dba01-0270-4979-9e55-0b094c6c17b5",
+      "playtimeMinutes": 0
     },
     {
       "title": "Battlefield 3 Premium Edition",
@@ -691,7 +707,8 @@
       "externalId": "BP15SF17LH13",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BP15SF17LH13",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.1392.67660042887481018.7de2bfcd-48ef-4a6c-bba4-e65d208d67ec.d712d519-5ad0-4aac-9271-ad4424fd3702"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.1392.67660042887481018.7de2bfcd-48ef-4a6c-bba4-e65d208d67ec.d712d519-5ad0-4aac-9271-ad4424fd3702",
+      "playtimeMinutes": 0
     },
     {
       "title": "Battlefield 4 Premium Edition",
@@ -731,7 +748,8 @@
       "externalId": "BZKZFMQG2K2K",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BZKZFMQG2K2K",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.54948.63735777037085446.8fe8dc26-04d3-4d1f-9c78-cbcd6784657d.eda99f52-e778-4fe8-9355-2007a3985e1e"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.54948.63735777037085446.8fe8dc26-04d3-4d1f-9c78-cbcd6784657d.eda99f52-e778-4fe8-9355-2007a3985e1e",
+      "playtimeMinutes": 0
     },
     {
       "title": "Battlefield Hardline Ultimate Edition",
@@ -751,7 +769,9 @@
       "externalId": "BZ2N7TQ0XCF2",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BZ2N7TQ0XCF2",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.15924.64032621253256243.9745cf01-8239-4973-8193-31de18936f03.5e2269fb-2db9-49d1-b725-b355332c023c"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.15924.64032621253256243.9745cf01-8239-4973-8193-31de18936f03.5e2269fb-2db9-49d1-b725-b355332c023c",
+      "playtimeMinutes": 20,
+      "lastPlayedAt": "2023-12-19"
     },
     {
       "title": "Battlefield V Year 2 Edition",
@@ -1221,7 +1241,9 @@
       "externalId": "BV0NSD4NN4V4",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BV0NSD4NN4V4",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.26312.70628478259232551.a0089f3a-b3b5-4c4b-bdaf-0d97810a4816.772b3a20-259a-4178-be6f-3db7bcdc9830"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.26312.70628478259232551.a0089f3a-b3b5-4c4b-bdaf-0d97810a4816.772b3a20-259a-4178-be6f-3db7bcdc9830",
+      "playtimeMinutes": 567,
+      "lastPlayedAt": "2026-10-22"
     },
     {
       "title": "Call of Duty: WWII (Windows)",
@@ -1551,7 +1573,8 @@
       "externalId": "BNN7BPDZ6GQB",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BNN7BPDZ6GQB",
       "note": "Active on Game Pass (Console / EA Play)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.19066.68016281092455761.8c631f2d-2803-4c39-b29c-715c90617345.e7a300d0-d00f-43ea-a73d-a493cca4ff24"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.19066.68016281092455761.8c631f2d-2803-4c39-b29c-715c90617345.e7a300d0-d00f-43ea-a73d-a493cca4ff24",
+      "playtimeMinutes": 0
     },
     {
       "title": "Crysis 2",
@@ -1561,7 +1584,8 @@
       "externalId": "BQBTGDT4P54J",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BQBTGDT4P54J",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.63337.69065092223175795.fdcc1404-e33b-4bfd-8db8-c2f81c469354.afb801b5-a960-42c2-8ca2-001f0e9a8d95"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.63337.69065092223175795.fdcc1404-e33b-4bfd-8db8-c2f81c469354.afb801b5-a960-42c2-8ca2-001f0e9a8d95",
+      "playtimeMinutes": 0
     },
     {
       "title": "Crysis 2 Maximum Edition",
@@ -1591,7 +1615,8 @@
       "externalId": "C0X6N5963CTW",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C0X6N5963CTW",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.2805.65125427675965946.9a11f22d-d015-4e5d-8fe2-d22c387be19c.55436672-743e-4c6f-b104-ddca23969d53"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.2805.65125427675965946.9a11f22d-d015-4e5d-8fe2-d22c387be19c.55436672-743e-4c6f-b104-ddca23969d53",
+      "playtimeMinutes": 0
     },
     {
       "title": "Date Everything!",
@@ -1661,7 +1686,8 @@
       "externalId": "9NLB6V0GNC9P",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NLB6V0GNC9P",
       "note": "Active on Game Pass (Console / EA Play)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.25575.13710698285394664.b69d40fa-3b9c-47c8-b252-b52cae59523c.f7b6e42a-3b1a-437f-977b-dfa2cf28911e"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.25575.13710698285394664.b69d40fa-3b9c-47c8-b252-b52cae59523c.f7b6e42a-3b1a-437f-977b-dfa2cf28911e",
+      "playtimeMinutes": 0
     },
     {
       "title": "Dead Space (2008)",
@@ -1991,7 +2017,8 @@
       "externalId": "C3QH42WRGM3R",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C3QH42WRGM3R",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.18860.66773763610413114.5c7115ed-b566-4d24-80ce-7027cb5b7c3e.e1d91fd3-d9ed-4be4-aedf-437e5d9820fe"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.18860.66773763610413114.5c7115ed-b566-4d24-80ce-7027cb5b7c3e.e1d91fd3-d9ed-4be4-aedf-437e5d9820fe",
+      "playtimeMinutes": 0
     },
     {
       "title": "DOOM + DOOM II",
@@ -2001,7 +2028,9 @@
       "externalId": "9P46M5JQ2PTF",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9P46M5JQ2PTF",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.54685.14594598903877048.bbb5dc7a-5386-4439-89d6-a5136ac0725b.c3be4045-409c-44cb-b817-253e77e3fa84"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.54685.14594598903877048.bbb5dc7a-5386-4439-89d6-a5136ac0725b.c3be4045-409c-44cb-b817-253e77e3fa84",
+      "playtimeMinutes": 75,
+      "lastPlayedAt": "2025-01-30"
     },
     {
       "title": "DOOM 3",
@@ -2551,7 +2580,8 @@
       "externalId": "C3KLDKZBHNCZ",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C3KLDKZBHNCZ",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.50286.66091604408099736.4cc75ea1-c6a0-40ec-b7f9-7fdb8da581b2.124090f5-4333-4929-af8b-62b4331439d4"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.50286.66091604408099736.4cc75ea1-c6a0-40ec-b7f9-7fdb8da581b2.124090f5-4333-4929-af8b-62b4331439d4",
+      "playtimeMinutes": 0
     },
     {
       "title": "Fallout 76",
@@ -2621,7 +2651,8 @@
       "externalId": "9P5Z088TJQ5S",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9P5Z088TJQ5S",
       "note": "Active on Game Pass (PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.46168.14462013986416587.d1c1ac44-b40a-4aec-bbb4-174c6a3b4535.fd5c7d00-96e2-44f4-9622-78baac0346e5"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.46168.14462013986416587.d1c1ac44-b40a-4aec-bbb4-174c6a3b4535.fd5c7d00-96e2-44f4-9622-78baac0346e5",
+      "playtimeMinutes": 0
     },
     {
       "title": "Far Cry 3 Blood Dragon Classic Edition",
@@ -2681,7 +2712,8 @@
       "externalId": "BV6BRSLFJW3W",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BV6BRSLFJW3W",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.64306.14079505688681780.9ec50825-311f-45ea-ad4f-9e9011ea0aaa.473ceee0-ea6e-4be1-bbd8-a21e0adbaaf7"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.64306.14079505688681780.9ec50825-311f-45ea-ad4f-9e9011ea0aaa.473ceee0-ea6e-4be1-bbd8-a21e0adbaaf7",
+      "playtimeMinutes": 0
     },
     {
       "title": "FARCRY 3 Classic Edition",
@@ -3071,7 +3103,9 @@
       "externalId": "9NBLGGH4PBBM",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NBLGGH4PBBM",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.11650.13510798887356280.235dc311-b50e-403c-af16-ceffcc2c2399.99b85445-285f-4bc9-a0ec-53e5c36b1ae3"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.11650.13510798887356280.235dc311-b50e-403c-af16-ceffcc2c2399.99b85445-285f-4bc9-a0ec-53e5c36b1ae3",
+      "playtimeMinutes": 281,
+      "lastPlayedAt": "2022-08-01"
     },
     {
       "title": "Gears of War: E-Day",
@@ -3221,7 +3255,9 @@
       "externalId": "9N6639H7VGH4",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9N6639H7VGH4",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.1801.14024294433653017.40ef41ab-6f85-4460-bdee-079089b18040.1e9c0e19-9078-4c71-90a9-775715a14f73"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.1801.14024294433653017.40ef41ab-6f85-4460-bdee-079089b18040.1e9c0e19-9078-4c71-90a9-775715a14f73",
+      "playtimeMinutes": 70,
+      "lastPlayedAt": "2024-01-03"
     },
     {
       "title": "Grabbed by the Ghoulies",
@@ -3321,7 +3357,9 @@
       "externalId": "BRRC2BP0G9P0",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BRRC2BP0G9P0",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.10920.69279545232152045.f1a4a87c-fcc9-4b7c-a620-f6c56eb2d5ad.537d404f-d551-430c-8000-9a4c657bf354"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.10920.69279545232152045.f1a4a87c-fcc9-4b7c-a620-f6c56eb2d5ad.537d404f-d551-430c-8000-9a4c657bf354",
+      "playtimeMinutes": 406,
+      "lastPlayedAt": "2026-08-22"
     },
     {
       "title": "Halo Infinite",
@@ -3401,7 +3439,9 @@
       "externalId": "9MT8PTGVHX2P",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9MT8PTGVHX2P",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.13367.14415742612829493.1297136a-f273-41f1-947f-59044c848c55.5b67a38e-b742-4dce-a884-4e2878d50c54"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.13367.14415742612829493.1297136a-f273-41f1-947f-59044c848c55.5b67a38e-b742-4dce-a884-4e2878d50c54",
+      "playtimeMinutes": 4489,
+      "lastPlayedAt": "2025-10-24"
     },
     {
       "title": "Heavy Weapon",
@@ -3451,7 +3491,9 @@
       "externalId": "C4Z7QM8FSXM2",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C4Z7QM8FSXM2",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.28362.67453348098260763.a9f96429-c651-425e-97d2-e8861561f15f.f7b26f7f-73d8-4f53-9f3b-4d9e4e4d23f0"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.28362.67453348098260763.a9f96429-c651-425e-97d2-e8861561f15f.f7b26f7f-73d8-4f53-9f3b-4d9e4e4d23f0",
+      "playtimeMinutes": 222,
+      "lastPlayedAt": "2023-12-04"
     },
     {
       "title": "Herdling",
@@ -3521,7 +3563,9 @@
       "externalId": "9NFTC552K3GJ",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NFTC552K3GJ",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.54250.13592675470908447.79efa8be-9602-4911-867c-3b27d26ad414.5083e064-e3e9-4a23-bb10-684f7be75d15"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.54250.13592675470908447.79efa8be-9602-4911-867c-3b27d26ad414.5083e064-e3e9-4a23-bb10-684f7be75d15",
+      "playtimeMinutes": 678,
+      "lastPlayedAt": "2024-01-02"
     },
     {
       "title": "High On Life",
@@ -3531,7 +3575,8 @@
       "externalId": "9NL4714VTLRS",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NL4714VTLRS",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.24623.13714596773589453.b0e22fc5-f8b4-4b36-b12d-db5d42554c10.6f0900bc-34c9-486d-996b-89c8de1cc280"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.24623.13714596773589453.b0e22fc5-f8b4-4b36-b12d-db5d42554c10.6f0900bc-34c9-486d-996b-89c8de1cc280",
+      "playtimeMinutes": 0
     },
     {
       "title": "High On Life 2",
@@ -3551,7 +3596,9 @@
       "externalId": "9MT5NJ5W7B8Z",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9MT5NJ5W7B8Z",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.11179.13814785456466922.4e78e496-4e8c-4f2c-93df-55ea1fa48e05.0d64da1c-8197-4d17-ba47-9e7494b62f6e"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.11179.13814785456466922.4e78e496-4e8c-4f2c-93df-55ea1fa48e05.0d64da1c-8197-4d17-ba47-9e7494b62f6e",
+      "playtimeMinutes": 15666,
+      "lastPlayedAt": "2024-02-13"
     },
     {
       "title": "Hogwarts Legacy Xbox One Version",
@@ -4271,7 +4318,9 @@
       "externalId": "9WZDNCRFHWD2",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9WZDNCRFHWD2",
       "note": "Active on Game Pass (PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.9885.9007199266246761.b535414e-52ea-483a-af68-de38ef6ba67a.88dae3b5-ab2a-4ca9-a0a7-762a9b93b548"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.9885.9007199266246761.b535414e-52ea-483a-af68-de38ef6ba67a.88dae3b5-ab2a-4ca9-a0a7-762a9b93b548",
+      "playtimeMinutes": 28,
+      "lastPlayedAt": "2020-11-30"
     },
     {
       "title": "Microsoft Sudoku",
@@ -4291,7 +4340,8 @@
       "externalId": "9MVXMVT8ZKWC",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9MVXMVT8ZKWC",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.53095.13850085746326678.06e2dc5c-7997-46e9-a8e6-0e48b57cb13b.419e3c9d-9dd3-4a28-a9f3-a12350215871"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.53095.13850085746326678.06e2dc5c-7997-46e9-a8e6-0e48b57cb13b.419e3c9d-9dd3-4a28-a9f3-a12350215871",
+      "playtimeMinutes": 0
     },
     {
       "title": "Minecraft Dungeons",
@@ -4301,7 +4351,9 @@
       "externalId": "9N8NJ74FZTG9",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9N8NJ74FZTG9",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.2957.14045794648370014.2229d39b-90c3-496e-8fac-9987450ca4d8.680871e0-da2a-4109-8e2c-4bc75b2d56f8"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.2957.14045794648370014.2229d39b-90c3-496e-8fac-9987450ca4d8.680871e0-da2a-4109-8e2c-4bc75b2d56f8",
+      "playtimeMinutes": 184,
+      "lastPlayedAt": "2026-09-15"
     },
     {
       "title": "Minecraft Dungeons for Windows + Launcher",
@@ -4361,7 +4413,9 @@
       "externalId": "9P5X4QVLC2XR",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9P5X4QVLC2XR",
       "note": "Active on Game Pass (PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.27876.14635563885955208.3111e5ec-659e-41be-beec-f0dfb16dd9f1.7820bcd5-07aa-405e-94c1-c9474a9029f3"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.27876.14635563885955208.3111e5ec-659e-41be-beec-f0dfb16dd9f1.7820bcd5-07aa-405e-94c1-c9474a9029f3",
+      "playtimeMinutes": 5,
+      "lastPlayedAt": "2022-02-18"
     },
     {
       "title": "Minecraft: Java & Bedrock Edition for PC",
@@ -4401,7 +4455,8 @@
       "externalId": "BP96WRTVD7C1",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BP96WRTVD7C1",
       "note": "Active on Game Pass (Console / EA Play)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.59519.68416368999479584.89b36c57-6423-4e10-945f-b73fe790db76.0cd3d272-7242-474c-9211-4ba305ccc052"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.59519.68416368999479584.89b36c57-6423-4e10-945f-b73fe790db76.0cd3d272-7242-474c-9211-4ba305ccc052",
+      "playtimeMinutes": 0
     },
     {
       "title": "Mirror's Edge Catalyst",
@@ -4411,7 +4466,8 @@
       "externalId": "C48LBRJJCP2L",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C48LBRJJCP2L",
       "note": "Active on Game Pass (Console / EA Play)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.55613.66522486697599341.54595999-7800-48a6-8255-bf581c71e0dd.076c4cea-fe6d-488e-94a2-3b33fa4f2eb3"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.55613.66522486697599341.54595999-7800-48a6-8255-bf581c71e0dd.076c4cea-fe6d-488e-94a2-3b33fa4f2eb3",
+      "playtimeMinutes": 0
     },
     {
       "title": "Mistfall Hunter",
@@ -4511,7 +4567,9 @@
       "externalId": "9NDJLXD2X2DM",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9NDJLXD2X2DM",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.60364.13613420443671332.a6ea2e8e-4acd-4934-b589-2d8cfaba7189.ddc3ffba-c208-45ed-a243-fab999c79e65"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.60364.13613420443671332.a6ea2e8e-4acd-4934-b589-2d8cfaba7189.ddc3ffba-c208-45ed-a243-fab999c79e65",
+      "playtimeMinutes": 78,
+      "lastPlayedAt": "2024-06-16"
     },
     {
       "title": "MySims",
@@ -4541,7 +4599,9 @@
       "externalId": "9P8SQQJ5T94B",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9P8SQQJ5T94B",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.35398.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.fc1ba260-e428-45b0-8cc3-8ec965c81756"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.35398.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.fc1ba260-e428-45b0-8cc3-8ec965c81756",
+      "playtimeMinutes": 146,
+      "lastPlayedAt": "2022-06-25"
     },
     {
       "title": "Need for Speed",
@@ -4571,7 +4631,9 @@
       "externalId": "BRZZLBF5T245",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BRZZLBF5T245",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.26776.69435230515002378.477c7a96-5d17-45ec-95c2-a2739146b68d.b0d37a76-e4fa-495e-abac-6697ee4b5887"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.26776.69435230515002378.477c7a96-5d17-45ec-95c2-a2739146b68d.b0d37a76-e4fa-495e-abac-6697ee4b5887",
+      "playtimeMinutes": 3105,
+      "lastPlayedAt": "2024-09-25"
     },
     {
       "title": "Need for Speed Heat Deluxe Edition",
@@ -4601,7 +4663,8 @@
       "externalId": "9N7H29G7G485",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9N7H29G7G485",
       "note": "Active on Game Pass (EA Play)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.17761.14069096992387554.077406c6-5eaa-418e-9391-587c0870beb5.79b26811-1ced-4993-8ca6-adf5558a9ef3"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.17761.14069096992387554.077406c6-5eaa-418e-9391-587c0870beb5.79b26811-1ced-4993-8ca6-adf5558a9ef3",
+      "playtimeMinutes": 0
     },
     {
       "title": "Need for Speed Payback",
@@ -4851,7 +4914,8 @@
       "externalId": "BVJLKDG2TX8H",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BVJLKDG2TX8H",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.12517.70952388438497888.9a8a7127-1933-427d-b864-f4857d4c02fd.9d22a7c8-4ffb-4fd0-bf14-26df979de579"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.12517.70952388438497888.9a8a7127-1933-427d-b864-f4857d4c02fd.9d22a7c8-4ffb-4fd0-bf14-26df979de579",
+      "playtimeMinutes": 0
     },
     {
       "title": "Overthrown",
@@ -4871,7 +4935,8 @@
       "externalId": "C1C4DZJPBC2V",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C1C4DZJPBC2V",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.52667.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.25bb88f5-b943-4198-a9d6-60a734d1e570"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.52667.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.25bb88f5-b943-4198-a9d6-60a734d1e570",
+      "playtimeMinutes": 0
     },
     {
       "title": "Overwatch PC",
@@ -5081,7 +5146,8 @@
       "externalId": "BR1D9CR82ZM8",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BR1D9CR82ZM8",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.7703.68871528329885281.e03a829d-faa0-4a31-a5d8-785bb8b52288.748acac8-0b82-4e85-a963-0f0736c33cc4"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.7703.68871528329885281.e03a829d-faa0-4a31-a5d8-785bb8b52288.748acac8-0b82-4e85-a963-0f0736c33cc4",
+      "playtimeMinutes": 0
     },
     {
       "title": "Plants vs. Zombies Game of the Year Edition",
@@ -5631,7 +5697,9 @@
       "externalId": "C125W9BG2K0V",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C125W9BG2K0V",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.57917.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.b7e566c6-e6c9-473e-bb7b-4f00cbbd00bc"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.57917.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.b7e566c6-e6c9-473e-bb7b-4f00cbbd00bc",
+      "playtimeMinutes": 20,
+      "lastPlayedAt": "2025-06-21"
     },
     {
       "title": "ROUTINE",
@@ -6071,7 +6139,9 @@
       "externalId": "BRXTM276DLPR",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BRXTM276DLPR",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.472.69387117932718482.43200d88-4aa5-41bd-a24e-a2c1b87be409.d48bbbe6-dfef-498e-b391-ff0ba82f712d"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.472.69387117932718482.43200d88-4aa5-41bd-a24e-a2c1b87be409.d48bbbe6-dfef-498e-b391-ff0ba82f712d",
+      "playtimeMinutes": 292,
+      "lastPlayedAt": "2025-10-19"
     },
     {
       "title": "STAR WARS Battlefront II",
@@ -6821,7 +6891,8 @@
       "externalId": "9PMVJR05PFJW",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9PMVJR05PFJW",
       "note": "Active on Game Pass (EA Play)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.41297.14286079675764208.7be3c222-11ae-4f41-88f8-4c6a4c6ff6c9.1298e35c-d42c-457d-9f07-b5921730ce28"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.41297.14286079675764208.7be3c222-11ae-4f41-88f8-4c6a4c6ff6c9.1298e35c-d42c-457d-9f07-b5921730ce28",
+      "playtimeMinutes": 0
     },
     {
       "title": "The Scorchers",
@@ -7011,7 +7082,9 @@
       "externalId": "C0X2HNVH08FB",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C0X2HNVH08FB",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.25984.65123785197113223.0191c6ed-9ff7-488b-b8cc-c338d3886461.8f235e4d-8c5a-46f3-b9ee-5c817f3f7a56"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.25984.65123785197113223.0191c6ed-9ff7-488b-b8cc-c338d3886461.8f235e4d-8c5a-46f3-b9ee-5c817f3f7a56",
+      "playtimeMinutes": 499,
+      "lastPlayedAt": "2023-12-18"
     },
     {
       "title": "Titanfall 2: Ultimate Edition",
@@ -7051,7 +7124,8 @@
       "externalId": "C2N9CS4FS1QR",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C2N9CS4FS1QR",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.34828.65577870102127192.cc211066-4ede-470b-9241-48c6083d347f.a7c7df41-881f-4ed4-8b2a-8ef7b6454d3b"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.34828.65577870102127192.cc211066-4ede-470b-9241-48c6083d347f.a7c7df41-881f-4ed4-8b2a-8ef7b6454d3b",
+      "playtimeMinutes": 0
     },
     {
       "title": "Tom Clancy's Rainbow Six Extraction",
@@ -7321,7 +7395,8 @@
       "externalId": "9N1NLJK9SKRN",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9N1NLJK9SKRN",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.43432.13898029070941789.b9070612-bb75-4081-8f05-4acaf8e47425.19aed1bf-e497-497c-8140-1e0c100cba49"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.43432.13898029070941789.b9070612-bb75-4081-8f05-4acaf8e47425.19aed1bf-e497-497c-8140-1e0c100cba49",
+      "playtimeMinutes": 0
     },
     {
       "title": "VALORANT PC",
@@ -7351,7 +7426,9 @@
       "externalId": "9PD5BM2Z8C4L",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/9PD5BM2Z8C4L",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.1373.14160661575041057.92e444db-ebb1-4665-8e17-3322a7fae71d.4492fd1a-717e-4a94-8ace-7c747845bed6"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.1373.14160661575041057.92e444db-ebb1-4665-8e17-3322a7fae71d.4492fd1a-717e-4a94-8ace-7c747845bed6",
+      "playtimeMinutes": 107,
+      "lastPlayedAt": "2026-08-29"
     },
     {
       "title": "Vapor World: Over The Mind (Game Preview)",
@@ -7591,7 +7668,8 @@
       "externalId": "C4DMGRPNSHXG",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/C4DMGRPNSHXG",
       "note": "Active on Game Pass (Console / PC)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.51441.66583679601418453.329e8674-c508-4106-8a82-e4ebbbda5bd7.d28372d0-95e3-4c53-aa88-43909b44308f"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.51441.66583679601418453.329e8674-c508-4106-8a82-e4ebbbda5bd7.d28372d0-95e3-4c53-aa88-43909b44308f",
+      "playtimeMinutes": 0
     },
     {
       "title": "We Happy Few",
@@ -7741,7 +7819,8 @@
       "externalId": "BT9FFLG51VVG",
       "storeUrl": "https://www.xbox.com/en-US/games/store/_/BT9FFLG51VVG",
       "note": "Active on Game Pass (Console)",
-      "coverUrl": "https://store-images.s-microsoft.com/image/apps.60509.70764866595776237.49bcb933-4bfd-4b64-a764-f2ef10fde8d5.b9b34a2c-bf98-43f6-8b2f-3e532f37edda"
+      "coverUrl": "https://store-images.s-microsoft.com/image/apps.60509.70764866595776237.49bcb933-4bfd-4b64-a764-f2ef10fde8d5.b9b34a2c-bf98-43f6-8b2f-3e532f37edda",
+      "playtimeMinutes": 0
     },
     {
       "title": "Wolfenstein: The New Order (PC)",

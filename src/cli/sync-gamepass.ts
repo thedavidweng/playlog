@@ -78,6 +78,22 @@ async function fetchDisplayCatalogProducts(productIds: string[]): Promise<Displa
   return out
 }
 
+/** Carries over playtime from sync-xbox.ts, and keeps played titles after they leave Game Pass. */
+export function keepPlayed(active: SourceCopy[], previous: SourceCopy[]): SourceCopy[] {
+  const timed = new Map(
+    previous.filter((i) => i.playtimeMinutes !== undefined).map((i) => [normalizeKey(i.title), i]),
+  )
+  const items = active.map((item) => {
+    const before = timed.get(normalizeKey(item.title))
+    if (!before) return item
+    timed.delete(normalizeKey(item.title))
+    const { playtimeMinutes, lastPlayedAt } = before
+    return { ...item, playtimeMinutes, ...(lastPlayedAt ? { lastPlayedAt } : {}) }
+  })
+  const departed = [...timed.values()].filter((i) => i.playtimeMinutes)
+  return [...items, ...departed.map((i) => ({ ...i, note: 'No longer on Game Pass' }))]
+}
+
 export async function syncGamePass(dataDir: string): Promise<void> {
   const tiersById = new Map<string, Set<string>>()
   const siglResults = await Promise.all(
@@ -135,7 +151,11 @@ export async function syncGamePass(dataDir: string): Promise<void> {
     byNorm.set(norm, copy)
   }
 
-  const items = [...byNorm.values()].sort((a, b) => a.title.localeCompare(b.title))
+  const outPath = join(dataDir, 'sources/xbox-gamepass.json')
+  const previous = ((await Bun.file(outPath).json()) as SourceSnapshot).items
+  const items = keepPlayed([...byNorm.values()], previous).sort((a, b) =>
+    a.title.localeCompare(b.title),
+  )
   const snapshot: SourceSnapshot = {
     source: 'xbox-gamepass',
     syncedAt: new Date().toISOString(),
@@ -143,7 +163,6 @@ export async function syncGamePass(dataDir: string): Promise<void> {
     items,
   }
 
-  const outPath = join(dataDir, 'sources/xbox-gamepass.json')
   await mkdir(join(dataDir, 'sources'), { recursive: true })
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
   console.log(

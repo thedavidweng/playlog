@@ -27,6 +27,9 @@ interface XboxTitleStats {
   }
 }
 
+// OpenXBL's free plan allows 150 requests an hour; titles over the cap wait for the next sync.
+const MAX_STATS_REQUESTS = 120
+
 async function fetchMinutesPlayed(
   titleId: string,
   headers: Record<string, string>,
@@ -69,42 +72,56 @@ export async function syncXbox(dataDir: string): Promise<void> {
   const titles = data.content?.titles ?? data.titles ?? []
   const outPath = join(dataDir, 'sources/xbox.json')
 
-  const existing: SourceCopy[] = (await Bun.file(outPath).exists())
-    ? (((await Bun.file(outPath).json()) as SourceSnapshot).items ?? [])
-    : []
+  const snapshotBefore = (await Bun.file(outPath).json()) as SourceSnapshot
+  const existing = snapshotBefore.items
+  const lastSyncDay = snapshotBefore.syncedAt.slice(0, 10)
 
-  // OpenXBL titleHistory includes Windows Game Bar launches and departed titles;
-  // live Game Pass subscriptions come exclusively from sync-gamepass.ts.
+  // OpenXBL titleHistory includes Windows Game Bar launches and departed titles, so it never adds
+  // games; sync-gamepass.ts owns the Game Pass list and keeps the playtime written here.
   const byNorm = new Map<string, SourceCopy>()
   for (const item of existing) {
     if (item.ownership === 'subscription') continue
     byNorm.set(normalizeKey(item.title), { ...item, ...(gamertag ? { account: gamertag } : {}) })
   }
 
-  const played: Array<{ copy: SourceCopy; titleId: string }> = []
+  const gamePassPath = join(dataDir, 'sources/xbox-gamepass.json')
+  const gamePass = (await Bun.file(gamePassPath).json()) as SourceSnapshot
+  const gamePassByNorm = new Map(gamePass.items.map((i) => [normalizeKey(i.title), i]))
+
+  const due: Array<{ copy: SourceCopy; titleId: string; lastPlayedAt: string }> = []
   let updated = 0
   for (const title of titles) {
     if (!title.name || (title.type && title.type !== 'Game')) continue
-    const lastPlayedAt = title.titleHistory?.lastTimePlayed?.slice(0, 10)
+    const lastPlayedAt = title.titleHistory?.lastTimePlayed?.slice(0, 10) ?? ''
     const norm = normalizeKey(title.name)
-    const prev = byNorm.get(norm)
-    if (prev) {
-      if (title.titleId) {
-        prev.externalId = title.titleId
-        played.push({ copy: prev, titleId: title.titleId })
-      }
-      if (lastPlayedAt && (!prev.lastPlayedAt || lastPlayedAt > prev.lastPlayedAt)) {
-        prev.lastPlayedAt = lastPlayedAt
-      }
+    const owned = byNorm.get(norm)
+    if (owned) {
+      if (title.titleId) owned.externalId = title.titleId
+      if (lastPlayedAt > (owned.lastPlayedAt ?? '')) owned.lastPlayedAt = lastPlayedAt
       updated += 1
+    }
+    const copy = owned ?? gamePassByNorm.get(norm)
+    if (!copy || !title.titleId) continue
+    // A stored zero means Xbox was asked and keeps no time for this title.
+    if (copy.playtimeMinutes === undefined || lastPlayedAt >= lastSyncDay) {
+      due.push({ copy, titleId: title.titleId, lastPlayedAt })
     }
   }
 
-  // OpenXBL allows 150 requests an hour, so only library titles that were launched are queried.
-  await runPool(played, 4, async ({ copy, titleId }) => {
-    const minutes = await fetchMinutesPlayed(titleId, xblHeaders)
-    if (minutes > (copy.playtimeMinutes ?? 0)) copy.playtimeMinutes = minutes
+  const batch = due
+    .sort((a, b) => b.lastPlayedAt.localeCompare(a.lastPlayedAt))
+    .slice(0, MAX_STATS_REQUESTS)
+  await runPool(batch, 4, async ({ copy, titleId, lastPlayedAt }) => {
+    copy.playtimeMinutes = Math.max(
+      await fetchMinutesPlayed(titleId, xblHeaders),
+      copy.playtimeMinutes ?? 0,
+    )
+    // Without minutes the launch may only be Game Bar noticing another store's copy.
+    if (copy.ownership === 'subscription' && copy.playtimeMinutes > 0 && lastPlayedAt) {
+      copy.lastPlayedAt = lastPlayedAt
+    }
   })
+  await Bun.write(gamePassPath, `${JSON.stringify(gamePass, null, 2)}\n`)
 
   const items = [...byNorm.values()].sort((a, b) =>
     `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
@@ -121,7 +138,8 @@ export async function syncXbox(dataDir: string): Promise<void> {
 
   await mkdir(join(dataDir, 'sources'), { recursive: true })
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
+  const timed = (list: SourceCopy[]) => list.filter((i) => i.playtimeMinutes).length
   console.log(
-    `synced xbox: ${items.length} total (${updated} titles updated from OpenXBL, ${items.filter((i) => i.playtimeMinutes).length} with playtime)`,
+    `synced xbox: ${items.length} total (${updated} titles updated from OpenXBL, ${timed(items)} with playtime, ${timed(gamePass.items)} more on Game Pass; asked for ${batch.length} of ${due.length} due)`,
   )
 }
