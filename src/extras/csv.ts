@@ -1,8 +1,6 @@
-import { mkdir } from 'node:fs/promises'
-import { dirname } from 'node:path'
+import { join } from 'node:path'
 
-import { buildCatalog } from '../lib/catalog'
-import type { CatalogGame, Ownership, Platform, PlayStatus } from '../types'
+import type { Catalog, CatalogGame, Ownership, Platform, PlayStatus } from '../types'
 
 export type CsvFormat = 'backloggd' | 'infinite-backlog' | 'howlongtobeat'
 export type CsvScope = 'core' | 'switch-retro' | 'all'
@@ -186,17 +184,14 @@ export function renderGamesCsv(
   return `${header.join(',')}\n${rows.join('\n')}\n`
 }
 
-export async function exportCsv(
-  dataDir: string,
-  format: CsvFormat,
-  outPath: string,
-  scope: CsvScope = 'core',
-): Promise<number> {
-  const { catalog } = await buildCatalog(dataDir)
-  const csv = renderGamesCsv(catalog.games, format, scope)
-  await mkdir(dirname(outPath), { recursive: true })
-  await Bun.write(outPath, csv)
-  const rowCount = Math.max(0, csv.trimEnd().split('\n').length - 1)
-  console.log(`exported ${rowCount} rows (${format}, scope=${scope}) -> ${outPath}`)
-  return rowCount
+const DOWNLOADS: Array<[string, CsvFormat, CsvScope]> = [
+  ['playlog-backloggd.csv', 'backloggd', 'core'],
+  ['playlog-infinite-backlog.csv', 'infinite-backlog', 'core'],
+  ['playlog-switch-retro.csv', 'infinite-backlog', 'switch-retro'],
+]
+
+export async function writeDownloads({ games }: Catalog, outDir: string): Promise<void> {
+  for (const [name, format, scope] of DOWNLOADS) {
+    await Bun.write(join(outDir, name), renderGamesCsv(games, format, scope))
+  }
 }

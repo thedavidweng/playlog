@@ -1,14 +1,11 @@
-import { mkdir } from 'node:fs/promises'
-import { join } from 'node:path'
-
 import { scrubNote } from '../lib/pii'
+import { readItems, writeItems } from '../lib/snapshot'
 import {
   type Ownership,
   OWNERSHIPS,
   type Platform,
   PLATFORMS,
   type SourceCopy,
-  type SourceSnapshot,
   type SyncMode,
 } from '../types'
 
@@ -76,33 +73,10 @@ export async function importSource(
     imported.push(copy)
   }
 
-  const outPath = join(dataDir, `sources/${platform}.json`)
-  let finalItems = imported
-
-  if (isSteamFamily && (await Bun.file(outPath).exists())) {
-    const existing = (await Bun.file(outPath).json()) as SourceSnapshot
-    finalItems = [...existing.items.filter((i) => i.ownership !== 'family_shared'), ...imported]
-  } else if (defaultAccount && (await Bun.file(outPath).exists())) {
-    const existing = (await Bun.file(outPath).json()) as SourceSnapshot
-    finalItems = [...existing.items.filter((i) => i.account !== defaultAccount), ...imported]
-  }
-
-  finalItems.sort((a, b) =>
-    `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
-      `${b.account}:${b.title}:${b.externalId ?? ''}`,
-    ),
-  )
-
-  const snapshot: SourceSnapshot = {
-    source: platform,
-    syncedAt: new Date().toISOString(),
-    syncMode,
-    items: finalItems,
-  }
-
-  await mkdir(join(dataDir, 'sources'), { recursive: true })
-  await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
-  console.log(
-    `imported ${imported.length} items into sources/${platform}.json (total ${finalItems.length})`,
-  )
+  const existing = await readItems(dataDir, platform)
+  const kept = isSteamFamily
+    ? existing.filter((i) => i.ownership !== 'family_shared')
+    : existing.filter((i) => defaultAccount && i.account !== defaultAccount)
+  await writeItems(dataDir, platform, [...kept, ...imported], syncMode)
+  console.log(`imported ${imported.length} items into sources/${platform}.json`)
 }

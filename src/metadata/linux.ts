@@ -1,8 +1,6 @@
-import { join } from 'node:path'
-
-import { buildCatalog } from '../lib/catalog'
-import { runPool } from '../lib/pool'
-import type { DeckStatus, LinuxSupport, MetadataCacheFile, ProtonTier } from '../types'
+import type { MetadataStep } from '../lib/config'
+import { mapPool } from '../lib/pool'
+import type { CatalogGame, DeckStatus, LinuxSupport, MetadataCacheFile, ProtonTier } from '../types'
 
 interface SteamPlatforms {
   steamos_linux?: boolean
@@ -63,18 +61,15 @@ async function fetchProton(appId: number): Promise<Pick<LinuxSupport, 'proton' |
   return TIERS.has(tier) ? { proton: tier as ProtonTier, reports: total } : {}
 }
 
-export async function syncLinux(dataDir: string): Promise<void> {
-  const cachePath = join(dataDir, 'metadata/games-meta.json')
-  const cache = (await Bun.file(cachePath).json()) as MetadataCacheFile
-  const { catalog } = await buildCatalog(dataDir)
-  const games = catalog.games.flatMap((g) =>
+async function update(cache: MetadataCacheFile, games: CatalogGame[]): Promise<void> {
+  const known = games.flatMap((g) =>
     g.steamAppId && !g.tags.includes('utility') ? [{ slug: g.slug, appId: g.steamAppId }] : [],
   )
-  const platforms = await fetchSteamPlatforms([...new Set(games.map((g) => g.appId))])
+  const platforms = await fetchSteamPlatforms([...new Set(known.map((g) => g.appId))])
 
   const today = Math.floor(Date.now() / 86_400_000) % REFRESH_DAYS
   let refreshed = 0
-  await runPool(games, 6, async ({ slug, appId }) => {
+  await mapPool(known, 12, async ({ slug, appId }) => {
     const previous = cache.games[slug]?.linux
     const isDue = !previous || appId % REFRESH_DAYS === today
     const proton = isDue ? await fetchProton(appId) : previous
@@ -85,9 +80,7 @@ export async function syncLinux(dataDir: string): Promise<void> {
     }
   })
 
-  cache.games = Object.fromEntries(
-    Object.entries(cache.games).sort((a, b) => a[0].localeCompare(b[0])),
-  )
-  await Bun.write(cachePath, `${JSON.stringify(cache, null, 2)}\n`)
-  console.log(`checked Linux support for ${games.length} games (${refreshed} from ProtonDB)`)
+  console.log(`checked Linux support for ${known.length} games (${refreshed} from ProtonDB)`)
 }
+
+export default { needs: [], after: 'covers', update } satisfies MetadataStep

@@ -21,7 +21,7 @@ Behavior:
 
 ## Steam Family Sharing (CI Automated)
 
-Steam's public Web API does not expose Steam Family shared libraries, so `src/cli/sync-steam-family.ts` queries `IFamilyGroupsService` using [`DoctorMcKay/node-steam-session`](https://github.com/DoctorMcKay/node-steam-session).
+Steam's public Web API does not expose Steam Family shared libraries, so `src/sources/steam-family.ts` queries `IFamilyGroupsService` using [`DoctorMcKay/node-steam-session`](https://github.com/DoctorMcKay/node-steam-session).
 
 Required `bws` / GitHub Actions key:
 - `STEAM_FAMILY_REFRESH_TOKEN`
@@ -29,10 +29,10 @@ Required `bws` / GitHub Actions key:
 Optional repository variable:
 - `STEAM_FAMILY_ACCOUNT`: the label for shared copies, matching one in `STEAM_ACCOUNT_MAP_JSON` (default `Steam-Main`)
 
-One-time local bootstrap (uses local Steam Guard TOTP when a Bitwarden item ID is supplied):
+One-time login. With a Bitwarden item ID it reads the name, password and Steam Guard code with `bw`; without one it asks for them:
 
 ```sh
-bun run cli auth steam-family --bw-item "<Steam-Item-ID>"
+bun run cli auth steam-family "<Bitwarden item ID>"
 ```
 
 Run sync locally:

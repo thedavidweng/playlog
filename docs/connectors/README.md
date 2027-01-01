@@ -2,6 +2,8 @@
 
 Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](../../.github/workflows/sync.yml) using mature upstream CLIs, SDKs, and official APIs. Rotated OAuth tokens are written back automatically to Bitwarden Secrets Manager (`bws`) and GitHub Actions Repository Secrets.
 
+Turn sources on and off in [playlog.yaml](../../playlog.yaml). They run at the same time, and one that fails does not stop the others.
+
 ## Connector Matrix
 
 | Source | Sync Mode | Upstream Engine | File | Secret Key(s) | Token Rotation |
@@ -17,13 +19,13 @@ Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](.
 | Amazon Luna (live) | `ci` | Luna Standard catalog + the account's Recently played dates (no playtime) | `data/sources/amazon-luna.json` | `AMAZON_NILE_USER_JSON` (play dates only; the catalog is public) | Shared with Amazon Games |
 | Nintendo Switch | `ci` | Nintendo OAuth `session_token` + Savanna Virtual Game Cards + `znej` Play Activity | `data/sources/nintendo-switch.json` | `NINTENDO_ACCOUNTS_JSON` | 2-year non-rotating `session_token` |
 | Ubisoft Connect | `ci` | Ubisoft Services GraphQL (`AllGames`) + per-game `statscard` playtime | `data/sources/ubisoft.json` | `UBISOFT_AUTH_JSON` | Auto-rotated & written back |
-| RetroAchievements | `ci` | Official RetroAchievements Web API | `data/sources/retro.json` | `RETROACHIEVEMENTS_API_KEY`, `RETROACHIEVEMENTS_USERNAME` | Static |
-| YouTube | `ci` | YouTube Data API v3 (OAuth / `yutu`) | `data/sources/youtube.json` | `YOUTUBE_OAUTH_JSON` (or `YOUTUBE_API_KEY` with the `YOUTUBE_CHANNEL_ID` variable) | Long-lived OAuth refresh token |
+| RetroAchievements | `ci` | Official RetroAchievements Web API | `data/sources/retroachievements.json` | `RETROACHIEVEMENTS_API_KEY`, `RETROACHIEVEMENTS_USERNAME` | Static |
+| YouTube | `ci` | YouTube Data API v3 (OAuth or API key) | `data/sources/youtube.json` | `YOUTUBE_OAUTH_JSON` (or `YOUTUBE_API_KEY` with the `YOUTUBE_CHANNEL_ID` variable) | Long-lived OAuth refresh token |
 | Cover & title metadata | `ci` | Steam `IStoreBrowseService` + SteamGridDB v2 + Libretro Thumbnails | `data/metadata/games-meta.json` | `STEAMGRIDDB_API_KEY` (optional) | Static |
 | Database links | `ci` | Wikidata Query Service | `data/metadata/games-meta.json` (`links`) | None (public API) | None |
 | Linux support | `ci` | ProtonDB summaries (weekly per game) + Steam `IStoreBrowseService` Deck rating | `data/metadata/games-meta.json` (`linux`) | None (public API) | None |
 | Completion times | `ci` | IGDB `game_time_to_beats` (3+ submissions) | `data/metadata/games-meta.json` (`timeToBeat`) | `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET` (skipped when unset) | Static |
-| Apple Game Center & Switch playtime | `local-cli` | Exophase public JSON API (`uvx --with curl_cffi`) | `data/sources/ios.json` (+ enriches `nintendo-switch.json`) | `EXOPHASE_PLAYER_ID` (in `bws` only; Cloudflare blocks Azure CI IPs) | Static public ID |
+| Apple Game Center & Switch playtime | `local-cli` | Exophase public JSON API (`uvx --with curl_cffi`) | `data/sources/exophase.json` (+ enriches `nintendo-switch.json`) | `EXOPHASE_PLAYER_ID` (in `bws` only; Cloudflare blocks Azure CI IPs) | Static public ID |
 | EA App | `ci` | EA Juno GraphQL (`ownedGameProducts` + `recentGames`) | `data/sources/ea.json` | `EA_AUTH_COOKIES_JSON` | Auto-rotated & written back (60 days) |
 | Meta Quest / Rift (optional) | `local-browser` | Oculus GraphQL (`graph.oculus.com/graphql`) | `data/sources/meta-quest.json` | `META_OCULUS_TOKEN` (optional) | Browser session |
 | Dumped console archives | `local-cli` | Local archive import (`psp`, `ps1`–`ps5`, `n64`, `wii`, `wii-u`, `ios`) | `data/sources/local-archive.json` | None | On-demand |
@@ -31,16 +33,6 @@ Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](.
 ## Platforms Without Playtime
 
 Epic, GOG, Xbox, and Ubisoft only report time played through their own launcher or console. Amazon Games, Amazon Luna, Apple, Meta Quest, and dumped console games have no playtime source here. For those, the site shows the total length of the linked recordings, labelled as recorded time. A game that was played but has neither shows "No data", never zero hours.
-
-## Free-Game Claimer Reconciliation
-
-When using a companion claimer such as [`feldorn/free-games-claimer`](https://github.com/feldorn/free-games-claimer) (claiming Epic, GOG, Prime Gaming, and Steam), Prime Gaming claims deliver to downstream storefronts (Amazon Games App, GOG, Epic, Legacy Games, Xbox/Microsoft Store, EA, Ubisoft). Run:
-
-```sh
-bun run cli audit-claims
-```
-
-to cross-check claim records against synced delivery-store snapshots and spot missing connectors or unredeemed codes.
 
 ## BWS & GitHub Actions Setup
 
@@ -54,7 +46,7 @@ Follow `thedavidweng/home` (`docs/agents/environment.md`):
 
 - **Steam Family** (`STEAM_FAMILY_REFRESH_TOKEN`):
   ```sh
-  bun run cli auth steam-family --bw-item "<Steam-Item-ID>"
+  bun run cli auth steam-family "<Bitwarden item ID>"
   ```
 - **GOG** (`GOG_REFRESH_TOKEN`):
   ```sh

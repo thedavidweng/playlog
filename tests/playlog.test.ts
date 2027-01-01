@@ -3,19 +3,17 @@ import { mkdir, mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
-import { renderGamesCsv } from '../src/cli/export-csv'
-import { isKnownName } from '../src/cli/report-unknown-games'
-import { keepPlayed } from '../src/cli/sync-gamepass'
-import { toTimeToBeat } from '../src/cli/sync-igdb'
-import { collectLinks, onOwnedPlatform } from '../src/cli/sync-links'
-import { toLinuxSupport } from '../src/cli/sync-linux'
-import { datePlays } from '../src/cli/sync-luna'
-import { mapRaAwardToStatus } from '../src/cli/sync-retroachievements'
-import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
-import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
-import { playtimeFromStats } from '../src/cli/sync-ubisoft'
-import { parseIsoDurationSeconds } from '../src/lib/bws'
+import { renderGamesCsv } from '../src/extras/csv'
+import { isKnownName } from '../src/extras/unknown-games'
 import { buildCatalog, withoutUbisoftOverlap } from '../src/lib/catalog'
+import {
+  available,
+  loadModule,
+  type MetadataStep,
+  parseConfig,
+  runAll,
+  type Source,
+} from '../src/lib/config'
 import { scanTextForPii, scrubNote } from '../src/lib/pii'
 import {
   extractDateFromTitle,
@@ -23,7 +21,16 @@ import {
   stripEdition,
   toSlug,
 } from '../src/lib/slug'
+import { parseIsoDurationSeconds } from '../src/lib/time'
 import { validateDataDir } from '../src/lib/validate'
+import { toTimeToBeat } from '../src/metadata/completion-times'
+import { collectLinks, onOwnedPlatform } from '../src/metadata/links'
+import { toLinuxSupport } from '../src/metadata/linux'
+import { datePlays } from '../src/sources/amazon-luna'
+import { mapRaAwardToStatus } from '../src/sources/retroachievements'
+import { parseSteamPublicRecentHtml } from '../src/sources/steam'
+import { playtimeFromStats } from '../src/sources/ubisoft'
+import { keepPlayed } from '../src/sources/xbox-gamepass'
 import type { CatalogGame, Platform } from '../src/types'
 import { displayActivityGameTitle, displayGameTitle, secondaryGameTitle } from '../src/web/i18n'
 import { databaseLinks } from '../src/web/links'
@@ -70,14 +77,6 @@ describe('slug and title parsing', () => {
     expect(mapRaAwardToStatus('beaten-hardcore')).toBe('completed')
     expect(mapRaAwardToStatus('mastered')).toBe('completed')
     expect(mapRaAwardToStatus(null)).toBeUndefined()
-  })
-
-  test('generates deterministic 5-character Steam Guard codes from Base32 / steam:// URI', () => {
-    const code = generateSteamGuardCode('steam://JBSWY3DPEHPK3PXP', 1_700_000_000_000)
-    expect(code).toMatch(/^[23456789BCDFGHJKMNPQRTVWXY]{5}$/)
-    expect(
-      generateSteamGuardCode('otpauth://totp/Steam?secret=JBSWY3DPEHPK3PXP', 1_700_000_000_000),
-    ).toBe(code)
   })
 })
 
@@ -206,7 +205,7 @@ describe('catalog assembly and validation', () => {
         JSON.stringify({
           source: 'nintendo-switch',
           syncedAt: '2026-12-31T00:00:00Z',
-          syncMode: 'notion-migration',
+          syncMode: 'ci',
           items: [
             {
               title: "Assassin's Creed The Rebel Collection",
@@ -599,5 +598,85 @@ describe('database connectors', () => {
     expect(
       toTimeToBeat({ game_id: 1, count: 9, hastily: 36_000, completely: 18_000 }),
     ).toBeUndefined()
+  })
+})
+
+describe('playlog.yaml', () => {
+  test('every module loads and waits only for modules that exist', async () => {
+    for (const section of ['sources', 'metadata'] as const) {
+      const names = await available(section)
+      for (const name of names) {
+        const { after } = await loadModule<Source | MetadataStep>(section, name)
+        if (after) expect(names).toContain(after)
+      }
+    }
+  })
+
+  test('accepts sections whose lines are all commented out, and rejects unknown names', async () => {
+    const config = await parseConfig('sources:\n  # - steam\nmetadata:\nextras:\n  - csv\n')
+    expect(config.sources).toEqual([])
+    expect(config.disabled.has('steam')).toBe(true)
+    expect(config.disabled.has('csv')).toBe(false)
+    await expect(parseConfig('sources:\n  - steem\n')).rejects.toThrow('steem')
+  })
+
+  test('turning a line off removes only its own data', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'playlog-config-'))
+    const snapshot = (source: string, items: object[]) =>
+      Bun.write(
+        join(dir, `sources/${source}.json`),
+        JSON.stringify({ source, syncedAt: '2027-01-01T00:00:00Z', syncMode: 'ci', items }),
+      )
+    const steam = { platform: 'steam', account: 'A', ownership: 'owned' }
+    try {
+      await snapshot('steam', [
+        { ...steam, title: 'Hades' },
+        { ...steam, title: 'Borrowed', ownership: 'family_shared' },
+      ])
+      await snapshot('gog', [{ ...steam, title: 'Witcher', platform: 'gog' }])
+      await snapshot('local-archive', [{ ...steam, title: 'Old Disc', platform: 'ps1' }])
+      const titles = async (sources: string) => {
+        const { catalog } = await buildCatalog(dir, await parseConfig(`sources: [${sources}]`))
+        return catalog.games.map((g) => g.title).sort()
+      }
+      expect(await titles('steam, steam-family, gog')).toEqual([
+        'Borrowed',
+        'Hades',
+        'Old Disc',
+        'Witcher',
+      ])
+      expect(await titles('steam, gog')).toEqual(['Hades', 'Old Disc', 'Witcher'])
+      expect(await titles('gog')).toEqual(['Old Disc', 'Witcher'])
+      expect(await titles('')).toEqual(['Old Disc'])
+    } finally {
+      await rm(dir, { recursive: true, force: true })
+    }
+  })
+
+  test('runs in order, continues after a failure, and ignores a dependency that is off', async () => {
+    const order: string[] = []
+    const module = (name: string, after?: string, needs: string[] = []): [string, Source] => [
+      name,
+      {
+        needs,
+        after,
+        sync: async () => {
+          await Bun.sleep(name === 'first' ? 10 : 0)
+          order.push(name)
+          if (name === 'first') throw new Error('expected by the test')
+        },
+      },
+    ]
+    const failed = await runAll(
+      new Map([
+        module('second', 'first'),
+        module('first'),
+        module('alone', 'turned-off'),
+        module('no-secrets', undefined, ['PLAYLOG_TEST_UNSET or PLAYLOG_TEST_UNSET_2']),
+      ]),
+      (m) => m.sync(''),
+    )
+    expect(order).toEqual(['alone', 'first', 'second'])
+    expect(failed).toEqual(['first'])
   })
 })

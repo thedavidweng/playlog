@@ -12,9 +12,10 @@ File-first personal game library, playtime tracker, and YouTube recording archiv
 
 1. Never hand-edit `data/sources/*.json`. Connectors overwrite them deterministically.
 2. Put human/agent edits only in `data/curated/` (`games.yaml`, `aliases.yaml`, `diary.yaml`).
-3. Keep names of games, channels, accounts, and repositories out of `src/` and `.github/` so forks work unchanged: title rules go in `data/curated/`, settings in repository variables or secrets.
-4. Public privacy boundary: readable account names and purchase prices are allowed; emails, order IDs, family-sharing friends' handles, and local paths are blocked by `mise run validate-data`.
-5. Secrets belong only in Bitwarden Secrets Manager (`bws`); human logins stay in the Bitwarden vault (`bw`) for interactive browser sync via `ego-browser`.
+3. `playlog.yaml` turns platforms and features on. Each name is one file in `src/sources/`, `src/metadata/`, or `src/extras/`, and a source writes the data file of the same name. A module must not import another one; order them with `after`.
+4. Keep names of games, channels, accounts, and repositories out of `src/` and `.github/` so forks work unchanged: title rules go in `data/curated/`, settings in repository variables or secrets.
+5. Public privacy boundary: readable account names and purchase prices are allowed; emails, order IDs, family-sharing friends' handles, and local paths are blocked by `mise run validate-data`.
+6. Secrets belong only in Bitwarden Secrets Manager (`bws`); human logins stay in the Bitwarden vault (`bw`) for interactive browser sync via `ego-browser`.
 
 ## Commands
 

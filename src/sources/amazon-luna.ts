@@ -1,10 +1,8 @@
-import { mkdir } from 'node:fs/promises'
-import { join } from 'node:path'
-
 import { fetchAmazonAccessToken, type NileBundle, type NileLogin } from '../lib/amazon'
+import type { Source } from '../lib/config'
 import { cleanTitle, normalizeKey } from '../lib/slug'
-import { readSnapshot } from '../lib/snapshot'
-import type { SourceCopy, SourceSnapshot } from '../types'
+import { readItems, writeItems } from '../lib/snapshot'
+import type { SourceCopy } from '../types'
 
 const LUNA_GET_PAGE_URL = 'https://proxy-prod.us-east-1.tempo.digital.a2z.com/getPage'
 const LUNA_PRIME_CHANNEL = 'amzn1.adg.product.primegaming'
@@ -124,7 +122,7 @@ async function fetchPlays(accessToken: string): Promise<LunaPlay[]> {
     .map((pd) => ({ title: pd.gameTitle, day: pd.lastPlayedDate }))
 }
 
-export async function syncLuna(dataDir: string): Promise<void> {
+async function sync(dataDir: string): Promise<void> {
   const data = await fetchLunaPage({
     searchContext: {
       query: 'title_a_to_z',
@@ -171,8 +169,7 @@ export async function syncLuna(dataDir: string): Promise<void> {
     throw new Error('Amazon Luna catalog returned 0 titles; refusing to overwrite snapshot')
   }
 
-  const outPath = join(dataDir, 'sources/amazon-luna.json')
-  for (const before of (await readSnapshot(outPath))?.items ?? []) {
+  for (const before of await readItems(dataDir, 'amazon-luna')) {
     if (!before.lastPlayedAt) continue
     const norm = normalizeKey(before.title)
     const active = byNorm.get(norm)
@@ -190,17 +187,12 @@ export async function syncLuna(dataDir: string): Promise<void> {
     else console.log(`played on Luna but not in Luna Standard: ${norm}`)
   }
 
-  const items = [...byNorm.values()].sort((a, b) => a.title.localeCompare(b.title))
+  const items = [...byNorm.values()]
 
-  const snapshot: SourceSnapshot = {
-    source: 'amazon-luna',
-    syncedAt: new Date().toISOString(),
-    syncMode: 'ci',
-    items,
-  }
-  await mkdir(join(dataDir, 'sources'), { recursive: true })
-  await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
+  await writeItems(dataDir, 'amazon-luna', items)
   console.log(
     `synced amazon-luna: ${items.length} Luna Standard titles, ${plays.length} recently played`,
   )
 }
+
+export default { needs: [], sync } satisfies Source

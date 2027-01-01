@@ -19,15 +19,6 @@ run = "bun test"
 [tasks.build]
 run = "bun run build"
 
-[tasks.sync-steam]
-run = "bun run src/cli/index.ts sync steam"
-
-[tasks.sync-youtube]
-run = "bun run src/cli/index.ts sync youtube"
-
-[tasks.sync-metadata]
-run = "bun run src/cli/index.ts sync metadata"
-
 [tasks.lint-workflows]
 run = """
 arbitre --profile default .github/workflows/*.yml

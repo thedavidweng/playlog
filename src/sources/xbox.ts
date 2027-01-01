@@ -1,10 +1,8 @@
-import { mkdir } from 'node:fs/promises'
-import { join } from 'node:path'
-
-import { runPool } from '../lib/pool'
+import type { Source } from '../lib/config'
+import { mapPool } from '../lib/pool'
 import { normalizeKey } from '../lib/slug'
-import { readSnapshot } from '../lib/snapshot'
-import type { SourceCopy, SourceSnapshot } from '../types'
+import { readItems, readSnapshot, writeItems } from '../lib/snapshot'
+import type { SourceCopy } from '../types'
 
 interface OpenXblTitle {
   titleId?: string
@@ -43,11 +41,8 @@ async function fetchMinutesPlayed(
   return Number(stats.find((s) => s.name === 'MinutesPlayed')?.value ?? 0)
 }
 
-export async function syncXbox(dataDir: string): Promise<void> {
-  const apiKey = process.env.OPENXBL_API_KEY
-  if (!apiKey) {
-    throw new Error('OPENXBL_API_KEY is required for Xbox CI sync')
-  }
+async function sync(dataDir: string): Promise<void> {
+  const apiKey = process.env.OPENXBL_API_KEY ?? ''
   const xblHeaders = {
     'X-Authorization': apiKey,
     Accept: 'application/json',
@@ -60,8 +55,8 @@ export async function syncXbox(dataDir: string): Promise<void> {
   if (!res.ok) {
     throw new Error(`OpenXBL API failed: ${res.status}`)
   }
-  let gamertag = process.env.XBOX_ACCOUNT_LABEL?.trim() || ''
-  if (!gamertag && acctRes.ok) {
+  let gamertag = ''
+  if (acctRes.ok) {
     const acctData = (await acctRes.json()) as {
       content?: { profileUsers?: Array<{ settings?: Array<{ id?: string; value?: string }> }> }
       profileUsers?: Array<{ settings?: Array<{ id?: string; value?: string }> }>
@@ -72,23 +67,20 @@ export async function syncXbox(dataDir: string): Promise<void> {
 
   const data = (await res.json()) as OpenXblResponse
   const titles = data.content?.titles ?? data.titles ?? []
-  const outPath = join(dataDir, 'sources/xbox.json')
 
-  const previous = await readSnapshot(outPath)
+  const previous = await readSnapshot(dataDir, 'xbox')
   const existing = previous?.items ?? []
   const lastSyncDay = previous?.syncedAt.slice(0, 10) ?? ''
 
   // OpenXBL titleHistory includes Windows Game Bar launches and departed titles, so it never adds
-  // games; sync-gamepass.ts owns the Game Pass list and keeps the playtime written here.
+  // games; xbox-gamepass.ts owns the Game Pass list and keeps the playtime written here.
   const byNorm = new Map<string, SourceCopy>()
   for (const item of existing) {
     if (item.ownership === 'subscription') continue
     byNorm.set(normalizeKey(item.title), { ...item, ...(gamertag ? { account: gamertag } : {}) })
   }
 
-  const gamePassPath = join(dataDir, 'sources/xbox-gamepass.json')
-  const gamePass = await readSnapshot(gamePassPath)
-  const gamePassItems = gamePass?.items ?? []
+  const gamePassItems = await readItems(dataDir, 'xbox-gamepass')
   const gamePassByNorm = new Map(gamePassItems.map((i) => [normalizeKey(i.title), i]))
 
   const due: Array<{ copy: SourceCopy; titleId: string; lastPlayedAt: string }> = []
@@ -116,7 +108,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
   const batch = due
     .sort((a, b) => b.lastPlayedAt.localeCompare(a.lastPlayedAt))
     .slice(0, MAX_STATS_REQUESTS)
-  await runPool(batch, 4, async ({ copy, titleId, lastPlayedAt }) => {
+  await mapPool(batch, 4, async ({ copy, titleId, lastPlayedAt }) => {
     copy.playtimeMinutes = Math.max(
       await fetchMinutesPlayed(titleId, xblHeaders),
       copy.playtimeMinutes ?? 0,
@@ -126,25 +118,15 @@ export async function syncXbox(dataDir: string): Promise<void> {
       copy.lastPlayedAt = lastPlayedAt
     }
   })
-  if (gamePass) await Bun.write(gamePassPath, `${JSON.stringify(gamePass, null, 2)}\n`)
+  if (gamePassItems.length > 0) await writeItems(dataDir, 'xbox-gamepass', gamePassItems)
 
-  const items = [...byNorm.values()].sort((a, b) =>
-    `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
-      `${b.account}:${b.title}:${b.externalId ?? ''}`,
-    ),
-  )
+  const items = [...byNorm.values()]
 
-  const snapshot: SourceSnapshot = {
-    source: 'xbox',
-    syncedAt: new Date().toISOString(),
-    syncMode: 'ci',
-    items,
-  }
-
-  await mkdir(join(dataDir, 'sources'), { recursive: true })
-  await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
+  await writeItems(dataDir, 'xbox', items)
   const timed = (list: SourceCopy[]) => list.filter((i) => i.playtimeMinutes).length
   console.log(
     `synced xbox: ${items.length} total (${updated} titles updated from OpenXBL, ${timed(items)} with playtime, ${timed(gamePassItems)} more on Game Pass; asked for ${batch.length} of ${due.length} due)`,
   )
 }
+
+export default { needs: ['OPENXBL_API_KEY'], after: 'xbox-gamepass', sync } satisfies Source
