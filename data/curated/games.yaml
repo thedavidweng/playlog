@@ -169,18 +169,6 @@ games:
         platform: meta-quest
         account: Meta Quest
         ownership: free_claim
-  brawl-stars:
-    manualCopies:
-      - title: "Brawl Stars"
-        platform: ios
-        account: iOS
-        ownership: free_claim
-  crossy-road:
-    manualCopies:
-      - title: "Crossy Road"
-        platform: ios
-        account: iOS
-        ownership: free_claim
   combat-master-mobile:
     manualCopies:
       - title: "Combat Master Mobile"
