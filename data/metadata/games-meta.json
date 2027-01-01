@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:26:26.651Z",
+  "updatedAt": "2027-01-01T01:33:44.478Z",
   "games": {
     "007-first-light": {
       "titleEn": "007 First Light",
@@ -8,6 +8,11 @@
         "pcgamingwiki": "007_First_Light",
         "igdb": "007-first-light",
         "wikipedia": "007_First_Light"
+      },
+      "timeToBeat": {
+        "main": 840,
+        "extra": 1013,
+        "complete": 1500
       }
     },
     "1-2-switch": {
@@ -51,6 +56,11 @@
         "proton": "platinum",
         "reports": 37,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 120,
+        "extra": 284,
+        "complete": 856
       }
     },
     "100-orange-juice": {
@@ -337,6 +347,10 @@
         "proton": "platinum",
         "reports": 89,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 460,
+        "complete": 1020
       }
     },
     "a-certain-ensemble-of-magic-and-science": {
@@ -415,6 +429,10 @@
         "pcgamingwiki": "A_Normal_Lost_Phone",
         "igdb": "a-normal-lost-phone",
         "wikipedia": "A_Normal_Lost_Phone"
+      },
+      "timeToBeat": {
+        "extra": 144,
+        "complete": 186
       }
     },
     "a-plague-tale-innocence": {
@@ -433,6 +451,11 @@
         "proton": "platinum",
         "reports": 273,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 533,
+        "extra": 761,
+        "complete": 780
       }
     },
     "a-quiet-place-the-road-ahead": {
@@ -466,6 +489,11 @@
         "proton": "platinum",
         "reports": 58,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 65,
+        "extra": 156,
+        "complete": 240
       }
     },
     "a-story-about-my-uncle": {
@@ -483,6 +511,9 @@
         "proton": "platinum",
         "reports": 21,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 242
       }
     },
     "a-summer-in-the-northeast-of-china": {
@@ -537,6 +568,11 @@
         "proton": "gold",
         "reports": 122,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 315,
+        "extra": 376,
+        "complete": 420
       }
     },
     "abandon-ship": {
@@ -567,6 +603,11 @@
         "pcgamingwiki": "Abiotic_Factor",
         "igdb": "abiotic-factor",
         "wikipedia": "Abiotic_Factor"
+      },
+      "timeToBeat": {
+        "main": 2520,
+        "extra": 4500,
+        "complete": 20790
       }
     },
     "abriss-build-to-destroy": {
@@ -671,6 +712,11 @@
         "proton": "gold",
         "reports": 128,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 115,
+        "extra": 128,
+        "complete": 216
       }
     },
     "acceleration-of-suguri-2": {
@@ -861,6 +907,11 @@
         "proton": "gold",
         "reports": 41,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 180,
+        "extra": 240,
+        "complete": 360
       }
     },
     "aerial-knights-never-yield": {
@@ -1060,6 +1111,11 @@
         "proton": "platinum",
         "reports": 21,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 160,
+        "extra": 299,
+        "complete": 680
       }
     },
     "aground": {
@@ -1329,6 +1385,11 @@
         "proton": "platinum",
         "reports": 269,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 627,
+        "extra": 786,
+        "complete": 1950
       }
     },
     "alan-wake-2": {
@@ -1337,6 +1398,11 @@
         "pcgamingwiki": "Alan_Wake_II",
         "igdb": "alan-wake-ii",
         "wikipedia": "Alan_Wake_2"
+      },
+      "timeToBeat": {
+        "main": 1179,
+        "extra": 1480,
+        "complete": 2540
       }
     },
     "alan-wake-remastered": {
@@ -1344,6 +1410,9 @@
         "hltb": "97692",
         "pcgamingwiki": "Alan_Wake_Remastered",
         "igdb": "alan-wake-remastered"
+      },
+      "timeToBeat": {
+        "extra": 804
       }
     },
     "alan-wakes-american-nightmare": {
@@ -1361,6 +1430,11 @@
         "proton": "platinum",
         "reports": 64,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 213,
+        "extra": 339,
+        "complete": 600
       }
     },
     "alba-a-wildlife-adventure": {
@@ -1374,6 +1448,11 @@
         "pcgamingwiki": "Albion_Online",
         "igdb": "albion-online",
         "wikipedia": "Albion_Online"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 90240,
+        "complete": 599940
       }
     },
     "alders-blood-prologue": {
@@ -1421,6 +1500,11 @@
         "proton": "platinum",
         "reports": 81,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 780,
+        "extra": 960,
+        "complete": 1063
       }
     },
     "alien-breed-2-assault": {
@@ -1438,6 +1522,10 @@
         "proton": "platinum",
         "reports": 20,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 340,
+        "extra": 713
       }
     },
     "alien-breed-3-descent": {
@@ -1491,6 +1579,10 @@
         "proton": "platinum",
         "reports": 110,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 1260,
+        "complete": 1922
       }
     },
     "alien-swarm": {
@@ -1673,6 +1765,10 @@
         "proton": "platinum",
         "reports": 30,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 420,
+        "extra": 818
       }
     },
     "amnesia-the-bunker": {
@@ -1709,6 +1805,11 @@
         "proton": "platinum",
         "reports": 58,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 420,
+        "extra": 566,
+        "complete": 713
       }
     },
     "among-the-sleep": {
@@ -1820,6 +1921,11 @@
         "hltb": "68240",
         "igdb": "animal-crossing-new-horizons",
         "wikipedia": "Animal_Crossing:_New_Horizons"
+      },
+      "timeToBeat": {
+        "main": 5100,
+        "extra": 5784,
+        "complete": 9600
       }
     },
     "animal-crossing-pocket-camp": {
@@ -2049,6 +2155,11 @@
         "proton": "silver",
         "reports": 1797,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 2120,
+        "extra": 17560,
+        "complete": 64080
       }
     },
     "aphelion": {
@@ -2133,6 +2244,10 @@
         "proton": "platinum",
         "reports": 1091,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 6000,
+        "complete": 6000
       }
     },
     "arc-raiders-playtest": {
@@ -2370,6 +2485,11 @@
         "proton": "gold",
         "reports": 297,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1718,
+        "extra": 3198,
+        "complete": 7036
       }
     },
     "armored-evolution": {
@@ -2650,6 +2770,11 @@
         "proton": "gold",
         "reports": 80,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 838,
+        "extra": 1351,
+        "complete": 2592
       }
     },
     "assassins-creed-chronicles-china": {
@@ -2685,6 +2810,11 @@
         "pcgamingwiki": "Assassin's_Creed_III",
         "igdb": "assassin-s-creed-iii",
         "wikipedia": "Assassin's_Creed_III"
+      },
+      "timeToBeat": {
+        "main": 1050,
+        "extra": 1303,
+        "complete": 3696
       }
     },
     "assassins-creed-iii-remastered": {
@@ -2692,6 +2822,10 @@
         "hltb": "65940",
         "pcgamingwiki": "Assassin's_Creed_III_Remastered",
         "igdb": "assassins-creed-iii-remastered"
+      },
+      "timeToBeat": {
+        "extra": 2030,
+        "complete": 3480
       }
     },
     "assassins-creed-iv-black-flag": {
@@ -2710,6 +2844,11 @@
         "proton": "gold",
         "reports": 193,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1446,
+        "extra": 2162,
+        "complete": 3435
       }
     },
     "assassins-creed-liberation-remastered": {
@@ -2734,6 +2873,11 @@
         "proton": "gold",
         "reports": 56,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 960,
+        "extra": 1455,
+        "complete": 1847
       }
     },
     "assassins-creed-odyssey": {
@@ -2762,6 +2906,11 @@
         "pcgamingwiki": "Assassin's_Creed_Origins",
         "igdb": "assassins-creed-origins",
         "wikipedia": "Assassin's_Creed_Origins"
+      },
+      "timeToBeat": {
+        "main": 2130,
+        "extra": 3060,
+        "complete": 5255
       }
     },
     "assassins-creed-revelations": {
@@ -2779,6 +2928,11 @@
         "proton": "gold",
         "reports": 88,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 570,
+        "extra": 1071,
+        "complete": 1992
       }
     },
     "assassins-creed-rogue": {
@@ -2797,6 +2951,11 @@
         "proton": "platinum",
         "reports": 44,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 1700,
+        "complete": 2400
       }
     },
     "assassins-creed-syndicate": {
@@ -2815,6 +2974,10 @@
         "proton": "gold",
         "reports": 108,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 1110,
+        "complete": 3210
       }
     },
     "assassins-creed-the-ezio-collection": {},
@@ -2836,6 +2999,10 @@
         "proton": "gold",
         "reports": 134,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 1672,
+        "complete": 4140
       }
     },
     "assassins-creed-unity-companion": {
@@ -2859,6 +3026,11 @@
         "proton": "gold",
         "reports": 143,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 3000,
+        "extra": 6278,
+        "complete": 10410
       }
     },
     "assault-tank-team": {
@@ -3071,6 +3243,11 @@
         "proton": "platinum",
         "reports": 144,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 960,
+        "extra": 1300,
+        "complete": 2160
       }
     },
     "atomicrops": {
@@ -3232,6 +3409,11 @@
         "proton": "gold",
         "reports": 73,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1200,
+        "extra": 2904,
+        "complete": 3765
       }
     },
     "awesomenauts": {
@@ -3281,6 +3463,11 @@
         "proton": "gold",
         "reports": 24,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 566,
+        "complete": 800
       }
     },
     "aztez": {
@@ -3389,6 +3576,11 @@
         "pcgamingwiki": "Balatro",
         "igdb": "balatro",
         "wikipedia": "Balatro"
+      },
+      "timeToBeat": {
+        "main": 267,
+        "extra": 2756,
+        "complete": 10480
       }
     },
     "baldurs-gate": {
@@ -3418,6 +3610,11 @@
         "proton": "gold",
         "reports": 1544,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 7550,
+        "extra": 7904,
+        "complete": 313503
       }
     },
     "baldurs-gate-3-goodie-pack": {
@@ -3479,6 +3676,11 @@
         "proton": "platinum",
         "reports": 45,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1380,
+        "extra": 2680,
+        "complete": 4350
       }
     },
     "banjo-kazooie": {
@@ -3486,6 +3688,10 @@
         "hltb": "834",
         "igdb": "banjo-kazooie",
         "wikipedia": "Banjo-Kazooie_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "complete": 1104
       }
     },
     "banjo-tooie": {
@@ -3639,6 +3845,11 @@
         "proton": "silver",
         "reports": 426,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 507,
+        "complete": 780
       }
     },
     "battlefield-2042": {
@@ -3677,6 +3888,11 @@
         "proton": "gold",
         "reports": 56,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 305,
+        "extra": 390,
+        "complete": 3330
       }
     },
     "battlefield-4": {
@@ -3695,6 +3911,11 @@
         "proton": "gold",
         "reports": 350,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 892,
+        "complete": 4160
       }
     },
     "battlefield-6": {
@@ -3721,6 +3942,11 @@
         "proton": "silver",
         "reports": 29,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 533,
+        "extra": 845,
+        "complete": 1335
       }
     },
     "battlefield-redsec": {
@@ -3754,6 +3980,10 @@
         "proton": "silver",
         "reports": 299,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 291,
+        "extra": 570
       }
     },
     "bayonetta": {
@@ -3771,6 +4001,11 @@
         "proton": "gold",
         "reports": 261,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 683,
+        "extra": 894,
+        "complete": 1380
       }
     },
     "beacon-pines": {
@@ -3826,6 +4061,11 @@
         "proton": "platinum",
         "reports": 29,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 1500,
+        "extra": 1800,
+        "complete": 3300
       }
     },
     "beastro": {
@@ -3953,6 +4193,11 @@
         "proton": "platinum",
         "reports": 20,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 81,
+        "complete": 96
       }
     },
     "behind-the-frame-the-finest-scenery-vr": {
@@ -3983,6 +4228,11 @@
         "proton": "platinum",
         "reports": 22,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 210,
+        "extra": 600,
+        "complete": 1260
       }
     },
     "beholder-2": {
@@ -4057,6 +4307,9 @@
         "proton": "platinum",
         "reports": 26,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 260
       }
     },
     "beneath-a-steel-sky-1994": {
@@ -4194,6 +4447,11 @@
         "proton": "platinum",
         "reports": 112,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 520,
+        "extra": 696,
+        "complete": 1380
       }
     },
     "big-adventure-trip-to-europe-6-ce": {
@@ -4252,6 +4510,11 @@
         "proton": "platinum",
         "reports": 59,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1080,
+        "extra": 1520,
+        "complete": 2760
       }
     },
     "bioshock": {
@@ -4305,6 +4568,11 @@
         "proton": "gold",
         "reports": 184,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 675,
+        "extra": 822,
+        "complete": 1890
       }
     },
     "bioshock-2007": {
@@ -4322,6 +4590,11 @@
         "proton": "gold",
         "reports": 178,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 950,
+        "complete": 1540
       }
     },
     "bioshock-infinite": {
@@ -4340,6 +4613,11 @@
         "proton": "gold",
         "reports": 151,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 774,
+        "extra": 985,
+        "complete": 1716
       }
     },
     "bioshock-infinite-legacy": {
@@ -4364,6 +4642,11 @@
         "proton": "gold",
         "reports": 499,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 780,
+        "complete": 1560
       }
     },
     "bishojo-mangekyo-kotowari-to-meikyu-no-shojo": {
@@ -4472,6 +4755,11 @@
         "proton": "gold",
         "reports": 457,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 570,
+        "extra": 640,
+        "complete": 3623
       }
     },
     "black-myth-wukong": {
@@ -4489,6 +4777,11 @@
         "proton": "platinum",
         "reports": 212,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 1560,
+        "extra": 2628,
+        "complete": 4080
       }
     },
     "black-sand-drift": {
@@ -4554,6 +4847,10 @@
         "proton": "gold",
         "reports": 37,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 760
       }
     },
     "blade-of-darkness": {
@@ -4603,6 +4900,11 @@
         "proton": "silver",
         "reports": 26,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 328,
+        "complete": 900
       }
     },
     "blast-brigade-vs-the-evil-legion-of-dr-cread": {
@@ -4713,6 +5015,11 @@
         "pcgamingwiki": "Blood_Omen:_Legacy_of_Kain",
         "igdb": "blood-omen-legacy-of-kain",
         "wikipedia": "Blood_Omen:_Legacy_of_Kain"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 1100,
+        "complete": 1620
       }
     },
     "blood-west": {
@@ -4779,6 +5086,10 @@
         "proton": "platinum",
         "reports": 220,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 492,
+        "extra": 1621
       }
     },
     "bloody-shanghai-bund": {
@@ -4831,6 +5142,11 @@
         "proton": "gold",
         "reports": 29,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 520,
+        "extra": 620,
+        "complete": 750
       }
     },
     "blue-prince": {
@@ -4839,6 +5155,11 @@
         "pcgamingwiki": "Blue_Prince",
         "igdb": "blue-prince",
         "wikipedia": "Blue_Prince"
+      },
+      "timeToBeat": {
+        "main": 1020,
+        "extra": 1300,
+        "complete": 8445
       }
     },
     "blue-rose-fairy-and-blue-eyed-warrior": {
@@ -5020,6 +5341,11 @@
         "proton": "platinum",
         "reports": 392,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1832,
+        "extra": 3763,
+        "complete": 8736
       }
     },
     "borderlands-2-captain-scarlett-and-her-pirates-booty": {
@@ -5041,6 +5367,11 @@
         "proton": "gold",
         "reports": 598,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1500,
+        "extra": 2413,
+        "complete": 6000
       }
     },
     "borderlands-the-pre-sequel": {
@@ -5060,6 +5391,11 @@
         "proton": "gold",
         "reports": 86,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1104,
+        "extra": 1788,
+        "complete": 3684
       }
     },
     "botanicula": {
@@ -5145,6 +5481,11 @@
         "proton": "platinum",
         "reports": 19,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 332,
+        "complete": 600
       }
     },
     "brave": {
@@ -5192,6 +5533,11 @@
         "hltb": "63137",
         "igdb": "brawl-stars",
         "wikipedia": "Brawl_Stars"
+      },
+      "timeToBeat": {
+        "main": 19680,
+        "extra": 30660,
+        "complete": 45990
       }
     },
     "brawlhalla": {
@@ -5408,6 +5754,11 @@
         "proton": "platinum",
         "reports": 118,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 166,
+        "extra": 193,
+        "complete": 333
       }
     },
     "brutal-legend": {
@@ -5425,6 +5776,11 @@
         "proton": "platinum",
         "reports": 45,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 840,
+        "extra": 1308,
+        "complete": 3060
       }
     },
     "buckshot-roulette": {
@@ -5433,6 +5789,11 @@
         "pcgamingwiki": "Buckshot_Roulette",
         "igdb": "buckshot-roulette",
         "wikipedia": "Buckshot_Roulette"
+      },
+      "timeToBeat": {
+        "main": 46,
+        "extra": 67,
+        "complete": 203
       }
     },
     "builders-of-egypt-prologue": {
@@ -5666,7 +6027,11 @@
         "igdb": "call-of-duty-black-ops-7",
         "wikipedia": "Call_of_Duty:_Black_Ops_7"
       },
-      "linux": {}
+      "linux": {},
+      "timeToBeat": {
+        "main": 540,
+        "extra": 540
+      }
     },
     "call-of-duty-black-ops-cold-war": {
       "steamAppId": 1985810,
@@ -5684,6 +6049,9 @@
         "proton": "gold",
         "reports": 87,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 392
       }
     },
     "call-of-duty-black-ops-cold-war-xbox-series-x-s": {
@@ -5898,6 +6266,11 @@
         "proton": "gold",
         "reports": 39,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 725,
+        "extra": 739,
+        "complete": 900
       }
     },
     "call-of-juarez-gunslinger": {
@@ -5914,6 +6287,10 @@
         "proton": "platinum",
         "reports": 229,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 311,
+        "extra": 390
       }
     },
     "call-of-the-elder-gods": {
@@ -6077,6 +6454,10 @@
         "proton": "platinum",
         "reports": 34,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 540,
+        "complete": 696
       }
     },
     "carcassonne": {
@@ -6164,6 +6545,10 @@
         "proton": "platinum",
         "reports": 187,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 279,
+        "extra": 380
       }
     },
     "castle-on-the-coast": {
@@ -6235,6 +6620,11 @@
         "hltb": "1593",
         "igdb": "castlevania-symphony-of-the-night",
         "wikipedia": "Castlevania:_Symphony_of_the_Night"
+      },
+      "timeToBeat": {
+        "main": 570,
+        "extra": 699,
+        "complete": 1174
       }
     },
     "castlevania-the-dracula-x-chronicles": {
@@ -6297,6 +6687,11 @@
         "proton": "platinum",
         "reports": 30,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 420,
+        "extra": 600,
+        "complete": 690
       }
     },
     "cataegis-the-white-wind": {
@@ -6427,6 +6822,11 @@
         "proton": "platinum",
         "reports": 296,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 638,
+        "extra": 1203,
+        "complete": 3263
       }
     },
     "centipede-recharged": {
@@ -6602,6 +7002,10 @@
         "pcgamingwiki": "Child_of_Light",
         "igdb": "child-of-light",
         "wikipedia": "Child_of_Light"
+      },
+      "timeToBeat": {
+        "extra": 720,
+        "complete": 780
       }
     },
     "children-of-morta": {
@@ -6621,6 +7025,11 @@
         "proton": "platinum",
         "reports": 95,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 810,
+        "extra": 1134,
+        "complete": 1455
       }
     },
     "chill-with-you-lo-fi-story": {
@@ -6839,6 +7248,10 @@
         "proton": "platinum",
         "reports": 49,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 340,
+        "complete": 960
       }
     },
     "city-legends-the-ghost-of-misty-hill-ce": {
@@ -7053,6 +7466,10 @@
         "proton": "gold",
         "reports": 14,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 180,
+        "extra": 280
       }
     },
     "clouds-and-sheep-2": {
@@ -7128,6 +7545,11 @@
         "proton": "gold",
         "reports": 225,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1200,
+        "extra": 2000,
+        "complete": 2700
       }
     },
     "coffee-noir-business-detective-game-demo": {
@@ -7300,6 +7722,11 @@
         "proton": "platinum",
         "reports": 205,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 4520,
+        "extra": 973305,
+        "complete": 12973680
       }
     },
     "contra-neo": {
@@ -7336,6 +7763,11 @@
         "pcgamingwiki": "Control",
         "igdb": "control",
         "wikipedia": "Control_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 1279,
+        "complete": 1868
       }
     },
     "controller-companion": {
@@ -7493,6 +7925,11 @@
         "proton": "gold",
         "reports": 16,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 300,
+        "extra": 330,
+        "complete": 420
       }
     },
     "costume-quest-2": {
@@ -7538,6 +7975,11 @@
         "proton": "gold",
         "reports": 2093,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 840,
+        "complete": 8385
       }
     },
     "counter-strike-condition-zero": {
@@ -7695,6 +8137,11 @@
         "hltb": "63115",
         "igdb": "crash-team-racing-nitro-fueled",
         "wikipedia": "Crash_Team_Racing_Nitro-Fueled"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 900,
+        "complete": 2880
       }
     },
     "crashlands": {
@@ -8019,6 +8466,10 @@
         "pcgamingwiki": "Crysis_2",
         "igdb": "crysis-2",
         "wikipedia": "Crysis_2"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 690
       }
     },
     "crysis-3": {
@@ -8121,6 +8572,11 @@
         "proton": "platinum",
         "reports": 349,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 1058,
+        "complete": 1260
       }
     },
     "cupid": {
@@ -8211,6 +8667,11 @@
         "proton": "gold",
         "reports": 2842,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1968,
+        "extra": 4363,
+        "complete": 7754
       }
     },
     "cyberpunk-2077-and-phantom-liberty-goodies-collection": {
@@ -8368,6 +8829,9 @@
         "pcgamingwiki": "Danganronpa_2:_Goodbye_Despair",
         "igdb": "danganronpa-2-goodbye-despair",
         "wikipedia": "Danganronpa_2:_Goodbye_Despair"
+      },
+      "timeToBeat": {
+        "extra": 3056
       }
     },
     "danganronpa-trigger-happy-havoc": {
@@ -8380,6 +8844,11 @@
         "pcgamingwiki": "Danganronpa:_Trigger_Happy_Havoc",
         "igdb": "danganronpa-trigger-happy-havoc",
         "wikipedia": "Danganronpa:_Trigger_Happy_Havoc"
+      },
+      "timeToBeat": {
+        "main": 1529,
+        "extra": 2380,
+        "complete": 2520
       }
     },
     "dantes-hell": {
@@ -8492,6 +8961,11 @@
         "proton": "platinum",
         "reports": 738,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1704,
+        "extra": 3054,
+        "complete": 6260
       }
     },
     "dark-sun-shattered-lands": {
@@ -8570,6 +9044,11 @@
         "proton": "platinum",
         "reports": 98,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 2880,
+        "extra": 5000,
+        "complete": 5850
       }
     },
     "darkest-dungeon-ii": {
@@ -8716,6 +9195,11 @@
         "proton": "platinum",
         "reports": 169,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1350,
+        "extra": 1680,
+        "complete": 2900
       }
     },
     "day-of-defeat": {
@@ -8786,6 +9270,11 @@
         "proton": "platinum",
         "reports": 206,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 2160,
+        "extra": 2517,
+        "complete": 3452
       }
     },
     "days-of-war-editor": {
@@ -8820,6 +9309,11 @@
         "proton": "gold",
         "reports": 1062,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 27636,
+        "extra": 52932,
+        "complete": 87744
       }
     },
     "dead-cells": {
@@ -8839,6 +9333,11 @@
         "proton": "platinum",
         "reports": 158,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 495,
+        "extra": 1320,
+        "complete": 6000
       }
     },
     "dead-island": {
@@ -8868,6 +9367,11 @@
         "proton": "gold",
         "reports": 100,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1020,
+        "extra": 1520,
+        "complete": 2400
       }
     },
     "dead-island-retro-revenge": {
@@ -8924,6 +9428,11 @@
         "proton": "gold",
         "reports": 274,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 740,
+        "extra": 900,
+        "complete": 1776
       }
     },
     "dead-space-2": {
@@ -8941,6 +9450,11 @@
         "proton": "platinum",
         "reports": 87,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 810,
+        "extra": 954,
+        "complete": 1650
       }
     },
     "dead-space-2008": {
@@ -8958,6 +9472,11 @@
         "proton": "platinum",
         "reports": 154,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 880,
+        "extra": 1223,
+        "complete": 2280
       }
     },
     "dead-space-3": {
@@ -8966,6 +9485,11 @@
         "pcgamingwiki": "Dead_Space_3",
         "igdb": "dead-space-3",
         "wikipedia": "Dead_Space_3"
+      },
+      "timeToBeat": {
+        "main": 840,
+        "extra": 1140,
+        "complete": 1920
       }
     },
     "dead-space-ignition": {
@@ -9001,6 +9525,11 @@
         "proton": "platinum",
         "reports": 15,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 300,
+        "complete": 480
       }
     },
     "deadlock": {
@@ -9112,6 +9641,11 @@
         "proton": "platinum",
         "reports": 72,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 73,
+        "complete": 200
       }
     },
     "dear-red-extended": {
@@ -9241,6 +9775,11 @@
         "pcgamingwiki": "Death_Stranding",
         "igdb": "death-stranding",
         "wikipedia": "Death_Stranding"
+      },
+      "timeToBeat": {
+        "main": 2186,
+        "extra": 3725,
+        "complete": 7497
       }
     },
     "death-stranding-content": {
@@ -9263,6 +9802,11 @@
         "proton": "platinum",
         "reports": 365,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 2100,
+        "extra": 3700,
+        "complete": 6780
       }
     },
     "death-stranding-directors-cut-artbook": {
@@ -9299,6 +9843,11 @@
         "proton": "silver",
         "reports": 271,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 990,
+        "extra": 1140,
+        "complete": 1590
       }
     },
     "deathmatch-classic": {
@@ -9334,6 +9883,11 @@
         "proton": "platinum",
         "reports": 115,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 733,
+        "complete": 960
       }
     },
     "deaths-gambit-afterlife": {
@@ -9470,6 +10024,10 @@
         "proton": "platinum",
         "reports": 20,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 870,
+        "complete": 960
       }
     },
     "deliver-us-mars": {
@@ -9488,6 +10046,10 @@
         "proton": "platinum",
         "reports": 26,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 585,
+        "complete": 660
       }
     },
     "delores-a-thimbleweed-park-mini-adventure": {
@@ -9520,6 +10082,11 @@
         "proton": "bronze",
         "reports": 193,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 620,
+        "extra": 7920,
+        "complete": 142220
       }
     },
     "delta-force-black-hawk-down": {
@@ -9645,6 +10212,10 @@
         "proton": "platinum",
         "reports": 12,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 467,
+        "complete": 660
       }
     },
     "deponia-the-complete-journey": {
@@ -9662,6 +10233,10 @@
         "proton": "platinum",
         "reports": 17,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 2340,
+        "complete": 2400
       }
     },
     "depth": {
@@ -9869,6 +10444,11 @@
         "proton": "gold",
         "reports": 459,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 660,
+        "extra": 844,
+        "complete": 1898
       }
     },
     "deus-ex": {
@@ -9881,6 +10461,10 @@
         "pcgamingwiki": "Deus_Ex",
         "igdb": "deus-ex",
         "wikipedia": "Deus_Ex_(video_game)"
+      },
+      "timeToBeat": {
+        "extra": 1830,
+        "complete": 2170
       }
     },
     "deus-ex-2-invisible-war": {
@@ -9904,6 +10488,11 @@
         "hltb": "14286",
         "pcgamingwiki": "Deus_Ex:_Human_Revolution_-_Director's_Cut",
         "igdb": "deus-ex-human-revolution-directors-cut"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 1483,
+        "complete": 1800
       }
     },
     "deus-ex-invisible-war": {
@@ -9927,6 +10516,11 @@
         "proton": "gold",
         "reports": 137,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1000,
+        "extra": 1773,
+        "complete": 2273
       }
     },
     "devil-may-cry-2": {
@@ -9963,6 +10557,11 @@
         "proton": "gold",
         "reports": 292,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 636,
+        "complete": 1260
       }
     },
     "devil-summoner-soul-hackers": {
@@ -10056,6 +10655,11 @@
         "pcgamingwiki": "Diablo_IV",
         "igdb": "diablo-iv",
         "wikipedia": "Diablo_IV"
+      },
+      "timeToBeat": {
+        "main": 930,
+        "extra": 2574,
+        "complete": 2840
       }
     },
     "diabotical": {
@@ -10117,6 +10721,11 @@
         "proton": "gold",
         "reports": 64,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 289,
+        "extra": 547,
+        "complete": 1496
       }
     },
     "dirt-rally": {
@@ -10189,6 +10798,11 @@
         "proton": "gold",
         "reports": 542,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1050,
+        "extra": 2463,
+        "complete": 3300
       }
     },
     "disco-elysium-the-final-cut": {
@@ -10227,6 +10841,11 @@
         "proton": "platinum",
         "reports": 585,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 967,
+        "complete": 2987
       }
     },
     "dishonored-2": {
@@ -10245,6 +10864,11 @@
         "proton": "gold",
         "reports": 340,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 1223,
+        "complete": 2948
       }
     },
     "dishonored-death-of-the-outsider": {
@@ -10254,6 +10878,11 @@
         "pcgamingwiki": "Dishonored:_Death_of_the_Outsider",
         "igdb": "dishonored-death-of-the-outsider",
         "wikipedia": "Dishonored:_Death_of_the_Outsider"
+      },
+      "timeToBeat": {
+        "main": 265,
+        "extra": 606,
+        "complete": 1444
       }
     },
     "disjunction": {
@@ -10357,6 +10986,11 @@
         "proton": "platinum",
         "reports": 141,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 568,
+        "complete": 852
       }
     },
     "dissidia-012-final-fantasy": {
@@ -10541,6 +11175,11 @@
         "hltb": "166252",
         "igdb": "donkey-kong-bananza",
         "wikipedia": "Donkey_Kong_Bananza"
+      },
+      "timeToBeat": {
+        "main": 900,
+        "extra": 1870,
+        "complete": 2796
       }
     },
     "dont-starve": {
@@ -10593,6 +11232,11 @@
         "proton": "platinum",
         "reports": 1212,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 568,
+        "extra": 1029,
+        "complete": 2440
       }
     },
     "doom-2016": {
@@ -10616,6 +11260,10 @@
         "proton": "gold",
         "reports": 84,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1440,
+        "extra": 1733
       }
     },
     "doom-3-bfg": {
@@ -10694,6 +11342,11 @@
         "proton": "gold",
         "reports": 1258,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 731,
+        "extra": 1178,
+        "complete": 1579
       }
     },
     "doom-eternal-the-ancient-gods-part-one": {
@@ -10770,6 +11423,11 @@
         "proton": "platinum",
         "reports": 10,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 300,
+        "extra": 300,
+        "complete": 540
       }
     },
     "doritos-crash-course": {
@@ -10874,6 +11532,11 @@
         "pcgamingwiki": "Dragon_Age_II",
         "igdb": "dragon-age-ii",
         "wikipedia": "Dragon_Age_II"
+      },
+      "timeToBeat": {
+        "main": 1127,
+        "extra": 1683,
+        "complete": 2923
       }
     },
     "dragon-age-inquisition": {
@@ -10884,6 +11547,11 @@
         "pcgamingwiki": "Dragon_Age:_Inquisition",
         "igdb": "dragon-age-inquisition",
         "wikipedia": "Dragon_Age:_Inquisition"
+      },
+      "timeToBeat": {
+        "main": 2376,
+        "extra": 4295,
+        "complete": 7391
       }
     },
     "dragon-age-origins": {
@@ -10892,6 +11560,11 @@
         "pcgamingwiki": "Dragon_Age:_Origins",
         "igdb": "dragon-age-origins",
         "wikipedia": "Dragon_Age:_Origins"
+      },
+      "timeToBeat": {
+        "main": 1500,
+        "extra": 3562,
+        "complete": 5148
       }
     },
     "dragon-age-the-veilguard": {
@@ -10900,6 +11573,11 @@
         "pcgamingwiki": "Dragon_Age:_The_Veilguard",
         "igdb": "dragon-age-the-veilguard",
         "wikipedia": "Dragon_Age:_The_Veilguard"
+      },
+      "timeToBeat": {
+        "main": 1800,
+        "extra": 3870,
+        "complete": 4020
       }
     },
     "dragon-ball-xenoverse": {
@@ -10991,6 +11669,11 @@
         "proton": "gold",
         "reports": 258,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 1860,
+        "extra": 2895,
+        "complete": 4320
       }
     },
     "dragons-dogma-dark-arisen": {
@@ -11189,6 +11872,10 @@
         "proton": "platinum",
         "reports": 161,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 760,
+        "complete": 1440
       }
     },
     "dress-up-wars": {
@@ -11309,6 +11996,11 @@
         "pcgamingwiki": "Dune:_Awakening",
         "igdb": "dune-awakening",
         "wikipedia": "Dune:_Awakening"
+      },
+      "timeToBeat": {
+        "main": 6000,
+        "extra": 15210,
+        "complete": 30000
       }
     },
     "dungeon-clawler": {
@@ -11454,6 +12146,11 @@
         "proton": "platinum",
         "reports": 311,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 750,
+        "extra": 1713,
+        "complete": 2755
       }
     },
     "dying-light-2-reloaded": {
@@ -11471,6 +12168,11 @@
         "proton": "platinum",
         "reports": 340,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1660,
+        "extra": 3054,
+        "complete": 4830
       }
     },
     "dying-light-bad-blood": {
@@ -11730,6 +12432,11 @@
         "pcgamingwiki": "Easy_Delivery_Co.",
         "igdb": "easy-delivery-co",
         "wikipedia": "Easy_Delivery_Co."
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 300,
+        "complete": 400
       }
     },
     "echo-generation-2": {
@@ -11800,6 +12507,11 @@
         "proton": "gold",
         "reports": 2116,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 2616,
+        "extra": 6900,
+        "complete": 10398
       }
     },
     "elderborn": {
@@ -11980,6 +12692,11 @@
         "proton": "platinum",
         "reports": 77,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 750,
+        "extra": 960,
+        "complete": 1550
       }
     },
     "endless-legend": {
@@ -12117,6 +12834,9 @@
         "proton": "gold",
         "reports": 387,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 12000
       }
     },
     "enter-the-gungeon": {
@@ -12159,6 +12879,9 @@
         "proton": "platinum",
         "reports": 20,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 321
       }
     },
     "escape-academy-2-back-2-school": {
@@ -12199,6 +12922,10 @@
         "proton": "gold",
         "reports": 16,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 627,
+        "complete": 1092
       }
     },
     "escape-simulator": {
@@ -12282,6 +13009,11 @@
         "pcgamingwiki": "Eternal_Strands",
         "igdb": "eternal-strands",
         "wikipedia": "Eternal_Strands"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 1680,
+        "complete": 2400
       }
     },
     "eternal-threads": {
@@ -12350,6 +13082,11 @@
         "proton": "platinum",
         "reports": 513,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 420,
+        "extra": 2370,
+        "complete": 5400
       }
     },
     "eurofighter-typhoon": {
@@ -12521,6 +13258,11 @@
         "proton": "gold",
         "reports": 21,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 210,
+        "extra": 285,
+        "complete": 492
       }
     },
     "evolvation": {
@@ -12816,6 +13558,11 @@
         "proton": "platinum",
         "reports": 357,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 3000,
+        "extra": 3720,
+        "complete": 13020
       }
     },
     "faeria": {
@@ -12869,6 +13616,11 @@
         "proton": "silver",
         "reports": 987,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 955,
+        "extra": 1714,
+        "complete": 3245
       }
     },
     "fall-guys-ultimate-knockout": {
@@ -12909,6 +13661,11 @@
         "proton": "gold",
         "reports": 165,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 1500,
+        "complete": 2280
       }
     },
     "fallout-2": {
@@ -12952,6 +13709,10 @@
         "proton": "gold",
         "reports": 292,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 660,
+        "complete": 5860
       }
     },
     "fallout-4": {
@@ -12969,6 +13730,11 @@
         "proton": "gold",
         "reports": 922,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 996,
+        "extra": 4519,
+        "complete": 11798
       }
     },
     "fallout-76": {
@@ -13012,6 +13778,11 @@
         "proton": "gold",
         "reports": 165,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 1500,
+        "complete": 2280
       }
     },
     "fallout-london": {
@@ -13027,6 +13798,11 @@
         "pcgamingwiki": "Fallout:_New_Vegas",
         "igdb": "fallout-new-vegas",
         "wikipedia": "Fallout:_New_Vegas"
+      },
+      "timeToBeat": {
+        "main": 1264,
+        "extra": 3163,
+        "complete": 5697
       }
     },
     "fallout-shelter": {
@@ -13156,6 +13932,11 @@
         "proton": "gold",
         "reports": 302,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 961,
+        "extra": 1296,
+        "complete": 2060
       }
     },
     "far-cry-3-blood-dragon": {
@@ -13174,6 +13955,11 @@
         "proton": "gold",
         "reports": 92,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 270,
+        "extra": 443,
+        "complete": 640
       }
     },
     "far-cry-4": {
@@ -13192,6 +13978,11 @@
         "proton": "gold",
         "reports": 204,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 975,
+        "extra": 1580,
+        "complete": 2620
       }
     },
     "far-cry-5": {
@@ -13200,6 +13991,11 @@
         "pcgamingwiki": "Far_Cry_5",
         "igdb": "far-cry-5",
         "wikipedia": "Far_Cry_5"
+      },
+      "timeToBeat": {
+        "main": 960,
+        "extra": 1989,
+        "complete": 4080
       }
     },
     "far-cry-6": {
@@ -13208,6 +14004,11 @@
         "pcgamingwiki": "Far_Cry_6",
         "igdb": "far-cry-6",
         "wikipedia": "Far_Cry_6"
+      },
+      "timeToBeat": {
+        "main": 1800,
+        "extra": 2130,
+        "complete": 3240
       }
     },
     "far-cry-new-dawn": {
@@ -13234,6 +14035,11 @@
         "proton": "gold",
         "reports": 104,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1040,
+        "extra": 1314,
+        "complete": 2120
       }
     },
     "far-east-of-eden-iv-revelation": {
@@ -13570,6 +14376,10 @@
         "proton": "platinum",
         "reports": 37,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 478,
+        "complete": 760
       }
     },
     "fiendish-freddys-big-top-o-fun": {
@@ -13603,6 +14413,11 @@
         "proton": "platinum",
         "reports": 44,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 307,
+        "extra": 330,
+        "complete": 480
       }
     },
     "figment-2-creed-valley": {
@@ -13619,6 +14434,11 @@
         "proton": "platinum",
         "reports": 12,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 220,
+        "extra": 320,
+        "complete": 440
       }
     },
     "filament": {
@@ -13700,6 +14520,11 @@
         "pcgamingwiki": "Final_Fantasy_IX",
         "igdb": "final-fantasy-ix",
         "wikipedia": "Final_Fantasy_IX"
+      },
+      "timeToBeat": {
+        "main": 1800,
+        "extra": 2820,
+        "complete": 3600
       }
     },
     "final-fantasy-tactics": {
@@ -13729,6 +14554,11 @@
         "pcgamingwiki": "Final_Fantasy_VII_(2020)",
         "igdb": "final-fantasy-vii",
         "wikipedia": "Final_Fantasy_VII"
+      },
+      "timeToBeat": {
+        "main": 2160,
+        "extra": 2903,
+        "complete": 4523
       }
     },
     "final-fantasy-vii-before-crisis": {
@@ -13747,6 +14577,11 @@
         "pcgamingwiki": "Final_Fantasy_VIII",
         "igdb": "final-fantasy-viii",
         "wikipedia": "Final_Fantasy_VIII"
+      },
+      "timeToBeat": {
+        "main": 2100,
+        "extra": 3150,
+        "complete": 5400
       }
     },
     "final-fantasy-x-international": {
@@ -13776,6 +14611,11 @@
         "proton": "gold",
         "reports": 186,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1110,
+        "extra": 3102,
+        "complete": 4800
       }
     },
     "final-liberation-warhammer-epic-40-000": {
@@ -13978,6 +14818,9 @@
         "proton": "platinum",
         "reports": 65,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 551
       }
     },
     "flight-of-the-amazon-queen": {
@@ -14179,6 +15022,10 @@
         "proton": "silver",
         "reports": 251,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 468,
+        "extra": 6335
       }
     },
     "for-honor-public-test": {
@@ -14357,6 +15204,11 @@
         "pcgamingwiki": "Forza_Horizon_5",
         "igdb": "forza-horizon-5",
         "wikipedia": "Forza_Horizon_5"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 60,
+        "complete": 7920
       }
     },
     "forza-horizon-6": {
@@ -14365,6 +15217,11 @@
         "pcgamingwiki": "Forza_Horizon_6",
         "igdb": "forza-horizon-6",
         "wikipedia": "Forza_Horizon_6"
+      },
+      "timeToBeat": {
+        "main": 1110,
+        "extra": 1340,
+        "complete": 3300
       }
     },
     "forza-motorsport": {
@@ -14461,6 +15318,10 @@
         "proton": "gold",
         "reports": 527,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 330,
+        "extra": 2260
       }
     },
     "fruitbus": {
@@ -14493,6 +15354,11 @@
         "proton": "platinum",
         "reports": 9,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 270,
+        "complete": 360
       }
     },
     "fushigi-no-kuni-no-bouken-sakaba": {
@@ -14656,6 +15522,10 @@
         "pcgamingwiki": "Gamedec",
         "igdb": "gamedec",
         "wikipedia": "Gamedec"
+      },
+      "timeToBeat": {
+        "main": 627,
+        "extra": 1230
       }
     },
     "gameguru-classic": {
@@ -14774,6 +15644,11 @@
         "pcgamingwiki": "Gears_5",
         "igdb": "gears-5",
         "wikipedia": "Gears_5"
+      },
+      "timeToBeat": {
+        "main": 315,
+        "extra": 909,
+        "complete": 1072
       }
     },
     "gears-of-war": {
@@ -14782,6 +15657,11 @@
         "pcgamingwiki": "Gears_of_War",
         "igdb": "gears-of-war",
         "wikipedia": "Gears_of_War_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 300,
+        "extra": 565,
+        "complete": 870
       }
     },
     "gears-of-war-2": {
@@ -14815,6 +15695,11 @@
         "pcgamingwiki": "Gears_of_War:_E-Day",
         "igdb": "gears-of-war-e-day",
         "wikipedia": "Gears_of_War:_E-Day"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 951,
+        "complete": 1350
       }
     },
     "gears-of-war-judgment": {
@@ -14912,6 +15797,11 @@
         "pcgamingwiki": "Genshin_Impact",
         "igdb": "genshin-impact",
         "wikipedia": "Genshin_Impact"
+      },
+      "timeToBeat": {
+        "main": 28110,
+        "extra": 49145,
+        "complete": 76312
       }
     },
     "gensou-koku-monogatari-cocolia-kingdom": {
@@ -14937,6 +15827,11 @@
         "proton": "platinum",
         "reports": 601,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 522955,
+        "extra": 740040,
+        "complete": 5000973
       }
     },
     "ghost-exorcist": {
@@ -14987,6 +15882,11 @@
         "hltb": "51225",
         "igdb": "ghost-of-tsushima",
         "wikipedia": "Ghost_of_Tsushima"
+      },
+      "timeToBeat": {
+        "main": 2400,
+        "extra": 2920,
+        "complete": 5962
       }
     },
     "ghost-of-tsushima-directors-cut": {
@@ -15003,6 +15903,10 @@
         "proton": "gold",
         "reports": 368,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 3945,
+        "complete": 4330
       }
     },
     "ghost-pilots": {
@@ -15092,6 +15996,11 @@
         "proton": "platinum",
         "reports": 39,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 580,
+        "complete": 1020
       }
     },
     "ghostrunner-demo": {
@@ -15267,6 +16176,11 @@
         "proton": "platinum",
         "reports": 14,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 36,
+        "extra": 71,
+        "complete": 124
       }
     },
     "go-go-nippon-my-first-trip-to-japan": {
@@ -15345,6 +16259,11 @@
         "proton": "platinum",
         "reports": 417,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1843,
+        "extra": 1976,
+        "complete": 2866
       }
     },
     "god-of-war-chains-of-olympus": {
@@ -15356,6 +16275,9 @@
         "hltb": "3981",
         "igdb": "god-of-war-chains-of-olympus",
         "wikipedia": "God_of_War:_Chains_of_Olympus"
+      },
+      "timeToBeat": {
+        "extra": 256
       }
     },
     "god-of-war-ghost-of-sparta": {
@@ -15367,6 +16289,10 @@
         "hltb": "3982",
         "igdb": "god-of-war-ghost-of-sparta",
         "wikipedia": "God_of_War:_Ghost_of_Sparta"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 338
       }
     },
     "god-of-war-ii": {
@@ -15378,6 +16304,11 @@
         "hltb": "3977",
         "igdb": "god-of-war-ii",
         "wikipedia": "God_of_War_II"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 580,
+        "complete": 840
       }
     },
     "godfall": {
@@ -15454,6 +16385,11 @@
         "proton": "gold",
         "reports": 72,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1260,
+        "extra": 1740,
+        "complete": 2220
       }
     },
     "golazo-soccer-league": {
@@ -15730,6 +16666,11 @@
         "pcgamingwiki": "Grand_Theft_Auto_V",
         "igdb": "grand-theft-auto-v",
         "wikipedia": "Grand_Theft_Auto_V"
+      },
+      "timeToBeat": {
+        "main": 6903,
+        "extra": 7421,
+        "complete": 31974
       }
     },
     "grand-theft-auto-v-enhanced": {
@@ -15893,6 +16834,11 @@
         "proton": "gold",
         "reports": 132,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1380,
+        "extra": 2040,
+        "complete": 3000
       }
     },
     "green-hell": {
@@ -15944,6 +16890,11 @@
         "proton": "gold",
         "reports": 45,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 750,
+        "extra": 1125,
+        "complete": 32430
       }
     },
     "grim-fandango-remastered": {
@@ -15969,6 +16920,11 @@
         "proton": "platinum",
         "reports": 36,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 810,
+        "extra": 1040,
+        "complete": 2610
       }
     },
     "grimgrimoire": {
@@ -16018,6 +16974,11 @@
         "proton": "gold",
         "reports": 221,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1500,
+        "extra": 3334,
+        "complete": 6000
       }
     },
     "grunnd": {
@@ -16054,6 +17015,11 @@
         "proton": "platinum",
         "reports": 31,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 772,
+        "complete": 1080
       }
     },
     "guacamelee-super-turbo-championship": {
@@ -16357,6 +17323,11 @@
         "proton": "platinum",
         "reports": 768,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 2321,
+        "extra": 4114,
+        "complete": 9045
       }
     },
     "hades-ii": {
@@ -16374,6 +17345,10 @@
         "proton": "platinum",
         "reports": 231,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 2370,
+        "complete": 5240
       }
     },
     "hakuoki-2-prologue": {
@@ -16436,6 +17411,11 @@
         "proton": "platinum",
         "reports": 174,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 449,
+        "extra": 706,
+        "complete": 1120
       }
     },
     "half-life-2": {
@@ -16454,6 +17434,11 @@
         "proton": "platinum",
         "reports": 222,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 530,
+        "extra": 813,
+        "complete": 1226
       }
     },
     "half-life-2-deathmatch": {
@@ -16560,6 +17545,11 @@
         "proton": "gold",
         "reports": 15,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 795,
+        "complete": 870
       }
     },
     "halloween-stories-horror-movie-ce": {
@@ -16591,6 +17581,11 @@
         "pcgamingwiki": "Halo_2",
         "igdb": "halo-2",
         "wikipedia": "Halo_2"
+      },
+      "timeToBeat": {
+        "main": 566,
+        "extra": 648,
+        "complete": 1050
       }
     },
     "halo-5-guardians": {
@@ -16602,6 +17597,11 @@
         "hltb": "19267",
         "igdb": "halo-5-guardians",
         "wikipedia": "Halo_5:_Guardians"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 624,
+        "complete": 3900
       }
     },
     "halo-campaign-evolved": {
@@ -16620,6 +17620,11 @@
         "proton": "gold",
         "reports": 57,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 616,
+        "complete": 1230
       }
     },
     "halo-combat-evolved": {
@@ -16632,6 +17637,11 @@
         "pcgamingwiki": "Halo:_Combat_Evolved",
         "igdb": "halo-combat-evolved",
         "wikipedia": "Halo:_Combat_Evolved"
+      },
+      "timeToBeat": {
+        "main": 542,
+        "extra": 661,
+        "complete": 750
       }
     },
     "halo-custom": {
@@ -16823,6 +17833,11 @@
         "proton": "gold",
         "reports": 227,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1410,
+        "extra": 1740,
+        "complete": 2480
       }
     },
     "harold-halibut": {
@@ -17139,6 +18154,9 @@
         "proton": "platinum",
         "reports": 34,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 1040
       }
     },
     "heavy-rain": {
@@ -17156,6 +18174,11 @@
         "proton": "gold",
         "reports": 102,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 662,
+        "complete": 1110
       }
     },
     "heavy-weapon": {
@@ -17257,6 +18280,11 @@
         "proton": "platinum",
         "reports": 324,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 399,
+        "extra": 474,
+        "complete": 623
       }
     },
     "helldivers": {
@@ -17411,6 +18439,10 @@
         "proton": "platinum",
         "reports": 53,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 80,
+        "complete": 100
       }
     },
     "herdling": {
@@ -17583,6 +18615,11 @@
         "proton": "platinum",
         "reports": 114,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 630,
+        "extra": 817,
+        "complete": 1770
       }
     },
     "hidden-folks": {
@@ -17626,6 +18663,10 @@
         "proton": "platinum",
         "reports": 87,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 660
       }
     },
     "high-on-racing": {
@@ -17720,6 +18761,10 @@
         "proton": "platinum",
         "reports": 56,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 993,
+        "complete": 2040
       }
     },
     "hitman-2": {
@@ -17737,6 +18782,10 @@
         "proton": "platinum",
         "reports": 410,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 1080,
+        "complete": 3420
       }
     },
     "hitman-3": {
@@ -17761,6 +18810,11 @@
         "proton": "gold",
         "reports": 146,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 730,
+        "extra": 913,
+        "complete": 4334
       }
     },
     "hitman-absolution-nintendo-switch-2": {
@@ -17773,6 +18827,11 @@
         "pcgamingwiki": "Hitman:_Absolution",
         "igdb": "hitman-absolution",
         "wikipedia": "Hitman:_Absolution"
+      },
+      "timeToBeat": {
+        "main": 730,
+        "extra": 913,
+        "complete": 4334
       }
     },
     "hitman-blood-money": {
@@ -17849,6 +18908,11 @@
         "proton": "gold",
         "reports": 824,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1440,
+        "extra": 3153,
+        "complete": 4878
       }
     },
     "hold-me-tight-all-night-onii-chan": {
@@ -17881,6 +18945,11 @@
         "proton": "platinum",
         "reports": 389,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 938,
+        "extra": 2225,
+        "complete": 4287
       }
     },
     "hollow-knight-silksong": {
@@ -17899,6 +18968,11 @@
         "proton": "platinum",
         "reports": 381,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1029,
+        "extra": 3090,
+        "complete": 4920
       }
     },
     "home-a-unique-horror-adventure": {
@@ -17930,6 +19004,9 @@
         "proton": "silver",
         "reports": 100,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 268
       }
     },
     "homeworld-deserts-of-kharak": {
@@ -18078,6 +19155,11 @@
         "proton": "gold",
         "reports": 785,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 2400,
+        "extra": 3720,
+        "complete": 4107
       }
     },
     "horn": {
@@ -18146,6 +19228,11 @@
         "proton": "platinum",
         "reports": 75,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 173,
+        "extra": 333,
+        "complete": 712
       }
     },
     "hotline-miami-2-wrong-number": {
@@ -18164,6 +19251,11 @@
         "proton": "platinum",
         "reports": 38,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 452,
+        "extra": 650,
+        "complete": 1320
       }
     },
     "hotline-miami-2-wrong-number-digital-comics": {
@@ -18299,6 +19391,11 @@
         "proton": "gold",
         "reports": 180,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 690,
+        "complete": 6630
       }
     },
     "human-fall-flat-vr": {
@@ -18423,6 +19520,11 @@
         "proton": "gold",
         "reports": 30,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 300,
+        "extra": 470,
+        "complete": 2100
       }
     },
     "hyperdrive-massacre": {
@@ -18521,6 +19623,10 @@
         "proton": "gold",
         "reports": 11,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 440,
+        "complete": 727
       }
     },
     "i-love-finding-cats-and-pups-ce": {
@@ -18572,6 +19678,11 @@
         "hltb": "4601",
         "igdb": "ico",
         "wikipedia": "Ico"
+      },
+      "timeToBeat": {
+        "main": 180,
+        "extra": 420,
+        "complete": 600
       }
     },
     "idle-abyss-princesses": {
@@ -18654,6 +19765,10 @@
         "pcgamingwiki": "Immortals_Fenyx_Rising",
         "igdb": "immortals-fenyx-rising",
         "wikipedia": "Immortals_Fenyx_Rising"
+      },
+      "timeToBeat": {
+        "main": 1510,
+        "extra": 2925
       }
     },
     "immortals-fenyx-rising-demo": {
@@ -18702,6 +19817,11 @@
         "proton": "gold",
         "reports": 32,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 930,
+        "complete": 1020
       }
     },
     "incitement-3": {
@@ -18749,6 +19869,11 @@
         "proton": "gold",
         "reports": 160,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1000,
+        "extra": 1763,
+        "complete": 2132
       }
     },
     "indiana-jones-and-the-last-crusade": {
@@ -18783,6 +19908,11 @@
         "proton": "gold",
         "reports": 34,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 120,
+        "extra": 302,
+        "complete": 420
       }
     },
     "infinifactory": {
@@ -18941,6 +20071,11 @@
         "pcgamingwiki": "Inscryption",
         "igdb": "inscryption",
         "wikipedia": "Inscryption"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 948,
+        "complete": 1200
       }
     },
     "inside": {
@@ -18950,6 +20085,11 @@
         "pcgamingwiki": "Inside",
         "igdb": "inside",
         "wikipedia": "Inside_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 132,
+        "extra": 210,
+        "complete": 296
       }
     },
     "insincere": {
@@ -19261,6 +20401,11 @@
         "proton": "gold",
         "reports": 294,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 671,
+        "extra": 872,
+        "complete": 1194
       }
     },
     "it-takes-two-friends-pass": {
@@ -19308,6 +20453,10 @@
         "pcgamingwiki": "Jade_Empire:_Special_Edition",
         "igdb": "jade-empire-special-edition",
         "wikipedia": "Jade_Empire"
+      },
+      "timeToBeat": {
+        "extra": 1440,
+        "complete": 3600
       }
     },
     "jagged-alliance-gold": {
@@ -19493,6 +20642,11 @@
         "pcgamingwiki": "Journey",
         "igdb": "journey",
         "wikipedia": "Journey_(2012_video_game)"
+      },
+      "timeToBeat": {
+        "main": 125,
+        "extra": 171,
+        "complete": 363
       }
     },
     "journey-to-the-savage-planet": {
@@ -19510,6 +20664,9 @@
         "proton": "gold",
         "reports": 51,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 1066
       }
     },
     "journey-to-the-west": {
@@ -19623,6 +20780,11 @@
         "proton": "gold",
         "reports": 251,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 900,
+        "extra": 1320,
+        "complete": 3205
       }
     },
     "just-cause-3": {
@@ -19640,6 +20802,11 @@
         "proton": "gold",
         "reports": 363,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 1660,
+        "complete": 2400
       }
     },
     "just-cause-4": {
@@ -19868,6 +21035,11 @@
         "proton": "platinum",
         "reports": 140,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 345,
+        "complete": 840
       }
     },
     "katei-hoshizora": {
@@ -19969,6 +21141,11 @@
         "proton": "platinum",
         "reports": 75,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 813,
+        "complete": 990
       }
     },
     "kerbal-space-program": {
@@ -20122,6 +21299,11 @@
         "proton": "silver",
         "reports": 59,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 420,
+        "extra": 645,
+        "complete": 1095
       }
     },
     "killer7": {
@@ -20285,6 +21467,11 @@
         "proton": "gold",
         "reports": 569,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1950,
+        "extra": 6200,
+        "complete": 11600
       }
     },
     "kingdom-come-deliverance-ii": {
@@ -20302,6 +21489,11 @@
         "proton": "platinum",
         "reports": 334,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 2500,
+        "extra": 5454,
+        "complete": 9525
       }
     },
     "kingdom-hearts-birth-by-sleep": {
@@ -20658,6 +21850,10 @@
         "proton": "gold",
         "reports": 77,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 555,
+        "complete": 662
       }
     },
     "laser-league-world-arena-playtest": {
@@ -20683,6 +21879,11 @@
         "proton": "silver",
         "reports": 39,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 120,
+        "extra": 210,
+        "complete": 330
       }
     },
     "last-escort-club-katze": {
@@ -20779,6 +21980,9 @@
         "proton": "platinum",
         "reports": 14,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 173
       }
     },
     "league-of-legends": {
@@ -20806,6 +22010,10 @@
         "proton": "gold",
         "reports": 162,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 930,
+        "extra": 1920
       }
     },
     "left-4-dead-2": {
@@ -20824,6 +22032,11 @@
         "proton": "gold",
         "reports": 450,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 790,
+        "extra": 1586,
+        "complete": 9180
       }
     },
     "legacy-of-kain-blood-omen-2": {
@@ -20932,6 +22145,10 @@
         "proton": "gold",
         "reports": 77,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 660,
+        "complete": 1453
       }
     },
     "lego-batman-3-beyond-gotham": {
@@ -20950,6 +22167,11 @@
         "proton": "gold",
         "reports": 43,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 534,
+        "complete": 1695
       }
     },
     "lego-batman-the-videogame": {
@@ -20968,6 +22190,10 @@
         "proton": "platinum",
         "reports": 75,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 659,
+        "complete": 1397
       }
     },
     "lego-builders-journey": {
@@ -21050,6 +22276,11 @@
         "proton": "platinum",
         "reports": 155,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 960,
+        "complete": 1200
       }
     },
     "lego-star-wars-the-skywalker-saga": {
@@ -21088,6 +22319,11 @@
         "proton": "gold",
         "reports": 174,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 780,
+        "extra": 1067,
+        "complete": 3000
       }
     },
     "lens-island": {
@@ -21210,6 +22446,11 @@
         "proton": "platinum",
         "reports": 168,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 2143,
+        "complete": 3150
       }
     },
     "life-is-strange": {
@@ -21222,6 +22463,11 @@
         "pcgamingwiki": "Life_Is_Strange",
         "igdb": "life-is-strange",
         "wikipedia": "Life_Is_Strange_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 570,
+        "extra": 937,
+        "complete": 1247
       }
     },
     "life-is-strange-2": {
@@ -21240,6 +22486,11 @@
         "proton": "platinum",
         "reports": 80,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 630,
+        "extra": 980,
+        "complete": 1020
       }
     },
     "life-is-strange-2-episode-1": {
@@ -21269,6 +22520,11 @@
         "proton": "platinum",
         "reports": 49,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 1020,
+        "complete": 2220
       }
     },
     "like-a-dragon-infinite-wealth": {
@@ -21287,6 +22543,11 @@
         "proton": "platinum",
         "reports": 65,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 3390,
+        "extra": 5130,
+        "complete": 6615
       }
     },
     "like-a-dragon-pirate-yakuza-in-hawaii": {
@@ -21295,6 +22556,10 @@
         "pcgamingwiki": "Like_a_Dragon:_Pirate_Yakuza_in_Hawaii",
         "igdb": "like-a-dragon-pirate-yakuza-in-hawaii",
         "wikipedia": "Like_a_Dragon:_Pirate_Yakuza_in_Hawaii"
+      },
+      "timeToBeat": {
+        "extra": 1300,
+        "complete": 2700
       }
     },
     "lilas-sky-ark": {
@@ -21336,6 +22601,11 @@
         "proton": "platinum",
         "reports": 25,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 247,
+        "complete": 300
       }
     },
     "little-kitty-big-city": {
@@ -21344,6 +22614,10 @@
         "pcgamingwiki": "Little_Kitty,_Big_City",
         "igdb": "little-kitty-big-city",
         "wikipedia": "Little_Kitty,_Big_City"
+      },
+      "timeToBeat": {
+        "extra": 150,
+        "complete": 330
       }
     },
     "little-nemesis": {
@@ -21381,6 +22655,11 @@
         "proton": "platinum",
         "reports": 65,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 271,
+        "complete": 480
       }
     },
     "littlebigplanet": {
@@ -21589,6 +22868,11 @@
         "proton": "silver",
         "reports": 62,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 900,
+        "extra": 1040,
+        "complete": 1800
       }
     },
     "lorelai": {
@@ -21876,6 +23160,11 @@
         "hltb": "66305",
         "igdb": "luigis-mansion-3",
         "wikipedia": "Luigi's_Mansion_3"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 930,
+        "complete": 1350
       }
     },
     "lullaby-of-life": {
@@ -22015,6 +23304,11 @@
         "proton": "platinum",
         "reports": 133,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1200,
+        "extra": 3592,
+        "complete": 4180
       }
     },
     "madden-nfl-22": {
@@ -22063,6 +23357,10 @@
         "proton": "gold",
         "reports": 286,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 637,
+        "complete": 1944
       }
     },
     "mafia-definitive-edition-for-xbox-one": {
@@ -22093,6 +23391,10 @@
         "proton": "gold",
         "reports": 115,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 720,
+        "complete": 2190
       }
     },
     "mafia-ii-classic": {
@@ -22110,6 +23412,10 @@
         "proton": "gold",
         "reports": 104,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 941,
+        "complete": 1988
       }
     },
     "mafia-iii": {
@@ -22127,6 +23433,9 @@
         "proton": "gold",
         "reports": 133,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 2869
       }
     },
     "mages-of-mystralia": {
@@ -22369,6 +23678,11 @@
         "proton": "gold",
         "reports": 47,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 420,
+        "complete": 720
       }
     },
     "manhunt": {
@@ -22469,6 +23783,10 @@
         "hltb": "162277",
         "igdb": "mario-kart-world",
         "wikipedia": "Mario_Kart_World"
+      },
+      "timeToBeat": {
+        "main": 300,
+        "extra": 587
       }
     },
     "mario-party-superstars": {
@@ -22531,6 +23849,11 @@
         "proton": "platinum",
         "reports": 18,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 450,
+        "extra": 572,
+        "complete": 1190
       }
     },
     "mark-of-the-ninja-remastered": {
@@ -22620,6 +23943,11 @@
         "proton": "gold",
         "reports": 152,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1140,
+        "extra": 1151,
+        "complete": 1692
       }
     },
     "marvels-midnight-suns": {
@@ -22638,6 +23966,11 @@
         "proton": "gold",
         "reports": 79,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 2353,
+        "extra": 4200,
+        "complete": 6360
       }
     },
     "marz-tactical-base-defense-demo": {
@@ -22664,6 +23997,11 @@
         "pcgamingwiki": "Mass_Effect",
         "igdb": "mass-effect",
         "wikipedia": "Mass_Effect_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 964,
+        "extra": 1865,
+        "complete": 2858
       }
     },
     "mass-effect-2": {
@@ -22674,6 +24012,11 @@
         "pcgamingwiki": "Mass_Effect_2",
         "igdb": "mass-effect-2",
         "wikipedia": "Mass_Effect_2"
+      },
+      "timeToBeat": {
+        "main": 1050,
+        "extra": 2324,
+        "complete": 3704
       }
     },
     "mass-effect-3": {
@@ -22682,6 +24025,11 @@
         "pcgamingwiki": "Mass_Effect_3",
         "igdb": "mass-effect-3",
         "wikipedia": "Mass_Effect_3"
+      },
+      "timeToBeat": {
+        "main": 1092,
+        "extra": 2237,
+        "complete": 3343
       }
     },
     "mass-effect-andromeda": {
@@ -22690,6 +24038,11 @@
         "pcgamingwiki": "Mass_Effect:_Andromeda",
         "igdb": "mass-effect-andromeda--1",
         "wikipedia": "Mass_Effect:_Andromeda"
+      },
+      "timeToBeat": {
+        "main": 1140,
+        "extra": 2535,
+        "complete": 7425
       }
     },
     "master-levels-for-doom-ii": {
@@ -23027,6 +24380,11 @@
         "proton": "gold",
         "reports": 152,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 120,
+        "extra": 188,
+        "complete": 1680
       }
     },
     "metal-gear-solid-v-the-phantom-pain": {
@@ -23044,6 +24402,10 @@
         "proton": "platinum",
         "reports": 523,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 2941,
+        "extra": 6060
       }
     },
     "metal-max-2-reloaded": {
@@ -23068,6 +24430,11 @@
         "proton": "gold",
         "reports": 50,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 40,
+        "extra": 180,
+        "complete": 360
       }
     },
     "metal-slug-2": {
@@ -23086,6 +24453,11 @@
         "proton": "silver",
         "reports": 21,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 48,
+        "extra": 180,
+        "complete": 360
       }
     },
     "metal-slug-3": {
@@ -23194,6 +24566,9 @@
         "proton": "platinum",
         "reports": 197,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 625
       }
     },
     "metro-exodus": {
@@ -23234,6 +24609,11 @@
         "proton": "platinum",
         "reports": 98,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 522,
+        "extra": 699,
+        "complete": 1200
       }
     },
     "michangsheng": {
@@ -23295,6 +24675,10 @@
         "proton": "gold",
         "reports": 313,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 2183,
+        "complete": 3300
       }
     },
     "midnight-club-los-angeles": {
@@ -23416,6 +24800,11 @@
         "pcgamingwiki": "Minecraft",
         "igdb": "minecraft-java-edition",
         "wikipedia": "Minecraft"
+      },
+      "timeToBeat": {
+        "main": 5902,
+        "extra": 57330,
+        "complete": 1224991
       }
     },
     "minecraft-bedrock": {
@@ -23560,6 +24949,11 @@
         "proton": "gold",
         "reports": 27,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 54,
+        "extra": 130,
+        "complete": 238
       }
     },
     "mio-memories-in-orbit": {
@@ -23615,6 +25009,11 @@
         "proton": "platinum",
         "reports": 304,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 200,
+        "extra": 354,
+        "complete": 648
       }
     },
     "mirrors-edge-catalyst": {
@@ -23632,6 +25031,10 @@
         "proton": "gold",
         "reports": 190,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 720,
+        "complete": 1860
       }
     },
     "miside": {
@@ -23720,6 +25123,11 @@
         "proton": "gold",
         "reports": 25,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 180,
+        "extra": 220,
+        "complete": 260
       }
     },
     "mob-rule-classic": {
@@ -23816,6 +25224,10 @@
         "proton": "platinum",
         "reports": 51,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 411,
+        "complete": 690
       }
     },
     "monopoly-3": {
@@ -23951,6 +25363,11 @@
         "proton": "gold",
         "reports": 1376,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 900,
+        "extra": 1485,
+        "complete": 3600
       }
     },
     "monster-hunter-world": {
@@ -24280,6 +25697,11 @@
         "proton": "gold",
         "reports": 54,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1500,
+        "extra": 1950,
+        "complete": 3100
       }
     },
     "mortal-shell-tech-beta": {
@@ -24364,6 +25786,11 @@
         "pcgamingwiki": "Mouthwashing",
         "igdb": "mouthwashing",
         "wikipedia": "Mouthwashing_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 120,
+        "extra": 210,
+        "complete": 240
       }
     },
     "moving-out": {
@@ -24532,6 +25959,10 @@
         "proton": "gold",
         "reports": 86,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 2130,
+        "complete": 2280
       }
     },
     "mutant-year-zero-road-to-eden-demo": {
@@ -24550,6 +25981,10 @@
         "proton": "gold",
         "reports": 86,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 2130,
+        "complete": 2280
       }
     },
     "mutation-nation": {
@@ -24948,6 +26383,9 @@
     "need-for-speed": {
       "links": {
         "igdb": "need-for-speed"
+      },
+      "timeToBeat": {
+        "extra": 1200
       }
     },
     "need-for-speed-heat": {
@@ -24966,6 +26404,10 @@
         "proton": "gold",
         "reports": 346,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 1134,
+        "complete": 1920
       }
     },
     "need-for-speed-hot-pursuit": {
@@ -25292,6 +26734,11 @@
         "proton": "platinum",
         "reports": 15,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 180,
+        "extra": 231,
+        "complete": 240
       }
     },
     "never7-the-end-of-infinity": {
@@ -25354,6 +26801,10 @@
         "pcgamingwiki": "New_Super_Lucky's_Tale",
         "igdb": "new-super-luckys-tale",
         "wikipedia": "New_Super_Lucky's_Tale"
+      },
+      "timeToBeat": {
+        "extra": 373,
+        "complete": 510
       }
     },
     "new-super-mario-bros-u-deluxe": {
@@ -25365,6 +26816,10 @@
         "hltb": "63660",
         "igdb": "new-super-mario-bros-u-deluxe",
         "wikipedia": "New_Super_Mario_Bros._U_Deluxe"
+      },
+      "timeToBeat": {
+        "main": 690,
+        "extra": 3874
       }
     },
     "new-super-mario-bros-wii": {
@@ -25376,6 +26831,11 @@
         "hltb": "6537",
         "igdb": "new-super-mario-bros-wii",
         "wikipedia": "New_Super_Mario_Bros._Wii"
+      },
+      "timeToBeat": {
+        "main": 120,
+        "extra": 270,
+        "complete": 540
       }
     },
     "new-tales-from-the-borderlands": {
@@ -25440,6 +26900,11 @@
         "proton": "platinum",
         "reports": 503,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1307,
+        "extra": 2000,
+        "complete": 4612
       }
     },
     "nier-automata-become-as-gods": {
@@ -25516,6 +26981,11 @@
         "proton": "platinum",
         "reports": 89,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1125,
+        "extra": 1536,
+        "complete": 2004
       }
     },
     "nine-witches-family-disruption": {
@@ -25571,6 +27041,11 @@
         "hltb": "6644",
         "igdb": "nintendo-land",
         "wikipedia": "Nintendo_Land"
+      },
+      "timeToBeat": {
+        "main": 450,
+        "extra": 570,
+        "complete": 2960
       }
     },
     "nintendo-switch-sports": {
@@ -25598,6 +27073,11 @@
         "proton": "gold",
         "reports": 136,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 2100,
+        "extra": 2850,
+        "complete": 5400
       }
     },
     "nioh-2-the": {
@@ -25615,6 +27095,11 @@
         "proton": "gold",
         "reports": 102,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 2400,
+        "extra": 2850,
+        "complete": 4800
       }
     },
     "nioh-3": {
@@ -25632,6 +27117,11 @@
         "proton": "gold",
         "reports": 70,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 1470,
+        "extra": 2340,
+        "complete": 4560
       }
     },
     "nioh-shinobi-yasha": {
@@ -25659,6 +27149,11 @@
         "proton": "gold",
         "reports": 1792,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1860,
+        "extra": 4620,
+        "complete": 7943
       }
     },
     "no-more-heroes": {
@@ -25993,6 +27488,11 @@
         "proton": "gold",
         "reports": 15,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 300,
+        "extra": 440,
+        "complete": 900
       }
     },
     "octopath-traveler": {
@@ -26042,6 +27542,10 @@
         "proton": "gold",
         "reports": 20,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 900,
+        "complete": 1438
       }
     },
     "odin-sphere": {
@@ -26135,6 +27639,9 @@
         "pcgamingwiki": "Once_Human",
         "igdb": "once-human",
         "wikipedia": "Once_Human_(video_game)"
+      },
+      "timeToBeat": {
+        "extra": 157320
       }
     },
     "once-upon-a-jester": {
@@ -26247,6 +27754,11 @@
         "pcgamingwiki": "Ori_and_the_Blind_Forest",
         "igdb": "ori-and-the-blind-forest",
         "wikipedia": "Ori_and_the_Blind_Forest"
+      },
+      "timeToBeat": {
+        "main": 420,
+        "extra": 528,
+        "complete": 744
       }
     },
     "ori-and-the-will-of-the-wisps": {
@@ -26264,6 +27776,11 @@
         "proton": "gold",
         "reports": 228,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 900,
+        "extra": 1029,
+        "complete": 1196
       }
     },
     "orten-was-the-case": {
@@ -26293,6 +27810,11 @@
         "proton": "platinum",
         "reports": 12,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 391,
+        "complete": 480
       }
     },
     "orwell-ignorance-is-strength": {
@@ -26308,6 +27830,10 @@
       "linux": {
         "native": true,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 180,
+        "extra": 380
       }
     },
     "osu": {
@@ -26414,6 +27940,11 @@
         "proton": "platinum",
         "reports": 406,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 1140,
+        "complete": 2753
       }
     },
     "outlast": {
@@ -26508,6 +28039,11 @@
         "proton": "gold",
         "reports": 128,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 434,
+        "complete": 900
       }
     },
     "overcooked-2": {
@@ -26527,6 +28063,10 @@
         "proton": "platinum",
         "reports": 95,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 342,
+        "extra": 480
       }
     },
     "overcooked-gourmet": {
@@ -26722,6 +28262,11 @@
         "pcgamingwiki": "Papers,_Please",
         "igdb": "papers-please",
         "wikipedia": "Papers,_Please"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 370,
+        "complete": 1901
       }
     },
     "paquerette-down-the-bunburrows": {
@@ -26771,6 +28316,11 @@
         "proton": "gold",
         "reports": 37,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 705,
+        "complete": 1160
       }
     },
     "paragon-the-overprime": {
@@ -26909,6 +28459,11 @@
         "proton": "gold",
         "reports": 1208,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1620,
+        "extra": 3240,
+        "complete": 12000
       }
     },
     "path-of-exile-2": {
@@ -27079,6 +28634,11 @@
         "pcgamingwiki": "Pentiment",
         "igdb": "pentiment",
         "wikipedia": "Pentiment_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 882,
+        "extra": 990,
+        "complete": 1800
       }
     },
     "penumbra-necrologue": {
@@ -27134,6 +28694,11 @@
         "proton": "platinum",
         "reports": 361,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 5250,
+        "extra": 7076,
+        "complete": 13320
       }
     },
     "persona-5-strikers": {
@@ -27282,6 +28847,11 @@
         "proton": "platinum",
         "reports": 86,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1560,
+        "extra": 2180,
+        "complete": 2964
       }
     },
     "phasmophobia": {
@@ -27392,6 +28962,11 @@
         "proton": "platinum",
         "reports": 10,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 120,
+        "complete": 120
       }
     },
     "pillars-of-eternity": {
@@ -27677,6 +29252,11 @@
         "pcgamingwiki": "Planet_of_Lana_II",
         "igdb": "planet-of-lana-ii-children-of-the-leaf",
         "wikipedia": "Planet_of_Lana_II"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 440,
+        "complete": 500
       }
     },
     "planets-of-war": {
@@ -27704,6 +29284,10 @@
         "pcgamingwiki": "Plants_vs._Zombies",
         "igdb": "plants-vs-zombies",
         "wikipedia": "Plants_vs._Zombies_(video_game)"
+      },
+      "timeToBeat": {
+        "extra": 840,
+        "complete": 3140
       }
     },
     "plants-vs-zombies-battle-for-neighborville": {
@@ -27814,6 +29398,9 @@
         "hltb": "89107",
         "igdb": "pokemon-legends-arceus",
         "wikipedia": "Pokémon_Legends:_Arceus"
+      },
+      "timeToBeat": {
+        "extra": 1740
       }
     },
     "pokemon-lets-go-eevee": {
@@ -27849,6 +29436,10 @@
       "links": {
         "igdb": "pokemon-shield",
         "wikipedia": "Pokémon_Shield"
+      },
+      "timeToBeat": {
+        "main": 1800,
+        "extra": 3306
       }
     },
     "pokemon-shining-pearl": {
@@ -27871,6 +29462,9 @@
       "links": {
         "igdb": "pokemon-sword",
         "wikipedia": "Pokémon_Sword"
+      },
+      "timeToBeat": {
+        "extra": 2346
       }
     },
     "poker-club": {
@@ -27952,6 +29546,11 @@
         "proton": "platinum",
         "reports": 20,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 144,
+        "extra": 203,
+        "complete": 260
       }
     },
     "pool-of-radiance": {
@@ -28066,6 +29665,11 @@
         "proton": "platinum",
         "reports": 271,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 114,
+        "extra": 234,
+        "complete": 443
       }
     },
     "portal-2": {
@@ -28084,6 +29688,11 @@
         "proton": "platinum",
         "reports": 359,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 278,
+        "extra": 615,
+        "complete": 1625
       }
     },
     "portal-2-sixense-perceptual-pack": {
@@ -28115,6 +29724,11 @@
         "proton": "platinum",
         "reports": 23,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 195,
+        "extra": 362,
+        "complete": 1020
       }
     },
     "postal-2": {
@@ -28568,6 +30182,11 @@
         "proton": "gold",
         "reports": 91,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 660,
+        "extra": 797,
+        "complete": 1530
       }
     },
     "psychonauts-2": {
@@ -28576,6 +30195,11 @@
         "pcgamingwiki": "Psychonauts_2",
         "igdb": "psychonauts-2",
         "wikipedia": "Psychonauts_2"
+      },
+      "timeToBeat": {
+        "main": 1110,
+        "extra": 1257,
+        "complete": 1582
       }
     },
     "pubg-battlegrounds": {
@@ -28685,6 +30309,11 @@
         "proton": "gold",
         "reports": 14,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 666,
+        "extra": 816,
+        "complete": 846
       }
     },
     "punch-club-2-fast-forward": {
@@ -28750,6 +30379,11 @@
         "proton": "platinum",
         "reports": 28,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 120,
+        "extra": 200,
+        "complete": 280
       }
     },
     "puzzle-agent-2": {
@@ -28767,6 +30401,11 @@
         "proton": "platinum",
         "reports": 15,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 120,
+        "extra": 228,
+        "complete": 240
       }
     },
     "puzzle-bobble-2": {
@@ -28871,6 +30510,11 @@
         "pcgamingwiki": "Quake",
         "igdb": "quake",
         "wikipedia": "Quake_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 275,
+        "extra": 360,
+        "complete": 900
       }
     },
     "quake-4": {
@@ -28928,6 +30572,11 @@
         "pcgamingwiki": "Quantum_Break",
         "igdb": "quantum-break",
         "wikipedia": "Quantum_Break"
+      },
+      "timeToBeat": {
+        "main": 553,
+        "extra": 999,
+        "complete": 11232
       }
     },
     "quarantine-zone-the-last-check": {
@@ -28936,6 +30585,10 @@
         "pcgamingwiki": "Quarantine_Zone:_The_Last_Check",
         "igdb": "quarantine-zone-the-last-check",
         "wikipedia": "Quarantine_Zone:_The_Last_Check"
+      },
+      "timeToBeat": {
+        "extra": 660,
+        "complete": 900
       }
     },
     "quick-brain-trainer": {
@@ -28980,6 +30633,9 @@
         "proton": "platinum",
         "reports": 408,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 21000
       }
     },
     "r-type-tactics": {
@@ -29104,6 +30760,9 @@
         "proton": "gold",
         "reports": 375,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 1590
       }
     },
     "rage-2": {
@@ -29161,6 +30820,11 @@
         "proton": "platinum",
         "reports": 161,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 900,
+        "extra": 1380,
+        "complete": 4755
       }
     },
     "rakkyu-sha": {
@@ -29186,6 +30850,9 @@
         "proton": "platinum",
         "reports": 7,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 620
       }
     },
     "ramen-paradise": {
@@ -29216,6 +30883,11 @@
         "hltb": "35859",
         "igdb": "ratchet-and-clank",
         "wikipedia": "Ratchet_&_Clank_(2016_video_game)"
+      },
+      "timeToBeat": {
+        "main": 840,
+        "extra": 877,
+        "complete": 1470
       }
     },
     "ratchet-clank": {
@@ -29427,6 +31099,10 @@
         "proton": "platinum",
         "reports": 151,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 1522,
+        "complete": 2748
       }
     },
     "red-dead-redemption-2": {
@@ -29445,6 +31121,11 @@
         "proton": "gold",
         "reports": 1497,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 2923,
+        "extra": 5370,
+        "complete": 12496
       }
     },
     "red-dead-redemption-remastered": {
@@ -29645,6 +31326,10 @@
         "proton": "platinum",
         "reports": 9,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 969,
+        "complete": 1080
       }
     },
     "relicta-demo": {
@@ -29672,6 +31357,11 @@
         "proton": "platinum",
         "reports": 117,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 660,
+        "complete": 840
       }
     },
     "remnant-from-the-ashes": {
@@ -29690,6 +31380,10 @@
         "proton": "gold",
         "reports": 159,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 570,
+        "extra": 1173
       }
     },
     "remnant-ii": {
@@ -29707,6 +31401,11 @@
         "proton": "gold",
         "reports": 233,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 1200,
+        "extra": 1560,
+        "complete": 4860
       }
     },
     "remothered-broken-porcelain": {
@@ -29787,6 +31486,11 @@
         "pcgamingwiki": "Resident_Evil_2",
         "igdb": "resident-evil-2",
         "wikipedia": "Resident_Evil_2"
+      },
+      "timeToBeat": {
+        "main": 166,
+        "extra": 433,
+        "complete": 540
       }
     },
     "resident-evil-3": {
@@ -29804,6 +31508,11 @@
         "proton": "platinum",
         "reports": 218,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 210,
+        "extra": 441,
+        "complete": 1040
       }
     },
     "resident-evil-3-nemesis": {
@@ -29816,6 +31525,10 @@
         "pcgamingwiki": "Resident_Evil_3:_Nemesis",
         "igdb": "resident-evil-3-nemesis",
         "wikipedia": "Resident_Evil_3:_Nemesis"
+      },
+      "timeToBeat": {
+        "main": 127,
+        "extra": 338
       }
     },
     "resident-evil-4": {
@@ -29833,6 +31546,11 @@
         "proton": "gold",
         "reports": 384,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 782,
+        "extra": 1210,
+        "complete": 2592
       }
     },
     "resident-evil-4-2005": {
@@ -29867,6 +31585,11 @@
         "proton": "gold",
         "reports": 190,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 810,
+        "extra": 1821,
+        "complete": 3210
       }
     },
     "resident-evil-6": {
@@ -29944,6 +31667,11 @@
         "pcgamingwiki": "Resident_Evil_Village",
         "igdb": "resident-evil-village",
         "wikipedia": "Resident_Evil_Village"
+      },
+      "timeToBeat": {
+        "main": 588,
+        "extra": 764,
+        "complete": 1340
       }
     },
     "residual": {
@@ -29978,6 +31706,11 @@
         "pcgamingwiki": "Resonance:_A_Plague_Tale_Legacy",
         "igdb": "resonance-a-plague-tale-legacy",
         "wikipedia": "Resonance:_A_Plague_Tale_Legacy"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 697,
+        "complete": 1230
       }
     },
     "retention": {
@@ -30000,6 +31733,11 @@
         "pcgamingwiki": "Return_to_Castle_Wolfenstein",
         "igdb": "return-to-castle-wolfenstein",
         "wikipedia": "Return_to_Castle_Wolfenstein"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 698,
+        "complete": 870
       }
     },
     "revenge-on-gold-diggers": {
@@ -30138,6 +31876,11 @@
         "proton": "platinum",
         "reports": 50,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 330,
+        "extra": 390,
+        "complete": 480
       }
     },
     "rims-racing": {
@@ -30221,6 +31964,11 @@
         "proton": "platinum",
         "reports": 194,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 690,
+        "extra": 1277,
+        "complete": 2929
       }
     },
     "rise-of-the-tomb-raider-20-year-celebration": {
@@ -30398,6 +32146,11 @@
         "pcgamingwiki": "RoboCop:_Rogue_City",
         "igdb": "robocop-rogue-city",
         "wikipedia": "RoboCop:_Rogue_City"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 906,
+        "complete": 1180
       }
     },
     "roboquest": {
@@ -30792,6 +32545,11 @@
         "proton": "platinum",
         "reports": 34,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 300,
+        "extra": 506,
+        "complete": 844
       }
     },
     "runbow": {
@@ -30883,6 +32641,11 @@
         "proton": "platinum",
         "reports": 26,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 133,
+        "complete": 282
       }
     },
     "rv-there-yet": {
@@ -30891,6 +32654,11 @@
         "pcgamingwiki": "RV_There_Yet?",
         "igdb": "rv-there-yet--1",
         "wikipedia": "RV_There_Yet?"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 420,
+        "complete": 700
       }
     },
     "ryse-son-of-rome": {
@@ -30908,6 +32676,10 @@
         "proton": "platinum",
         "reports": 123,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 448,
+        "complete": 570
       }
     },
     "ryuu-no-mai": {
@@ -30935,6 +32707,11 @@
         "proton": "platinum",
         "reports": 134,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 885,
+        "complete": 1500
       }
     },
     "s-t-a-l-k-e-r-call-of-prypiat": {
@@ -30984,6 +32761,11 @@
         "proton": "platinum",
         "reports": 168,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 1090,
+        "complete": 2460
       }
     },
     "s-t-a-l-k-e-r-shadow-of-chornobyl": {
@@ -31028,6 +32810,11 @@
         "proton": "gold",
         "reports": 66,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 808,
+        "complete": 1440
       }
     },
     "sacred-2-fallen-angel-eu": {
@@ -31123,6 +32910,10 @@
         "proton": "silver",
         "reports": 35,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 300,
+        "complete": 1650
       }
     },
     "saints-row-iv-re-elected": {
@@ -31153,6 +32944,11 @@
         "proton": "gold",
         "reports": 121,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1062,
+        "extra": 1702,
+        "complete": 2246
       }
     },
     "saints-row-the-third-remastered": {
@@ -31379,6 +33175,11 @@
         "proton": "platinum",
         "reports": 47,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 61,
+        "complete": 90
       }
     },
     "samorost-3": {
@@ -31397,6 +33198,11 @@
         "proton": "platinum",
         "reports": 31,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 270,
+        "extra": 320,
+        "complete": 400
       }
     },
     "samurai-bringer": {
@@ -31564,6 +33370,11 @@
         "proton": "platinum",
         "reports": 1348,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 5600,
+        "extra": 14175,
+        "complete": 26370
       }
     },
     "sayonara-wild-hearts": {
@@ -31606,6 +33417,11 @@
         "proton": "platinum",
         "reports": 86,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1500,
+        "extra": 2269,
+        "complete": 3090
       }
     },
     "scavengers": {
@@ -31649,6 +33465,10 @@
         "proton": "platinum",
         "reports": 63,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 363
       }
     },
     "scourgebringer": {
@@ -31751,6 +33571,11 @@
         "proton": "gold",
         "reports": 807,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 6000,
+        "extra": 83428,
+        "complete": 304500
       }
     },
     "seaorama-world-of-shipping": {
@@ -31907,6 +33732,11 @@
         "proton": "platinum",
         "reports": 535,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1308,
+        "extra": 2498,
+        "complete": 3171
       }
     },
     "selfie-sisters-of-the-amniotic-lens": {
@@ -32007,6 +33837,11 @@
         "pcgamingwiki": "Serious_Sam:_The_First_Encounter",
         "igdb": "serious-sam-the-first-encounter",
         "wikipedia": "Serious_Sam:_The_First_Encounter"
+      },
+      "timeToBeat": {
+        "main": 840,
+        "extra": 1020,
+        "complete": 1127
       }
     },
     "session-skate-sim": {
@@ -32081,6 +33916,11 @@
         "proton": "gold",
         "reports": 272,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 960,
+        "extra": 1396,
+        "complete": 2361
       }
     },
     "shadow-sorcerer": {
@@ -32113,6 +33953,10 @@
         "proton": "platinum",
         "reports": 49,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 2382,
+        "complete": 2436
       }
     },
     "shadow-tactics-blades-of-the-shogun-demo": {
@@ -32141,6 +33985,10 @@
         "proton": "platinum",
         "reports": 28,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 917,
+        "complete": 1440
       }
     },
     "shadow-warrior-2": {
@@ -32159,6 +34007,10 @@
         "proton": "gold",
         "reports": 107,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 750,
+        "complete": 2580
       }
     },
     "shadow-warrior-classic-complete": {
@@ -32201,6 +34053,11 @@
         "proton": "platinum",
         "reports": 34,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 548,
+        "complete": 1520
       }
     },
     "shadows-2-perfidia": {
@@ -32370,6 +34227,11 @@
         "proton": "gold",
         "reports": 42,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 660,
+        "extra": 805,
+        "complete": 920
       }
     },
     "shido-2-portable": {
@@ -32579,6 +34441,11 @@
         "proton": "gold",
         "reports": 220,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 690,
+        "extra": 3180,
+        "complete": 30660
       }
     },
     "sid-meiers-civilization-vi": {
@@ -32597,6 +34464,10 @@
         "proton": "gold",
         "reports": 579,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1702,
+        "extra": 3780
       }
     },
     "siege-of-avalon-anthology": {
@@ -33141,6 +35012,11 @@
         "proton": "gold",
         "reports": 239,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 853,
+        "extra": 1640,
+        "complete": 2477
       }
     },
     "slime-rancher": {
@@ -33491,6 +35367,11 @@
         "proton": "gold",
         "reports": 74,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 298,
+        "extra": 621,
+        "complete": 913
       }
     },
     "song-of-horror": {
@@ -33589,6 +35470,11 @@
         "proton": "gold",
         "reports": 291,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 1020,
+        "extra": 1965,
+        "complete": 6000
       }
     },
     "sorry-were-closed": {
@@ -33693,6 +35579,10 @@
         "pcgamingwiki": "South_of_Midnight",
         "igdb": "south-of-midnight",
         "wikipedia": "South_of_Midnight"
+      },
+      "timeToBeat": {
+        "extra": 675,
+        "complete": 1140
       }
     },
     "south-of-the-circle": {
@@ -33711,6 +35601,9 @@
         "proton": "platinum",
         "reports": 8,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "complete": 218
       }
     },
     "south-park-the-fractured-but-whole": {
@@ -33727,6 +35620,11 @@
         "pcgamingwiki": "South_Park:_The_Stick_of_Truth",
         "igdb": "south-park-the-stick-of-truth",
         "wikipedia": "South_Park:_The_Stick_of_Truth"
+      },
+      "timeToBeat": {
+        "main": 510,
+        "extra": 752,
+        "complete": 1275
       }
     },
     "space-beret": {
@@ -34103,6 +36001,11 @@
         "hltb": "21286",
         "igdb": "splatoon",
         "wikipedia": "Splatoon_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 560,
+        "extra": 4650,
+        "complete": 25800
       }
     },
     "splatoon-2": {
@@ -34114,6 +36017,11 @@
         "hltb": "42832",
         "igdb": "splatoon-2",
         "wikipedia": "Splatoon_2"
+      },
+      "timeToBeat": {
+        "main": 340,
+        "extra": 390,
+        "complete": 7920
       }
     },
     "splatoon-3": {
@@ -34143,6 +36051,11 @@
         "proton": "platinum",
         "reports": 109,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 852,
+        "extra": 928,
+        "complete": 1275
       }
     },
     "splitgate-arena-reloaded": {
@@ -34197,6 +36110,11 @@
         "pcgamingwiki": "Spyro_Reignited_Trilogy",
         "igdb": "spyro-reignited-trilogy",
         "wikipedia": "Spyro_Reignited_Trilogy"
+      },
+      "timeToBeat": {
+        "main": 1410,
+        "extra": 1830,
+        "complete": 2040
       }
     },
     "squad-editor-public-testing": {
@@ -34233,6 +36151,11 @@
         "pcgamingwiki": "Stacking",
         "igdb": "stacking",
         "wikipedia": "Stacking_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 345,
+        "complete": 600
       }
     },
     "staff-of-destiny": {
@@ -34350,6 +36273,10 @@
         "proton": "gold",
         "reports": 506,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 270,
+        "extra": 491
       }
     },
     "star-wars-battlefront-ii-celebration": {
@@ -34372,6 +36299,10 @@
         "proton": "platinum",
         "reports": 175,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 480
       }
     },
     "star-wars-bounty-hunter": {
@@ -34410,6 +36341,11 @@
         "pcgamingwiki": "Star_Wars_Jedi:_Fallen_Order",
         "igdb": "star-wars-jedi-fallen-order",
         "wikipedia": "Star_Wars_Jedi:_Fallen_Order"
+      },
+      "timeToBeat": {
+        "main": 680,
+        "extra": 1258,
+        "complete": 2089
       }
     },
     "star-wars-jedi-knight-dark-forces-ii": {
@@ -34428,6 +36364,10 @@
         "proton": "gold",
         "reports": 45,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 420,
+        "extra": 676
       }
     },
     "star-wars-jedi-knight-dark-forces-ii-mysteries-of-the-sith": {
@@ -34488,6 +36428,11 @@
         "proton": "gold",
         "reports": 177,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1200,
+        "extra": 2327,
+        "complete": 4240
       }
     },
     "star-wars-knights-of-the-old-republic-ii-the-sith-lords": {
@@ -34512,6 +36457,11 @@
         "proton": "gold",
         "reports": 93,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 1140,
+        "extra": 2966,
+        "complete": 5355
       }
     },
     "star-wars-outlaws-free-demo": {
@@ -34540,6 +36490,10 @@
         "proton": "platinum",
         "reports": 76,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 600,
+        "complete": 650
       }
     },
     "star-wars-rogue-squadron": {
@@ -34852,6 +36806,11 @@
         "proton": "platinum",
         "reports": 39,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 420,
+        "extra": 450,
+        "complete": 537
       }
     },
     "steamworld-dig-2": {
@@ -34871,6 +36830,10 @@
         "proton": "platinum",
         "reports": 32,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 434,
+        "complete": 1270
       }
     },
     "steamworld-heist": {
@@ -34971,6 +36934,11 @@
         "pcgamingwiki": "Steins;Gate",
         "igdb": "steins-gate",
         "wikipedia": "Steins;Gate"
+      },
+      "timeToBeat": {
+        "main": 1110,
+        "extra": 1200,
+        "complete": 2400
       }
     },
     "steins-gate-0": {
@@ -34994,6 +36962,11 @@
         "proton": "platinum",
         "reports": 165,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 888,
+        "extra": 1706,
+        "complete": 3258
       }
     },
     "stellar-warrior": {
@@ -35041,6 +37014,11 @@
         "proton": "platinum",
         "reports": 251,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1740,
+        "extra": 2580,
+        "complete": 3750
       }
     },
     "stick-it-to-the-man": {
@@ -35138,6 +37116,10 @@
         "proton": "silver",
         "reports": 30,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 179,
+        "complete": 183
       }
     },
     "stories-untold-demo": {
@@ -35275,6 +37257,11 @@
         "proton": "gold",
         "reports": 302,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 600,
+        "extra": 1200,
+        "complete": 3000
       }
     },
     "streets-of-rogue": {
@@ -35429,6 +37416,11 @@
         "proton": "platinum",
         "reports": 200,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1200,
+        "extra": 1474,
+        "complete": 1920
       }
     },
     "subterrain-mines-of-titan": {
@@ -35612,6 +37604,11 @@
         "pcgamingwiki": "Sunset_Overdrive",
         "igdb": "sunset-overdrive",
         "wikipedia": "Sunset_Overdrive"
+      },
+      "timeToBeat": {
+        "main": 492,
+        "extra": 883,
+        "complete": 2429
       }
     },
     "super-adventure-hand": {
@@ -35703,6 +37700,11 @@
         "pcgamingwiki": "Super_Mario_64",
         "igdb": "super-mario-64",
         "wikipedia": "Super_Mario_64"
+      },
+      "timeToBeat": {
+        "main": 509,
+        "extra": 809,
+        "complete": 842
       }
     },
     "super-mario-bros-wonder": {
@@ -35714,6 +37716,11 @@
         "hltb": "130444",
         "igdb": "super-mario-bros-wonder",
         "wikipedia": "Super_Mario_Bros._Wonder"
+      },
+      "timeToBeat": {
+        "main": 330,
+        "extra": 559,
+        "complete": 1380
       }
     },
     "super-mario-galaxy": {
@@ -35725,6 +37732,11 @@
         "hltb": "9377",
         "igdb": "super-mario-galaxy",
         "wikipedia": "Super_Mario_Galaxy"
+      },
+      "timeToBeat": {
+        "main": 780,
+        "extra": 1290,
+        "complete": 1644
       }
     },
     "super-mario-galaxy-2": {
@@ -35736,6 +37748,11 @@
         "hltb": "9378",
         "igdb": "super-mario-galaxy-2",
         "wikipedia": "Super_Mario_Galaxy_2"
+      },
+      "timeToBeat": {
+        "main": 900,
+        "extra": 1304,
+        "complete": 1720
       }
     },
     "super-mario-odyssey": {
@@ -35747,6 +37764,11 @@
         "hltb": "42833",
         "igdb": "super-mario-odyssey",
         "wikipedia": "Super_Mario_Odyssey"
+      },
+      "timeToBeat": {
+        "main": 615,
+        "extra": 1426,
+        "complete": 4119
       }
     },
     "super-mario-party": {
@@ -35795,6 +37817,10 @@
         "proton": "platinum",
         "reports": 54,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 700,
+        "complete": 3062
       }
     },
     "super-meat-boy-3d": {
@@ -36126,6 +38152,10 @@
         "proton": "platinum",
         "reports": 75,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 1800,
+        "complete": 1800
       }
     },
     "surf-world-series": {
@@ -36343,6 +38373,9 @@
         "proton": "platinum",
         "reports": 30,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 668
       }
     },
     "syberia-ii": {
@@ -36361,6 +38394,9 @@
         "proton": "platinum",
         "reports": 30,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 668
       }
     },
     "syberia-the-world-before": {
@@ -36595,6 +38631,11 @@
         "proton": "platinum",
         "reports": 145,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 2100,
+        "extra": 3140,
+        "complete": 6421
       }
     },
     "tales-of-legendia": {
@@ -36787,6 +38828,11 @@
         "proton": "gold",
         "reports": 705,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 3270,
+        "extra": 10200,
+        "complete": 72315
       }
     },
     "team-fortress-classic": {
@@ -36855,6 +38901,11 @@
         "proton": "platinum",
         "reports": 58,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 166,
+        "extra": 345,
+        "complete": 1380
       }
     },
     "teenagent": {
@@ -36882,6 +38933,10 @@
         "proton": "platinum",
         "reports": 86,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 625,
+        "complete": 720
       }
     },
     "telltale-batman-season-1": {
@@ -36991,6 +39046,11 @@
         "proton": "platinum",
         "reports": 501,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1725,
+        "extra": 4195,
+        "complete": 42120
       }
     },
     "terrascape": {
@@ -37149,6 +39209,11 @@
         "pcgamingwiki": "The_Alters",
         "igdb": "the-alters",
         "wikipedia": "The_Alters"
+      },
+      "timeToBeat": {
+        "main": 1350,
+        "extra": 1800,
+        "complete": 3090
       }
     },
     "the-alto-collection": {
@@ -37239,6 +39304,11 @@
         "proton": "gold",
         "reports": 22,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 796,
+        "complete": 960
       }
     },
     "the-binding-of-isaac": {
@@ -37274,6 +39344,11 @@
         "proton": "platinum",
         "reports": 470,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 277,
+        "extra": 1970,
+        "complete": 22620
       }
     },
     "the-bridge": {
@@ -37327,6 +39402,10 @@
         "proton": "platinum",
         "reports": 69,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 570,
+        "extra": 630
       }
     },
     "the-cave": {
@@ -37479,6 +39558,10 @@
         "proton": "platinum",
         "reports": 29,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 503,
+        "complete": 570
       }
     },
     "the-da-vinci-cryptex": {
@@ -37534,6 +39617,11 @@
         "proton": "gold",
         "reports": 119,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 570,
+        "extra": 576,
+        "complete": 1400
       }
     },
     "the-darkside-detective": {
@@ -37553,6 +39641,10 @@
         "proton": "platinum",
         "reports": 16,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 313,
+        "complete": 378
       }
     },
     "the-darkside-detective-a-fumble-in-the-dark": {
@@ -37570,6 +39662,10 @@
         "proton": "platinum",
         "reports": 9,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 644,
+        "complete": 660
       }
     },
     "the-deed": {
@@ -37718,6 +39814,11 @@
         "pcgamingwiki": "The_Elder_Scrolls_III:_Morrowind",
         "igdb": "the-elder-scrolls-iii-morrowind",
         "wikipedia": "The_Elder_Scrolls_III:_Morrowind"
+      },
+      "timeToBeat": {
+        "main": 1500,
+        "extra": 5385,
+        "complete": 18600
       }
     },
     "the-elder-scrolls-iv-oblivion": {
@@ -37728,6 +39829,11 @@
         "pcgamingwiki": "The_Elder_Scrolls_IV:_Oblivion",
         "igdb": "the-elder-scrolls-iv-oblivion",
         "wikipedia": "The_Elder_Scrolls_IV:_Oblivion"
+      },
+      "timeToBeat": {
+        "main": 1000,
+        "extra": 2738,
+        "complete": 7854
       }
     },
     "the-elder-scrolls-iv-oblivion-game-of-the-year-edition-deluxe": {
@@ -37742,6 +39848,11 @@
         "pcgamingwiki": "The_Elder_Scrolls_IV:_Oblivion_Remastered",
         "igdb": "the-elder-scrolls-iv-oblivion-remastered",
         "wikipedia": "The_Elder_Scrolls_IV:_Oblivion_Remastered"
+      },
+      "timeToBeat": {
+        "main": 900,
+        "extra": 3880,
+        "complete": 10960
       }
     },
     "the-elder-scrolls-online": {
@@ -37878,6 +39989,11 @@
         "proton": "gold",
         "reports": 96,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 780,
+        "extra": 1248,
+        "complete": 3309
       }
     },
     "the-evil-within-2": {
@@ -37895,6 +40011,11 @@
         "proton": "platinum",
         "reports": 62,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 840,
+        "extra": 1005,
+        "complete": 1509
       }
     },
     "the-falconeer": {
@@ -37941,6 +40062,11 @@
         "proton": "gold",
         "reports": 1736,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 3600,
+        "extra": 5700,
+        "complete": 90000
       }
     },
     "the-finals-playtest": {
@@ -37967,6 +40093,11 @@
         "proton": "platinum",
         "reports": 30,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1800,
+        "extra": 2550,
+        "complete": 3900
       }
     },
     "the-first-descendant": {
@@ -38006,6 +40137,11 @@
         "proton": "gold",
         "reports": 5,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 80,
+        "extra": 110,
+        "complete": 360
       }
     },
     "the-flame-in-the-flood": {
@@ -38040,6 +40176,11 @@
         "proton": "gold",
         "reports": 459,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 340,
+        "extra": 1103,
+        "complete": 1700
       }
     },
     "the-forgotten-city": {
@@ -38058,6 +40199,11 @@
         "proton": "platinum",
         "reports": 68,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 420,
+        "extra": 529,
+        "complete": 774
       }
     },
     "the-gallery-of-things-reveries": {
@@ -38123,6 +40269,11 @@
         "pcgamingwiki": "The_Gunk",
         "igdb": "the-gunk",
         "wikipedia": "The_Gunk"
+      },
+      "timeToBeat": {
+        "main": 300,
+        "extra": 329,
+        "complete": 480
       }
     },
     "the-house-of-the-dead-remake": {
@@ -38303,6 +40454,9 @@
         "hltb": "9995",
         "igdb": "the-last-guardian",
         "wikipedia": "The_Last_Guardian"
+      },
+      "timeToBeat": {
+        "extra": 800
       }
     },
     "the-last-hope": {
@@ -38329,6 +40483,11 @@
         "hltb": "9997",
         "igdb": "the-last-of-us",
         "wikipedia": "The_Last_of_Us_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 913,
+        "extra": 1194,
+        "complete": 2466
       }
     },
     "the-last-of-us-part-i": {
@@ -38346,6 +40505,11 @@
         "proton": "gold",
         "reports": 365,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1044,
+        "extra": 1129,
+        "complete": 1478
       }
     },
     "the-last-promise-story": {
@@ -38490,6 +40654,11 @@
         "hltb": "38019",
         "igdb": "the-legend-of-zelda-breath-of-the-wild",
         "wikipedia": "The_Legend_of_Zelda:_Breath_of_the_Wild"
+      },
+      "timeToBeat": {
+        "main": 2250,
+        "extra": 5637,
+        "complete": 14808
       }
     },
     "the-legend-of-zelda-ocarina-of-time": {
@@ -38502,6 +40671,11 @@
         "pcgamingwiki": "The_Legend_of_Zelda:_Ocarina_of_Time",
         "igdb": "the-legend-of-zelda-ocarina-of-time",
         "wikipedia": "The_Legend_of_Zelda:_Ocarina_of_Time"
+      },
+      "timeToBeat": {
+        "main": 520,
+        "extra": 1861,
+        "complete": 2745
       }
     },
     "the-legend-of-zelda-skyward-sword-hd": {
@@ -38523,6 +40697,11 @@
         "hltb": "72589",
         "igdb": "the-legend-of-zelda-tears-of-the-kingdom",
         "wikipedia": "The_Legend_of_Zelda:_Tears_of_the_Kingdom"
+      },
+      "timeToBeat": {
+        "main": 3158,
+        "extra": 6780,
+        "complete": 10581
       }
     },
     "the-legend-of-zelda-the-wind-waker-hd": {
@@ -38735,6 +40914,10 @@
         "proton": "platinum",
         "reports": 72,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 870,
+        "extra": 930
       }
     },
     "the-metronomicon-slay-the-dance-floor": {
@@ -38770,6 +40953,9 @@
         "proton": "platinum",
         "reports": 26,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 941
       }
     },
     "the-occupation-demo": {
@@ -38802,6 +40988,11 @@
         "proton": "gold",
         "reports": 273,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1290,
+        "extra": 2147,
+        "complete": 2200
       }
     },
     "the-outer-worlds-2": {
@@ -38810,6 +41001,11 @@
         "pcgamingwiki": "The_Outer_Worlds_2",
         "igdb": "the-outer-worlds-2",
         "wikipedia": "The_Outer_Worlds_2"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 2680,
+        "complete": 2760
       }
     },
     "the-outer-worlds-spacers-choice": {
@@ -38940,6 +41136,10 @@
         "proton": "platinum",
         "reports": 28,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 1080,
+        "complete": 2310
       }
     },
     "the-scroll-of-taiwu-beyond-the-dome": {
@@ -38965,6 +41165,9 @@
         "pcgamingwiki": "The_Séance_of_Blake_Manor",
         "igdb": "the-seance-of-blake-manor",
         "wikipedia": "The_Séance_of_Blake_Manor"
+      },
+      "timeToBeat": {
+        "extra": 1240
       }
     },
     "the-settlers-new-allies": {
@@ -39090,6 +41293,11 @@
         "proton": "platinum",
         "reports": 45,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 70,
+        "extra": 164,
+        "complete": 368
       }
     },
     "the-stillness-of-the-wind": {
@@ -39199,6 +41407,11 @@
         "proton": "platinum",
         "reports": 76,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 645,
+        "extra": 1200,
+        "complete": 2536
       }
     },
     "the-talos-principle-2": {
@@ -39207,6 +41420,11 @@
         "pcgamingwiki": "The_Talos_Principle_2",
         "igdb": "the-talos-principle-ii",
         "wikipedia": "The_Talos_Principle_2"
+      },
+      "timeToBeat": {
+        "main": 1400,
+        "extra": 2040,
+        "complete": 2310
       }
     },
     "the-tenants-free-trial": {
@@ -39291,6 +41509,11 @@
         "hltb": "10238",
         "pcgamingwiki": "Doom_(1993)#The_Ultimate_Doom",
         "igdb": "the-ultimate-doom"
+      },
+      "timeToBeat": {
+        "main": 360,
+        "extra": 530,
+        "complete": 1033
       }
     },
     "the-uncertain-last-quiet-day": {
@@ -39330,6 +41553,11 @@
         "proton": "platinum",
         "reports": 60,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 210,
+        "extra": 241,
+        "complete": 304
       }
     },
     "the-vanishing-of-ethan-carter-redux": {
@@ -39359,6 +41587,11 @@
         "proton": "platinum",
         "reports": 120,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 620,
+        "extra": 796,
+        "complete": 891
       }
     },
     "the-walking-dead-a-new-frontier-episode-1": {
@@ -39373,6 +41606,11 @@
         "pcgamingwiki": "The_Walking_Dead:_Season_Two",
         "igdb": "the-walking-dead-season-two",
         "wikipedia": "The_Walking_Dead:_Season_Two"
+      },
+      "timeToBeat": {
+        "main": 510,
+        "extra": 604,
+        "complete": 758
       }
     },
     "the-walking-dead-the-telltale-definitive-series": {
@@ -39509,6 +41747,11 @@
         "proton": "platinum",
         "reports": 1916,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 2254,
+        "extra": 4311,
+        "complete": 9708
       }
     },
     "the-witcher-goodies-collection": {
@@ -39530,6 +41773,11 @@
         "proton": "platinum",
         "reports": 81,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 608,
+        "complete": 780
       }
     },
     "the-wonderful-101": {
@@ -39610,6 +41858,11 @@
         "proton": "gold",
         "reports": 138,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 1186,
+        "complete": 2123
       }
     },
     "thief-2-the-metal-age": {
@@ -39895,6 +42148,11 @@
         "proton": "platinum",
         "reports": 64,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 180,
+        "extra": 195,
+        "complete": 465
       }
     },
     "titanfall-2": {
@@ -39913,6 +42171,11 @@
         "proton": "gold",
         "reports": 834,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 293,
+        "extra": 433,
+        "complete": 555
       }
     },
     "to-the-rescue": {
@@ -39957,6 +42220,11 @@
         "pcgamingwiki": "TOEM",
         "igdb": "toem",
         "wikipedia": "Toem"
+      },
+      "timeToBeat": {
+        "main": 180,
+        "extra": 285,
+        "complete": 442
       }
     },
     "together-after-dark": {
@@ -40039,6 +42307,11 @@
         "proton": "gold",
         "reports": 224,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1620,
+        "extra": 2634,
+        "complete": 5400
       }
     },
     "tom-clancys-ghost-recon-wildlands-open-beta": {
@@ -40080,6 +42353,11 @@
         "proton": "borked",
         "reports": 315,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 27000,
+        "extra": 75000,
+        "complete": 510000
       }
     },
     "tom-clancys-rainbow-six-siege-test-server": {
@@ -40098,6 +42376,11 @@
         "pcgamingwiki": "Tom_Clancy's_The_Division",
         "igdb": "tom-clancy-s-the-division",
         "wikipedia": "Tom_Clancy's_The_Division"
+      },
+      "timeToBeat": {
+        "main": 1080,
+        "extra": 2925,
+        "complete": 5840
       }
     },
     "tom-clancys-the-division-2": {
@@ -40107,6 +42390,11 @@
         "pcgamingwiki": "Tom_Clancy's_The_Division_2",
         "igdb": "tom-clancys-the-division-2",
         "wikipedia": "Tom_Clancy's_The_Division_2"
+      },
+      "timeToBeat": {
+        "main": 930,
+        "extra": 2685,
+        "complete": 4215
       }
     },
     "tomak-save-the-earth-regeneration": {
@@ -40127,6 +42415,11 @@
         "proton": "platinum",
         "reports": 332,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 660,
+        "extra": 880,
+        "complete": 1259
       }
     },
     "tomb-raider-anniversary": {
@@ -40144,6 +42437,10 @@
         "proton": "platinum",
         "reports": 124,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 1077,
+        "complete": 1620
       }
     },
     "tomb-raider-chronicles": {
@@ -40206,6 +42503,10 @@
         "proton": "platinum",
         "reports": 83,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 548,
+        "complete": 900
       }
     },
     "tomb-raider-the-angel-of-darkness": {
@@ -40244,6 +42545,10 @@
         "proton": "gold",
         "reports": 99,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 441,
+        "extra": 670
       }
     },
     "tonight-we-riot": {
@@ -40297,6 +42602,10 @@
         "proton": "platinum",
         "reports": 4,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "extra": 374,
+        "complete": 473
       }
     },
     "top-hunter-roddy-and-cathy": {
@@ -40339,6 +42648,11 @@
         "proton": "platinum",
         "reports": 68,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1290,
+        "extra": 1846,
+        "complete": 2936
       }
     },
     "tori-no-uta": {
@@ -40763,6 +43077,11 @@
         "proton": "gold",
         "reports": 61,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 257,
+        "extra": 449,
+        "complete": 913
       }
     },
     "translation-trainer": {
@@ -40853,6 +43172,11 @@
         "proton": "platinum",
         "reports": 22,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 372,
+        "complete": 720
       }
     },
     "trepang2": {
@@ -40988,6 +43312,10 @@
         "proton": "gold",
         "reports": 110,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 4200,
+        "complete": 7140
       }
     },
     "tropico-5": {
@@ -41179,6 +43507,11 @@
         "proton": "platinum",
         "reports": 34,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 135,
+        "extra": 170,
+        "complete": 203
       }
     },
     "twelve-warriors-sengoku-houshin-den": {
@@ -41414,6 +43747,11 @@
         "proton": "platinum",
         "reports": 403,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 278,
+        "extra": 836,
+        "complete": 10120
       }
     },
     "umineko-no-naku-koro-ni": {
@@ -41484,6 +43822,10 @@
         "proton": "gold",
         "reports": 185,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 1720,
+        "complete": 2100
       }
     },
     "uncharted-the-lost-legacy": {
@@ -41534,6 +43876,11 @@
         "proton": "platinum",
         "reports": 127,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 265,
+        "extra": 500,
+        "complete": 777
       }
     },
     "underwater-battle": {
@@ -41685,6 +44032,11 @@
         "pcgamingwiki": "Unravel",
         "igdb": "unravel",
         "wikipedia": "Unravel_(video_game)"
+      },
+      "timeToBeat": {
+        "main": 240,
+        "extra": 352,
+        "complete": 660
       }
     },
     "unravel-two": {
@@ -41837,6 +44189,10 @@
         "pcgamingwiki": "Valiant_Hearts:_The_Great_War",
         "igdb": "valiant-hearts-the-great-war",
         "wikipedia": "Valiant_Hearts:_The_Great_War"
+      },
+      "timeToBeat": {
+        "extra": 359,
+        "complete": 760
       }
     },
     "valkyria-chronicles-3": {
@@ -41860,6 +44216,10 @@
         "proton": "gold",
         "reports": 64,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "extra": 2100,
+        "complete": 4530
       }
     },
     "valkyria-chronicles-ii": {
@@ -42029,6 +44389,11 @@
         "proton": "platinum",
         "reports": 94,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 300,
+        "extra": 403,
+        "complete": 900
       }
     },
     "vaultbreakers": {
@@ -42198,6 +44563,11 @@
         "proton": "gold",
         "reports": 51,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 60,
+        "extra": 120,
+        "complete": 145
       }
     },
     "visions-of-mana": {
@@ -42303,6 +44673,11 @@
         "proton": "gold",
         "reports": 659,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 26610,
+        "extra": 132520,
+        "complete": 3000270
       }
     },
     "vtube-studio": {
@@ -42513,6 +44888,11 @@
         "proton": "gold",
         "reports": 1680,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 1908,
+        "extra": 50820,
+        "complete": 107520
       }
     },
     "warframe-for-nintendo-switch": {
@@ -42587,6 +44967,11 @@
         "pcgamingwiki": "Warhammer_40,000:_Dawn_of_War",
         "igdb": "warhammer-40-000-dawn-of-war",
         "wikipedia": "Warhammer_40,000:_Dawn_of_War"
+      },
+      "timeToBeat": {
+        "main": 887,
+        "extra": 1060,
+        "complete": 2280
       }
     },
     "warhammer-40-000-dawn-of-war-ii": {
@@ -42701,6 +45086,10 @@
         "proton": "gold",
         "reports": 276,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 540,
+        "extra": 636
       }
     },
     "warhammer-40-000-space-marine-2": {
@@ -42718,6 +45107,11 @@
         "proton": "gold",
         "reports": 983,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 620,
+        "extra": 1992,
+        "complete": 2700
       }
     },
     "warhammer-40-000-space-marine-2-public-test-server": {
@@ -42811,6 +45205,11 @@
         "proton": "silver",
         "reports": 493,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "main": 1195,
+        "extra": 1770,
+        "complete": 4200
       }
     },
     "warped-kart-racers": {
@@ -42872,6 +45271,11 @@
         "proton": "gold",
         "reports": 202,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 900,
+        "extra": 2210,
+        "complete": 3600
       }
     },
     "watch-dogs-2": {
@@ -42889,6 +45293,10 @@
         "proton": "gold",
         "reports": 238,
         "deck": "unsupported"
+      },
+      "timeToBeat": {
+        "extra": 2290,
+        "complete": 2580
       }
     },
     "watch-dogs-legion": {
@@ -42906,6 +45314,11 @@
         "proton": "platinum",
         "reports": 45,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 1080,
+        "extra": 2978,
+        "complete": 3000
       }
     },
     "water-margin": {
@@ -43024,6 +45437,11 @@
         "pcgamingwiki": "Well_Dweller",
         "igdb": "well-dweller",
         "wikipedia": "Well_Dweller"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 540,
+        "complete": 620
       }
     },
     "werewolf-the-apocalypse-earthblood": {
@@ -43083,6 +45501,11 @@
         "proton": "platinum",
         "reports": 74,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 68,
+        "extra": 149,
+        "complete": 151
       }
     },
     "wheel-world": {
@@ -43448,6 +45871,11 @@
         "pcgamingwiki": "Wo_Long:_Fallen_Dynasty",
         "igdb": "wo-long-fallen-dynasty",
         "wikipedia": "Wo_Long:_Fallen_Dynasty"
+      },
+      "timeToBeat": {
+        "main": 720,
+        "extra": 2520,
+        "complete": 3000
       }
     },
     "wobbly-life": {
@@ -43463,6 +45891,11 @@
         "pcgamingwiki": "Wolfenstein_3D",
         "igdb": "wolfenstein-3d",
         "wikipedia": "Wolfenstein_3D"
+      },
+      "timeToBeat": {
+        "main": 180,
+        "extra": 480,
+        "complete": 2504
       }
     },
     "wolfenstein-ii-the-new-colossus": {
@@ -43480,6 +45913,11 @@
         "proton": "platinum",
         "reports": 189,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 516,
+        "extra": 1000,
+        "complete": 3960
       }
     },
     "wolfenstein-ii-the-new-colossus-digital-deluxe-edition-pc": {
@@ -43574,6 +46012,11 @@
         "proton": "platinum",
         "reports": 12,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 387,
+        "extra": 407,
+        "complete": 600
       }
     },
     "world-of-mixed-martial-arts-3": {
@@ -43908,6 +46351,11 @@
         "proton": "gold",
         "reports": 95,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 870,
+        "extra": 1834,
+        "complete": 3240
       }
     },
     "xdefiant": {
@@ -43999,6 +46447,10 @@
         "pcgamingwiki": "XIII",
         "igdb": "xiii",
         "wikipedia": "XIII_(2003_video_game)"
+      },
+      "timeToBeat": {
+        "main": 525,
+        "extra": 645
       }
     },
     "yakuza-0": {
@@ -44265,6 +46717,9 @@
         "proton": "platinum",
         "reports": 4,
         "deck": "verified"
+      },
+      "timeToBeat": {
+        "main": 60
       }
     },
     "youtubers-life-2": {
@@ -44514,6 +46969,11 @@
         "proton": "platinum",
         "reports": 33,
         "deck": "playable"
+      },
+      "timeToBeat": {
+        "main": 480,
+        "extra": 600,
+        "complete": 1155
       }
     },
     "zombies-ate-my-neighbors-and-ghoul-patrol": {
