@@ -4,14 +4,20 @@ import type { MetadataCacheFile, TimeToBeat } from '../types'
 
 interface IgdbTimeToBeat {
   game_id: number
+  count: number
   hastily?: number
   normally?: number
   completely?: number
 }
 
 const PAGE_SIZE = 500
+const MIN_SUBMISSIONS = 3
 
+/** Player-submitted averages; too few submissions or times out of order are not trusted. */
 export function toTimeToBeat(row: IgdbTimeToBeat): TimeToBeat | undefined {
+  if (row.count < MIN_SUBMISSIONS) return undefined
+  const known = [row.hastily, row.normally, row.completely].filter((v) => v !== undefined)
+  if (known.some((v, i) => i > 0 && v < known[i - 1])) return undefined
   const minutes = (seconds?: number) => (seconds ? Math.round(seconds / 60) : undefined)
   const out: TimeToBeat = {
     main: minutes(row.hastily),
@@ -66,7 +72,7 @@ export async function syncIgdb(dataDir: string): Promise<void> {
     const slugById = new Map(games.map((g) => [g.id, g.slug]))
     const times = await query<IgdbTimeToBeat>(
       'game_time_to_beats',
-      `fields game_id,hastily,normally,completely; where game_id = (${[...slugById.keys()].join(',')}); limit ${PAGE_SIZE};`,
+      `fields game_id,count,hastily,normally,completely; where game_id = (${[...slugById.keys()].join(',')}); limit ${PAGE_SIZE};`,
     )
     for (const row of times) {
       const slug = slugById.get(row.game_id)
@@ -78,6 +84,7 @@ export async function syncIgdb(dataDir: string): Promise<void> {
   for (const meta of Object.values(cache.games)) {
     const time = meta.links?.igdb ? timeBySlug.get(meta.links.igdb) : undefined
     if (time) meta.timeToBeat = time
+    else delete meta.timeToBeat
   }
   await Bun.write(cachePath, `${JSON.stringify(cache, null, 2)}\n`)
   console.log(`synced IGDB completion times for ${timeBySlug.size} of ${slugs.length} games`)

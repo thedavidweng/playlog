@@ -32,8 +32,10 @@ import { coverThumbUrl, databaseLinks } from './links'
 import {
   type Holding,
   isOwningCopy,
+  isStarted,
   knownTime,
   matchesFilter,
+  type Progress,
   progressOf,
   RECENT_DAYS,
   searchRank,
@@ -164,6 +166,14 @@ function timeLabel(game: CatalogGame, lang: Lang): string {
   return isRecorded ? UI_COPY[lang].hoursRecorded(hours) : hours
 }
 
+function remainingLabel(game: CatalogGame, progress: Progress, lang: Lang): string {
+  const copy = UI_COPY[lang]
+  const main = formatHours(progress.mainMinutes, lang)
+  if (progress.remainingMinutes === 0) return copy.mainPassed(main)
+  const left = knownTime(game).isRecorded ? copy.mainAtMost : copy.mainLeft
+  return left(main, formatHours(progress.remainingMinutes, lang))
+}
+
 function progressMarkup(game: CatalogGame, lang: Lang): string {
   const progress = progressOf(game)
   if (!progress) return ''
@@ -171,9 +181,7 @@ function progressMarkup(game: CatalogGame, lang: Lang): string {
   const main = formatHours(progress.mainMinutes, lang)
   if (knownTime(game).minutes === 0) return `<p class="muted num">${esc(copy.mainOnly(main))}</p>`
   const text =
-    progress.remainingMinutes > 0
-      ? copy.mainLeft(main, formatHours(progress.remainingMinutes, lang))
-      : copy.mainPassed(main)
+    progress.remainingMinutes > 0 ? remainingLabel(game, progress, lang) : copy.mainPassed(main)
   const percent = Math.round(progress.ratio * 100)
   return `<div class="progress">
     <div class="bar" role="progressbar" aria-label="${esc(copy.progressAria)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent}"><span style="transform: scaleX(${progress.ratio.toFixed(3)})"></span></div>
@@ -212,10 +220,9 @@ function metric(game: CatalogGame, ctx: ViewContext): string {
   }
   const progress = progressOf(game)
   if (library.sort === 'shortest' && progress) {
-    return copy.mainLeft(
-      formatHours(progress.mainMinutes, lang),
-      formatHours(progress.remainingMinutes, lang),
-    )
+    if (progress.remainingMinutes === 0) return copy.pastMain
+    const left = formatHours(progress.remainingMinutes, lang)
+    return knownTime(game).isRecorded ? copy.timeLeftAtMost(left) : copy.timeLeft(left)
   }
   const time = timeLabel(game, lang)
   return time || (game.lastPlayedAt ? formatDay(game.lastPlayedAt, lang, now) : '')
@@ -359,7 +366,11 @@ export function renderPlaying(ctx: ViewContext): string {
 function sortGames(games: CatalogGame[], ctx: ViewContext): CatalogGame[] {
   const { lang, library } = ctx
   const collator = new Intl.Collator(lang === 'zh' ? 'zh-Hans-CN' : 'en', { numeric: true })
-  const timeLeft = (g: CatalogGame) => progressOf(g)?.remainingMinutes ?? Number.POSITIVE_INFINITY
+  // Games already past their story length sort after those with time left, before unknown ones.
+  const timeLeft = (g: CatalogGame) => {
+    const left = progressOf(g)?.remainingMinutes ?? Number.POSITIVE_INFINITY
+    return left === 0 ? Number.MAX_VALUE : left
+  }
   const compare: Record<SortKey, (a: CatalogGame, b: CatalogGame) => number> = {
     recent: byRecent,
     playtime: (a, b) => knownTime(b).minutes - knownTime(a).minutes,
@@ -637,6 +648,7 @@ export function renderGame(game: CatalogGame, ctx: ViewContext): string {
     if (minutes) stats.push([label, formatHours(minutes, lang)])
   }
   addHours(copy.statPlayed, game.playtimeMinutes)
+  if (isStarted(game) && !game.playtimeMinutes) stats.push([copy.statPlayed, copy.noData])
   if (!game.tags.includes('endless')) {
     addHours(copy.statMain, time?.main)
     addHours(copy.statExtra, time?.extra)
@@ -645,7 +657,11 @@ export function renderGame(game: CatalogGame, ctx: ViewContext): string {
   addHours(copy.statRecorded, game.recordingDurationSec / 60)
   stats.push([
     copy.lastPlayed,
-    game.lastPlayedAt ? formatDay(game.lastPlayedAt, lang, now) : copy.neverPlayed,
+    game.lastPlayedAt
+      ? formatDay(game.lastPlayedAt, lang, now)
+      : isStarted(game)
+        ? copy.noDate
+        : copy.neverPlayed,
   ])
 
   const owned = game.copies.filter(isOwningCopy)
