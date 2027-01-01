@@ -1,6 +1,6 @@
 {
   "source": "epic",
-  "syncedAt": "2027-01-01T08:17:31.852Z",
+  "syncedAt": "2027-01-01T08:46:57.940Z",
   "syncMode": "ci",
   "items": [
     {
@@ -156,14 +156,6 @@
       "coverUrl": "https://cdn1.epicgames.com/item/2b352b4aea3849bd9519842dda263ac7/EGS_CRSEDCuisineRoyale_DarkflowSoftware_S2_1200x1600-fd0c0a63f4aa52f97c4497e52fe5c596"
     },
     {
-      "title": "Cyberpunk 2077 Bonus Content",
-      "platform": "epic",
-      "account": "Davy Weng",
-      "ownership": "free_claim",
-      "externalId": "81ed1e946da54050af4b3be7774ea038",
-      "coverUrl": "https://cdn1.epicgames.com/item/77f2b98e2cef40c8a7437518bf420e47/EN_CDProjektRED_Cyberpunk2077NG_S2_1200x1600_1200x1600-b1847981214ac013383111fc457eb9c5"
-    },
-    {
       "title": "Cyberpunk 2077",
       "platform": "epic",
       "account": "Davy Weng",
@@ -171,6 +163,14 @@
       "externalId": "Ginger",
       "coverUrl": "https://cdn1.epicgames.com/item/77f2b98e2cef40c8a7437518bf420e47/EN_CDProjektRED_Cyberpunk2077NG_S2_1200x1600_1200x1600-b1847981214ac013383111fc457eb9c5",
       "playtimeMinutes": 279
+    },
+    {
+      "title": "Cyberpunk 2077 Bonus Content",
+      "platform": "epic",
+      "account": "Davy Weng",
+      "ownership": "free_claim",
+      "externalId": "81ed1e946da54050af4b3be7774ea038",
+      "coverUrl": "https://cdn1.epicgames.com/item/77f2b98e2cef40c8a7437518bf420e47/EN_CDProjektRED_Cyberpunk2077NG_S2_1200x1600_1200x1600-b1847981214ac013383111fc457eb9c5"
     },
     {
       "title": "DAEMON X MACHINA",
@@ -197,6 +197,14 @@
       "coverUrl": "https://cdn1.epicgames.com/dcaca38045a049b2b50fba8a4dac4407/item/EGS_DrivenArts_DaysofWarMapEditor_S4-510x680-d0ee7211aad2a031e6226aa33eba7872.jpg"
     },
     {
+      "title": "Death Stranding",
+      "platform": "epic",
+      "account": "Davy Weng",
+      "ownership": "free_claim",
+      "externalId": "Boga",
+      "coverUrl": "https://cdn1.epicgames.com/f4a904fcef2447439c35c4e6457f3027/item/DeathStranding_Tall-1280x1440-5a96ed93665756b28f6d70e65266e64c.jpg"
+    },
+    {
       "title": "Death Stranding Content",
       "platform": "epic",
       "account": "Davy Weng",
@@ -211,14 +219,6 @@
       "ownership": "free_claim",
       "externalId": "c38f51843fdf4db0b24fc907b8d78221",
       "coverUrl": "https://cdn1.epicgames.com/item/0a9e3c5ab6684506bd624a849ca0cf39/EGS_DeathStrandingDirectorsCut_KOJIMAPRODUCTIONS_S4_1200x1600-5f99e16507795f9b497716b470cfd876"
-    },
-    {
-      "title": "Death Stranding",
-      "platform": "epic",
-      "account": "Davy Weng",
-      "ownership": "free_claim",
-      "externalId": "Boga",
-      "coverUrl": "https://cdn1.epicgames.com/f4a904fcef2447439c35c4e6457f3027/item/DeathStranding_Tall-1280x1440-5a96ed93665756b28f6d70e65266e64c.jpg"
     },
     {
       "title": "Destiny 2",
@@ -1264,20 +1264,20 @@
       "coverUrl": "https://cdn1.epicgames.com/item/7e508f543b05465abe3a935960eb70ac/s2_idle_1200x1600-2f0307e22a82d335c52c1af1c26fcea7"
     },
     {
-      "title": "Barony (Beta)",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "24349b736ad74d9db72e6cab21933877",
-      "coverUrl": "https://cdn1.epicgames.com/item/b79cdb6e07ea4ce9a82c00a0fb079ca5/Barony_tall_1200x1600-fe0db76a55734ed851eb8a70014836e2"
-    },
-    {
       "title": "Barony",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "c98c4cd6d83a4524b4b22f13af95a104",
       "coverUrl": "https://cdn1.epicgames.com/item/b79cdb6e07ea4ce9a82c00a0fb079ca5/EGS_Barony_TurningWheelLLC_S2_1200x1600-e71ba57b3bc17f4aae5aab41d6830758"
+    },
+    {
+      "title": "Barony (Beta)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "24349b736ad74d9db72e6cab21933877",
+      "coverUrl": "https://cdn1.epicgames.com/item/b79cdb6e07ea4ce9a82c00a0fb079ca5/Barony_tall_1200x1600-fe0db76a55734ed851eb8a70014836e2"
     },
     {
       "title": "Batman™ Arkham Asylum Game of the Year Edition",
@@ -1642,20 +1642,20 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/4f6bd74f8583461e8718829cb279c90d/cat-named-mojave-3xkl1.png"
     },
     {
-      "title": "Cat Quest II",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "6a2cc8b03e684bbd9096a338f96a7ba2",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/fe812f94c42e44e986691a84c796952d/cat-quest-ii-1o2qk.jpg"
-    },
-    {
       "title": "Cat Quest",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "051eaac0842c46d7a5a62858ad534d5a",
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/370dbdf8c5e44dc09eac477fd43e8aee/cat-quest-k2mga.jpg"
+    },
+    {
+      "title": "Cat Quest II",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "6a2cc8b03e684bbd9096a338f96a7ba2",
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/fe812f94c42e44e986691a84c796952d/cat-quest-ii-1o2qk.jpg"
     },
     {
       "title": "Cave Story+",
@@ -1738,20 +1738,20 @@
       "coverUrl": "https://cdn1.epicgames.com/offer/0b595db2a0604a3c91d77847a59f5895/EGS_Chimeraland_PixelSoft_S2_1200x1600-d118db8331415a711a746f2a7781c27f"
     },
     {
-      "title": "Chivalry 2 - Public Testing",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "ca02598c9a5c4d5491d6431ce8e8d6e7",
-      "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/public testing EGS 1200 x 1600 library_1200x1600-bb616e63bad181b8c0210b8e845d8307"
-    },
-    {
       "title": "Chivalry 2",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Peppermint",
       "coverUrl": "https://cdn1.epicgames.com/item/bd46d4ce259349e5bd8b3ded20274737/EGS_Chivalry2_TornBannerStudios_S2_1200x1600-81f62a160bfdfa2879229f2c2fd42cbc"
+    },
+    {
+      "title": "Chivalry 2 - Public Testing",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ca02598c9a5c4d5491d6431ce8e8d6e7",
+      "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/public testing EGS 1200 x 1600 library_1200x1600-bb616e63bad181b8c0210b8e845d8307"
     },
     {
       "title": "Circus Electrique",
@@ -1855,19 +1855,19 @@
       "externalId": "53f33ceb7fc646db868108cffc457e41"
     },
     {
-      "title": "Control Rig Samples Pack",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "ControlRigSamplesUE57"
-    },
-    {
       "title": "Control",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Calluna",
       "coverUrl": "https://cdn1.epicgames.com/item/calluna/Control_Portrait_Storefront_1200X1600_1200x1600-456c920cae7a0aa9b36670cd5e1237a1"
+    },
+    {
+      "title": "Control Rig Samples Pack",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ControlRigSamplesUE57"
     },
     {
       "title": "Core",
@@ -1950,19 +1950,19 @@
       "coverUrl": "https://cdn1.epicgames.com/item/2b352b4aea3849bd9519842dda263ac7/EGS_CRSEDCuisineRoyale_DarkflowSoftware_S2_1200x1600-fd0c0a63f4aa52f97c4497e52fe5c596"
     },
     {
-      "title": "Crying Suns Demo",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "3d1bf2d3e37847b2b3b8abeca8edb774",
-      "coverUrl": "https://cdn1.epicgames.com/0a4fc789eb0143c29296de79df5387ab/item/EGS_CryingSunsisatacticalroguelite_AltShift_S2-1200x1600-cade755556a8d2b988626591b9464449.jpg"
-    },
-    {
       "title": "Crying Suns",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "18fafa2d70d64831ab500a9d65ba9ab8",
+      "coverUrl": "https://cdn1.epicgames.com/0a4fc789eb0143c29296de79df5387ab/item/EGS_CryingSunsisatacticalroguelite_AltShift_S2-1200x1600-cade755556a8d2b988626591b9464449.jpg"
+    },
+    {
+      "title": "Crying Suns Demo",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "3d1bf2d3e37847b2b3b8abeca8edb774",
       "coverUrl": "https://cdn1.epicgames.com/0a4fc789eb0143c29296de79df5387ab/item/EGS_CryingSunsisatacticalroguelite_AltShift_S2-1200x1600-cade755556a8d2b988626591b9464449.jpg"
     },
     {
@@ -2110,14 +2110,6 @@
       "coverUrl": "https://cdn1.epicgames.com/58c35a214bbb4656a536126ad1552d42/item/EGS_DeathComing_NExTStudios_S2-860x1148-8fcfbb18c34364f804e5b79d8e23f590.jpg"
     },
     {
-      "title": "Death Stranding Content",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "5bf67f3153364181b54cb9e40ca7fa82",
-      "coverUrl": "https://cdn1.epicgames.com/f4a904fcef2447439c35c4e6457f3027/item/DeathStranding_Tall-1280x1440-5a96ed93665756b28f6d70e65266e64c.jpg"
-    },
-    {
       "title": "Death Stranding",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2125,6 +2117,14 @@
       "externalId": "Boga",
       "coverUrl": "https://cdn1.epicgames.com/f4a904fcef2447439c35c4e6457f3027/item/DeathStranding_Tall-1280x1440-5a96ed93665756b28f6d70e65266e64c.jpg",
       "playtimeMinutes": 6
+    },
+    {
+      "title": "Death Stranding Content",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "5bf67f3153364181b54cb9e40ca7fa82",
+      "coverUrl": "https://cdn1.epicgames.com/f4a904fcef2447439c35c4e6457f3027/item/DeathStranding_Tall-1280x1440-5a96ed93665756b28f6d70e65266e64c.jpg"
     },
     {
       "title": "Death's Door",
@@ -2725,20 +2725,20 @@
       "playtimeMinutes": 79
     },
     {
-      "title": "Figment 2: Creed Valley",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "37f5a526914b4eaaa86d32820e162aa0",
-      "coverUrl": "https://cdn1.epicgames.com/item/109a4631336a475ca4e4a8a51cc6fe69/Figment2_Tall_1200x1600-aee3edb65954908fbacadc5dbbfbed4e"
-    },
-    {
       "title": "Figment",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "ed5e8d42b2ac461eb6f9176d163b9515",
       "coverUrl": "https://cdn1.epicgames.com/270e1d648a5e4060b7b441615c4da4d9/item/EGS_Figment_BedtimeDigitalGames_S4-510x680-9ad7fc1bc7e6c8dae1674c2773c759d1.jpg"
+    },
+    {
+      "title": "Figment 2: Creed Valley",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "37f5a526914b4eaaa86d32820e162aa0",
+      "coverUrl": "https://cdn1.epicgames.com/item/109a4631336a475ca4e4a8a51cc6fe69/Figment2_Tall_1200x1600-aee3edb65954908fbacadc5dbbfbed4e"
     },
     {
       "title": "Filament",
@@ -2805,6 +2805,14 @@
       "coverUrl": "https://cdn1.epicgames.com/c1ccf2ba1bc1473abb6ca5168e1a670c/item/EGS_FootballManager2020_SportsInteractive_S2-1200x1600-458c5f71663d769a40cbac02466d51db.jpg"
     },
     {
+      "title": "Football Manager 2021",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "ec997512b77d4dd5baf30ab5c2f8e8c9",
+      "coverUrl": "https://cdn1.epicgames.com/c2594740866d4be69d38fcf08ef0176d/item/EGS_FootballManager2021_SportsInteractive_S2-1200x1600-cec283ebf8ed01e535606201721115d5.jpg"
+    },
+    {
       "title": "Football Manager 2021 Touch",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -2813,12 +2821,12 @@
       "coverUrl": "https://cdn1.epicgames.com/3fafb94f3f804d6bbe85da723c90e689/item/EGS_FootballManager2021Touch_SportsInteractive_DLC_S2-1200x1600-3eaf4f6e401d44eb1099aa57c74a94c6.jpg"
     },
     {
-      "title": "Football Manager 2021",
+      "title": "Football Manager 2022",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
-      "externalId": "ec997512b77d4dd5baf30ab5c2f8e8c9",
-      "coverUrl": "https://cdn1.epicgames.com/c2594740866d4be69d38fcf08ef0176d/item/EGS_FootballManager2021_SportsInteractive_S2-1200x1600-cec283ebf8ed01e535606201721115d5.jpg"
+      "externalId": "29c30b4114b247678453c84ae156715d",
+      "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_FootballManager2022_SportsInteractive_S2_1200x1600-5377adfa5fd611bd6726995ece5b04ef"
     },
     {
       "title": "Football Manager 2022 Editor",
@@ -2837,12 +2845,12 @@
       "coverUrl": "https://cdn1.epicgames.com/item/97071dce4a98441d9c0b7f0df92f7b31/FM22 RESOURCE ARCHIVER - PORTRAIT_1200x1600-6eb2b22dcade9c3fdd462742c312b4b1"
     },
     {
-      "title": "Football Manager 2022",
+      "title": "Football Manager 2023",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
-      "externalId": "29c30b4114b247678453c84ae156715d",
-      "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_FootballManager2022_SportsInteractive_S2_1200x1600-5377adfa5fd611bd6726995ece5b04ef"
+      "externalId": "f73c70ec448f4e309baacf6ffffa5760",
+      "coverUrl": "https://cdn1.epicgames.com/item/5c7a78e0c4d640898d690c5e38c0392f/EGS_FootballManager2023_SportsInteractive_S2_1200x1600-f3675b8335f3ebe5837d7d525764f4ab"
     },
     {
       "title": "Football Manager 2023 Pre-Game Editor",
@@ -2861,12 +2869,12 @@
       "coverUrl": "https://cdn1.epicgames.com/offer/5c7a78e0c4d640898d690c5e38c0392f/EGS_FootballManager2023_SportsInteractive_S2_1200x1600-f3675b8335f3ebe5837d7d525764f4ab"
     },
     {
-      "title": "Football Manager 2023",
+      "title": "Football Manager 2024",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
-      "externalId": "f73c70ec448f4e309baacf6ffffa5760",
-      "coverUrl": "https://cdn1.epicgames.com/item/5c7a78e0c4d640898d690c5e38c0392f/EGS_FootballManager2023_SportsInteractive_S2_1200x1600-f3675b8335f3ebe5837d7d525764f4ab"
+      "externalId": "da2038ef19e94554898056d79168b3f8",
+      "coverUrl": "https://cdn1.epicgames.com/offer/610a546d4e204215a0b9a1c8a382bacb/EGS_FootballManager2024_SportsInteractive_S2_1200x1600-d59e8b3545615cbc8a51d8acd316dd60"
     },
     {
       "title": "Football Manager 2024 Pre-game editor",
@@ -2883,14 +2891,6 @@
       "ownership": "free_claim",
       "externalId": "7e9ca4940ed0427699f687f538d8f72d",
       "coverUrl": "https://cdn1.epicgames.com/item/610a546d4e204215a0b9a1c8a382bacb/ProductPortraitImage1200x1600-ra_1200x1600-fb5b0224e70de7ba5c4ac53facfb6b08"
-    },
-    {
-      "title": "Football Manager 2024",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "da2038ef19e94554898056d79168b3f8",
-      "coverUrl": "https://cdn1.epicgames.com/offer/610a546d4e204215a0b9a1c8a382bacb/EGS_FootballManager2024_SportsInteractive_S2_1200x1600-d59e8b3545615cbc8a51d8acd316dd60"
     },
     {
       "title": "For Honor",
@@ -2942,20 +2942,20 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/db072d8ba2e44017b45abb915f058267/gi-joe-wrath-of-cobra-1j6ny.jpg"
     },
     {
-      "title": "Galactic Civilizations III (Test branch)",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "8931f79300d04c5889799bffc8ef70bd",
-      "coverUrl": "https://cdn1.epicgames.com/3c52fbac843d4375803187739db84801/item/epic_1200x1600_gc3boxart-1200x1600-acffe85167d8ed1abe5d394136078577.jpg"
-    },
-    {
       "title": "Galactic Civilizations III",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "5f1c66366b2c4a6496d535d88c56e6cf",
       "coverUrl": "https://cdn1.epicgames.com/3c52fbac843d4375803187739db84801/item/EGS_GalacticCivilizationsIIICoreEdition_StardockEntertainment_S2-1200x1600-ef8767dbf731cda94a457c4a543341c1.jpg"
+    },
+    {
+      "title": "Galactic Civilizations III (Test branch)",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "8931f79300d04c5889799bffc8ef70bd",
+      "coverUrl": "https://cdn1.epicgames.com/3c52fbac843d4375803187739db84801/item/epic_1200x1600_gc3boxart-1200x1600-acffe85167d8ed1abe5d394136078577.jpg"
     },
     {
       "title": "Gamedec - Definitive Edition",
@@ -3006,20 +3006,20 @@
       "coverUrl": "https://cdn1.epicgames.com/item/598bbf91c75b4ac9a676d82719acdbb1/EGS_GhostbustersSpiritsUnleashed_IllFonic_S2_1200x1600-e1b2538681dfefc08863ff6554542384"
     },
     {
-      "title": "Ghostrunner 2",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "cc3213f280df4b428e85b771c09d1891",
-      "coverUrl": "https://cdn1.epicgames.com/item/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2PrePurchase_OneMoreLevel_S2_1200x1600-12ae7597b946ad94ac75680eb735be07"
-    },
-    {
       "title": "Ghostrunner",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "ea8df71f923649a193ab1c1fded7e1b3",
       "coverUrl": "https://cdn1.epicgames.com/95d0b9561be1464cb43bd029e94cf526/item/GR_Portrait_Offer_1200x1600-1200x1600-a7811e23904db375486535513d10412f.jpg"
+    },
+    {
+      "title": "Ghostrunner 2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "cc3213f280df4b428e85b771c09d1891",
+      "coverUrl": "https://cdn1.epicgames.com/item/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2PrePurchase_OneMoreLevel_S2_1200x1600-12ae7597b946ad94ac75680eb735be07"
     },
     {
       "title": "Ghostwire Tokyo",
@@ -3125,14 +3125,6 @@
       "externalId": "GoodSKYdae4679fb013V4"
     },
     {
-      "title": "Grand Theft Auto V Enhanced",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "8769e24080ea413b8ebca3f1b8c50951",
-      "coverUrl": "https://cdn1.epicgames.com/item/b0cd075465c44f87be3b505ac04a2e46/GTAV_CHARM_Epic_FirstParty_PortraitFOB_1200x1600_R02_1200x1600-a5528b33df876e64f5dee728830c80a3"
-    },
-    {
       "title": "Grand Theft Auto V",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3140,6 +3132,14 @@
       "externalId": "9d2d0eb64d5c44529cece33fe2a46482",
       "coverUrl": "https://cdn1.epicgames.com/0584d2013f0149a791e7b9bad0eec102/item/GTAV_EGS_Artwork_1200x1600_Portrait Store Banner-1200x1600-382243057711adf80322ed2aeea42191.jpg",
       "playtimeMinutes": 4755
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "8769e24080ea413b8ebca3f1b8c50951",
+      "coverUrl": "https://cdn1.epicgames.com/item/b0cd075465c44f87be3b505ac04a2e46/GTAV_CHARM_Epic_FirstParty_PortraitFOB_1200x1600_R02_1200x1600-a5528b33df876e64f5dee728830c80a3"
     },
     {
       "title": "Gravewood High - Alpha 2 Free Demo",
@@ -3306,6 +3306,14 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/8ae3e6daa99b4f54aa17551d1818571f/download-high-on-life-offer-18mlq.jpg"
     },
     {
+      "title": "HITMAN",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Barbet",
+      "coverUrl": "https://cdn1.epicgames.com/3c06b15a8a2845c0b725d4f952fe00aa/item/EGS_IOInteractiveAS_HITMANTheCompleteFirstSeason_S2-860x1148-cb3bc2b2ef92dd133e1baa2edde5e232.jpg"
+    },
+    {
       "title": "HITMAN 3",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -3313,14 +3321,6 @@
       "externalId": "Eider",
       "coverUrl": "https://cdn1.epicgames.com/item/ed55aa5edc5941de92fd7f64de415793/EGS_HITMANWorldofAssassination_IOInteractiveAS_Bundles_S2_1200x1600-6a434b9870464f5f872101080370b261",
       "playtimeMinutes": 54
-    },
-    {
-      "title": "HITMAN",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "Barbet",
-      "coverUrl": "https://cdn1.epicgames.com/3c06b15a8a2845c0b725d4f952fe00aa/item/EGS_IOInteractiveAS_HITMANTheCompleteFirstSeason_S2-860x1148-cb3bc2b2ef92dd133e1baa2edde5e232.jpg"
     },
     {
       "title": "Hogwarts Legacy",
@@ -3626,20 +3626,20 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/26bfcd380ea544fa85671bc2a8598fbc/julai-c7z9t.png"
     },
     {
-      "title": "Jurassic World Evolution 2",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "70883ed009994efe86d00a5fb8f2b52e",
-      "coverUrl": "https://cdn1.epicgames.com/item/4817ba5c11504724ba4d5817c8995dff/EGS_JurassicWorldEvolution2_FrontierDevelopments_S2_1200x1600-56055d1e93c502852ccc0f9578094e5d"
-    },
-    {
       "title": "Jurassic World Evolution",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "373a4372c20540aca7fdd880d27fa49a",
       "coverUrl": "https://cdn1.epicgames.com/047392e91d5e4cfdb19e2767440ab206/item/EGS_JurassicWorldEvolution_FrontierDevelopments_S2-1200x1600-d132a04130d2fad11948e182046f50dc.jpg"
+    },
+    {
+      "title": "Jurassic World Evolution 2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "70883ed009994efe86d00a5fb8f2b52e",
+      "coverUrl": "https://cdn1.epicgames.com/item/4817ba5c11504724ba4d5817c8995dff/EGS_JurassicWorldEvolution2_FrontierDevelopments_S2_1200x1600-56055d1e93c502852ccc0f9578094e5d"
     },
     {
       "title": "Just Cause 4",
@@ -4156,22 +4156,6 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/5f1eb1585c6049199a499059c2326087/download-monster-harvest-offer-idy8y.jpg"
     },
     {
-      "title": "Monument Valley 2",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "b6a61216fc15446d921ac1703939649a",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/ec6e53ce95cc432d895dfb1285254bfd/monument-valley-2-1gknu.jpg"
-    },
-    {
-      "title": "Monument Valley 3",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "cc49f1a0c8474096966c5fabc8f2f9f6",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-1e6bb.png"
-    },
-    {
       "title": "Monument Valley",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4186,6 +4170,22 @@
       "ownership": "free_claim",
       "externalId": "cd03160de3bf4f2789d32a3798501564",
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-a0kig.jpg"
+    },
+    {
+      "title": "Monument Valley 2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "b6a61216fc15446d921ac1703939649a",
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/ec6e53ce95cc432d895dfb1285254bfd/monument-valley-2-1gknu.jpg"
+    },
+    {
+      "title": "Monument Valley 3",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "cc49f1a0c8474096966c5fabc8f2f9f6",
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-1e6bb.png"
     },
     {
       "title": "Moon Mystery",
@@ -4220,20 +4220,20 @@
       "coverUrl": "https://cdn1.epicgames.com/item/2bda08f9230144a19e98373cc4a6ac2d/EGS_MORDHAU_Triterniondoo_S2_1200x1600-3c795e67d44f02e4127ed4df435560f3"
     },
     {
-      "title": "Mortal Shell Tech Beta",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "f0ac8218ef7d4b5aabec153e3f193db6",
-      "coverUrl": "https://cdn1.epicgames.com/ff8c96d781824ba1ae62d18d207fc52e/item/TechBeta_1200x1600-1200x1600-113ba096440a48a88826d4d219a786ad.png"
-    },
-    {
       "title": "Mortal Shell",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "0055e45ce7654c55aade646467349e83",
       "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/c54f6d5f-2a48-41f9-9f36-38a441bdb535_1200x1600-8f81674351d5cbaa78be417ee078a80e"
+    },
+    {
+      "title": "Mortal Shell Tech Beta",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "f0ac8218ef7d4b5aabec153e3f193db6",
+      "coverUrl": "https://cdn1.epicgames.com/ff8c96d781824ba1ae62d18d207fc52e/item/TechBeta_1200x1600-1200x1600-113ba096440a48a88826d4d219a786ad.png"
     },
     {
       "title": "Mothergunship",
@@ -4300,14 +4300,6 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/2f10ff8aadbb413a9f5b26bae07977af/my-night-job-1dala.jpg"
     },
     {
-      "title": "My Time at Sandrock Multiplayer",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "47cc2a272ccf40d2b2bc651a1eefa9cc",
-      "coverUrl": "https://cdn1.epicgames.com/item/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S2_1200x1600-8bf5c20aed41b0c7fe41e87fd045905c"
-    },
-    {
       "title": "My Time at Sandrock",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -4316,12 +4308,12 @@
       "coverUrl": "https://cdn1.epicgames.com/item/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S2_1200x1600-2b9676663f5d2becfd7e343c719e454a"
     },
     {
-      "title": "MythForce PTR",
+      "title": "My Time at Sandrock Multiplayer",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
-      "externalId": "78d04224756245b284d467c6b337ba7d",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/c4099459877a4e47a6b927032f32ed41/mythforce-1nhjd.png"
+      "externalId": "47cc2a272ccf40d2b2bc651a1eefa9cc",
+      "coverUrl": "https://cdn1.epicgames.com/item/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S2_1200x1600-8bf5c20aed41b0c7fe41e87fd045905c"
     },
     {
       "title": "MythForce",
@@ -4330,6 +4322,14 @@
       "ownership": "free_claim",
       "externalId": "331b6a9944d9475dadac1469dc4390de",
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/c4099459877a4e47a6b927032f32ed41/mythforce-6wgfq.jpg"
+    },
+    {
+      "title": "MythForce PTR",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "78d04224756245b284d467c6b337ba7d",
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/c4099459877a4e47a6b927032f32ed41/mythforce-1nhjd.png"
     },
     {
       "title": "NBA 2K21",
@@ -4716,20 +4716,20 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/da63fc81ff4b4226af6afda82c0aec3a/download-qube-10th-anniversary-offer-uxq36.png"
     },
     {
-      "title": "Q.U.B.E. 2 Soundtrack",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "AukSoundtrack",
-      "coverUrl": "https://cdn1.epicgames.com/4b5f1eb366dc45f0920d397c01b291ba/item/q-u-b-e-2_portrait-1280x1440-1708b1d9fa1f191b98d647032909569a.jpg"
-    },
-    {
       "title": "Q.U.B.E. 2",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Auk",
       "coverUrl": "https://cdn1.epicgames.com/4b5f1eb366dc45f0920d397c01b291ba/item/EGS_TOXICGAMES_QUBE2_S3-1280x1440-46972907facb08bd09cf75ec31c27168.jpg"
+    },
+    {
+      "title": "Q.U.B.E. 2 Soundtrack",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "AukSoundtrack",
+      "coverUrl": "https://cdn1.epicgames.com/4b5f1eb366dc45f0920d397c01b291ba/item/q-u-b-e-2_portrait-1280x1440-1708b1d9fa1f191b98d647032909569a.jpg"
     },
     {
       "title": "Quake",
@@ -4877,20 +4877,20 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/3355791f5b4740618adac242cf0dd46c/rival-stars-horse-racing-rxt1r.jpg"
     },
     {
-      "title": "River City Girls 2",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "972f47c7ed8e4eeaae92cb6b8d5b3fd7",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/dfdcd48c05c6483284cb40b333dc71e4/river-city-girls-2-abql3.jpg"
-    },
-    {
       "title": "River City Girls",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "588cec64448242d8b61188205d97f887",
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/a6eec1ad46bc4515be5731b22f274ef7/river-city-girls-1wozh.jpg"
+    },
+    {
+      "title": "River City Girls 2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "972f47c7ed8e4eeaae92cb6b8d5b3fd7",
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/dfdcd48c05c6483284cb40b333dc71e4/river-city-girls-2-abql3.jpg"
     },
     {
       "title": "Riverbond",
@@ -4901,20 +4901,20 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/9d351e3efed04d1daa1fd6d7f8934f68/download-riverbond-offer-1x6s4.jpg"
     },
     {
-      "title": "Road Redemption Mobile",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "a6a5ab6ca4784f1b89cd839f4d1bda0f",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/cf29ae887bef439f9907d842fd14abf2/road-redemption-mobile-qtymn.png"
-    },
-    {
       "title": "Road Redemption",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "39b13b169e1d4e798543f931bc3a95b4",
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/ee0cf0e1ab6a4e1c83e5de0681fea012/road-redemption-1uc80.png"
+    },
+    {
+      "title": "Road Redemption Mobile",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "a6a5ab6ca4784f1b89cd839f4d1bda0f",
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/cf29ae887bef439f9907d842fd14abf2/road-redemption-mobile-qtymn.png"
     },
     {
       "title": "ROBOBEAT",
@@ -5005,6 +5005,14 @@
       "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_Sable_Shedworks_S2_1200x1600_1200x1600-8c822a6ef6f9cb4f07651ea61f291391"
     },
     {
+      "title": "Saints Row",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Cormorant",
+      "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_SaintsRow_DeepSilverVolition_S2_1200x1600-d95f6c911a764ad44302f021a3174a24"
+    },
+    {
       "title": "Saints Row IV Re-Elected",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -5019,14 +5027,6 @@
       "ownership": "free_claim",
       "externalId": "Loon",
       "coverUrl": "https://cdn1.epicgames.com/3928fd8975b2437d894bbc5cd21de9a0/item/SRTT_Tall-512x682-83e0de7dcccfbfdaa10f5fee5d2f1242.jpg"
-    },
-    {
-      "title": "Saints Row",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "Cormorant",
-      "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_SaintsRow_DeepSilverVolition_S2_1200x1600-d95f6c911a764ad44302f021a3174a24"
     },
     {
       "title": "Salt and Sanctuary",
@@ -5548,6 +5548,22 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/c940bf4524614968826999d859f79dbd/sunless-skies-krvsq.png"
     },
     {
+      "title": "Super Meat Boy",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Buffalo",
+      "coverUrl": "https://cdn1.epicgames.com/item/buffalo/supermeatboytall_1200x1600-6e56cb53e50b2ff210a8a16482f4bda9"
+    },
+    {
+      "title": "Super Meat Boy Forever",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Moose",
+      "coverUrl": "https://cdn1.epicgames.com/moose/item/EGS_SuperMeatBoyForever_TeamMeat_S6-1200x1600-587fb2964079e7467c7320a2de3adac8.jpg"
+    },
+    {
       "title": "Super Meat Boy Forever Mobile",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -5562,22 +5578,6 @@
       "ownership": "free_claim",
       "externalId": "8c3f8983ff3b486eb48b3b42e4988d49",
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/671b8ba419e2433eac672283d53567b5/super-meat-boy-forever-mobile-1uu2d.jpg"
-    },
-    {
-      "title": "Super Meat Boy Forever",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "Moose",
-      "coverUrl": "https://cdn1.epicgames.com/moose/item/EGS_SuperMeatBoyForever_TeamMeat_S6-1200x1600-587fb2964079e7467c7320a2de3adac8.jpg"
-    },
-    {
-      "title": "Super Meat Boy",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "Buffalo",
-      "coverUrl": "https://cdn1.epicgames.com/item/buffalo/supermeatboytall_1200x1600-6e56cb53e50b2ff210a8a16482f4bda9"
     },
     {
       "title": "Super Space Club",
@@ -5843,20 +5843,20 @@
       "coverUrl": "https://cdn1.epicgames.com/item/530eeeaffca14275a451d7cff61ee6bb/CodeRedemption_TheEndisNigh-340x440-ad607bfe8e369571676c469d69d1ed2b1_1200x1600-aebf9322c8af6442afbcf7205eebe186"
     },
     {
-      "title": "The Escapists 2",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "Fowl",
-      "coverUrl": "https://cdn1.epicgames.com/115577f4ef1e4055aaf0da534fdfe81e/item/egs-theescapists2-team17andmouldytoofstudios-s6-510x680-510x680-22e26fa7753b9b80df8d3ec01dee3e2f.jpg"
-    },
-    {
       "title": "The Escapists",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Peony",
       "coverUrl": "https://cdn1.epicgames.com/61bc780f42f84fe29e6dfee957ab82de/item/TheEscapistsPackshot1280 x 1440-1280x1440-836dd67c156ad52a535df83ba236b7f6.jpg"
+    },
+    {
+      "title": "The Escapists 2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Fowl",
+      "coverUrl": "https://cdn1.epicgames.com/115577f4ef1e4055aaf0da534fdfe81e/item/egs-theescapists2-team17andmouldytoofstudios-s6-510x680-510x680-22e26fa7753b9b80df8d3ec01dee3e2f.jpg"
     },
     {
       "title": "The Eternal Cylinder",
@@ -5867,20 +5867,20 @@
       "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_TheEternalCylinder_ACETeam_S6_1200x1600-a87a940bd65fe2853363dd6d93e13811"
     },
     {
-      "title": "The Evil Within 2",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "74977fee80de4e5e9f663e62560a0f2f",
-      "coverUrl": "https://cdn1.epicgames.com/item/5891aa5c4c6f4aabbf555a679e02cfb9/EGS_TheEvilWithin2_TangoGameworks_S2_1200x1600-17d620c62723c63398e8d040eb04af7b"
-    },
-    {
       "title": "The Evil Within",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "591e049d72b349daa64784a171379357",
       "coverUrl": "https://cdn1.epicgames.com/item/d602fd70876141ba9bf4d54809c423d1/EGS_TheEvilWithin_TangoGameworks_S2_1200x1600-18ffb6d4859f8f05d21833f7b8f4a2c7"
+    },
+    {
+      "title": "The Evil Within 2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "74977fee80de4e5e9f663e62560a0f2f",
+      "coverUrl": "https://cdn1.epicgames.com/item/5891aa5c4c6f4aabbf555a679e02cfb9/EGS_TheEvilWithin2_TangoGameworks_S2_1200x1600-17d620c62723c63398e8d040eb04af7b"
     },
     {
       "title": "The Falconeer",
@@ -5963,20 +5963,20 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/4d63784e33824d6aa15ce9cf0fdb659d/the-messenger-1iczc.png"
     },
     {
-      "title": "The Outer Worlds: Spacer's Choice Edition",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "cb3bf7ba89574a66ae3b795e039d4dbc",
-      "coverUrl": "https://cdn1.epicgames.com/item/dc61166eea95474e912953b163791d42/EGS_TheOuterWorldsSpacersChoiceEdition_ObsidianEntertainment_S2_1200x1600-24b156886564b75bf9aa823a0a0eb18e"
-    },
-    {
       "title": "The Outer Worlds",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Rosemallow",
       "coverUrl": "https://cdn1.epicgames.com/rosemallow/item/ANC_Banner_TOW_NoLogo_1280x1440 (2)-1280x1140-5b445a5bbd0ba31cc63cbcb373ccfaa0.jpg"
+    },
+    {
+      "title": "The Outer Worlds: Spacer's Choice Edition",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "cb3bf7ba89574a66ae3b795e039d4dbc",
+      "coverUrl": "https://cdn1.epicgames.com/item/dc61166eea95474e912953b163791d42/EGS_TheOuterWorldsSpacersChoiceEdition_ObsidianEntertainment_S2_1200x1600-24b156886564b75bf9aa823a0a0eb18e"
     },
     {
       "title": "The Seven Enchantments",
@@ -6051,19 +6051,19 @@
       "coverUrl": "https://cdn1.epicgames.com/0f7039ef44ad4ee18f16f19d96cf2a6b/item/EGS_TheTextorcistTheStoryofRayBibbia_MorbidWare_S2-1200x1600-6484f62929a6c900dc30cb13d73acebf.jpg"
     },
     {
-      "title": "The Vanishing of Ethan Carter Redux",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "58a6b5e81c644fba8bab2e05137429d9",
-      "coverUrl": "https://cdn1.epicgames.com/item/f401d7e187e349138380d22e991b29ca/EGS_TheVanishingofEthanCarter_TheAstronauts_S2_1200x1600-7c91a065dc24801d711197ce8ecb7194_1200x1600-7c91a065dc24801d711197ce8ecb7194"
-    },
-    {
       "title": "The Vanishing of Ethan Carter",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "9447b19ffb6a47e1a654b75178779a28",
+      "coverUrl": "https://cdn1.epicgames.com/item/f401d7e187e349138380d22e991b29ca/EGS_TheVanishingofEthanCarter_TheAstronauts_S2_1200x1600-7c91a065dc24801d711197ce8ecb7194_1200x1600-7c91a065dc24801d711197ce8ecb7194"
+    },
+    {
+      "title": "The Vanishing of Ethan Carter Redux",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "58a6b5e81c644fba8bab2e05137429d9",
       "coverUrl": "https://cdn1.epicgames.com/item/f401d7e187e349138380d22e991b29ca/EGS_TheVanishingofEthanCarter_TheAstronauts_S2_1200x1600-7c91a065dc24801d711197ce8ecb7194_1200x1600-7c91a065dc24801d711197ce8ecb7194"
     },
     {
@@ -6203,20 +6203,20 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/df9df62f38994e3ead9c7cb5fa3a0bb0/tomb-raider-ivvi-remastered-1lpuo.jpg"
     },
     {
-      "title": "Torchlight II",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "8e425d507bd6473dbb927f0fea8ef4f6",
-      "coverUrl": "https://cdn1.epicgames.com/8432511ef63b489b843d21ff486a0355/item/EGS_TorchlightII_RunicGames_S2-1200x1600-39504450e62136e79307e2493e48ef8d.jpg"
-    },
-    {
       "title": "Torchlight",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Terragon",
       "coverUrl": "https://cdn1.epicgames.com/item/d0230ef21b1f4ef29aec0d49946912fc/TL1_PDP_Banner_1200x1600_1200x1600-f8147c005d12251321b8d3a1074fd8af"
+    },
+    {
+      "title": "Torchlight II",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "8e425d507bd6473dbb927f0fea8ef4f6",
+      "coverUrl": "https://cdn1.epicgames.com/8432511ef63b489b843d21ff486a0355/item/EGS_TorchlightII_RunicGames_S2-1200x1600-39504450e62136e79307e2493e48ef8d.jpg"
     },
     {
       "title": "Tormentor X Punisher",
@@ -6259,6 +6259,14 @@
       "coverUrl": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-t3zi1.jpg"
     },
     {
+      "title": "Total War: WARHAMMER",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "30d3a88d29e24716ac5a4720042289f7",
+      "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_TotalWarWARHAMMER_CREATIVEASSEMBLY_S6_1200x1600-3e82a2d0de323e3de30f4ff4989a5c15"
+    },
+    {
       "title": "Total War: WARHAMMER II",
       "platform": "epic",
       "account": "MarcusPierce",
@@ -6273,14 +6281,6 @@
       "ownership": "free_claim",
       "externalId": "37a618f3d198405ead9c48c7749b52e5",
       "coverUrl": "https://cdn1.epicgames.com/dda64c2956b54f1ba3cd97f6aaee775f/item/EGS_TotalWarWARHAMMERIII_CreativeAssembly_S2-1200x1600-1200x1600-bf935f14317eaf51f4906079a2888ced.jpg"
-    },
-    {
-      "title": "Total War: WARHAMMER",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "30d3a88d29e24716ac5a4720042289f7",
-      "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_TotalWarWARHAMMER_CREATIVEASSEMBLY_S6_1200x1600-3e82a2d0de323e3de30f4ff4989a5c15"
     },
     {
       "title": "Totally Accurate Battle Simulator",
@@ -6572,20 +6572,20 @@
       "coverUrl": "https://cdn1.epicgames.com/offer/40351ae7b82b4ad6b815c671e49bf4cf/EGS_Warhammer40000SpaceMarineMasterCraftedEdition_SneakyBoxRelicEntertainment_S2_1200x1600-1703a98ab67bdc6b84a3750649fed916"
     },
     {
-      "title": "Watch Dogs 2",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "Angelonia",
-      "coverUrl": "https://cdn1.epicgames.com/item/angelonia/WDA_StorePortrait_1200x1600_1200x1600-75d21fb44d647ad69967ae1bb0ab0cbc_1200x1600-75d21fb44d647ad69967ae1bb0ab0cbc"
-    },
-    {
       "title": "Watch Dogs",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Jasper",
       "coverUrl": "https://cdn1.epicgames.com/ecebf45065bc4993abfe0e84c40ff18e/item/WDOG_STD_Store_Portrait_1280x1420-1280x1420-7678e6c2b81692027935c7c2b685438d.jpg"
+    },
+    {
+      "title": "Watch Dogs 2",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Angelonia",
+      "coverUrl": "https://cdn1.epicgames.com/item/angelonia/WDA_StorePortrait_1200x1600_1200x1600-75d21fb44d647ad69967ae1bb0ab0cbc_1200x1600-75d21fb44d647ad69967ae1bb0ab0cbc"
     },
     {
       "title": "We Were Here Together",
@@ -6772,20 +6772,20 @@
       "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_YokusIslandExpress_VillaGorilla_S2_1200x1600-6fe8115f1b7b7107896144c8212851c4"
     },
     {
-      "title": "Yooka-Laylee and the Impossible Lair",
-      "platform": "epic",
-      "account": "MarcusPierce",
-      "ownership": "free_claim",
-      "externalId": "Duckbill",
-      "coverUrl": "https://cdn1.epicgames.com/fa11862b1cfd42e3b3c6395af46efe3e/item/EGS_PlaytonicGamesLtd_YookaLayleeandtheImpossibleLair_S4-510x680-5f1857ce88f7747b88c5121c674470e6.jpg"
-    },
-    {
       "title": "Yooka-Laylee",
       "platform": "epic",
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "ce2a78bf70b646e9b9f57c46dac99184",
       "coverUrl": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_YookaLaylee_Playtonic_S4_1200x1600-3641c6b4798aef32998929ba887a4dba"
+    },
+    {
+      "title": "Yooka-Laylee and the Impossible Lair",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "Duckbill",
+      "coverUrl": "https://cdn1.epicgames.com/fa11862b1cfd42e3b3c6395af46efe3e/item/EGS_PlaytonicGamesLtd_YookaLayleeandtheImpossibleLair_S4-510x680-5f1857ce88f7747b88c5121c674470e6.jpg"
     },
     {
       "title": "Zenless Zone Zero",

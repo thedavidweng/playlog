@@ -4,17 +4,17 @@ Platforms whose endpoints block datacenter CI IPs or require an interactive brow
 
 ## Exophase (`local-cli`: Apple Game Center + Primary Switch Playtime)
 
-`src/cli/sync-exophase.ts` queries the public Exophase JSON API (`api.exophase.com/public/player/<playerProfileId>/games`) via `uvx --with curl_cffi` with no Exophase login or cookies required.
+`src/sources/exophase.ts` queries the public Exophase JSON API (`api.exophase.com/public/player/<playerProfileId>/games`) via `uvx --with curl_cffi` with no Exophase login or cookies required.
 
 Why `local-cli` instead of GitHub Actions CI:
 - Cloudflare returns HTTP `403` to GitHub-hosted Azure datacenter IPs on `api.exophase.com`, whereas a local residential IP succeeds in ~1.5 seconds.
 
 What it syncs:
-1. **Apple Game Center (`environment=apple`) -> `data/sources/ios.json`**:
+1. **Apple Game Center (`environment=apple`) -> `data/sources/exophase.json`**:
    - Syncs iOS and Apple Arcade games, achievement progress (`earned/total` and completion %), last-played dates, and cover art.
    - Apple Game Center and the Apple Games app do not track cumulative playtime, so `playtimeMinutes` is omitted for iOS copies.
 2. **Primary Nintendo Switch profile (`environment=nintendo`) -> enriches `data/sources/nintendo-switch.json`**:
-   - Merges Switch and Switch 2 playtime for the linked primary Friend Code (Exophase covers one Friend Code's 20 most recently played games; full multi-region digital libraries remain handled in CI by `src/cli/sync-switch.ts`).
+   - Merges Switch and Switch 2 playtime for the linked primary Friend Code (Exophase covers one Friend Code's 20 most recently played games; full multi-region digital libraries remain handled in CI by `src/sources/nintendo-switch.ts`).
 
 One-time Exophase Apple Game Center setup:
 1. On iOS/macOS, set **Settings -> Game Center -> Activity Sharing / Profile Privacy** to **Everyone**.

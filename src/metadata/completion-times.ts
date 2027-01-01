@@ -1,5 +1,4 @@
-import { join } from 'node:path'
-
+import type { MetadataStep } from '../lib/config'
 import { connectIgdb } from '../lib/igdb'
 import type { MetadataCacheFile, TimeToBeat } from '../types'
 
@@ -28,10 +27,8 @@ export function toTimeToBeat(row: IgdbTimeToBeat): TimeToBeat | undefined {
   return Object.values(out).some(Boolean) ? out : undefined
 }
 
-export async function syncIgdb(dataDir: string): Promise<void> {
+async function update(cache: MetadataCacheFile): Promise<void> {
   const query = await connectIgdb()
-  const cachePath = join(dataDir, 'metadata/games-meta.json')
-  const cache = (await Bun.file(cachePath).json()) as MetadataCacheFile
   const slugs = [
     ...new Set(Object.values(cache.games).flatMap((m) => (m.links?.igdb ? [m.links.igdb] : []))),
   ]
@@ -60,6 +57,11 @@ export async function syncIgdb(dataDir: string): Promise<void> {
     if (time) meta.timeToBeat = time
     else delete meta.timeToBeat
   }
-  await Bun.write(cachePath, `${JSON.stringify(cache, null, 2)}\n`)
   console.log(`synced IGDB completion times for ${timeBySlug.size} of ${slugs.length} games`)
 }
+
+export default {
+  needs: ['TWITCH_CLIENT_ID', 'TWITCH_CLIENT_SECRET'],
+  after: 'links',
+  update,
+} satisfies MetadataStep

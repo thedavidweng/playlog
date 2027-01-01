@@ -1,8 +1,7 @@
-import { mkdir } from 'node:fs/promises'
-import { join } from 'node:path'
-
+import type { Source } from '../lib/config'
 import { cleanTitle, normalizeKey } from '../lib/slug'
-import type { SourceCopy, SourceSnapshot } from '../types'
+import { readItems, writeItems } from '../lib/snapshot'
+import type { SourceCopy } from '../types'
 
 const OCULUS_GRAPHQL_URL = 'https://graph.oculus.com/graphql?locale=en_US'
 const DOC_ID_QUEST = '29383114651302983'
@@ -67,21 +66,15 @@ async function fetchEntitlements(
     .filter((item): item is OculusEntitlementItem => Boolean(item?.display_name))
 }
 
-export async function syncMeta(dataDir: string): Promise<void> {
-  const accessToken = process.env.META_OCULUS_TOKEN?.trim()
-  if (!accessToken) {
-    throw new Error('META_OCULUS_TOKEN is required')
-  }
+async function sync(dataDir: string): Promise<void> {
+  const accessToken = process.env.META_OCULUS_TOKEN ?? ''
 
   const [questItems, riftItems] = await Promise.all([
     fetchEntitlements(accessToken, DOC_ID_QUEST, 'active_android_entitlements'),
     fetchEntitlements(accessToken, DOC_ID_RIFT, 'active_pc_entitlements').catch(() => []),
   ])
 
-  const outPath = join(dataDir, 'sources/meta-quest.json')
-  const existing: SourceCopy[] = (await Bun.file(outPath).exists())
-    ? (((await Bun.file(outPath).json()) as SourceSnapshot).items ?? [])
-    : []
+  const existing = await readItems(dataDir, 'meta-quest')
   const prevByNorm = new Map<string, SourceCopy>()
   for (const item of existing) {
     prevByNorm.set(normalizeKey(item.title), item)
@@ -117,16 +110,11 @@ export async function syncMeta(dataDir: string): Promise<void> {
   ingest(questItems, 'Meta Quest')
   ingest(riftItems, 'Meta Rift')
 
-  const items = [...byNorm.values()].sort((a, b) => a.title.localeCompare(b.title))
-  const snapshot: SourceSnapshot = {
-    source: 'meta-quest',
-    syncedAt: new Date().toISOString(),
-    syncMode: 'ci',
-    items,
-  }
-  await mkdir(join(dataDir, 'sources'), { recursive: true })
-  await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
+  const items = [...byNorm.values()]
+  await writeItems(dataDir, 'meta-quest', items)
   console.log(
     `synced meta-quest: ${items.length} apps (${questItems.length} Quest, ${riftItems.length} Rift)`,
   )
 }
+
+export default { needs: ['META_OCULUS_TOKEN'], sync } satisfies Source

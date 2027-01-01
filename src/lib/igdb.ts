@@ -1,11 +1,8 @@
 export type IgdbQuery = <T>(endpoint: string, body: string) => Promise<T[]>
 
 export async function connectIgdb(): Promise<IgdbQuery> {
-  const clientId = process.env.TWITCH_CLIENT_ID
-  const clientSecret = process.env.TWITCH_CLIENT_SECRET
-  if (!clientId || !clientSecret) {
-    throw new Error('TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET are required')
-  }
+  const clientId = process.env.TWITCH_CLIENT_ID ?? ''
+  const clientSecret = process.env.TWITCH_CLIENT_SECRET ?? ''
   const tokenRes = await fetch('https://id.twitch.tv/oauth2/token', {
     method: 'POST',
     body: new URLSearchParams({

@@ -1,6 +1,7 @@
 import { join } from 'node:path'
 
 import { buildCatalog, readOptionalYaml } from '../lib/catalog'
+import { type Config, missingSecrets } from '../lib/config'
 import { connectIgdb } from '../lib/igdb'
 import { normalizeKey } from '../lib/slug'
 import type { CatalogGame, CuratedGamesFile } from '../types'
@@ -29,16 +30,18 @@ ${videos}
 `
 }
 
-async function gh(args: string[]): Promise<string> {
-  const proc = Bun.spawn(['gh', ...args], { stdout: 'pipe', stderr: 'inherit' })
-  const out = await new Response(proc.stdout).text()
-  if ((await proc.exited) !== 0) throw new Error(`gh ${args.slice(0, 2).join(' ')} failed`)
-  return out
-}
-
 /** Opens one issue per game that exists only through videos and that IGDB does not know. */
-export async function reportUnknownGames(dataDir: string, dryRun: boolean): Promise<void> {
-  const { catalog } = await buildCatalog(dataDir)
+export async function reportUnknownGames(
+  dataDir: string,
+  config: Config,
+  dryRun: boolean,
+): Promise<void> {
+  const missing = missingSecrets({ needs: ['TWITCH_CLIENT_ID', 'TWITCH_CLIENT_SECRET'] })
+  if (config.disabled.has('unknown-games') || missing.length > 0) {
+    console.log(`skipping unknown games (${missing.join(', ') || 'off in playlog.yaml'})`)
+    return
+  }
+  const { catalog } = await buildCatalog(dataDir, config)
   const curated = await readOptionalYaml<CuratedGamesFile>(join(dataDir, 'curated/games.yaml'), {
     games: {},
   })
@@ -62,21 +65,13 @@ export async function reportUnknownGames(dataDir: string, dryRun: boolean): Prom
     return
   }
 
-  const reported = JSON.parse(
-    await gh(['issue', 'list', '--state=all', '--limit=1000', '--json=title']),
-  ) as Array<{ title: string }>
+  const reported = (await Bun.$`gh issue list --state=all --limit=1000 --json=title`
+    .quiet()
+    .json()) as Array<{ title: string }>
   for (const game of unknown) {
     const title = `Unknown game: ${game.title}`
     if (reported.some((issue) => issue.title === title)) continue
-    const owner = process.env.GITHUB_REPOSITORY_OWNER
-    const url = await gh([
-      'issue',
-      'create',
-      `--title=${title}`,
-      `--body=${issueBody(game)}`,
-      '--label=ready-for-human',
-      ...(owner ? [`--assignee=${owner}`] : []),
-    ])
-    console.log(`opened ${url.trim()}`)
+    const owner = process.env.GITHUB_REPOSITORY_OWNER ?? '@me'
+    await Bun.$`gh issue create --title=${title} --body=${issueBody(game)} --label=ready-for-human --assignee=${owner}`
   }
 }

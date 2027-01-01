@@ -25,56 +25,49 @@ jobs:
         with:
           persist-credentials: true
 
+      # The other tools in mise.toml only run checks.
       - uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
+        with:
+          install_args: bun
 
-      - run: bun install --frozen-lockfile
+      - run: bun install --frozen-lockfile --production
 
-      - name: Run automated connectors
+      # A source without its secrets is skipped. To turn one off, edit playlog.yaml, not this list.
+      - name: Sync
         id: sync
+        continue-on-error: true
+        run: bun run cli sync all
         env:
-          BWS_ACCESS_TOKEN: ${{ secrets.BWS_ACCESS_TOKEN }}
-          BWS_PROJECT_ID: ${{ vars.BWS_PROJECT_ID }}
+          # Lets a source save its renewed login
           PLAYLOG_GH_SECRETS_TOKEN: ${{ secrets.PLAYLOG_GH_SECRETS_TOKEN }}
+          # Steam
           STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
           STEAM_ACCOUNT_MAP_JSON: ${{ secrets.STEAM_ACCOUNT_MAP_JSON }}
           STEAM_FAMILY_ACCOUNT: ${{ vars.STEAM_FAMILY_ACCOUNT }}
           STEAM_FAMILY_REFRESH_TOKEN: ${{ secrets.STEAM_FAMILY_REFRESH_TOKEN }}
-          OPENXBL_API_KEY: ${{ secrets.OPENXBL_API_KEY }}
-          PSN_AUTH_JSON: ${{ secrets.PSN_AUTH_JSON }}
+          # Other PC stores
           EPIC_LEGENDARY_ACCOUNTS_JSON: ${{ secrets.EPIC_LEGENDARY_ACCOUNTS_JSON }}
           GOG_REFRESH_TOKEN: ${{ secrets.GOG_REFRESH_TOKEN }}
           AMAZON_NILE_USER_JSON: ${{ secrets.AMAZON_NILE_USER_JSON }}
           EA_AUTH_COOKIES_JSON: ${{ secrets.EA_AUTH_COOKIES_JSON }}
           UBISOFT_AUTH_JSON: ${{ secrets.UBISOFT_AUTH_JSON }}
-          META_OCULUS_TOKEN: ${{ secrets.META_OCULUS_TOKEN }}
+          # Consoles
+          OPENXBL_API_KEY: ${{ secrets.OPENXBL_API_KEY }}
+          PSN_AUTH_JSON: ${{ secrets.PSN_AUTH_JSON }}
           NINTENDO_ACCOUNTS_JSON: ${{ secrets.NINTENDO_ACCOUNTS_JSON }}
+          META_OCULUS_TOKEN: ${{ secrets.META_OCULUS_TOKEN }}
           RETROACHIEVEMENTS_API_KEY: ${{ secrets.RETROACHIEVEMENTS_API_KEY }}
           RETROACHIEVEMENTS_USERNAME: ${{ secrets.RETROACHIEVEMENTS_USERNAME }}
+          # Recordings
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID }}
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          # Covers and completion times
           STEAMGRIDDB_API_KEY: ${{ secrets.STEAMGRIDDB_API_KEY }}
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
-        run: |
-          set +e
-          if [ -n "${BWS_ACCESS_TOKEN}" ]; then
-            BWS_ARGS=()
-            if [ -n "${BWS_PROJECT_ID}" ]; then
-              BWS_ARGS=(--project-id "${BWS_PROJECT_ID}")
-            fi
-            mise x uv@latest bitwarden-secrets-manager@latest 'github:imLinguin/nile[bin=nile]@1.2.0' -- \
-              bws run "${BWS_ARGS[@]}" -- bun run cli sync all --limit 30
-          else
-            mise x uv@latest 'github:imLinguin/nile[bin=nile]@1.2.0' -- \
-              bun run cli sync all --limit 30
-          fi
-          SYNC_EXIT=$?
-          set -e
-          echo "sync_exit=${SYNC_EXIT}" >> "${GITHUB_OUTPUT}"
 
-      - name: Validate data and PII boundary
-        run: mise run validate-data
+      - run: bun run validate:data
 
       - name: Commit updated snapshots
         run: |
@@ -85,32 +78,9 @@ jobs:
           fi
           git config user.name "$GITHUB_REPOSITORY_OWNER"
           git config user.email "$GITHUB_REPOSITORY_OWNER@users.noreply.github.com"
-          git commit -m "chore(data): sync game library snapshots"
-          for attempt in 1 2 3 4 5; do
-            if git push; then
-              exit 0
-            fi
-            if [ "$attempt" -eq 5 ]; then
-              break
-            fi
-            if [ "$(git rev-parse --is-shallow-repository)" = true ]; then
-              git fetch --unshallow origin "$GITHUB_REF_NAME"
-            else
-              git fetch origin "$GITHUB_REF_NAME"
-            fi
-            if git merge-base --is-ancestor FETCH_HEAD HEAD; then
-              echo "Push failed without a concurrent remote update." >&2
-              exit 1
-            fi
-            if ! git rebase FETCH_HEAD; then
-              git rebase --abort
-              echo "Snapshot conflicts with a concurrent remote update." >&2
-              exit 1
-            fi
-            mise run validate-data
-            sleep "$attempt"
-          done
-          exit 1
+          git commit --quiet -m "chore(data): sync game library snapshots"
+          git pull --quiet --rebase
+          git push --quiet
 
       # A push made with GITHUB_TOKEN does not start the Pages workflow.
       - name: Publish the site
@@ -119,14 +89,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
       - name: Report games that only videos know
-        run: bun run cli report-unknown-games
+        run: bun run cli unknown-games
         env:
           GH_TOKEN: ${{ github.token }}
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
 
-      - name: Fail if any connector reported an error
-        if: steps.sync.outputs.sync_exit != '' && steps.sync.outputs.sync_exit != '0'
+      - name: Report failed sources
+        if: steps.sync.outcome == 'failure'
         run: |
-          echo "One or more connectors failed (see sync step logs above for expired tokens)."
+          echo "::error::Some sources failed. The errors are in the Sync step."
           exit 1

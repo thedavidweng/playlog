@@ -49,7 +49,7 @@ export const PLAY_STATUSES = [
 
 export type PlayStatus = (typeof PLAY_STATUSES)[number]
 
-export type SyncMode = 'ci' | 'local-cli' | 'local-browser' | 'notion-migration'
+export type SyncMode = 'ci' | 'local-cli' | 'local-browser'
 
 export interface SourceCopy {
   title: string
@@ -69,7 +69,8 @@ export interface SourceCopy {
 }
 
 export interface SourceSnapshot {
-  source: Platform | 'local-archive' | 'xbox-gamepass' | 'retroachievements'
+  /** Same as the file name. */
+  source: string
   syncedAt: string
   syncMode: SyncMode
   items: SourceCopy[]
@@ -280,6 +281,7 @@ export interface CatalogSummary {
 
 export interface Catalog {
   generatedAt: string
+  hasCsv: boolean
   channel?: {
     handle?: string
     id: string

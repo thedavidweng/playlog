@@ -1,6 +1,6 @@
 {
   "source": "amazon-games",
-  "syncedAt": "2027-01-01T08:17:49.395Z",
+  "syncedAt": "2027-01-01T08:46:38.152Z",
   "syncMode": "ci",
   "items": [
     {
@@ -244,20 +244,20 @@
       "acquiredAt": "+054626-04"
     },
     {
-      "title": "Behind the Frame: The Finest Scenery VR",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.88e5ec89-7217-4a60-823e-ab5126cd896a",
-      "acquiredAt": "+056041-06"
-    },
-    {
       "title": "Behind the Frame: The Finest Scenery",
       "platform": "amazon-games",
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "amzn1.adg.product.cdaac024-7eca-4fbd-85e3-fdab76b32cb7",
       "acquiredAt": "+055847-09"
+    },
+    {
+      "title": "Behind the Frame: The Finest Scenery VR",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.88e5ec89-7217-4a60-823e-ab5126cd896a",
+      "acquiredAt": "+056041-06"
     },
     {
       "title": "Beholder 2",
@@ -1036,6 +1036,14 @@
       "acquiredAt": "+056865-05"
     },
     {
+      "title": "Metal Slug",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.a9660e7a-8760-4d78-888d-226e4ad04ecf",
+      "acquiredAt": "+054976-12"
+    },
+    {
       "title": "Metal Slug 2",
       "platform": "amazon-games",
       "account": "Amazon Games",
@@ -1065,14 +1073,6 @@
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "amzn1.adg.product.21ead428-3fd5-4e96-a48d-416ba2200318",
-      "acquiredAt": "+054976-12"
-    },
-    {
-      "title": "Metal Slug",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.a9660e7a-8760-4d78-888d-226e4ad04ecf",
       "acquiredAt": "+054976-12"
     },
     {
@@ -1316,20 +1316,20 @@
       "acquiredAt": "+054451-12"
     },
     {
-      "title": "Puzzle Agent 2",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.deb00d63-00c9-4d80-ae82-2675d328ff07",
-      "acquiredAt": "+053806-05"
-    },
-    {
       "title": "Puzzle Agent",
       "platform": "amazon-games",
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "d875e876-9389-483a-af28-c5c4062c583b",
       "acquiredAt": "+053717-01"
+    },
+    {
+      "title": "Puzzle Agent 2",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.deb00d63-00c9-4d80-ae82-2675d328ff07",
+      "acquiredAt": "+053806-05"
     },
     {
       "title": "Q.U.B.E: Director's Cut",
@@ -1500,20 +1500,20 @@
       "acquiredAt": "+053558-10"
     },
     {
-      "title": "Sengoku 2",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.499494ac-67ba-456c-a0c2-39f1bed9eeb6",
-      "acquiredAt": "+055444-10"
-    },
-    {
       "title": "Sengoku",
       "platform": "amazon-games",
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "amzn1.adg.product.2394d92a-ab59-49d5-a9d2-bb98cbae22a8",
       "acquiredAt": "+055309-09"
+    },
+    {
+      "title": "Sengoku 2",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.499494ac-67ba-456c-a0c2-39f1bed9eeb6",
+      "acquiredAt": "+055444-10"
     },
     {
       "title": "Serial Cleaner",
@@ -1684,20 +1684,20 @@
       "acquiredAt": "+054499-09"
     },
     {
-      "title": "Star Wars: Knights of the Old Republic II - The Sith Lords",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.bc8c2cf6-ded7-42fb-91d9-d0865af9e57a",
-      "acquiredAt": "+056503-07"
-    },
-    {
       "title": "Star Wars: Knights of the Old Republic",
       "platform": "amazon-games",
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "amzn1.adg.product.7fc09019-f0f1-4500-9db7-224a5bc0f9d6",
       "acquiredAt": "+055847-09"
+    },
+    {
+      "title": "Star Wars: Knights of the Old Republic II - The Sith Lords",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.bc8c2cf6-ded7-42fb-91d9-d0865af9e57a",
+      "acquiredAt": "+056503-07"
     },
     {
       "title": "Star Wars: Rogue Squadron",
@@ -1932,19 +1932,19 @@
       "acquiredAt": "+054331-05"
     },
     {
-      "title": "The Darkside Detective: A Fumble in the Dark",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.8d752461-4a70-4f1c-9bd5-d320afa9c9f1",
-      "acquiredAt": "+054451-12"
-    },
-    {
       "title": "The Darkside Detective",
       "platform": "amazon-games",
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "9242e234-46a5-4b48-b67c-3795b4c30067",
+      "acquiredAt": "+054451-12"
+    },
+    {
+      "title": "The Darkside Detective: A Fumble in the Dark",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.8d752461-4a70-4f1c-9bd5-d320afa9c9f1",
       "acquiredAt": "+054451-12"
     },
     {
@@ -2012,19 +2012,19 @@
       "acquiredAt": "+054976-12"
     },
     {
-      "title": "The Last Blade 2",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.3a91e2f7-a434-4ca1-b1f5-6f25a1b2138d",
-      "acquiredAt": "+054976-12"
-    },
-    {
       "title": "The Last Blade",
       "platform": "amazon-games",
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "amzn1.adg.product.7c237770-7536-48b5-85e3-8314f6f280f2",
+      "acquiredAt": "+054976-12"
+    },
+    {
+      "title": "The Last Blade 2",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.3a91e2f7-a434-4ca1-b1f5-6f25a1b2138d",
       "acquiredAt": "+054976-12"
     },
     {
@@ -2148,20 +2148,20 @@
       "acquiredAt": "+056336-09"
     },
     {
-      "title": "Wall World 2",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.9bb45e2f-9b7b-4c67-8734-4d65e97fe0ea",
-      "acquiredAt": "+058682-09"
-    },
-    {
       "title": "Wall World",
       "platform": "amazon-games",
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "amzn1.adg.product.c25c2ac3-b318-4192-96b7-bafef73060b9",
       "acquiredAt": "+056478-11"
+    },
+    {
+      "title": "Wall World 2",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.9bb45e2f-9b7b-4c67-8734-4d65e97fe0ea",
+      "acquiredAt": "+058682-09"
     },
     {
       "title": "Wallace & Gromit: Fright of the Bumblebees",
@@ -2196,20 +2196,20 @@
       "acquiredAt": "+053733-04"
     },
     {
-      "title": "Warhammer 40,000: Dawn of War II",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.33d3288f-092e-43da-8ff2-dbc452abbf44",
-      "acquiredAt": "+056925-04"
-    },
-    {
       "title": "Warhammer 40,000: Dawn of War",
       "platform": "amazon-games",
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "amzn1.adg.product.86ca16ee-c209-4dab-8ded-9971d3ac6fad",
       "acquiredAt": "+056901-06"
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War II",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.33d3288f-092e-43da-8ff2-dbc452abbf44",
+      "acquiredAt": "+056925-04"
     },
     {
       "title": "Warhammer 40,000: Space Marine",
@@ -2300,20 +2300,20 @@
       "acquiredAt": "+056651-07"
     },
     {
-      "title": "Youtubers Life 2",
-      "platform": "amazon-games",
-      "account": "Amazon Games",
-      "ownership": "free_claim",
-      "externalId": "amzn1.adg.product.fc36e6d2-9ee9-4ff8-a5f5-1600eb62bb9d",
-      "acquiredAt": "+056546-06"
-    },
-    {
       "title": "Youtubers Life",
       "platform": "amazon-games",
       "account": "Amazon Games",
       "ownership": "free_claim",
       "externalId": "amzn1.adg.product.a939e821-78f1-48fb-8392-1e72473a58bc",
       "acquiredAt": "+053889-01"
+    },
+    {
+      "title": "Youtubers Life 2",
+      "platform": "amazon-games",
+      "account": "Amazon Games",
+      "ownership": "free_claim",
+      "externalId": "amzn1.adg.product.fc36e6d2-9ee9-4ff8-a5f5-1600eb62bb9d",
+      "acquiredAt": "+056546-06"
     },
     {
       "title": "Zak McKracken and the Alien Mindbenders",

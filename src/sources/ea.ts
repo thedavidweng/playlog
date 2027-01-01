@@ -1,9 +1,8 @@
-import { mkdir } from 'node:fs/promises'
-import { join } from 'node:path'
-
-import { persistBwsSecret } from '../lib/bws'
+import type { Source } from '../lib/config'
+import { persistSecret } from '../lib/secrets'
 import { cleanTitle, normalizeKey } from '../lib/slug'
-import type { Ownership, SourceCopy, SourceSnapshot } from '../types'
+import { readItems, writeItems } from '../lib/snapshot'
+import type { Ownership, SourceCopy } from '../types'
 
 const EA_SILENT_AUTH_URL =
   'https://accounts.ea.com/connect/auth' +
@@ -157,15 +156,12 @@ function resolveOwnership(methods?: string[], prev?: SourceCopy): Ownership {
   return prev?.ownership ?? 'owned'
 }
 
-export async function syncEa(dataDir: string): Promise<void> {
-  const raw = process.env.EA_AUTH_COOKIES_JSON
-  if (!raw) {
-    throw new Error('EA_AUTH_COOKIES_JSON is required')
-  }
+async function sync(dataDir: string): Promise<void> {
+  const raw = process.env.EA_AUTH_COOKIES_JSON ?? ''
   const cookies = JSON.parse(raw) as EaAuthCookies
   const { accessToken, cookiesChanged } = await exchangeCookiesForAccessToken(cookies)
   if (cookiesChanged) {
-    await persistBwsSecret('EA_AUTH_COOKIES_JSON', JSON.stringify(cookies))
+    await persistSecret('EA_AUTH_COOKIES_JSON', JSON.stringify(cookies))
   }
 
   const ownedQuery =
@@ -194,7 +190,7 @@ export async function syncEa(dataDir: string): Promise<void> {
     }
   }>(accessToken, ownedQuery)
 
-  const account = process.env.EA_ACCOUNT_LABEL || ownedData.me?.player?.displayName || 'EA-Main'
+  const account = ownedData.me?.player?.displayName || 'EA-Main'
   const rawItems = ownedData.me?.ownedGameProducts?.items ?? []
 
   // Deduplicate by gameSlug, preferring downloadable / earliest entitlement
@@ -231,10 +227,7 @@ export async function syncEa(dataDir: string): Promise<void> {
     }
   }
 
-  const outPath = join(dataDir, 'sources/ea.json')
-  const existing: SourceCopy[] = (await Bun.file(outPath).exists())
-    ? (((await Bun.file(outPath).json()) as SourceSnapshot).items ?? [])
-    : []
+  const existing = await readItems(dataDir, 'ea')
   const existingByNorm = new Map<string, SourceCopy>()
   for (const item of existing) {
     existingByNorm.set(normalizeKey(item.title), item)
@@ -267,14 +260,8 @@ export async function syncEa(dataDir: string): Promise<void> {
     items.push(copy)
   }
 
-  items.sort((a, b) => a.title.localeCompare(b.title))
-  const snapshot: SourceSnapshot = {
-    source: 'ea',
-    syncedAt: new Date().toISOString(),
-    syncMode: 'ci',
-    items,
-  }
-  await mkdir(join(dataDir, 'sources'), { recursive: true })
-  await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
+  await writeItems(dataDir, 'ea', items)
   console.log(`synced ea: ${items.length} games (${playtimes.size} with playtime)`)
 }
+
+export default { needs: ['EA_AUTH_COOKIES_JSON'], sync } satisfies Source

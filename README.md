@@ -4,10 +4,11 @@ File-first game library, playtime tracker, and gameplay recording archive linked
 
 Example with the author's library: <https://thedavidweng.github.io/playlog/>
 
-## What It Replaces
+## How It Works
 
-Instead of maintaining a flat Notion table where platform IDs, playtime, and scrape notes pile up inside free-text cells, `playlog` stores structured snapshots in Git and compiles a bilingual (EN / 中文) static dashboard on every push and scheduled sync:
+`playlog` stores structured snapshots in Git and compiles a bilingual (EN / 中文) static dashboard on every push and scheduled sync:
 
+- `playlog.yaml` lists the platforms and features that are turned on.
 - `data/sources/*.json` holds deterministic machine-synced snapshots per platform plus the YouTube video and playlist index (public and unlisted).
 - `data/curated/*.yaml` holds personal progress (`playing`, `completed`, ratings, reviews, physical copies, `copyOverrides`, diary entries) and title/bundle/video alias rules. Connectors never overwrite this layer.
 - `data/metadata/games-meta.json` caches cover art and official EN/ZH titles.
@@ -19,9 +20,9 @@ Instead of maintaining a flat Notion table where platform IDs, playtime, and scr
 
 | Capability | Upstream Tool / API | Role |
 | --- | --- | --- |
-| Automated free-game claiming | [`feldorn/free-games-claimer`](https://github.com/feldorn/free-games-claimer) | Companion self-hosted claimer for Epic, GOG, Prime Gaming, and Steam; `playlog` reconciles delivered copies |
+| Automated free-game claiming | [`feldorn/free-games-claimer`](https://github.com/feldorn/free-games-claimer) | Companion self-hosted claimer for Epic, GOG, Prime Gaming, and Steam |
 | Steam owned & recent | Official Steam Web API + `IStoreBrowseService` | Owned library, playtime, hashed CDN covers, and localized titles |
-| Steam Family Sharing | [`DoctorMcKay/node-steam-session`](https://github.com/DoctorMcKay/node-steam-session) | `IFamilyGroupsService` shared library sync with local Steam Guard TOTP bootstrap |
+| Steam Family Sharing | [`DoctorMcKay/node-steam-session`](https://github.com/DoctorMcKay/node-steam-session) | `IFamilyGroupsService` shared library sync with automatic token renewal |
 | Xbox Game Pass rotation | Microsoft Game Pass Catalog API (`catalog.gamepass.com` + `displaycatalog.mp.microsoft.com`) | Zero-auth daily active catalog sync with official covers and Xbox Store verification links |
 | Xbox play history | [OpenXBL](https://xbl.io/) | Last-played dates and playtime for Xbox titles |
 | PlayStation (PSN) | [`achievements-app/psn-api`](https://github.com/achievements-app/psn-api) | Played titles, playtime, and auto-rotated refresh tokens |
@@ -66,12 +67,27 @@ Everything about the author's library is in `data/`; the code and workflows have
 
 1. Fork the repository, clone your fork, and delete the author's library: `git rm -r data && git commit -m "chore(data): start my own library" && git push`.
 2. In the fork's settings, set **Pages > Source** to **GitHub Actions**. On the **Actions** tab, enable workflows, then enable **Sync Sources**, which GitHub turns off in forks.
-3. Add the secrets for the platforms you use, from the [connector matrix](docs/connectors/README.md#connector-matrix). Platforms without a secret are skipped. Game Pass and Luna need none, so their catalogs always sync.
-4. Add these repository variables if they apply:
+3. Open [playlog.yaml](playlog.yaml) and put a `#` in front of each platform or feature you do not want.
+4. Add the secrets named next to the lines you kept. The [connector matrix](docs/connectors/README.md#connector-matrix) says how to get them. A line without its secrets is skipped.
+5. Add these repository variables if they apply:
    - `YOUTUBE_CHANNEL_ID`: your channel ID (`UC...`). Needed with `YOUTUBE_API_KEY`, not with `YOUTUBE_OAUTH_JSON`.
    - `STEAM_FAMILY_ACCOUNT`: the account label for Steam Family games. Use a label from `STEAM_ACCOUNT_MAP_JSON`; the default is `Steam-Main`.
-5. To get an issue for each video whose game IGDB does not know, add the Twitch secrets, enable **Issues** in the fork, and create a `ready-for-human` label.
-6. Run **Sync Sources**. It commits your data and publishes the site.
+6. If you keep `unknown-games`, enable **Issues** in the fork and create a `ready-for-human` label.
+7. Run **Sync Sources**. It commits your data and publishes the site.
+
+### Turn Something Off
+
+```yaml
+sources:
+  - steam
+  # - epic
+```
+
+Epic stops syncing and its games leave the site. Its file stays in `data/sources/`, so removing the `#` brings them back. No other file needs a change, and every line can be turned off on its own.
+
+### Add a Platform
+
+Add `src/sources/<name>.ts`, a `- <name>` line in `playlog.yaml`, and its secrets to the `env` list in [sync.yml](.github/workflows/sync.yml). The file exports the secrets it needs and a `sync` function that writes `data/sources/<name>.json`; [meta-quest.ts](src/sources/meta-quest.ts) is a short example. A new storefront also needs an entry in `Platform` in [src/types.ts](src/types.ts), where the type checker then points to the missing labels.
 
 Put your own statuses, ratings, and title rules in `data/curated/games.yaml`, `aliases.yaml`, and `diary.yaml`. All three are optional; their fields are defined in [src/types.ts](src/types.ts).
 
@@ -80,15 +96,13 @@ Put your own statuses, ratings, and title rules in `data/curated/games.yaml`, `a
 See [docs/connectors/README.md](docs/connectors/README.md) for the full connector matrix, secret keys, and per-platform refresh runbooks.
 
 ```sh
-bun run cli sync all          # run all configured CI connectors + live catalogs + metadata
-bun run cli sync gamepass     # refresh active Xbox Game Pass catalog & store links
-bun run cli sync luna         # refresh active Amazon Luna Standard cloud catalog
-bun run cli sync exophase     # local-cli sync for Apple Game Center (ios.json) & Switch playtime
-bun run cli sync youtube      # sync public + unlisted YouTube videos and playlists
-bun run cli sync linux        # refresh Proton tiers and Steam Deck ratings
-bun run cli sync links        # look up database entries for games without links
-bun run cli sync igdb         # refresh completion times (needs TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET)
-bun run cli audit-claims      # reconcile Prime/Luna claims against delivery stores
-bun run cli export-csv --format backloggd --scope core
-bun run cli unmatched         # list videos not mapped to a game
+bun run cli sync all                # everything turned on in playlog.yaml
+bun run cli sync steam links        # only these, even when they are turned off
+bun run cli unmatched               # list videos not mapped to a game
+bun run cli unknown-games --dry-run # list video-only games that IGDB does not know
+bun run build:data                  # write the catalog and CSV files to public/data
 ```
+
+## License
+
+[MIT](LICENSE)

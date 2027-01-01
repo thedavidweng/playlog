@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:18:20.442Z",
+  "updatedAt": "2027-01-01T08:47:14.759Z",
   "games": {
     "007-first-light": {
       "titleEn": "007 First Light",
@@ -24581,6 +24581,17 @@
         "proton": "silver",
         "reports": 41,
         "deck": "playable"
+      },
+      "links": {
+        "hltb": "46401",
+        "pcgamingwiki": "Metro_Exodus",
+        "igdb": "metro-exodus",
+        "wikipedia": "Metro_Exodus"
+      },
+      "timeToBeat": {
+        "main": 990,
+        "extra": 1061,
+        "complete": 1560
       }
     },
     "metro-last-light": {
@@ -32743,7 +32754,7 @@
       "linux": {
         "proton": "gold",
         "reports": 19,
-        "deck": "verified"
+        "deck": "unsupported"
       }
     },
     "s-t-a-l-k-e-r-shadow-of-chernobyl": {

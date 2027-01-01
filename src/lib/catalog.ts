@@ -21,6 +21,7 @@ import {
   type SourceStatusSummary,
   type YouTubeSnapshot,
 } from '../types'
+import type { Config } from './config'
 import {
   cleanTitle,
   extractGameCandidateFromVideoTitle,
@@ -29,6 +30,7 @@ import {
   stripPlaylistSuffix,
   toSlug,
 } from './slug'
+import { laterDay } from './time'
 
 const OWNERSHIP_PRIORITY: Record<Ownership, number> = {
   physical: 1,
@@ -65,6 +67,10 @@ async function readOptionalJson<T>(path: string, fallback: T): Promise<T> {
   return (await file.json()) as T
 }
 
+export function readMetadata(dataDir: string): Promise<MetadataCacheFile> {
+  return readOptionalJson(join(dataDir, 'metadata/games-meta.json'), { updatedAt: '', games: {} })
+}
+
 function choosePrimaryOwnership(copies: SourceCopy[]): Ownership {
   let best: Ownership = 'subscription'
   for (const copy of copies) {
@@ -73,12 +79,6 @@ function choosePrimaryOwnership(copies: SourceCopy[]): Ownership {
     }
   }
   return best
-}
-
-function maxDate(a?: string, b?: string): string | undefined {
-  if (!a) return b
-  if (!b) return a
-  return a >= b ? a : b
 }
 
 function minDate(a?: string, b?: string): string | undefined {
@@ -115,7 +115,12 @@ export function withoutUbisoftOverlap(copies: SourceCopy[]): SourceCopy[] {
   return copies.filter((c) => !smaller.includes(c))
 }
 
-export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult> {
+export async function buildCatalog(
+  dataDir: string,
+  config?: Config,
+  cache?: MetadataCacheFile,
+): Promise<BuildCatalogResult> {
+  const isOn = (name: string) => !config?.disabled.has(name)
   const sourcesDir = join(dataDir, 'sources')
   const curated = await readOptionalYaml<CuratedGamesFile>(join(dataDir, 'curated/games.yaml'), {
     games: {},
@@ -129,10 +134,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
   const diary = await readOptionalYaml<DiaryFile>(join(dataDir, 'curated/diary.yaml'), {
     entries: [],
   })
-  const metaCache = await readOptionalJson<MetadataCacheFile>(
-    join(dataDir, 'metadata/games-meta.json'),
-    { updatedAt: '', games: {} },
-  )
+  const metaCache = cache ?? (await readMetadata(dataDir))
 
   const titleMergeIndex = new Map<string, string>()
   for (const [variant, canonical] of Object.entries(aliases.titleMerges ?? {})) {
@@ -151,6 +153,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
   }
 
   for (const filename of sourceFiles) {
+    if (!isOn(filename.replace('.json', ''))) continue
     const full = join(sourcesDir, filename)
     const raw = (await Bun.file(full).json()) as SourceSnapshot | YouTubeSnapshot
     if ('channelId' in raw) {
@@ -163,13 +166,14 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       })
       continue
     }
+    const items = raw.items.filter((i) => i.ownership !== 'family_shared' || isOn('steam-family'))
     sourceSummaries.push({
       source: raw.source,
       syncedAt: raw.syncedAt,
       syncMode: raw.syncMode,
-      itemCount: raw.items.length,
+      itemCount: items.length,
     })
-    allCopies.push(...raw.items)
+    allCopies.push(...items)
   }
 
   for (const entry of Object.values(curated.games ?? {})) {
@@ -515,7 +519,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
     let acquiredAt: string | undefined
     let statusHint: PlayStatus | undefined
     for (const c of acc.copies) {
-      lastPlayedAt = maxDate(lastPlayedAt, c.lastPlayedAt)
+      lastPlayedAt = laterDay(lastPlayedAt, c.lastPlayedAt)
       acquiredAt = minDate(acquiredAt, c.acquiredAt)
       if (c.statusHint === 'playing') statusHint = 'playing'
       else if (c.statusHint === 'completed' && statusHint !== 'playing') statusHint = 'completed'
@@ -566,9 +570,9 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       coverUrl,
       headerUrl,
       releaseYear: meta?.releaseYear,
-      links: meta?.links,
-      timeToBeat: meta?.timeToBeat,
-      linux: meta?.linux,
+      links: isOn('links') ? meta?.links : undefined,
+      timeToBeat: isOn('completion-times') ? meta?.timeToBeat : undefined,
+      linux: isOn('linux') ? meta?.linux : undefined,
       genres: meta?.genres ?? [],
       recordings,
       playlists: Array.from(acc.playlists.values()).sort((a, b) => b.videoCount - a.videoCount),
@@ -606,6 +610,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
 
   const catalog: Catalog = {
     generatedAt: new Date().toISOString(),
+    hasCsv: isOn('csv'),
     channel: youtube
       ? {
           handle: youtube.channelHandle,

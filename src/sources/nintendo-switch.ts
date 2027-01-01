@@ -1,8 +1,7 @@
-import { mkdir } from 'node:fs/promises'
-import { join } from 'node:path'
-
+import type { Source } from '../lib/config'
 import { cleanTitle, normalizeKey } from '../lib/slug'
-import type { SourceCopy, SourceSnapshot } from '../types'
+import { readItems, writeItems } from '../lib/snapshot'
+import type { SourceCopy } from '../types'
 
 const NINTENDO_CLIENT_ID = '5c38e31cd085304b'
 const NINTENDO_USER_AGENT = 'com.nintendo.znej/3.0.3 (iOS/26.0.1)'
@@ -215,21 +214,15 @@ function parseAccountMap(raw: string): Record<string, NintendoAccountConfig> {
   return out
 }
 
-export async function syncSwitch(dataDir: string): Promise<void> {
-  const rawAccounts = process.env.NINTENDO_ACCOUNTS_JSON
-  if (!rawAccounts) {
-    throw new Error('NINTENDO_ACCOUNTS_JSON is required')
-  }
+async function sync(dataDir: string): Promise<void> {
+  const rawAccounts = process.env.NINTENDO_ACCOUNTS_JSON ?? ''
   const accountMap = parseAccountMap(rawAccounts)
   const labels = Object.keys(accountMap)
   if (labels.length === 0) {
     throw new Error('NINTENDO_ACCOUNTS_JSON has no configured accounts')
   }
 
-  const outPath = join(dataDir, 'sources/nintendo-switch.json')
-  const existing: SourceCopy[] = (await Bun.file(outPath).exists())
-    ? (((await Bun.file(outPath).json()) as SourceSnapshot).items ?? [])
-    : []
+  const existing = await readItems(dataDir, 'nintendo-switch')
 
   const syncedAccounts = new Set<string>(labels)
   const existingByAccountNorm = new Map<string, SourceCopy>()
@@ -329,21 +322,12 @@ export async function syncSwitch(dataDir: string): Promise<void> {
 
   // Keep items from accounts not yet linked in NINTENDO_ACCOUNTS_JSON
   const preservedOtherAccounts = existing.filter((item) => !syncedAccounts.has(item.account))
-  const merged = [...freshItems, ...preservedOtherAccounts].sort((a, b) =>
-    `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
-      `${b.account}:${b.title}:${b.externalId ?? ''}`,
-    ),
-  )
+  const merged = [...freshItems, ...preservedOtherAccounts]
 
-  const snapshot: SourceSnapshot = {
-    source: 'nintendo-switch',
-    syncedAt: new Date().toISOString(),
-    syncMode: 'ci',
-    items: merged,
-  }
-  await mkdir(join(dataDir, 'sources'), { recursive: true })
-  await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
+  await writeItems(dataDir, 'nintendo-switch', merged)
   console.log(
     `synced nintendo-switch: ${totalVgcs} digital VGCs + ${totalPlayed} played titles across ${labels.length} account(s) (total ${merged.length})`,
   )
 }
+
+export default { needs: ['NINTENDO_ACCOUNTS_JSON'], sync } satisfies Source

@@ -1,8 +1,6 @@
-import { mkdir } from 'node:fs/promises'
-import { join } from 'node:path'
-
-import { buildCatalog, steamHeaderUrl, steamLibraryCoverUrl } from '../lib/catalog'
-import { runPool } from '../lib/pool'
+import { steamHeaderUrl, steamLibraryCoverUrl } from '../lib/catalog'
+import type { MetadataStep } from '../lib/config'
+import { mapPool } from '../lib/pool'
 import { cleanTitle, normalizeKey } from '../lib/slug'
 import type { CatalogGame, GameMetadata, MetadataCacheFile, Platform } from '../types'
 
@@ -323,17 +321,14 @@ async function fetchSteamStoreMatch(title: string): Promise<number | undefined> 
   return exact?.id
 }
 
-export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
-  const cachePath = join(dataDir, 'metadata/games-meta.json')
-  const cache: MetadataCacheFile = (await Bun.file(cachePath).exists())
-    ? ((await Bun.file(cachePath).json()) as MetadataCacheFile)
-    : { updatedAt: '', games: {} }
+// Games no store knows are asked for again on every run, so a run only tries the most played ones.
+const MAX_LOOKUPS = 30
 
+async function update(cache: MetadataCacheFile, games: CatalogGame[]): Promise<void> {
   const sgdbKey = process.env.STEAMGRIDDB_API_KEY
-  const { catalog } = await buildCatalog(dataDir)
 
   // Step 1: Refresh real hashed Steam CDN asset URLs and localized titles via IStoreBrowseService
-  const steamItems = catalog.games
+  const steamItems = games
     .map((g) => {
       const cur = cache.games[g.slug]
       const appId = cur?.steamAppId ?? g.steamAppId
@@ -401,7 +396,7 @@ export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
   }
 
   // Step 2: Enrich missing covers (console games + non-Steam PC) via SteamGridDB + Libretro Boxarts + SteamStore
-  const candidates = catalog.games.filter((g) => {
+  const candidates = games.filter((g) => {
     if (g.coverUrl && !isLegacyUnverifiedSteamUrl(g.coverUrl)) return false
     const cachedCover = cache.games[g.slug]?.coverUrl
     if (cachedCover && !isLegacyUnverifiedSteamUrl(cachedCover)) return false
@@ -419,7 +414,7 @@ export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
     return score(b) - score(a)
   })
 
-  const batch = priority.slice(0, limit)
+  const batch = priority.slice(0, MAX_LOOKUPS)
   const consolePlatformsNeeded = Array.from(
     new Set(batch.flatMap((g) => g.platforms).filter((p) => Boolean(LIBRETRO_SYSTEMS[p]))),
   )
@@ -430,7 +425,7 @@ export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
 
   let enriched = 0
   let libretroHits = 0
-  await runPool(batch, 8, async (game) => {
+  await mapPool(batch, 8, async (game) => {
     try {
       let meta: GameMetadata | undefined
       const isConsoleOnly = game.platforms.every((p) => CONSOLE_PLATFORMS.has(p))
@@ -480,18 +475,11 @@ export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
     }
   })
 
-  cache.updatedAt = new Date().toISOString()
-  await mkdir(join(dataDir, 'metadata'), { recursive: true })
-  const sortedGames = Object.fromEntries(
-    Object.entries(cache.games).sort((a, b) => a[0].localeCompare(b[0])),
-  )
-  await Bun.write(
-    cachePath,
-    `${JSON.stringify({ updatedAt: cache.updatedAt, games: sortedGames }, null, 2)}\n`,
-  )
   console.log(
     `refreshed ${refreshedAssets} Steam assets, enriched ${enriched} covers ` +
       `(SteamStore${sgdbKey ? '+SteamGridDB' : ''}${libretroHits > 0 ? `+Libretro:${libretroHits}` : ''}), ` +
-      `localized ${titled} Steam titles (cache size: ${Object.keys(sortedGames).length})`,
+      `localized ${titled} Steam titles`,
   )
 }
+
+export default { needs: [], update } satisfies MetadataStep

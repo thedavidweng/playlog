@@ -1,7 +1,6 @@
-import { mkdir } from 'node:fs/promises'
-import { join } from 'node:path'
-
-import type { Platform, PlayStatus, SourceCopy, SourceSnapshot } from '../types'
+import type { Source } from '../lib/config'
+import { writeItems } from '../lib/snapshot'
+import type { Platform, PlayStatus, SourceCopy } from '../types'
 
 interface RaCompletionEntry {
   GameID: number
@@ -52,12 +51,9 @@ function mapRaConsoleToPlatform(consoleName?: string): Platform {
   return 'other'
 }
 
-export async function syncRetroAchievements(dataDir: string): Promise<void> {
-  const apiKey = process.env.RETROACHIEVEMENTS_API_KEY
-  const username = process.env.RETROACHIEVEMENTS_USERNAME
-  if (!apiKey || !username) {
-    throw new Error('RETROACHIEVEMENTS_API_KEY and RETROACHIEVEMENTS_USERNAME are required')
-  }
+async function sync(dataDir: string): Promise<void> {
+  const apiKey = process.env.RETROACHIEVEMENTS_API_KEY ?? ''
+  const username = process.env.RETROACHIEVEMENTS_USERNAME ?? ''
 
   const byGameId = new Map<string, SourceCopy>()
 
@@ -132,19 +128,13 @@ export async function syncRetroAchievements(dataDir: string): Promise<void> {
     if (results.length < count || (comp.Total !== undefined && offset >= comp.Total)) break
   }
 
-  const items = [...byGameId.values()].sort((a, b) =>
-    `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
-      `${b.account}:${b.title}:${b.externalId ?? ''}`,
-    ),
-  )
+  const items = [...byGameId.values()]
 
-  const snapshot: SourceSnapshot = {
-    source: 'retroachievements',
-    syncedAt: new Date().toISOString(),
-    syncMode: 'ci',
-    items,
-  }
-  await mkdir(join(dataDir, 'sources'), { recursive: true })
-  await Bun.write(join(dataDir, 'sources/retro.json'), `${JSON.stringify(snapshot, null, 2)}\n`)
+  await writeItems(dataDir, 'retroachievements', items)
   console.log(`synced retroachievements: ${items.length} games`)
 }
+
+export default {
+  needs: ['RETROACHIEVEMENTS_API_KEY', 'RETROACHIEVEMENTS_USERNAME'],
+  sync,
+} satisfies Source

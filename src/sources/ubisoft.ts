@@ -1,10 +1,9 @@
-import { mkdir } from 'node:fs/promises'
-import { join } from 'node:path'
-
-import { persistBwsSecret } from '../lib/bws'
-import { runPool } from '../lib/pool'
+import type { Source } from '../lib/config'
+import { mapPool } from '../lib/pool'
+import { persistSecret } from '../lib/secrets'
 import { cleanTitle, normalizeKey } from '../lib/slug'
-import type { SourceCopy, SourceSnapshot } from '../types'
+import { readItems, writeItems } from '../lib/snapshot'
+import type { SourceCopy } from '../types'
 
 const UBISOFT_APP_ID = 'f68a4bb5-608a-4ff2-8123-be8ef797e0a6'
 const UBISOFT_UA =
@@ -120,11 +119,8 @@ async function refreshUbisoftSession(auth: UbisoftAuthState): Promise<UbisoftAut
   throw new Error('Ubisoft session refresh failed; re-authenticate UBISOFT_AUTH_JSON')
 }
 
-export async function syncUbisoft(dataDir: string): Promise<void> {
-  const raw = process.env.UBISOFT_AUTH_JSON
-  if (!raw) {
-    throw new Error('UBISOFT_AUTH_JSON is required')
-  }
+async function sync(dataDir: string): Promise<void> {
+  const raw = process.env.UBISOFT_AUTH_JSON ?? ''
   const initial = JSON.parse(raw) as UbisoftAuthState
   const auth = await refreshUbisoftSession(initial)
   if (!auth.ticket || !auth.sessionId) {
@@ -133,7 +129,7 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
 
   const serialized = JSON.stringify(auth)
   if (serialized !== raw.trim()) {
-    await persistBwsSecret('UBISOFT_AUTH_JSON', serialized)
+    await persistSecret('UBISOFT_AUTH_JSON', serialized)
   }
 
   const query = `query AllGames {
@@ -172,12 +168,9 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
 
   const gqlData = (await gqlRes.json()) as UbisoftAllGamesResponse
   const nodes = gqlData.data?.viewer?.ownedGames?.nodes ?? []
-  const account = process.env.UBISOFT_ACCOUNT_LABEL || auth.username || 'Ubisoft-Main'
+  const account = auth.username || 'Ubisoft-Main'
 
-  const outPath = join(dataDir, 'sources/ubisoft.json')
-  const existing: SourceCopy[] = (await Bun.file(outPath).exists())
-    ? (((await Bun.file(outPath).json()) as SourceSnapshot).items ?? [])
-    : []
+  const existing = await readItems(dataDir, 'ubisoft')
   const existingByNorm = new Map<string, SourceCopy>()
   for (const item of existing) {
     existingByNorm.set(normalizeKey(item.title), item)
@@ -205,7 +198,7 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
     byNorm.set(norm, copy)
   }
 
-  await runPool([...byNorm.values()], 4, async (copy) => {
+  await mapPool([...byNorm.values()], 4, async (copy) => {
     const res = await fetch(
       `https://public-ubiservices.ubi.com/v1/profiles/${auth.userId}/statscard?spaceId=${copy.externalId}`,
       {
@@ -227,16 +220,11 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
     if (minutes > 0) copy.playtimeMinutes = minutes
   })
 
-  const items = [...byNorm.values()].sort((a, b) => a.title.localeCompare(b.title))
-  const snapshot: SourceSnapshot = {
-    source: 'ubisoft',
-    syncedAt: new Date().toISOString(),
-    syncMode: 'ci',
-    items,
-  }
-  await mkdir(join(dataDir, 'sources'), { recursive: true })
-  await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
+  const items = [...byNorm.values()]
+  await writeItems(dataDir, 'ubisoft', items)
   console.log(
     `synced ubisoft: ${items.length} owned games, ${items.filter((i) => i.playtimeMinutes).length} with playtime`,
   )
 }
+
+export default { needs: ['UBISOFT_AUTH_JSON'], sync } satisfies Source

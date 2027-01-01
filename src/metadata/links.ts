@@ -1,6 +1,5 @@
-import { join } from 'node:path'
-
-import { buildCatalog } from '../lib/catalog'
+import type { MetadataStep } from '../lib/config'
+import { chunk } from '../lib/pool'
 import type { CatalogGame, GameLinks, MetadataCacheFile, Platform } from '../types'
 
 export interface SparqlBinding {
@@ -101,34 +100,33 @@ async function lookup(
   keep: (rows: SparqlBinding[]) => SparqlBinding[] = (rows) => rows,
 ): Promise<Map<string, GameLinks>> {
   const out = new Map<string, GameLinks>()
-  for (let i = 0; i < keys.length; i += CHUNK_SIZE) {
-    const bindings = await runSparql(toQuery(keys.slice(i, i + CHUNK_SIZE)))
+  for (const batch of chunk(keys, CHUNK_SIZE)) {
+    const bindings = await runSparql(toQuery(batch))
     for (const [key, links] of collectLinks(keep(bindings))) out.set(key, links)
   }
   return out
 }
 
-export async function syncLinks(dataDir: string): Promise<void> {
-  const cachePath = join(dataDir, 'metadata/games-meta.json')
-  const cache = (await Bun.file(cachePath).json()) as MetadataCacheFile
-  const { catalog } = await buildCatalog(dataDir)
-  const pending = catalog.games.filter((g) => !g.links && !g.tags.includes('utility'))
+async function update(cache: MetadataCacheFile, games: CatalogGame[]): Promise<void> {
+  const pending = games.filter((g) => !g.links && !g.tags.includes('utility'))
 
-  const bySteamId = await lookup(
-    [...new Set(pending.flatMap((g) => (g.steamAppId ? [String(g.steamAppId)] : [])))],
-    (ids) => `SELECT ?key ?item ?hltb ?pcgw ?igdb ?page WHERE {
+  const withoutAppId = pending.filter((g) => !g.steamAppId)
+  const [bySteamId, byTitle] = await Promise.all([
+    lookup(
+      [...new Set(pending.flatMap((g) => (g.steamAppId ? [String(g.steamAppId)] : [])))],
+      (ids) => `SELECT ?key ?item ?hltb ?pcgw ?igdb ?page WHERE {
       VALUES ?key { ${ids.map((id) => JSON.stringify(id)).join(' ')} }
       ?item wdt:P1733 ?key . ${ID_CLAUSES} }`,
-  )
-  const withoutAppId = pending.filter((g) => !g.steamAppId)
-  const byTitle = await lookup(
-    [...new Set(withoutAppId.map((g) => g.titleEn ?? g.title))],
-    (titles) => `SELECT ?key ?item ?platform ?hltb ?pcgw ?igdb ?page WHERE {
+    ),
+    lookup(
+      [...new Set(withoutAppId.map((g) => g.titleEn ?? g.title))],
+      (titles) => `SELECT ?key ?item ?platform ?hltb ?pcgw ?igdb ?page WHERE {
       VALUES ?label { ${titles.map((t) => `${JSON.stringify(t)}@en ${JSON.stringify(t)}@mul`).join(' ')} }
       ?item rdfs:label ?label; wdt:P31 wd:Q7889; wdt:P400/rdfs:label ?on .
       FILTER(LANG(?on) IN ("en", "mul")) BIND(STR(?on) AS ?platform) BIND(STR(?label) AS ?key) ${ID_CLAUSES} }`,
-    (rows) => onOwnedPlatform(rows, withoutAppId),
-  )
+      (rows) => onOwnedPlatform(rows, withoutAppId),
+    ),
+  ])
 
   let added = 0
   for (const g of pending) {
@@ -139,11 +137,7 @@ export async function syncLinks(dataDir: string): Promise<void> {
     cache.games[g.slug] = { ...cache.games[g.slug], links }
     added += 1
   }
-  if (added > 0) {
-    cache.games = Object.fromEntries(
-      Object.entries(cache.games).sort((a, b) => a[0].localeCompare(b[0])),
-    )
-    await Bun.write(cachePath, `${JSON.stringify(cache, null, 2)}\n`)
-  }
   console.log(`linked ${added} of ${pending.length} unlinked games via Wikidata`)
 }
+
+export default { needs: [], after: 'covers', update } satisfies MetadataStep

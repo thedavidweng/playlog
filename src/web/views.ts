@@ -80,6 +80,7 @@ export interface ViewContext {
 }
 
 const SOURCE_LABELS: Record<string, string> = {
+  exophase: 'Exophase',
   'local-archive': 'Console archive',
   retroachievements: 'RetroAchievements',
   'xbox-gamepass': 'Xbox Game Pass',
@@ -506,10 +507,14 @@ export function renderLibraryBody(ctx: ViewContext): string {
         ${select('sort', copy.sortAria, library.sort, 'recent', sorts)}
         ${select('holding', copy.filterHolding, library.holding, 'mine', holdings)}
         ${select('account', copy.filterAccount, library.account, 'all', [['all', copy.anyAccount], ...[...accounts].sort().map((a): [string, string] => [a, a])])}
-        ${select('linux', copy.filterLinux, library.linux, 'all', [
-          ['all', copy.anySystem],
-          ['runs', copy.runsOnLinux],
-        ])}
+        ${
+          catalog.games.some((g) => g.linux)
+            ? select('linux', copy.filterLinux, library.linux, 'all', [
+                ['all', copy.anySystem],
+                ['runs', copy.runsOnLinux],
+              ])
+            : ''
+        }
         ${isFiltered ? `<button type="button" class="text-link" data-clear>${esc(copy.clearFilters)}</button>` : ''}
       </div>
       <div class="layout" role="group" aria-label="${esc(copy.viewAria)}">
@@ -620,11 +625,13 @@ export function renderSources(ctx: ViewContext): string {
       <tbody>${catalog.sources
         .map(
           (s) =>
-            `<tr><td>${esc(SOURCE_LABELS[s.source] ?? PLATFORM_LABELS[lang][s.source as Platform])}</td><td class="muted">${esc(SYNC_MODE_LABELS[lang][s.syncMode] ?? s.syncMode)}</td><td class="num end">${s.itemCount.toLocaleString('en-US')}</td><td class="num end muted">${s.syncedAt.slice(0, 10)}</td></tr>`,
+            `<tr><td>${esc(SOURCE_LABELS[s.source] ?? PLATFORM_LABELS[lang][s.source as Platform] ?? s.source)}</td><td class="muted">${esc(SYNC_MODE_LABELS[lang][s.syncMode] ?? s.syncMode)}</td><td class="num end">${s.itemCount.toLocaleString('en-US')}</td><td class="num end muted">${s.syncedAt.slice(0, 10)}</td></tr>`,
         )
         .join('')}</tbody>
     </table>
-    <section>
+    ${
+      catalog.hasCsv
+        ? `<section>
       ${sectionHead(copy.exports)}
       <div class="buttons">
         ${csv('playlog-backloggd.csv', 'Backloggd')}
@@ -632,6 +639,8 @@ export function renderSources(ctx: ViewContext): string {
         ${csv('playlog-switch-retro.csv', 'Switch &amp; Retro')}
       </div>
     </section>`
+        : ''
+    }`
 }
 
 function storeUrl(copy: SourceCopy, game: CatalogGame): string | undefined {
