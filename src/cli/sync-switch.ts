@@ -292,6 +292,7 @@ export async function syncSwitch(dataDir: string): Promise<void> {
       if (mins > 0) copy.playtimeMinutes = mins
       const lastPlayed = hist?.lastPlayedAt?.slice(0, 10) ?? prev?.lastPlayedAt
       if (lastPlayed) copy.lastPlayedAt = lastPlayed
+      if (prev?.coverUrl) copy.coverUrl = prev.coverUrl
       if (prev?.acquiredAt) copy.acquiredAt = prev.acquiredAt
       if (prev?.price) copy.price = prev.price
       freshItems.push(copy)

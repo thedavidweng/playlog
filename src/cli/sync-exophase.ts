@@ -85,10 +85,8 @@ export async function syncExophase(dataDir: string): Promise<void> {
     throw new Error('EXOPHASE_PLAYER_ID (numeric playerProfileId) is required')
   }
 
-  const [appleGames, nintendoGames] = await Promise.all([
-    fetchExophaseEnvironment(playerId, 'apple'),
-    fetchExophaseEnvironment(playerId, 'nintendo'),
-  ])
+  const appleGames = await fetchExophaseEnvironment(playerId, 'apple')
+  const nintendoGames = await fetchExophaseEnvironment(playerId, 'nintendo')
 
   const now = new Date().toISOString()
   await mkdir(join(dataDir, 'sources'), { recursive: true })
@@ -129,7 +127,7 @@ export async function syncExophase(dataDir: string): Promise<void> {
   const iosSnapshot: SourceSnapshot = {
     source: 'ios',
     syncedAt: now,
-    syncMode: 'ci',
+    syncMode: 'local-cli',
     items: iosItems,
   }
   await Bun.write(join(dataDir, 'sources/ios.json'), `${JSON.stringify(iosSnapshot, null, 2)}\n`)
