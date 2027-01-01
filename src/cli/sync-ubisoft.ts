@@ -2,6 +2,7 @@ import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
 import { persistBwsSecret } from '../lib/bws'
+import { runPool } from '../lib/pool'
 import { cleanTitle, normalizeKey } from '../lib/slug'
 import type { SourceCopy, SourceSnapshot } from '../types'
 
@@ -185,6 +186,34 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
     if (prev?.playtimeMinutes) copy.playtimeMinutes = prev.playtimeMinutes
     byNorm.set(norm, copy)
   }
+
+  const statNames = new Set<string>()
+  await runPool([...byNorm.values()], 4, async (copy) => {
+    const res = await fetch(
+      `https://public-ubiservices.ubi.com/v1/profiles/${auth.userId}/statscard?spaceId=${copy.externalId}`,
+      {
+        headers: {
+          Authorization: `Ubi_v1 t=${auth.ticket}`,
+          'Ubi-AppId': UBISOFT_APP_ID,
+          'Ubi-SessionId': String(auth.sessionId),
+          'User-Agent': UBISOFT_UA,
+        },
+      },
+    )
+    if (!res.ok) {
+      statNames.add(`HTTP ${res.status}`)
+      return
+    }
+    const card = (await res.json()) as {
+      Statscards?: Array<{ statName?: string; displayName?: string; unit?: string }>
+    }
+    for (const s of card.Statscards ?? []) {
+      if (/time|hour/i.test(`${s.statName} ${s.displayName}`)) {
+        statNames.add(`${s.statName}|${s.displayName}|${s.unit}`)
+      }
+    }
+  })
+  console.log('ubisoft time stats:', [...statNames].join('; '))
 
   const items = [...byNorm.values()].sort((a, b) => a.title.localeCompare(b.title))
   const snapshot: SourceSnapshot = {

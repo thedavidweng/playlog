@@ -2,6 +2,7 @@ import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
 import { buildCatalog, steamHeaderUrl, steamLibraryCoverUrl } from '../lib/catalog'
+import { runPool } from '../lib/pool'
 import { cleanTitle, normalizeKey } from '../lib/slug'
 import type { CatalogGame, GameMetadata, MetadataCacheFile, Platform } from '../types'
 
@@ -320,22 +321,6 @@ async function fetchSteamStoreMatch(title: string): Promise<number | undefined> 
   const targetNorm = normalizeKey(title)
   const exact = (data.items ?? []).find((item) => normalizeKey(item.name) === targetNorm)
   return exact?.id
-}
-
-async function runPool<T>(
-  items: T[],
-  concurrency: number,
-  worker: (item: T) => Promise<void>,
-): Promise<void> {
-  let idx = 0
-  const runners = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
-    while (idx < items.length) {
-      const cur = items[idx]
-      idx += 1
-      if (cur !== undefined) await worker(cur)
-    }
-  })
-  await Promise.all(runners)
 }
 
 export async function syncMetadata(dataDir: string, limit = 60): Promise<void> {
