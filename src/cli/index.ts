@@ -8,6 +8,7 @@ import { auditClaims } from './audit-claims'
 import { type CsvFormat, type CsvScope, exportCsv } from './export-csv'
 import { importSource } from './import-source'
 import { migrateNotionExport } from './migrate-notion'
+import { reportUnknownGames } from './report-unknown-games'
 import { syncAmazon } from './sync-amazon'
 import { syncEa } from './sync-ea'
 import { syncEpic } from './sync-epic'
@@ -101,6 +102,9 @@ async function main(): Promise<void> {
       console.log(`validated ${result.filesChecked} data files (0 errors, 0 PII violations)`)
       return
     }
+    case 'report-unknown-games':
+      await reportUnknownGames(DATA_DIR, allArgs.includes('--dry-run'))
+      return
     case 'unmatched': {
       const { unmatchedVideos } = await buildCatalog(DATA_DIR)
       const grouped = new Map<string, { count: number; playlists: Set<string>; sample: string }>()
@@ -327,7 +331,7 @@ async function main(): Promise<void> {
     }
     default: {
       console.error(
-        'Commands: build | validate | unmatched [--json] | auth <steam-family|gog> | sync <all|steam|steam-family|xbox|psn|epic|gog|amazon|switch|youtube|metadata|links|linux|igdb> | import <source> <file> | migrate-notion <file>',
+        'Commands: build | validate | unmatched [--json] | report-unknown-games [--dry-run] | auth <steam-family|gog> | sync <all|steam|steam-family|xbox|psn|epic|gog|amazon|switch|youtube|metadata|links|linux|igdb> | import <source> <file> | migrate-notion <file>',
       )
       process.exit(1)
     }

@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
 import { renderGamesCsv } from '../src/cli/export-csv'
+import { isKnownName } from '../src/cli/report-unknown-games'
 import { keepPlayed } from '../src/cli/sync-gamepass'
 import { toTimeToBeat } from '../src/cli/sync-igdb'
 import { collectLinks, onOwnedPlatform } from '../src/cli/sync-links'
@@ -529,6 +530,13 @@ describe('database connectors', () => {
       copy('Hi-Fi RUSH', 300),
       { ...copy('Mixtape', 90), note: 'No longer on Game Pass' },
     ])
+  })
+
+  test('knows a game by its exact name or an alternative name, not by a near match', () => {
+    const results = [{ name: 'Yakuza 0', alternative_names: [{ name: '如龙0' }] }]
+    expect(isKnownName('YAKUZA 0', results)).toBe(true)
+    expect(isKnownName('如龙0', results)).toBe(true)
+    expect(isKnownName('Yakuza', results)).toBe(false)
   })
 
   test('works out the year of Luna plays from their newest-first order', () => {
