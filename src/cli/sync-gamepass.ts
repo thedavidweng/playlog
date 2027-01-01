@@ -2,6 +2,7 @@ import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
 import { cleanTitle, normalizeKey } from '../lib/slug'
+import { readSnapshot } from '../lib/snapshot'
 import type { SourceCopy, SourceSnapshot } from '../types'
 
 const GAME_PASS_SIGLS: Array<{ label: string; id: string }> = [
@@ -152,7 +153,7 @@ export async function syncGamePass(dataDir: string): Promise<void> {
   }
 
   const outPath = join(dataDir, 'sources/xbox-gamepass.json')
-  const previous = ((await Bun.file(outPath).json()) as SourceSnapshot).items
+  const previous = (await readSnapshot(outPath))?.items ?? []
   const items = keepPlayed([...byNorm.values()], previous).sort((a, b) =>
     a.title.localeCompare(b.title),
   )

@@ -3,6 +3,7 @@ import { join } from 'node:path'
 
 import { runPool } from '../lib/pool'
 import { normalizeKey } from '../lib/slug'
+import { readSnapshot } from '../lib/snapshot'
 import type { SourceCopy, SourceSnapshot } from '../types'
 
 interface OpenXblTitle {
@@ -72,9 +73,9 @@ export async function syncXbox(dataDir: string): Promise<void> {
   const titles = data.content?.titles ?? data.titles ?? []
   const outPath = join(dataDir, 'sources/xbox.json')
 
-  const snapshotBefore = (await Bun.file(outPath).json()) as SourceSnapshot
-  const existing = snapshotBefore.items
-  const lastSyncDay = snapshotBefore.syncedAt.slice(0, 10)
+  const previous = await readSnapshot(outPath)
+  const existing = previous?.items ?? []
+  const lastSyncDay = previous?.syncedAt.slice(0, 10) ?? ''
 
   // OpenXBL titleHistory includes Windows Game Bar launches and departed titles, so it never adds
   // games; sync-gamepass.ts owns the Game Pass list and keeps the playtime written here.
@@ -85,8 +86,9 @@ export async function syncXbox(dataDir: string): Promise<void> {
   }
 
   const gamePassPath = join(dataDir, 'sources/xbox-gamepass.json')
-  const gamePass = (await Bun.file(gamePassPath).json()) as SourceSnapshot
-  const gamePassByNorm = new Map(gamePass.items.map((i) => [normalizeKey(i.title), i]))
+  const gamePass = await readSnapshot(gamePassPath)
+  const gamePassItems = gamePass?.items ?? []
+  const gamePassByNorm = new Map(gamePassItems.map((i) => [normalizeKey(i.title), i]))
 
   const due: Array<{ copy: SourceCopy; titleId: string; lastPlayedAt: string }> = []
   let updated = 0
@@ -121,7 +123,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
       copy.lastPlayedAt = lastPlayedAt
     }
   })
-  await Bun.write(gamePassPath, `${JSON.stringify(gamePass, null, 2)}\n`)
+  if (gamePass) await Bun.write(gamePassPath, `${JSON.stringify(gamePass, null, 2)}\n`)
 
   const items = [...byNorm.values()].sort((a, b) =>
     `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
@@ -140,6 +142,6 @@ export async function syncXbox(dataDir: string): Promise<void> {
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
   const timed = (list: SourceCopy[]) => list.filter((i) => i.playtimeMinutes).length
   console.log(
-    `synced xbox: ${items.length} total (${updated} titles updated from OpenXBL, ${timed(items)} with playtime, ${timed(gamePass.items)} more on Game Pass; asked for ${batch.length} of ${due.length} due)`,
+    `synced xbox: ${items.length} total (${updated} titles updated from OpenXBL, ${timed(items)} with playtime, ${timed(gamePassItems)} more on Game Pass; asked for ${batch.length} of ${due.length} due)`,
   )
 }
