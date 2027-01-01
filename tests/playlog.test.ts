@@ -403,6 +403,25 @@ describe('library browsing', () => {
     expect(stageOf(makeGame({ playtimeMinutes: 90, tags: ['endless'] }), now)).toBe('endless')
   })
 
+  test('counts a recently filmed game as playing, but not a recent upload', () => {
+    const filmed = (isUploadDate: boolean) =>
+      makeGame({
+        recordings: [
+          {
+            id: 'v',
+            title: 'Game',
+            url: '',
+            kind: 'video',
+            date: '2026-12-17',
+            isUploadDate,
+            playlistTitles: [],
+          },
+        ],
+      })
+    expect(stageOf(filmed(false), now)).toBe('playing')
+    expect(stageOf(filmed(true), now)).toBe('unfinished')
+  })
+
   test('reports time left only for games with an ending', () => {
     const game = makeGame({ playtimeMinutes: 300, timeToBeat: { main: 600 } })
     expect(progressOf(game)).toEqual({ mainMinutes: 600, remainingMinutes: 300, ratio: 0.5 })

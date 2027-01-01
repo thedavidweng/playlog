@@ -34,6 +34,7 @@ import {
   isOwningCopy,
   isStarted,
   knownTime,
+  lastRecordedDay,
   matchesFilter,
   type Progress,
   progressOf,
@@ -193,19 +194,27 @@ function byRecent(a: CatalogGame, b: CatalogGame): number {
   return (b.lastPlayedAt ?? '').localeCompare(a.lastPlayedAt ?? '')
 }
 
+function lastSeenDay(game: CatalogGame): string {
+  const [played, recorded] = [game.lastPlayedAt?.slice(0, 10) ?? '', lastRecordedDay(game) ?? '']
+  return played > recorded ? played : recorded
+}
+
 function nowCard(game: CatalogGame, ctx: ViewContext): string {
   const { lang, now } = ctx
   const copy = UI_COPY[lang]
   const links = databaseLinks(game)
     .filter((l) => !l.isSearch || l.short === 'HLTB')
     .slice(0, 3)
+  const played = game.lastPlayedAt?.slice(0, 10)
+  const seen = lastSeenDay(game)
+  const label = seen === played ? copy.lastPlayedOn : copy.lastRecordedOn
   return `<li class="now">
     ${cover(game, lang, true)}
     <div class="now-body">
       <h3>${gameLink(game.slug, esc(displayGameTitle(game, lang)), 'now-title')}</h3>
       <p class="muted clip">${esc(platformSummary(game, lang))}</p>
       <p class="now-time num">${esc(timeLabel(game, lang))}</p>
-      ${game.lastPlayedAt ? `<p class="muted num">${esc(copy.lastPlayedOn(formatDay(game.lastPlayedAt, lang, now)))}</p>` : ''}
+      ${seen ? `<p class="muted num">${esc(label(formatDay(seen, lang, now)))}</p>` : ''}
       ${progressMarkup(game, lang)}
       <p class="now-links">${links.map((l) => external(l.url, esc(l.short), 'text-link')).join('')}</p>
     </div>
@@ -301,7 +310,9 @@ export function renderPlaying(ctx: ViewContext): string {
   const { catalog, lang, now } = ctx
   const copy = UI_COPY[lang]
   const games = catalog.games.filter((g) => !g.tags.includes('utility'))
-  const playing = games.filter((g) => stageOf(g, now) === 'playing').sort(byRecent)
+  const playing = games
+    .filter((g) => stageOf(g, now) === 'playing')
+    .sort((a, b) => lastSeenDay(b).localeCompare(lastSeenDay(a)))
   const unfinished = games.filter((g) => stageOf(g, now) === 'unfinished').sort(byRecent)
   const videos = catalog.activity
     .filter((a) => a.kind === 'recording' && a.url && !a.isUploadDate)
