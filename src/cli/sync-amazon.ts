@@ -2,6 +2,7 @@ import { chmod, mkdir, mkdtemp, readdir, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
+import type { NileBundle } from '../lib/amazon'
 import { persistBwsSecret } from '../lib/bws'
 import { normalizeKey } from '../lib/slug'
 import type { SourceCopy, SourceSnapshot } from '../types'
@@ -14,11 +15,6 @@ interface NileLibraryEntry {
   }
   entitlementDateFromEpoch?: number
   purchasedDate?: string
-}
-
-interface NileBundle {
-  version: 2
-  files: Record<string, string>
 }
 
 async function restoreNileFiles(nileDir: string, rawUser: string): Promise<void> {

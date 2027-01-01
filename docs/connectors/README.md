@@ -14,7 +14,7 @@ Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](.
 | Epic Games Store | `ci` | `legendary-gl` (`uvx`, 60s request timeout) + launcher playtime endpoint | `data/sources/epic.json` | `EPIC_LEGENDARY_ACCOUNTS_JSON` | Auto-rotated & written back |
 | GOG | `ci` | GOG Galaxy OAuth + `embed.gog.com` + `gameplay.gog.com` sessions | `data/sources/gog.json` | `GOG_REFRESH_TOKEN` | Auto-rotated & written back |
 | Amazon Games App | `ci` | `imLinguin/nile` (`mise` prebuilt) | `data/sources/amazon-games.json` | `AMAZON_NILE_USER_JSON` | Auto-rotated & written back |
-| Amazon Luna (live) | `ci` | Amazon Luna Standard Catalog API | `data/sources/amazon-luna.json` | None (public API) | None |
+| Amazon Luna (live) | `ci` | Luna Standard catalog + the account's Recently played dates (no playtime) | `data/sources/amazon-luna.json` | `AMAZON_NILE_USER_JSON` (play dates only; the catalog is public) | Shared with Amazon Games |
 | Nintendo Switch | `ci` | Nintendo OAuth `session_token` + Savanna Virtual Game Cards + `znej` Play Activity | `data/sources/nintendo-switch.json` | `NINTENDO_ACCOUNTS_JSON` | 2-year non-rotating `session_token` |
 | Ubisoft Connect | `ci` | Ubisoft Services GraphQL (`AllGames`) + per-game `statscard` playtime | `data/sources/ubisoft.json` | `UBISOFT_AUTH_JSON` | Auto-rotated & written back |
 | RetroAchievements | `ci` | Official RetroAchievements Web API | `data/sources/retro.json` | `RETROACHIEVEMENTS_API_KEY`, `RETROACHIEVEMENTS_USERNAME` | Static |
@@ -70,7 +70,7 @@ Follow `thedavidweng/home` (`docs/agents/environment.md`):
 - **Nintendo Switch** (`NINTENDO_ACCOUNTS_JSON`):
   Run the Nintendo Account OAuth PKCE flow (`client_id=5c38e31cd085304b`, scope `openid user user.mii user.email user.links[].id`) per regional account to obtain a 2-year non-rotating `session_token`, and store `{"Switch-<REGION>": {"sessionToken": "..."}}`.
 - **Ubisoft Connect** (`UBISOFT_AUTH_JSON`):
-  Sign in on `ubisoftconnect.com` in `ego-browser`, read `PRODOverlayConnectLoginData` (`ticket`, `sessionId`, `rememberMeTicket`), and store as `UBISOFT_AUTH_JSON`.
+  Sign in with **Remember me** in `ego-browser`, then read `localStorage` on `connect.ubisoft.com/login?appId=<UBISOFT_APP_ID>`: `rememberMeTicket` from `PRODrememberMe`, and `ticket`, `sessionId`, `userId` from `PRODloginData`. Store them as the `UBISOFT_AUTH_JSON` Actions secret only. A remember-me ticket lasts 14 days and works once; each sync swaps it for a new one, so a second copy elsewhere would break CI.
 - **YouTube OAuth** (`YOUTUBE_OAUTH_JSON`):
   Authenticate with `yutu` and store `{"client_id":...,"client_secret":...,"refresh_token":...}` as `YOUTUBE_OAUTH_JSON` so unlisted videos sync in CI.
 - **Exophase (`EXOPHASE_PLAYER_ID`)**:
