@@ -70,6 +70,7 @@ jobs:
       - run: bun run validate:data
 
       - name: Commit updated snapshots
+        id: snapshots
         run: |
           git add data/
           if git diff --cached --quiet; then
@@ -79,14 +80,18 @@ jobs:
           git config user.name "$GITHUB_REPOSITORY_OWNER"
           git config user.email "$GITHUB_REPOSITORY_OWNER@users.noreply.github.com"
           git commit --quiet -m "chore(data): sync game library snapshots"
+          before_rebase=$(git rev-parse HEAD)
           git pull --quiet --rebase
+          sha=$(git rev-parse HEAD)
+          if [ "$sha" = "$(git rev-parse '@{upstream}')" ]; then
+            echo "Snapshot already pushed."
+            exit 0
+          fi
+          if [ "$sha" != "$before_rebase" ]; then
+            bun run validate:data
+          fi
           git push --quiet
-
-      # A push made with GITHUB_TOKEN does not start the Pages workflow.
-      - name: Publish the site
-        run: gh workflow run pages.yml --ref "$GITHUB_REF_NAME"
-        env:
-          GH_TOKEN: ${{ github.token }}
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
 
       - name: Report games that only videos know
         run: bun run cli unknown-games
@@ -100,3 +105,17 @@ jobs:
         run: |
           echo "::error::Some sources failed. The errors are in the Sync step."
           exit 1
+
+      # GITHUB_TOKEN pushes do not trigger Pages. Only publish a successful sync's new commit.
+      - name: Publish the site
+        if: steps.snapshots.outputs.sha != '' && github.ref_name == github.event.repository.default_branch
+        run: |
+          tip=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/${GITHUB_REF#refs/}" --jq .object.sha)
+          if [ "$tip" != "$SNAPSHOT_SHA" ]; then
+            echo "The branch advanced; skipping this snapshot."
+            exit 0
+          fi
+          gh workflow run pages.yml --ref "$GITHUB_REF_NAME" -f "snapshot_sha=$SNAPSHOT_SHA"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNAPSHOT_SHA: ${{ steps.snapshots.outputs.sha }}
