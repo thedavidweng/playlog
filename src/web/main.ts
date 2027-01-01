@@ -12,6 +12,7 @@ import {
   renderRecordingsBody,
   renderRecordingsShell,
   renderSources,
+  SORT_KEYS,
   type Tab,
   type ViewContext,
 } from './views'
@@ -57,6 +58,7 @@ function readRoute(): void {
       const value = params.get(key)
       if (value) library = { ...library, [key]: value }
     }
+    if (!SORT_KEYS.includes(library.sort)) library.sort = DEFAULT_LIBRARY.sort
   }
 }
 
@@ -259,26 +261,36 @@ function onImageError(e: Event): void {
   img.src = next
 }
 
+// Releasing a captured drag fires a click on the dialog itself, which would read as a backdrop tap.
+let ignoreClickUntil = 0
+
 function enableSheetDrag(): void {
-  let start: { id: number; y: number; time: number } | null = null
+  let start: { id: number; y: number; time: number; isDragging: boolean } | null = null
   dialog.addEventListener('pointerdown', (e) => {
     const target = e.target as HTMLElement
     if (start || !target.closest('.sheet-head') || target.closest('button')) return
     if (!matchMedia('(max-width: 640px)').matches) return
-    start = { id: e.pointerId, y: e.clientY, time: e.timeStamp }
-    dialog.setPointerCapture(e.pointerId)
-    dialog.style.transition = 'none'
+    start = { id: e.pointerId, y: e.clientY, time: e.timeStamp, isDragging: false }
   })
   dialog.addEventListener('pointermove', (e) => {
     if (e.pointerId !== start?.id) return
     const distance = e.clientY - start.y
+    if (!start.isDragging) {
+      if (Math.abs(distance) < 6) return
+      start.isDragging = true
+      dialog.setPointerCapture(e.pointerId)
+      dialog.style.transition = 'none'
+    }
     dialog.style.transform = `translateY(${distance > 0 ? distance : distance / 8}px)`
   })
   const release = (e: PointerEvent) => {
     if (e.pointerId !== start?.id) return
     const distance = e.clientY - start.y
     const velocity = distance / Math.max(1, e.timeStamp - start.time)
+    const { isDragging } = start
     start = null
+    if (!isDragging) return
+    ignoreClickUntil = e.timeStamp + 300
     dialog.style.transition = ''
     const shouldClose =
       e.type === 'pointerup' && distance > 10 && (distance > 120 || velocity > 0.4)
@@ -307,7 +319,7 @@ function wireEvents(): void {
     focusSearch()
   })
   dialog.addEventListener('click', (e) => {
-    if (e.target === dialog) closeGame()
+    if (e.target === dialog && e.timeStamp > ignoreClickUntil) closeGame()
   })
   dialog.addEventListener('cancel', (e) => {
     e.preventDefault()

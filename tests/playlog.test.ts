@@ -5,7 +5,7 @@ import { join } from 'node:path'
 
 import { renderGamesCsv } from '../src/cli/export-csv'
 import { toTimeToBeat } from '../src/cli/sync-igdb'
-import { collectLinks } from '../src/cli/sync-links'
+import { collectLinks, onOwnedPlatform } from '../src/cli/sync-links'
 import { mapRaAwardToStatus } from '../src/cli/sync-retroachievements'
 import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
@@ -391,6 +391,7 @@ describe('library browsing', () => {
   test('infers progress from activity unless a status was set by hand', () => {
     expect(stageOf(makeGame({ lastPlayedAt: '2026-12-02' }), now)).toBe('playing')
     expect(stageOf(makeGame({ lastPlayedAt: '2026-12-01' }), now)).toBe('unfinished')
+    expect(stageOf(makeGame({ lastPlayedAt: '2026-12-31T12:00:00Z' }), now)).toBe('playing')
     expect(stageOf(makeGame({}), now)).toBe('unplayed')
     expect(stageOf(makeGame({ lastPlayedAt: '2026-12-31', status: 'completed' }), now)).toBe(
       'completed',
@@ -447,6 +448,17 @@ describe('database connectors', () => {
       row('God of War', 'Q3', '3'),
     ])
     expect([...links]).toEqual([['Hades', { hltb: '1' }]])
+  })
+
+  test('ignores a same-title game from a platform that is not owned', () => {
+    const game = makeGame({ title: 'Amnesia', platforms: ['psp'] })
+    const row = (platform: string) => ({
+      key: { value: 'Amnesia' },
+      item: { value: platform },
+      platform: { value: platform },
+    })
+    const rows = [row('Commodore 64'), row('PlayStation Portable')]
+    expect(onOwnedPlatform(rows, [game])).toEqual([row('PlayStation Portable')])
   })
 
   test('converts IGDB seconds to minutes', () => {

@@ -2,7 +2,13 @@
   "updatedAt": "2027-01-01T00:32:53.421Z",
   "games": {
     "007-first-light": {
-      "titleEn": "007 First Light"
+      "titleEn": "007 First Light",
+      "links": {
+        "hltb": "85276",
+        "pcgamingwiki": "007_First_Light",
+        "igdb": "007-first-light",
+        "wikipedia": "007_First_Light"
+      }
     },
     "1-2-switch": {
       "titleEn": "1-2-Switch",
@@ -142,12 +148,7 @@
     "3-count-bout": {
       "titleEn": "3 Count Bout",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/9746d307de16c5f999651b0e583e2eeb.png",
-      "releaseYear": 1993,
-      "links": {
-        "pcgamingwiki": "3_Count_Bout",
-        "igdb": "aca-neo-geo-3-count-bout",
-        "wikipedia": "3_Count_Bout"
-      }
+      "releaseYear": 1993
     },
     "3-out-of-10-ep-1-welcome-to-shovelworks": {
       "titleEn": "3 Out of 10: Episode 1 - Welcome to Shovelworks"
@@ -167,6 +168,14 @@
     "3-out-of-10-season-two": {
       "titleEn": "3 Out of 10: Season Two",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/62d5436bc471317605aa1554fdcacf04.png"
+    },
+    "33-immortals": {
+      "links": {
+        "hltb": "129952",
+        "pcgamingwiki": "33_Immortals",
+        "igdb": "33-immortals",
+        "wikipedia": "33_Immortals"
+      }
     },
     "3dmark": {
       "titleEn": "3DMark",
@@ -209,11 +218,7 @@
     "7th-dragon-2020": {
       "titleEn": "7th Dragon 2020",
       "titleZh": "第七龙神2020",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/2c70936fe1aa76d39425e7d801bc6e5d.png",
-      "links": {
-        "hltb": "102",
-        "igdb": "7th-dragon-2020"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2c70936fe1aa76d39425e7d801bc6e5d.png"
     },
     "7th-dragon-2020-ii": {
       "titleEn": "7th Dragon 2020 II",
@@ -231,6 +236,13 @@
         "hltb": "90468",
         "pcgamingwiki": "8Doors:_Arum's_Afterlife_Adventure",
         "igdb": "8doors-arums-afterlife-adventure"
+      }
+    },
+    "9-kings": {
+      "links": {
+        "pcgamingwiki": "9_Kings",
+        "igdb": "9-kings",
+        "wikipedia": "9_Kings"
       }
     },
     "9-years-of-shadows": {
@@ -334,6 +346,14 @@
         "pcgamingwiki": "A_Plague_Tale:_Innocence",
         "igdb": "a-plague-tale-innocence",
         "wikipedia": "A_Plague_Tale:_Innocence"
+      }
+    },
+    "a-quiet-place-the-road-ahead": {
+      "links": {
+        "hltb": "152334",
+        "pcgamingwiki": "A_Quiet_Place:_The_Road_Ahead",
+        "igdb": "a-quiet-place-the-road-ahead",
+        "wikipedia": "A_Quiet_Place:_The_Road_Ahead"
       }
     },
     "a-rats-quest-the-way-back-home": {
@@ -452,6 +472,14 @@
         "igdb": "abscond"
       }
     },
+    "absolum": {
+      "links": {
+        "hltb": "164872",
+        "pcgamingwiki": "Absolum",
+        "igdb": "absolum",
+        "wikipedia": "Absolum"
+      }
+    },
     "absolute-drift": {
       "titleEn": "Absolute Drift",
       "steamAppId": 320140,
@@ -539,12 +567,7 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/dddf3c81432b66702eb9aa3404e99fc5.png",
       "releaseYear": 2007,
       "titleEn": "Ace Combat 6: Fires of Liberation",
-      "titleZh": "皇牌空战6",
-      "links": {
-        "hltb": "170",
-        "igdb": "ace-combat-6-fires-of-liberation",
-        "wikipedia": "Ace_Combat_6:_Fires_of_Liberation"
-      }
+      "titleZh": "皇牌空战6"
     },
     "ace-combat-7-skies-unknown": {
       "steamAppId": 502500,
@@ -898,11 +921,7 @@
       "titleEn": "Aiyoku no Eustia",
       "titleZh": "秋之回忆",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f3c8eba05d4037aa65ce424f72f71f20.jpg",
-      "releaseYear": 2011,
-      "links": {
-        "igdb": "aiyoku-no-eustia-angels-blessing--1",
-        "wikipedia": "Aiyoku_no_Eustia"
-      }
+      "releaseYear": 2011
     },
     "aiyoku-no-eustia-2nd": {
       "titleEn": "Aiyoku no Eustia 2nd",
@@ -983,13 +1002,7 @@
     "akalabeth-world-of-doom": {
       "titleEn": "Akalabeth: World of Doom",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/8f3fb4144d9cc268218d228ac551f149.png",
-      "releaseYear": 1980,
-      "links": {
-        "hltb": "309",
-        "pcgamingwiki": "Akalabeth:_World_of_Doom",
-        "igdb": "akalabeth-world-of-doom",
-        "wikipedia": "Akalabeth:_World_of_Doom"
-      }
+      "releaseYear": 1980
     },
     "akb1-149-love-election": {
       "titleEn": "AKB1/149: Love Election",
@@ -1056,6 +1069,21 @@
         "pcgamingwiki": "Alan_Wake",
         "igdb": "alan-wake",
         "wikipedia": "Alan_Wake"
+      }
+    },
+    "alan-wake-2": {
+      "links": {
+        "hltb": "101237",
+        "pcgamingwiki": "Alan_Wake_II",
+        "igdb": "alan-wake-ii",
+        "wikipedia": "Alan_Wake_2"
+      }
+    },
+    "alan-wake-remastered": {
+      "links": {
+        "hltb": "97692",
+        "pcgamingwiki": "Alan_Wake_Remastered",
+        "igdb": "alan-wake-remastered"
       }
     },
     "alan-wakes-american-nightmare": {
@@ -1197,13 +1225,7 @@
     "alpha-mission-ii": {
       "titleEn": "Alpha Mission II",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/8b7bf7249abac2b50ea94acdfac156c5.png",
-      "releaseYear": 1991,
-      "links": {
-        "hltb": "399",
-        "pcgamingwiki": "Alpha_Mission_II",
-        "igdb": "alpha-mission-ii",
-        "wikipedia": "Alpha_Mission_II"
-      }
+      "releaseYear": 1991
     },
     "alter-ego": {
       "titleEn": "Alter Ego",
@@ -1266,13 +1288,7 @@
     "amnesia": {
       "titleEn": "Amnesia",
       "titleZh": "失忆症",
-      "coverUrl": "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Boxarts/Amnesia%20%28Japan%29.png",
-      "links": {
-        "hltb": "437",
-        "pcgamingwiki": "Amnesia",
-        "igdb": "thomas-m-dischs-amnesia",
-        "wikipedia": "Amnesia_(1986_video_game)"
-      }
+      "coverUrl": "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Boxarts/Amnesia%20%28Japan%29.png"
     },
     "amnesia-a-machine-for-pigs": {
       "titleEn": "Amnesia: A Machine for Pigs",
@@ -1418,12 +1434,7 @@
       "titleEn": "Animal Crossing",
       "titleZh": "动物森林",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/d9e16849e6c8440f27574666b9e9735a.png",
-      "releaseYear": 2001,
-      "links": {
-        "hltb": "472",
-        "igdb": "animal-crossing",
-        "wikipedia": "Animal_Crossing_(video_game)"
-      }
+      "releaseYear": 2001
     },
     "animal-crossing-new-horizons": {
       "titleEn": "Animal Crossing: New Horizons",
@@ -2039,7 +2050,12 @@
     },
     "asphalt-8-airborne": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1872e4656907fd944d624bc033901842.png",
-      "titleEn": "Asphalt 8: Airborne"
+      "titleEn": "Asphalt 8: Airborne",
+      "links": {
+        "pcgamingwiki": "Asphalt_8:_Airborne",
+        "igdb": "asphalt-8-airborne",
+        "wikipedia": "Asphalt_8:_Airborne"
+      }
     },
     "asphalt-legends": {
       "titleEn": "Asphalt Legends",
@@ -2170,7 +2186,13 @@
     },
     "assassins-creed-origins": {
       "titleEn": "Assassin's Creed Origins",
-      "titleZh": "刺客信条：起源"
+      "titleZh": "刺客信条：起源",
+      "links": {
+        "hltb": "46402",
+        "pcgamingwiki": "Assassin's_Creed_Origins",
+        "igdb": "assassins-creed-origins",
+        "wikipedia": "Assassin's_Creed_Origins"
+      }
     },
     "assassins-creed-revelations": {
       "titleEn": "Assassin's Creed Revelations",
@@ -2210,12 +2232,7 @@
         "wikipedia": "Assassin's_Creed_Syndicate"
       }
     },
-    "assassins-creed-the-ezio-collection": {
-      "links": {
-        "hltb": "42685",
-        "igdb": "assassins-creed-the-ezio-collection"
-      }
-    },
+    "assassins-creed-the-ezio-collection": {},
     "assassins-creed-the-rebel-collection": {
       "titleEn": "Assassin's Creed The Rebel Collection"
     },
@@ -2854,6 +2871,14 @@
         "wikipedia": "Battlefield_1"
       }
     },
+    "battlefield-2042": {
+      "links": {
+        "hltb": "93426",
+        "pcgamingwiki": "Battlefield_2042",
+        "igdb": "battlefield-2042",
+        "wikipedia": "Battlefield_2042"
+      }
+    },
     "battlefield-2142": {
       "titleEn": "Battlefield 2142",
       "titleZh": "战地2142",
@@ -2890,6 +2915,14 @@
         "pcgamingwiki": "Battlefield_4",
         "igdb": "battlefield-4",
         "wikipedia": "Battlefield_4"
+      }
+    },
+    "battlefield-6": {
+      "links": {
+        "hltb": "171520",
+        "pcgamingwiki": "Battlefield_6",
+        "igdb": "battlefield-6",
+        "wikipedia": "Battlefield_6"
       }
     },
     "battlefield-hardline": {
@@ -3267,12 +3300,7 @@
       "titleEn": "Big Brain Academy",
       "titleZh": "灵活脑学校：一起伸展大脑",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/bf174219a95464855a08739eebba5cd9.png",
-      "releaseYear": 2005,
-      "links": {
-        "hltb": "1028",
-        "igdb": "big-brain-academy",
-        "wikipedia": "Big_Brain_Academy_(video_game)"
-      }
+      "releaseYear": 2005
     },
     "big-helmet-heroes": {
       "links": {
@@ -3284,12 +3312,7 @@
     "biing-sex-intrigue-and-scalpels": {
       "titleEn": "Biing!: Sex, Intrigue and Scalpels",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a6278739ac0cd1a97cc756224edcb726.png",
-      "releaseYear": 1995,
-      "links": {
-        "hltb": "25622",
-        "pcgamingwiki": "Biing!:_Sex,_Intrigue_and_Scalpels",
-        "igdb": "biing-sex-intrigue-and-scalpels"
-      }
+      "releaseYear": 1995
     },
     "binding-land-levia": {
       "titleEn": "Riviera: The Promised Land",
@@ -3466,6 +3489,11 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/d34db13d481419a33dc92c458b76aa24.png",
       "releaseYear": 2017
     },
+    "black-jacket": {
+      "links": {
+        "pcgamingwiki": "Black_Jacket"
+      }
+    },
     "black-mesa": {
       "titleEn": "Black Mesa",
       "titleZh": "黑山",
@@ -3590,13 +3618,7 @@
       "titleEn": "BlazBlue: Calamity Trigger",
       "titleZh": "苍翼默示录：厄运扳机",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c3266c64171e9d9a811b688aefaafca2.png",
-      "releaseYear": 2014,
-      "links": {
-        "hltb": "1141",
-        "pcgamingwiki": "BlazBlue:_Calamity_Trigger",
-        "igdb": "blazblue-calamity-trigger",
-        "wikipedia": "BlazBlue:_Calamity_Trigger"
-      }
+      "releaseYear": 2014
     },
     "blazblue-continuum-shift-ii": {
       "titleEn": "BlazBlue: Continuum Shift II",
@@ -3652,6 +3674,12 @@
     },
     "blitz-brigade": {
       "titleEn": "Blitz Brigade"
+    },
+    "blood-dungeon": {
+      "links": {
+        "pcgamingwiki": "Blood_Dungeon",
+        "wikipedia": "Blood_Dungeon"
+      }
     },
     "blood-omen-2-legacy-of-kain": {
       "titleEn": "Blood Omen 2: Legacy of Kain",
@@ -3781,6 +3809,12 @@
         "pcgamingwiki": "Bluey:_The_Videogame",
         "igdb": "bluey-the-videogame",
         "wikipedia": "Bluey:_The_Videogame"
+      }
+    },
+    "blueys-happy-snaps": {
+      "links": {
+        "pcgamingwiki": "Bluey's_Happy_Snaps",
+        "wikipedia": "Bluey's_Happy_Snaps"
       }
     },
     "bo-path-of-the-teal-lotus": {
@@ -4031,7 +4065,12 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/5266ecb0dd2aff6547fbc0f769922438.jpg",
       "releaseYear": 2017,
       "titleEn": "Brawl Stars",
-      "titleZh": "荒野乱斗"
+      "titleZh": "荒野乱斗",
+      "links": {
+        "hltb": "63137",
+        "igdb": "brawl-stars",
+        "wikipedia": "Brawl_Stars"
+      }
     },
     "brawlhalla": {
       "links": {
@@ -4179,6 +4218,14 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f06587c1ee6e1096e7256a0a01ab6e6b.png",
       "releaseYear": 2010
     },
+    "brotato": {
+      "links": {
+        "hltb": "114144",
+        "pcgamingwiki": "Brotato",
+        "igdb": "brotato",
+        "wikipedia": "Brotato"
+      }
+    },
     "brotato-nintendo-switch-2": {
       "titleEn": "Brotato Nintendo Switch 2",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/380a54dbb29972346e77b1fdc482ba8f.png",
@@ -4206,6 +4253,14 @@
         "pcgamingwiki": "Brütal_Legend",
         "igdb": "brutal-legend",
         "wikipedia": "Brütal_Legend"
+      }
+    },
+    "buckshot-roulette": {
+      "links": {
+        "hltb": "143310",
+        "pcgamingwiki": "Buckshot_Roulette",
+        "igdb": "buckshot-roulette",
+        "wikipedia": "Buckshot_Roulette"
       }
     },
     "builders-of-egypt-prologue": {
@@ -4412,6 +4467,14 @@
         "pcgamingwiki": "Call_of_Duty:_Infinite_Warfare",
         "igdb": "call-of-duty-infinite-warfare",
         "wikipedia": "Call_of_Duty:_Infinite_Warfare"
+      }
+    },
+    "call-of-duty-mobile": {
+      "links": {
+        "hltb": "72210",
+        "pcgamingwiki": "Call_of_Duty:_Mobile",
+        "igdb": "call-of-duty-mobile",
+        "wikipedia": "Call_of_Duty:_Mobile"
       }
     },
     "call-of-duty-modern-warfare": {
@@ -4679,12 +4742,7 @@
     },
     "carcassonne": {
       "titleEn": "Carcassonne",
-      "titleZh": "卡卡松",
-      "links": {
-        "hltb": "1525",
-        "igdb": "carcassonne",
-        "wikipedia": "Carcassonne_(video_game)"
-      }
+      "titleZh": "卡卡松"
     },
     "card-shark": {
       "titleEn": "Card Shark",
@@ -4776,12 +4834,7 @@
       "titleEn": "Castlevania: Aria of Sorrow",
       "titleZh": "恶魔城：无罪的叹息",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a9fcbba7da26095ce5010a39b8a36509.png",
-      "releaseYear": 2003,
-      "links": {
-        "hltb": "1576",
-        "igdb": "castlevania-aria-of-sorrow",
-        "wikipedia": "Castlevania:_Aria_of_Sorrow"
-      }
+      "releaseYear": 2003
     },
     "castlevania-curse-of-darkness": {
       "titleEn": "Castlevania: Curse of Darkness",
@@ -4807,7 +4860,12 @@
       "titleEn": "Castlevania: Symphony of the Night",
       "titleZh": "恶魔城X 月下夜想曲",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/13e50e203d8be253cc8cd7fbe1509c63.png",
-      "releaseYear": 1997
+      "releaseYear": 1997,
+      "links": {
+        "hltb": "1593",
+        "igdb": "castlevania-symphony-of-the-night",
+        "wikipedia": "Castlevania:_Symphony_of_the_Night"
+      }
     },
     "castlevania-the-dracula-x-chronicles": {
       "titleEn": "Castlevania: The Dracula X Chronicles",
@@ -5462,6 +5520,13 @@
         "igdb": "clouds-and-sheep-2"
       }
     },
+    "cloverpit": {
+      "links": {
+        "pcgamingwiki": "CloverPit",
+        "igdb": "cloverpit",
+        "wikipedia": "CloverPit"
+      }
+    },
     "clubhouse-games-51-worldwide-classics": {
       "titleEn": "Clubhouse Games: 51 Worldwide Classics",
       "titleZh": "游戏厅：51款全球经典游戏",
@@ -5471,6 +5536,13 @@
         "hltb": "76853",
         "igdb": "clubhouse-games-51-worldwide-classics",
         "wikipedia": "Clubhouse_Games:_51_Worldwide_Classics"
+      }
+    },
+    "clue": {
+      "links": {
+        "pcgamingwiki": "Clue:_Murder_at_Boddy_Mansion",
+        "igdb": "clue--2",
+        "wikipedia": "Clue_(1998_video_game)"
       }
     },
     "cobi-treasure-deluxe": {
@@ -5748,13 +5820,7 @@
       "titleEn": "Corpse Party: Blood Drive",
       "titleZh": "尸体派对 血之复盖 无止境的恐惧",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/11060735a5d8c26848aa6c82b3baa1f3.jpg",
-      "releaseYear": 2019,
-      "links": {
-        "hltb": "30487",
-        "pcgamingwiki": "Corpse_Party:_Blood_Drive",
-        "igdb": "corpse-party-blood-drive",
-        "wikipedia": "Corpse_Party:_Blood_Drive"
-      }
+      "releaseYear": 2019
     },
     "corpse-party-shadow-of-the-serpent-king": {
       "titleEn": "Corpse Party: Book of Shadows",
@@ -5766,6 +5832,12 @@
         "pcgamingwiki": "Corpse_Party:_Book_of_Shadows",
         "igdb": "corpse-party-book-of-shadows",
         "wikipedia": "Corpse_Party:_Book_of_Shadows"
+      }
+    },
+    "corsair-cove": {
+      "links": {
+        "pcgamingwiki": "Corsair_Cove",
+        "wikipedia": "Corsair_Cove"
       }
     },
     "cosmic-dust-and-rust": {
@@ -5976,11 +6048,7 @@
     "crayta": {
       "titleEn": "Crayta",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a5567fdd332f8d904bd60a3bc2f749cf.png",
-      "releaseYear": 2020,
-      "links": {
-        "hltb": "80717",
-        "igdb": "crayta"
-      }
+      "releaseYear": 2020
     },
     "crazy-flasher-series-2021": {
       "titleEn": "Crazy Flasher Series 2021",
@@ -6092,12 +6160,7 @@
     "crossed-swords": {
       "titleEn": "Crossed Swords",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1059bdc217cdedacf32ee8ec4a9c2146.png",
-      "releaseYear": 1991,
-      "links": {
-        "pcgamingwiki": "Crossed_Swords",
-        "igdb": "crossed-swords",
-        "wikipedia": "Crossed_Swords_(video_game)"
-      }
+      "releaseYear": 1991
     },
     "crossing-souls-demo": {
       "titleEn": "Crossing Souls Demo",
@@ -6335,7 +6398,11 @@
       "titleEn": "Custom Robo",
       "titleZh": "组合机器人",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/675c369e0c7210de171e720cb5982174.png",
-      "releaseYear": 2004
+      "releaseYear": 2004,
+      "links": {
+        "igdb": "custom-robo",
+        "wikipedia": "Custom_Robo_(1999_video_game)"
+      }
     },
     "cyber-city-2157-the-visual-novel": {
       "titleEn": "Cyber City 2157: The Visual Novel",
@@ -6524,7 +6591,12 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/4b16f49bdb6b891e01276afbaed1d675.png",
       "releaseYear": 2010,
       "titleEn": "Dante's Inferno",
-      "titleZh": "但丁的地狱"
+      "titleZh": "但丁的地狱",
+      "links": {
+        "hltb": "2195",
+        "igdb": "dantes-inferno",
+        "wikipedia": "Dante's_Inferno_(video_game)"
+      }
     },
     "dark-city-international-intrigue": {
       "steamAppId": 2338600,
@@ -6834,6 +6906,14 @@
       "titleEn": "Days of War Editor",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/198d14ef39603f7145595dcfb09989c6.png",
       "releaseYear": 2017
+    },
+    "dayz": {
+      "links": {
+        "hltb": "2290",
+        "pcgamingwiki": "DayZ",
+        "igdb": "dayz",
+        "wikipedia": "DayZ_(video_game)"
+      }
     },
     "dcl-the-game-track-editor": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/4dd288cee200233efeeab4e463548cd7.png",
@@ -7242,12 +7322,7 @@
     "deaths-hangover": {
       "titleEn": "Death's Hangover",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/5aacaaaf0348732d9285674bd99bb3f7.png",
-      "releaseYear": 2017,
-      "links": {
-        "hltb": "43855",
-        "pcgamingwiki": "Death's_Hangover",
-        "igdb": "deaths-hangover"
-      }
+      "releaseYear": 2017
     },
     "deceive-inc": {
       "titleEn": "Deceive Inc.",
@@ -7579,12 +7654,7 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/7ce8d085f2949d320015a3fd53c2f74b.png",
       "releaseYear": 2014,
       "titleEn": "Destiny",
-      "titleZh": "命运",
-      "links": {
-        "hltb": "14358",
-        "igdb": "destiny",
-        "wikipedia": "Destiny_(video_game)"
-      }
+      "titleZh": "命运"
     },
     "destiny-2": {
       "titleEn": "Destiny 2",
@@ -7601,11 +7671,7 @@
     "destropolis": {
       "titleEn": "Destropolis",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/33c187842445a966dd814fc5bc5c9a7f.png",
-      "releaseYear": 2020,
-      "links": {
-        "hltb": "100847",
-        "igdb": "destropolis"
-      }
+      "releaseYear": 2020
     },
     "destroy-all-humans": {
       "steamAppId": 803330,
@@ -7786,6 +7852,14 @@
         "igdb": "dexter-stardust-adventures-in-outer-space"
       }
     },
+    "diablo": {
+      "links": {
+        "hltb": "2511",
+        "pcgamingwiki": "Diablo",
+        "igdb": "diablo",
+        "wikipedia": "Diablo_(video_game)"
+      }
+    },
     "diablo-ii-resurrected": {
       "links": {
         "hltb": "88869",
@@ -7798,6 +7872,14 @@
       "titleEn": "Diablo III: Eternal Collection",
       "titleZh": "暗黑破坏神3",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/0cd1f7b24ff9ab56980652a197357732.png"
+    },
+    "diablo-iv": {
+      "links": {
+        "hltb": "71960",
+        "pcgamingwiki": "Diablo_IV",
+        "igdb": "diablo-iv",
+        "wikipedia": "Diablo_IV"
+      }
     },
     "diabotical": {
       "titleEn": "Diabotical",
@@ -7828,13 +7910,7 @@
     "digimon-world": {
       "titleEn": "Digimon World",
       "titleZh": "数码暴龙机 携带版",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/0cfba54f0df8cbcf1820d4e8b6e24d65.png",
-      "links": {
-        "hltb": "2539",
-        "pcgamingwiki": "Digimon_World",
-        "igdb": "digimon-world",
-        "wikipedia": "Digimon_World"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/0cfba54f0df8cbcf1820d4e8b6e24d65.png"
     },
     "dink-smallwood-hd": {
       "titleEn": "Dink Smallwood HD",
@@ -8142,6 +8218,12 @@
       "titleEn": "Dodon",
       "titleZh": "多娜多娜"
     },
+    "dog-man-bark-in-action": {
+      "links": {
+        "pcgamingwiki": "Dog_Man:_Bark_in_Action",
+        "wikipedia": "Dog_Man:_Bark_in_Action"
+      }
+    },
     "doki-doki-literature-club": {
       "titleEn": "Doki Doki Literature Club!",
       "titleZh": "心跳文学部",
@@ -8291,6 +8373,12 @@
         "wikipedia": "Doom_Eternal"
       }
     },
+    "doom-eternal-the-ancient-gods-part-one": {
+      "links": {
+        "hltb": "81632",
+        "igdb": "doom-eternal-the-ancient-gods-part-one"
+      }
+    },
     "doom-i-enhanced": {
       "titleEn": "DOOM I Enhanced",
       "titleZh": "毁灭战士",
@@ -8334,13 +8422,7 @@
     },
     "doomdarks-revenge": {
       "titleEn": "Doomdark's Revenge",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/ddf6e8af861d4da9ceaff046aea3bbd2.png",
-      "links": {
-        "hltb": "18399",
-        "pcgamingwiki": "Doomdark's_Revenge",
-        "igdb": "doomdarks-revenge",
-        "wikipedia": "Doomdark's_Revenge"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/ddf6e8af861d4da9ceaff046aea3bbd2.png"
     },
     "doors-paradox": {
       "titleEn": "Doors: Paradox",
@@ -8492,12 +8574,7 @@
       "titleEn": "Dragon Ball Z: The Legacy of Goku II",
       "titleZh": "龙珠二世",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/fae504c7f3bdce5b17da7664b3efeded.png",
-      "releaseYear": 2003,
-      "links": {
-        "hltb": "2799",
-        "igdb": "dragon-ball-z-the-legacy-of-goku-ii",
-        "wikipedia": "Dragon_Ball_Z:_The_Legacy_of_Goku_II"
-      }
+      "releaseYear": 2003
     },
     "dragon-knight-of-the-holy-isle": {
       "titleEn": "Pride of the Dragon Peace",
@@ -8515,22 +8592,13 @@
       "titleEn": "Dragon Quest III",
       "titleZh": "龙战士3",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c3b99368778efc670825ca3a840a4569.png",
-      "releaseYear": 1986,
-      "links": {
-        "hltb": "23802",
-        "igdb": "dragon-warrior-iii",
-        "wikipedia": "Dragon_Quest_III"
-      }
+      "releaseYear": 1986
     },
     "dragon-quest-monsters-1-2": {
       "titleEn": "Dragon Quest Monsters 1+2",
       "titleZh": "勇者斗恶龙 怪兽篇1+2",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/7be67c7d2f8b576787be63fd03fd89d3.png",
-      "releaseYear": 2010,
-      "links": {
-        "igdb": "dragon-quest-monsters-1-plus-2",
-        "wikipedia": "Dragon_Quest_Monsters_1+2"
-      }
+      "releaseYear": 2010
     },
     "dragon-quest-viii": {
       "titleEn": "Dragon Quest VIII",
@@ -8615,11 +8683,7 @@
     },
     "drawn-trail-of-shadows": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/9811d4b963a6749e35bc41f6579df82d.png",
-      "releaseYear": 2017,
-      "links": {
-        "igdb": "drawn-trail-of-shadows",
-        "wikipedia": "Drawn:_Trail_of_Shadows"
-      }
+      "releaseYear": 2017
     },
     "drawn-trail-of-shadows-ce": {
       "titleEn": "Drawn: Trail of Shadows"
@@ -8807,6 +8871,19 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a2d5738fca132832fdb50719b24d7a15.png",
       "releaseYear": 2013
     },
+    "dumpster-gang": {
+      "links": {
+        "igdb": "dumpster-gang"
+      }
+    },
+    "dune-awakening": {
+      "links": {
+        "hltb": "118779",
+        "pcgamingwiki": "Dune:_Awakening",
+        "igdb": "dune-awakening",
+        "wikipedia": "Dune:_Awakening"
+      }
+    },
     "dungeon-clawler": {
       "steamAppId": 2356780,
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2356780/42d2664c9decd78fa655abda6708308a9615f62b/library_600x900_2x.jpg?t=1795093669",
@@ -8833,7 +8910,21 @@
     },
     "dungeon-keeper": {
       "titleEn": "Dungeon Keeper",
-      "titleZh": "地牢守护者"
+      "titleZh": "地牢守护者",
+      "links": {
+        "hltb": "2947",
+        "pcgamingwiki": "Dungeon_Keeper",
+        "igdb": "dungeon-keeper",
+        "wikipedia": "Dungeon_Keeper"
+      }
+    },
+    "dungeon-keeper-2": {
+      "links": {
+        "hltb": "2948",
+        "pcgamingwiki": "Dungeon_Keeper_2",
+        "igdb": "dungeon-keeper-2",
+        "wikipedia": "Dungeon_Keeper_2"
+      }
     },
     "dungeon-of-the-endless": {
       "titleEn": "Dungeon of the ENDLESS",
@@ -8944,7 +9035,11 @@
       "titleEn": "Dynasty Warriors",
       "titleZh": "真三国无双1",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/9c642c0aa1201478147d5cc584731797.png",
-      "releaseYear": 2004
+      "releaseYear": 2004,
+      "links": {
+        "igdb": "dynasty-warriors",
+        "wikipedia": "Dynasty_Warriors_(1997_video_game)"
+      }
     },
     "dynasty-warriors-2": {
       "titleEn": "Dynasty Warriors 2",
@@ -8977,12 +9072,7 @@
       "titleEn": "Dynasty Warriors 6",
       "titleZh": "真三国无双6",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/68cab6074ff02c00379c6636e727082c.png",
-      "releaseYear": 2007,
-      "links": {
-        "pcgamingwiki": "Dynasty_Warriors_6",
-        "igdb": "dynasty-warriors-6",
-        "wikipedia": "Dynasty_Warriors_6"
-      }
+      "releaseYear": 2007
     },
     "dynasty-warriors-origins": {
       "steamAppId": 2384580,
@@ -9124,6 +9214,12 @@
         "wikipedia": "Easy_Delivery_Co."
       }
     },
+    "echo-generation-2": {
+      "links": {
+        "pcgamingwiki": "Echo_Generation_2",
+        "igdb": "echo-generation-2"
+      }
+    },
     "echo-weaver": {
       "links": {
         "hltb": "146731",
@@ -9200,11 +9296,7 @@
     },
     "elemental-monster-tower-defense": {
       "titleEn": "Creature Defense",
-      "titleZh": "怪物塔防",
-      "links": {
-        "hltb": "54179",
-        "igdb": "creature-defense"
-      }
+      "titleZh": "怪物塔防"
     },
     "elements-ii-hearts-of-light": {
       "titleEn": "Elements II: Hearts of Light",
@@ -9543,11 +9635,7 @@
       "titleEn": "Eternal Legend",
       "titleZh": "永恒传说",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/31352769bddbea4e41e3242c2f834b69.png",
-      "releaseYear": 1991,
-      "links": {
-        "igdb": "eternal-legend",
-        "wikipedia": "Eternal_Legend"
-      }
+      "releaseYear": 1991
     },
     "eternal-strands": {
       "links": {
@@ -9923,6 +10011,14 @@
         "wikipedia": "F1_24"
       }
     },
+    "f1-25": {
+      "links": {
+        "hltb": "166590",
+        "pcgamingwiki": "F1_25",
+        "igdb": "f1-25",
+        "wikipedia": "F1_25"
+      }
+    },
     "f1-manager-2024": {
       "titleEn": "F1 Manager 2024",
       "titleZh": "F1经理2024",
@@ -10045,7 +10141,13 @@
     },
     "fallout-2": {
       "titleEn": "Fallout 2",
-      "titleZh": "辐射2"
+      "titleZh": "辐射2",
+      "links": {
+        "hltb": "3339",
+        "pcgamingwiki": "Fallout_2",
+        "igdb": "fallout-2",
+        "wikipedia": "Fallout_2"
+      }
     },
     "fallout-2-a-post-nuclear-role-playing-game": {
       "titleEn": "Fallout 2: A Post Nuclear Role Playing Game",
@@ -10400,13 +10502,7 @@
     "fatal-fury-special": {
       "titleEn": "Fatal Fury Special",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/2ef610424f612b411a3e43f0917fb3a6.png",
-      "releaseYear": 1993,
-      "links": {
-        "hltb": "3402",
-        "pcgamingwiki": "Fatal_Fury_Special",
-        "igdb": "fatal-fury-special",
-        "wikipedia": "Fatal_Fury_Special"
-      }
+      "releaseYear": 1993
     },
     "fate": {
       "titleEn": "FATE",
@@ -10504,6 +10600,14 @@
         "pcgamingwiki": "Feeding_Frenzy",
         "igdb": "feeding-frenzy",
         "wikipedia": "Feeding_Frenzy_(video_game)"
+      }
+    },
+    "feeding-frenzy-2": {
+      "links": {
+        "hltb": "3426",
+        "pcgamingwiki": "Feeding_Frenzy_2:_Shipwreck_Showdown",
+        "igdb": "feeding-frenzy-2-shipwreck-showdown",
+        "wikipedia": "Feeding_Frenzy_2"
       }
     },
     "felix-the-reaper": {
@@ -10625,7 +10729,12 @@
     },
     "final-fantasy-ii": {
       "titleEn": "Final Fantasy II",
-      "titleZh": "最终幻想2"
+      "titleZh": "最终幻想2",
+      "links": {
+        "hltb": "3495",
+        "pcgamingwiki": "Final_Fantasy_II",
+        "igdb": "final-fantasy-ii--3"
+      }
     },
     "final-fantasy-ii-20th": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/4672a4597e331b354e95d558b9a63287.png",
@@ -10649,13 +10758,24 @@
       "titleEn": "Final Fantasy IX",
       "titleZh": "最终幻想9",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/afd61904eb25c8efcf646d0b04c521f9.png",
-      "releaseYear": 2000
+      "releaseYear": 2000,
+      "links": {
+        "hltb": "3505",
+        "pcgamingwiki": "Final_Fantasy_IX",
+        "igdb": "final-fantasy-ix",
+        "wikipedia": "Final_Fantasy_IX"
+      }
     },
     "final-fantasy-tactics": {
       "titleEn": "Final Fantasy Tactics",
       "titleZh": "最终幻想战略版",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/69e3858f218bceb1a7875574075005b3.png",
-      "releaseYear": 1997
+      "releaseYear": 1997,
+      "links": {
+        "hltb": "3511",
+        "igdb": "final-fantasy-tactics",
+        "wikipedia": "Final_Fantasy_Tactics"
+      }
     },
     "final-fantasy-tactics-the-lion-war": {
       "titleEn": "Final Fantasy Tactics: The Lion War",
@@ -10667,7 +10787,13 @@
       "titleEn": "Final Fantasy VII",
       "titleZh": "最终幻想7",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/fb038c3ed829a992d6d4cc3ce6654290.png",
-      "releaseYear": 1997
+      "releaseYear": 1997,
+      "links": {
+        "hltb": "3521",
+        "pcgamingwiki": "Final_Fantasy_VII_(2020)",
+        "igdb": "final-fantasy-vii",
+        "wikipedia": "Final_Fantasy_VII"
+      }
     },
     "final-fantasy-vii-before-crisis": {
       "titleEn": "Final Fantasy VII: Before Crisis",
@@ -10697,12 +10823,7 @@
       "titleEn": "Final Fantasy XII: The Zodiac Age",
       "titleZh": "最终幻想12国际版",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f8f991298a8096b7be89ad8198f7efe8.png",
-      "releaseYear": 2017,
-      "links": {
-        "hltb": "37832",
-        "pcgamingwiki": "Final_Fantasy_XII:_The_Zodiac_Age",
-        "igdb": "final-fantasy-xii-the-zodiac-age"
-      }
+      "releaseYear": 2017
     },
     "final-fantasy-xv-windows": {
       "titleEn": "FINAL FANTASY XV WINDOWS EDITION",
@@ -10812,11 +10933,7 @@
       "titleEn": "Fist of the North Star: Ken's Rage",
       "titleZh": "战栗杀机：铁拳妮娜·威廉斯",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/35f99a2eac9f42cb2f08752fcccd1f35.png",
-      "releaseYear": 2010,
-      "links": {
-        "igdb": "fist-of-the-north-star-ken-s-rage",
-        "wikipedia": "Fist_of_the_North_Star:_Ken's_Rage"
-      }
+      "releaseYear": 2010
     },
     "fist-of-the-north-star-the-conqueror-of-tenma": {
       "titleEn": "Fist of the North Star: The Conqueror of Tenma",
@@ -10834,6 +10951,11 @@
         "pcgamingwiki": "Five_Nights_at_Freddy's:_Into_the_Pit",
         "igdb": "five-nights-at-freddys-into-the-pit",
         "wikipedia": "Five_Nights_at_Freddy's:_Into_the_Pit"
+      }
+    },
+    "fixforce": {
+      "links": {
+        "pcgamingwiki": "FixForce"
       }
     },
     "flappy-bird": {
@@ -10886,13 +11008,7 @@
     "flight-of-the-amazon-queen": {
       "titleEn": "Flight of the Amazon Queen",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/fba058470460d044d887af9c598f1cb3.png",
-      "releaseYear": 1995,
-      "links": {
-        "hltb": "3594",
-        "pcgamingwiki": "Flight_of_the_Amazon_Queen",
-        "igdb": "flight-of-the-amazon-queen",
-        "wikipedia": "Flight_of_the_Amazon_Queen"
-      }
+      "releaseYear": 1995
     },
     "flirty-touch": {
       "titleEn": "Fingle",
@@ -10927,7 +11043,13 @@
       "titleEn": "Flower",
       "titleZh": "花",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/01af80ac51b36e191ccef4f1e36851e3.png",
-      "releaseYear": 2009
+      "releaseYear": 2009,
+      "links": {
+        "hltb": "3608",
+        "pcgamingwiki": "Flower",
+        "igdb": "flower",
+        "wikipedia": "Flower_(video_game)"
+      }
     },
     "fly-and-destroy": {
       "titleEn": "Fly and Destroy",
@@ -11046,6 +11168,11 @@
         "pcgamingwiki": "Football_Manager_27",
         "igdb": "football-manager-27",
         "wikipedia": "Football_Manager_27"
+      }
+    },
+    "football-manager-27-console": {
+      "links": {
+        "igdb": "football-manager-27-console"
       }
     },
     "for-honor": {
@@ -11204,6 +11331,22 @@
         "wikipedia": "Forza_Horizon_5"
       }
     },
+    "forza-horizon-6": {
+      "links": {
+        "hltb": "174970",
+        "pcgamingwiki": "Forza_Horizon_6",
+        "igdb": "forza-horizon-6",
+        "wikipedia": "Forza_Horizon_6"
+      }
+    },
+    "forza-motorsport": {
+      "links": {
+        "hltb": "109240",
+        "pcgamingwiki": "Forza_Motorsport",
+        "igdb": "forza-motorsport--1",
+        "wikipedia": "Forza_Motorsport_(2023_video_game)"
+      }
+    },
     "forza-motorsport-6-apex": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f595665710db841ea95fe9697aa61b02.png",
       "releaseYear": 2015,
@@ -11246,16 +11389,23 @@
         "wikipedia": "FreeSpace_2"
       }
     },
+    "freestyle-football-2": {
+      "links": {
+        "igdb": "freestyle-football-2"
+      }
+    },
+    "frog-sqwad": {
+      "links": {
+        "pcgamingwiki": "Frog_Sqwad",
+        "igdb": "frog-sqwad",
+        "wikipedia": "Frog_Sqwad"
+      }
+    },
     "front-mission-2": {
       "titleEn": "Front Mission 2",
       "titleZh": "机战佣兵2",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/88df39f47b22f30e7bd642ad0350c631.png",
-      "releaseYear": 1997,
-      "links": {
-        "pcgamingwiki": "Front_Mission_2:_Remake",
-        "igdb": "front-mission-2",
-        "wikipedia": "Front_Mission_2"
-      }
+      "releaseYear": 1997
     },
     "frostpunk": {
       "titleEn": "Frostpunk",
@@ -11513,11 +11663,7 @@
       "titleEn": "Gauntlet: Seven Sorrows",
       "titleZh": "撼天神塔：黑暗回归",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c86136bd5d1c07ccdced69e5660d4e63.jpg",
-      "releaseYear": 2005,
-      "links": {
-        "igdb": "gauntlet-seven-sorrows",
-        "wikipedia": "Gauntlet:_Seven_Sorrows"
-      }
+      "releaseYear": 2005
     },
     "gears-5": {
       "links": {
@@ -11558,6 +11704,14 @@
         "pcgamingwiki": "Gears_of_War_4",
         "igdb": "gears-of-war-4",
         "wikipedia": "Gears_of_War_4"
+      }
+    },
+    "gears-of-war-e-day": {
+      "links": {
+        "hltb": "152017",
+        "pcgamingwiki": "Gears_of_War:_E-Day",
+        "igdb": "gears-of-war-e-day",
+        "wikipedia": "Gears_of_War:_E-Day"
       }
     },
     "gears-of-war-judgment": {
@@ -11639,7 +11793,13 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/17ac85cc7b94b7e29577acb5f9b38aa7.png",
       "releaseYear": 2020,
       "titleEn": "Genshin Impact",
-      "titleZh": "原神"
+      "titleZh": "原神",
+      "links": {
+        "hltb": "68133",
+        "pcgamingwiki": "Genshin_Impact",
+        "igdb": "genshin-impact",
+        "wikipedia": "Genshin_Impact"
+      }
     },
     "gensou-koku-monogatari-cocolia-kingdom": {
       "titleEn": "Gensou Koku Monogatari: Cocolia Kingdom",
@@ -11715,12 +11875,7 @@
     "ghost-pilots": {
       "titleEn": "Ghost Pilots",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/48cffdc4faa15aca569850c6943b1f62.jpg",
-      "releaseYear": 1991,
-      "links": {
-        "pcgamingwiki": "Ghost_Pilots",
-        "igdb": "ghost-pilots",
-        "wikipedia": "Ghost_Pilots"
-      }
+      "releaseYear": 1991
     },
     "ghost-pirates-of-vooju-island": {
       "titleEn": "Ghost Pirates of Vooju Island",
@@ -11954,11 +12109,24 @@
         "igdb": "goat-of-duty"
       }
     },
+    "goat-simulator-3": {
+      "links": {
+        "hltb": "109125",
+        "pcgamingwiki": "Goat_Simulator_3",
+        "igdb": "goat-simulator-3",
+        "wikipedia": "Goat_Simulator_3"
+      }
+    },
     "god-hand": {
       "titleEn": "God Hand",
       "titleZh": "神之手",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f13c5f36a2ec27ae21683487a11044d5.png",
-      "releaseYear": 2019
+      "releaseYear": 2019,
+      "links": {
+        "hltb": "3970",
+        "igdb": "god-hand",
+        "wikipedia": "God_Hand"
+      }
     },
     "god-of-war": {
       "titleEn": "God of War",
@@ -12008,7 +12176,13 @@
     "godfall": {
       "titleEn": "Godfall",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/9d90d210b54506307e160e8705e350d7.png",
-      "releaseYear": 2020
+      "releaseYear": 2020,
+      "links": {
+        "hltb": "73081",
+        "pcgamingwiki": "Godfall",
+        "igdb": "godfall",
+        "wikipedia": "Godfall"
+      }
     },
     "gods-trigger": {
       "titleEn": "God's Trigger",
@@ -12082,7 +12256,12 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f0971d67a49ade9bab406f7664e8129d.png",
       "releaseYear": 1997,
       "titleEn": "GoldenEye 007",
-      "titleZh": "黄金眼007"
+      "titleZh": "黄金眼007",
+      "links": {
+        "hltb": "4004",
+        "igdb": "goldeneye-007--2",
+        "wikipedia": "GoldenEye_007_(2010_video_game)"
+      }
     },
     "golf-with-your-friends": {
       "titleEn": "Golf With Your Friends",
@@ -12140,12 +12319,7 @@
     "good-night-knight": {
       "titleEn": "Good Night, Knight",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f17d78ce3a06fa5da72892111a76aae6.png",
-      "releaseYear": 2020,
-      "links": {
-        "hltb": "91619",
-        "pcgamingwiki": "Good_Night,_Knight",
-        "igdb": "good-night-knight"
-      }
+      "releaseYear": 2020
     },
     "goose-goose-duck": {
       "titleEn": "Goose Goose Duck",
@@ -12201,7 +12375,12 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/db0097b1e6998853db2e7411951f3d30.png",
       "releaseYear": 2021,
       "titleEn": "Gran Turismo 7",
-      "titleZh": "GT赛车7"
+      "titleZh": "GT赛车7",
+      "links": {
+        "hltb": "81847",
+        "igdb": "gran-turismo-7",
+        "wikipedia": "Gran_Turismo_7"
+      }
     },
     "gran-turismo-concept-2002-tokyo-geneva": {
       "titleEn": "Gran Turismo Concept: 2002 Tokyo-Geneva",
@@ -12261,7 +12440,13 @@
       "titleEn": "Grand Theft Auto: Liberty City Stories",
       "titleZh": "侠盗猎车手 自由城传奇",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/6ba32142b6b23ecd32a4c0aff11c2c41.png",
-      "releaseYear": 2005
+      "releaseYear": 2005,
+      "links": {
+        "hltb": "4069",
+        "pcgamingwiki": "Grand_Theft_Auto_Re:_Liberty_City_Stories",
+        "igdb": "grand-theft-auto-liberty-city-stories",
+        "wikipedia": "Grand_Theft_Auto:_Liberty_City_Stories"
+      }
     },
     "grand-theft-auto-san-andreas": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c4e954b93dc03b0f846db4051a1e6d25.png",
@@ -12302,7 +12487,13 @@
       "titleEn": "Grand Theft Auto VI",
       "titleZh": "侠盗猎车手6",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a55e72542860596de2ef8c0d847b6f03.png",
-      "releaseYear": 2026
+      "releaseYear": 2026,
+      "links": {
+        "hltb": "104609",
+        "pcgamingwiki": "Grand_Theft_Auto_VI",
+        "igdb": "grand-theft-auto-vi",
+        "wikipedia": "Grand_Theft_Auto_VI"
+      }
     },
     "grand-theft-auto-vice-city": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c35f96e6c46a58248ab0ca39bae23039.png",
@@ -12941,7 +13132,13 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/ff2d9e29dce3a287da608e021c2b81a5.png",
       "releaseYear": 2004,
       "titleEn": "Halo 2",
-      "titleZh": "光晕2"
+      "titleZh": "光晕2",
+      "links": {
+        "hltb": "4262",
+        "pcgamingwiki": "Halo_2",
+        "igdb": "halo-2",
+        "wikipedia": "Halo_2"
+      }
     },
     "halo-5-guardians": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/e741529b32a46aa38d8b5428fa95bf9c.png",
@@ -12971,7 +13168,13 @@
       "titleEn": "Halo: Combat Evolved",
       "titleZh": "光环：战斗进化",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/09a146c8d1cfdbdb54ceb60ede93cdab.png",
-      "releaseYear": 2001
+      "releaseYear": 2001,
+      "links": {
+        "hltb": "4269",
+        "pcgamingwiki": "Halo:_Combat_Evolved",
+        "igdb": "halo-combat-evolved",
+        "wikipedia": "Halo:_Combat_Evolved"
+      }
     },
     "halo-custom": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/0931757bcbdaeed025965d5c66f1bbe7.png"
@@ -13187,21 +13390,13 @@
       "titleEn": "Hatsune Miku: Project DIVA F",
       "titleZh": "初音未来 歌姬计划X",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/fdba654832c8c610f18259f903659075.png",
-      "releaseYear": 2013,
-      "links": {
-        "igdb": "hatsune-miku-project-diva-f",
-        "wikipedia": "Hatsune_Miku:_Project_Diva_F"
-      }
+      "releaseYear": 2013
     },
     "hatsune-miku-project-diva-f-2nd": {
       "titleEn": "Hatsune Miku: Project DIVA F 2nd",
       "titleZh": "初音未来 歌姬计划2nd",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/18127f180f794f67e7cd415702226399.png",
-      "releaseYear": 2014,
-      "links": {
-        "igdb": "hatsune-miku-project-diva-f-2nd",
-        "wikipedia": "Hatsune_Miku:_Project_Diva_F_2nd"
-      }
+      "releaseYear": 2014
     },
     "hatsune-miku-project-diva-future-tone-dx": {
       "titleEn": "Hatsune Miku: Project DIVA Future Tone DX",
@@ -13364,11 +13559,7 @@
     },
     "heavens-gate": {
       "titleEn": "Heaven's Gate",
-      "titleZh": "天地之门",
-      "links": {
-        "igdb": "yusha-heavens-gate",
-        "wikipedia": "Heaven's_Gate_(video_game)"
-      }
+      "titleZh": "天地之门"
     },
     "heavens-gate-ii-twin-warriors": {
       "titleEn": "Heaven's Gate II: Twin Warriors",
@@ -13408,6 +13599,12 @@
     "hegemons-domain": {
       "titleEn": "Hegemon's Domain",
       "titleZh": "霸王的大陆"
+    },
+    "hela-of-mice-and-magic": {
+      "links": {
+        "pcgamingwiki": "Hela:_Of_Mice_&_Magic",
+        "igdb": "hela-of-mice-and-magic"
+      }
     },
     "helios": {
       "titleEn": "Helios",
@@ -14054,6 +14251,12 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1887f191d639ab736b4ec34b3aa592ff.png",
       "releaseYear": 2021
     },
+    "hope-in-the-city": {
+      "links": {
+        "pcgamingwiki": "Hope_in_the_City",
+        "igdb": "hope-in-the-city"
+      }
+    },
     "horace": {
       "titleEn": "Horace",
       "steamAppId": 629090,
@@ -14064,6 +14267,12 @@
         "pcgamingwiki": "Horace",
         "igdb": "horace",
         "wikipedia": "Horace_(video_game)"
+      }
+    },
+    "horizon-chase-2": {
+      "links": {
+        "pcgamingwiki": "Horizon_Chase_2",
+        "igdb": "horizon-chase-2"
       }
     },
     "horizon-chase-turbo": {
@@ -14090,11 +14299,7 @@
       }
     },
     "horn": {
-      "titleEn": "Horn",
-      "links": {
-        "igdb": "horn",
-        "wikipedia": "Horn_(video_game)"
-      }
+      "titleEn": "Horn"
     },
     "hoshiiro-present": {
       "titleEn": "Hoshiiro Present",
@@ -14305,6 +14510,11 @@
     "hundred-days-winemaking-simulator": {
       "titleEn": "Hundred Days - Winemaking Simulator"
     },
+    "hungry-shark-world": {
+      "links": {
+        "igdb": "hungry-shark-world"
+      }
+    },
     "hunt-showdown-1896-test-server": {
       "titleEn": "Hunt: Showdown 1896 (Test Server)",
       "titleZh": "猎杀：对决 1896（测试服)",
@@ -14386,11 +14596,7 @@
     },
     "hyrule-warriors": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/8072a178dbdc6167b19235baefba2abc.png",
-      "releaseYear": 2014,
-      "links": {
-        "igdb": "hyrule-warriors",
-        "wikipedia": "Hyrule_Warriors"
-      }
+      "releaseYear": 2014
     },
     "hyrule-warriors-age-of-calamity": {
       "titleEn": "Hyrule Warriors: Age of Calamity",
@@ -14525,11 +14731,7 @@
       "titleEn": "Illusion of Gaia",
       "titleZh": "梦幻骑士",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/22abffc0501401bb45afe3b886d5df0f.png",
-      "releaseYear": 1993,
-      "links": {
-        "igdb": "illusion-of-gaia",
-        "wikipedia": "Illusion_of_Gaia"
-      }
+      "releaseYear": 1993
     },
     "immortal-redneck": {
       "titleEn": "Immortal Redneck",
@@ -15072,18 +15274,12 @@
     },
     "jazz-jackrabbit-2-the-christmas-chronicles": {
       "titleEn": "Jazz Jackrabbit 2: The Christmas Chronicles",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/c81632061ae1a7602021f5669357cc34.png",
-      "links": {
-        "igdb": "jazz-jackrabbit-2-the-christmas-chronicles"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/c81632061ae1a7602021f5669357cc34.png"
     },
     "jazz-jackrabbit-2-the-secret-files": {
       "titleEn": "Jazz Jackrabbit 2: The Secret Files",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/5f49d92f52d702a9bee9b2538ad7b454.png",
-      "releaseYear": 1998,
-      "links": {
-        "igdb": "jazz-jackrabbit-2-the-secret-files"
-      }
+      "releaseYear": 1998
     },
     "jeanne-darc": {
       "titleEn": "Jeanne d'Arc",
@@ -15196,6 +15392,14 @@
         "igdb": "jotunnslayer-hordes-of-hel"
       }
     },
+    "journey": {
+      "links": {
+        "hltb": "4867",
+        "pcgamingwiki": "Journey",
+        "igdb": "journey",
+        "wikipedia": "Journey_(2012_video_game)"
+      }
+    },
     "journey-to-the-savage-planet": {
       "titleEn": "Journey To The Savage Planet",
       "titleZh": "狂野星球之旅 / Journey To The Savage Planet",
@@ -15210,11 +15414,7 @@
     },
     "journey-to-the-west": {
       "titleEn": "Journey to the West",
-      "titleZh": "西游记",
-      "links": {
-        "hltb": "131554",
-        "igdb": "divinity-chronicles-journey-to-the-west"
-      }
+      "titleZh": "西游记"
     },
     "joy-ride-turbo": {
       "links": {
@@ -15235,6 +15435,12 @@
         "hltb": "53614",
         "pcgamingwiki": "Jump!_Jump!_Jump!",
         "igdb": "jump-jump-jump"
+      }
+    },
+    "junkster": {
+      "links": {
+        "pcgamingwiki": "Junkster",
+        "igdb": "junkster"
       }
     },
     "jupiter-hell": {
@@ -15275,6 +15481,14 @@
         "wikipedia": "Jurassic_World_Evolution_2"
       }
     },
+    "jurassic-world-evolution-3": {
+      "links": {
+        "hltb": "169282",
+        "pcgamingwiki": "Jurassic_World_Evolution_3",
+        "igdb": "jurassic-world-evolution-3",
+        "wikipedia": "Jurassic_World_Evolution_3"
+      }
+    },
     "just-cause-2": {
       "titleEn": "Just Cause 2",
       "titleZh": "疯狂2",
@@ -15303,28 +15517,25 @@
       "titleEn": "Just Cause 4",
       "titleZh": "孤岛惊魂4",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f87056faf9477c07421e2502f7a0b634.png",
-      "releaseYear": 2018
+      "releaseYear": 2018,
+      "links": {
+        "hltb": "57525",
+        "pcgamingwiki": "Just_Cause_4",
+        "igdb": "just-cause-4",
+        "wikipedia": "Just_Cause_4"
+      }
     },
     "just-dance": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/811bcb76c51d4010e61e4662c1b69e33.png",
       "releaseYear": 2009,
       "titleEn": "Just Dance",
-      "titleZh": "舞力全开",
-      "links": {
-        "igdb": "just-dance",
-        "wikipedia": "Just_Dance_(video_game)"
-      }
+      "titleZh": "舞力全开"
     },
     "just-dance-2021": {
       "titleEn": "Just Dance 2021",
       "titleZh": "舞力全开2021"
     },
-    "just-dance-2022": {
-      "links": {
-        "igdb": "just-dance-2022",
-        "wikipedia": "Just_Dance_2022"
-      }
-    },
+    "just-dance-2022": {},
     "just-dance-now": {
       "links": {
         "pcgamingwiki": "Just_Dance_Now",
@@ -15408,12 +15619,7 @@
       "titleEn": "Kamui",
       "titleZh": "神隐",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/feed86c2e09e0e15b2ad87f16527ab5c.png",
-      "releaseYear": 2014,
-      "links": {
-        "hltb": "14102",
-        "pcgamingwiki": "Kamui",
-        "igdb": "kamui"
-      }
+      "releaseYear": 2014
     },
     "kanon-mukashi-banashi": {
       "titleEn": "Kanon Mukashi Banashi",
@@ -15690,13 +15896,7 @@
       "titleEn": "Killer7",
       "titleZh": "绝体绝命都市3",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/fe0ee9a28fabdb1c977ceca9c473b4ff.png",
-      "releaseYear": 2005,
-      "links": {
-        "hltb": "4982",
-        "pcgamingwiki": "Killer7",
-        "igdb": "killer7",
-        "wikipedia": "Killer7"
-      }
+      "releaseYear": 2005
     },
     "killers-anthem": {
       "titleEn": "Killers Anthem",
@@ -15793,12 +15993,7 @@
     "king-of-the-monsters-2": {
       "titleEn": "King of the Monsters 2",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/33d8147b85d2b162974f6f99613b37a1.png",
-      "releaseYear": 1992,
-      "links": {
-        "pcgamingwiki": "King_of_the_Monsters_2",
-        "igdb": "king-of-the-monsters-2",
-        "wikipedia": "King_of_the_Monsters_2"
-      }
+      "releaseYear": 1992
     },
     "kingdom-classic": {
       "titleEn": "Kingdom: Classic",
@@ -16290,13 +16485,7 @@
     },
     "legend-of-mana": {
       "titleEn": "Legend of Mana",
-      "titleZh": "玛娜传奇",
-      "links": {
-        "hltb": "5230",
-        "pcgamingwiki": "Legend_of_Mana",
-        "igdb": "legend-of-mana",
-        "wikipedia": "Legend_of_Mana"
-      }
+      "titleZh": "玛娜传奇"
     },
     "legend-of-mortal": {
       "titleEn": "Legend of Mortal",
@@ -16321,7 +16510,12 @@
     },
     "legends-of-runeterra": {
       "titleEn": "Legends of Runeterra",
-      "titleZh": "符文之地传奇"
+      "titleZh": "符文之地传奇",
+      "links": {
+        "pcgamingwiki": "Legends_of_Runeterra",
+        "igdb": "legends-of-runeterra",
+        "wikipedia": "Legends_of_Runeterra"
+      }
     },
     "lego-2k-drive": {
       "titleEn": "LEGO 2K Drive",
@@ -16685,7 +16879,12 @@
       "titleEn": "LittleBigPlanet",
       "titleZh": "小小大星球",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/bf2c9d24d8af645358d4849e79ddd0c3.png",
-      "releaseYear": 2008
+      "releaseYear": 2008,
+      "links": {
+        "hltb": "5335",
+        "igdb": "littlebigplanet--1",
+        "wikipedia": "LittleBigPlanet_(2009_video_game)"
+      }
     },
     "littlebigplanet-3": {
       "titleEn": "LittleBigPlanet 3",
@@ -17104,13 +17303,7 @@
     "lure-of-the-temptress-1992": {
       "titleEn": "Lure of the Temptress",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/78dc319ed858c2aaaddd5cf24505d4e1.png",
-      "releaseYear": 1992,
-      "links": {
-        "hltb": "5448",
-        "pcgamingwiki": "Lure_of_the_Temptress",
-        "igdb": "lure-of-the-temptress",
-        "wikipedia": "Lure_of_the_Temptress"
-      }
+      "releaseYear": 1992
     },
     "lysfanga-the-time-shift-warrior": {
       "titleEn": "Lysfanga: The Time Shift Warrior",
@@ -17189,6 +17382,14 @@
         "pcgamingwiki": "Madden_NFL_22",
         "igdb": "madden-nfl-22",
         "wikipedia": "Madden_NFL_22"
+      }
+    },
+    "madden-nfl-25": {
+      "links": {
+        "hltb": "155701",
+        "pcgamingwiki": "Madden_NFL_25",
+        "igdb": "madden-nfl-25--3",
+        "wikipedia": "Madden_NFL_25_(2024_video_game)"
       }
     },
     "madrobot-x": {
@@ -17326,12 +17527,7 @@
       "titleEn": "Magician Lord",
       "titleZh": "魔法领主",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c4fcf0e8c8ebee761088bf990c347463.png",
-      "releaseYear": 1990,
-      "links": {
-        "pcgamingwiki": "Magician_Lord",
-        "igdb": "magician-lord",
-        "wikipedia": "Magician_Lord"
-      }
+      "releaseYear": 1990
     },
     "magicka-demo": {
       "titleEn": "Magicka Demo",
@@ -17693,7 +17889,13 @@
     },
     "mass-effect": {
       "titleEn": "Mass Effect",
-      "titleZh": "质量效应"
+      "titleZh": "质量效应",
+      "links": {
+        "hltb": "5698",
+        "pcgamingwiki": "Mass_Effect",
+        "igdb": "mass-effect",
+        "wikipedia": "Mass_Effect_(video_game)"
+      }
     },
     "mass-effect-2": {
       "titleEn": "Mass Effect 2",
@@ -17831,12 +18033,7 @@
       "titleEn": "Mega Man X: Command Mission",
       "titleZh": "洛克人X：反乱猎人",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/ea26d7632974b9674121019875916c4b.png",
-      "releaseYear": 2004,
-      "links": {
-        "hltb": "5852",
-        "igdb": "mega-man-x-command-mission",
-        "wikipedia": "Mega_Man_X:_Command_Mission"
-      }
+      "releaseYear": 2004
     },
     "meganoid": {
       "titleEn": "Meganoid",
@@ -17963,13 +18160,7 @@
       "titleEn": "Metal Gear Solid 3: Snake Eater",
       "titleZh": "合金装备3 食蛇者",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/e081a744d57449a7ea5b84935e1adb9c.png",
-      "releaseYear": 2004,
-      "links": {
-        "hltb": "5913",
-        "pcgamingwiki": "Metal_Gear_Solid_3:_Snake_Eater_-_Master_Collection_Version",
-        "igdb": "metal-gear-solid-3-snake-eater",
-        "wikipedia": "Metal_Gear_Solid_3:_Snake_Eater"
-      }
+      "releaseYear": 2004
     },
     "metal-gear-solid-peace-walker": {
       "titleEn": "Metal Gear Solid: Peace Walker",
@@ -18065,13 +18256,7 @@
       "titleEn": "Metal Slug 4",
       "titleZh": "合金弹头4",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1549586c33cbaa0c0b9f9db750b8768b.png",
-      "releaseYear": 2002,
-      "links": {
-        "hltb": "5933",
-        "pcgamingwiki": "Metal_Slug_4",
-        "igdb": "metal-slug-4",
-        "wikipedia": "Metal_Slug_4"
-      }
+      "releaseYear": 2002
     },
     "metal-slug-x": {
       "titleEn": "Metal Slug X",
@@ -18164,6 +18349,13 @@
       "titleZh": "觅长生",
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1189490/library_600x900_2x.jpg?t=1739615973",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1189490/header.jpg?t=1739615973"
+    },
+    "microsoft-flight-simulator-2024": {
+      "links": {
+        "pcgamingwiki": "Microsoft_Flight_Simulator_2024",
+        "igdb": "microsoft-flight-simulator-2024",
+        "wikipedia": "Microsoft_Flight_Simulator_2024"
+      }
     },
     "microsoft-mahjong": {
       "links": {
@@ -18292,7 +18484,13 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a73027901f88055aaa0fd1a9e25d36c7.png",
       "releaseYear": 2011,
       "titleEn": "Minecraft",
-      "titleZh": "我的世界"
+      "titleZh": "我的世界",
+      "links": {
+        "hltb": "6064",
+        "pcgamingwiki": "Minecraft",
+        "igdb": "minecraft-java-edition",
+        "wikipedia": "Minecraft"
+      }
     },
     "minecraft-bedrock": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/2599183eebce2dae92d1347b39cb2d63.png",
@@ -18411,6 +18609,14 @@
         "pcgamingwiki": "Minit",
         "igdb": "minit",
         "wikipedia": "Minit"
+      }
+    },
+    "mio-memories-in-orbit": {
+      "links": {
+        "hltb": "152380",
+        "pcgamingwiki": "MIO:_Memories_in_Orbit",
+        "igdb": "mio-memories-in-orbit",
+        "wikipedia": "MIO:_Memories_in_Orbit"
       }
     },
     "mirage-arcane-warfare": {
@@ -18845,6 +19051,14 @@
         "wikipedia": "Moonlighter_(video_game)"
       }
     },
+    "moonlighter-2-the-endless-vault": {
+      "links": {
+        "hltb": "160276",
+        "pcgamingwiki": "Moonlighter_2:_The_Endless_Vault",
+        "igdb": "moonlighter-2-the-endless-vault",
+        "wikipedia": "Moonlighter_2:_The_Endless_Vault"
+      }
+    },
     "moonscars": {
       "titleEn": "Moonscars",
       "steamAppId": 1374970,
@@ -18911,6 +19125,14 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/269470/portrait.png?t=1620058094",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/269470/header.jpg?t=1620058094"
     },
+    "mortal-kombat-1": {
+      "links": {
+        "hltb": "128891",
+        "pcgamingwiki": "Mortal_Kombat_1",
+        "igdb": "mortal-kombat-1--1",
+        "wikipedia": "Mortal_Kombat_1"
+      }
+    },
     "mortal-kombat-11": {
       "titleEn": "Mortal Kombat 11",
       "titleZh": "真人快打11",
@@ -18966,7 +19188,11 @@
     "motogp": {
       "titleEn": "MotoGP",
       "titleZh": "摩托浪漫旅",
-      "coverUrl": "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/MotoGP%20%28USA%29.png"
+      "coverUrl": "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/MotoGP%20%28USA%29.png",
+      "links": {
+        "igdb": "motogp",
+        "wikipedia": "MotoGP_(2000_video_game)"
+      }
     },
     "motorama": {
       "titleEn": "Motorama",
@@ -19001,6 +19227,14 @@
         "pcgamingwiki": "Mount_&_Blade_II:_Bannerlord",
         "igdb": "mount-and-blade-ii-bannerlord",
         "wikipedia": "Mount_&_Blade_II:_Bannerlord"
+      }
+    },
+    "mouthwashing": {
+      "links": {
+        "hltb": "145368",
+        "pcgamingwiki": "Mouthwashing",
+        "igdb": "mouthwashing",
+        "wikipedia": "Mouthwashing_(video_game)"
       }
     },
     "moving-out": {
@@ -19145,13 +19379,7 @@
     "mutation-nation": {
       "titleEn": "Mutation Nation",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/fba9d8b4b38e9c3610cd34f884a4ec02.jpg",
-      "releaseYear": 1992,
-      "links": {
-        "hltb": "20620",
-        "pcgamingwiki": "Mutation_Nation",
-        "igdb": "mutation-nation",
-        "wikipedia": "Mutation_Nation"
-      }
+      "releaseYear": 1992
     },
     "mutazione": {
       "titleEn": "Mutazione",
@@ -19257,12 +19485,7 @@
     },
     "mystery-island": {
       "titleEn": "Mystery Island",
-      "titleZh": "神秘岛",
-      "links": {
-        "hltb": "27629",
-        "pcgamingwiki": "Mystery_Island_-_Hidden_Object_Games",
-        "igdb": "mystery-island-hidden-object-games"
-      }
+      "titleZh": "神秘岛"
     },
     "mystery-masters-psycho-train": {
       "titleEn": "Mystery Masters: Psycho Train",
@@ -19488,7 +19711,13 @@
     },
     "need-for-speed-hot-pursuit-remastered": {
       "titleEn": "Need for Speed Hot Pursuit Remastered",
-      "titleZh": "极品飞车：热度 重制版"
+      "titleZh": "极品飞车：热度 重制版",
+      "links": {
+        "hltb": "84049",
+        "pcgamingwiki": "Need_for_Speed:_Hot_Pursuit_Remastered",
+        "igdb": "need-for-speed-hot-pursuit-remastered",
+        "wikipedia": "Need_for_Speed:_Hot_Pursuit_Remastered"
+      }
     },
     "need-for-speed-most-wanted": {
       "titleEn": "Need for Speed Most Wanted",
@@ -19529,6 +19758,14 @@
         "pcgamingwiki": "Need_for_Speed:_The_Run",
         "igdb": "need-for-speed-the-run",
         "wikipedia": "Need_for_Speed:_The_Run"
+      }
+    },
+    "need-for-speed-unbound": {
+      "links": {
+        "hltb": "114314",
+        "pcgamingwiki": "Need_for_Speed_Unbound",
+        "igdb": "need-for-speed-unbound",
+        "wikipedia": "Need_for_Speed_Unbound"
       }
     },
     "neko-ghost-jump": {
@@ -19633,6 +19870,12 @@
         "pcgamingwiki": "Neon_Abyss",
         "igdb": "neon-abyss",
         "wikipedia": "Neon_Abyss"
+      }
+    },
+    "neon-abyss-2": {
+      "links": {
+        "pcgamingwiki": "Neon_Abyss_2",
+        "igdb": "neon-abyss-2"
       }
     },
     "neon-genesis-evangelion-iron-maiden": {
@@ -19741,7 +19984,13 @@
       "titleEn": "Neverwinter Nights",
       "titleZh": "冰封王座：永冬之夜",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/6d8a29662fc0c1c0d284b59f906b4c36.png",
-      "releaseYear": 2002
+      "releaseYear": 2002,
+      "links": {
+        "hltb": "6515",
+        "pcgamingwiki": "Neverwinter_Nights",
+        "igdb": "neverwinter-nights",
+        "wikipedia": "Neverwinter_Nights_(2002_video_game)"
+      }
     },
     "neverwinter-nights-diamond": {
       "titleEn": "Neverwinter Nights: Diamond",
@@ -19901,12 +20150,7 @@
       "titleEn": "Ninja Commando",
       "titleZh": "忍者突击队",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/31eed659d97abb9a2a02622ee51d3648.png",
-      "releaseYear": 1992,
-      "links": {
-        "pcgamingwiki": "Ninja_Commando",
-        "igdb": "ninja-commando",
-        "wikipedia": "Ninja_Commando"
-      }
+      "releaseYear": 1992
     },
     "ninja-masters": {
       "titleEn": "Ninja Master's",
@@ -19917,11 +20161,7 @@
     "ninjala": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/953c63081d4ba281ede755aefe425dd7.png",
       "releaseYear": 2020,
-      "titleEn": "Ninjala",
-      "links": {
-        "igdb": "ninjala",
-        "wikipedia": "Ninjala"
-      }
+      "titleEn": "Ninjala"
     },
     "ninjato-honoo": {
       "titleEn": "Ninjato: Honoo",
@@ -20161,7 +20401,12 @@
     "nox": {
       "titleEn": "Nox",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/5ade7d1f4c1692a12bf6bc7bae4d357b.jpg",
-      "releaseYear": 2000
+      "releaseYear": 2000,
+      "links": {
+        "pcgamingwiki": "Nox",
+        "igdb": "nox",
+        "wikipedia": "Nox_(video_game)"
+      }
     },
     "nte-neverness-to-everness": {
       "steamAppId": 4508340,
@@ -20357,6 +20602,14 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/2a7e4f66ddf5594e191167642db87fea.png",
       "releaseYear": 2024
     },
+    "once-human": {
+      "links": {
+        "hltb": "109248",
+        "pcgamingwiki": "Once_Human",
+        "igdb": "once-human",
+        "wikipedia": "Once_Human_(video_game)"
+      }
+    },
     "once-upon-a-jester": {
       "titleEn": "Once Upon a Jester",
       "steamAppId": 1668190,
@@ -20500,7 +20753,11 @@
       "titleEn": "Othello",
       "titleZh": "黑白棋大战",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/2cc79872369753e2d0e987c2c36b3544.png",
-      "releaseYear": 2016
+      "releaseYear": 2016,
+      "links": {
+        "igdb": "othello--2",
+        "wikipedia": "Othello_(2009_video_game)"
+      }
     },
     "otogirisou-fukkatsu-hen": {
       "titleEn": "Otogirisou: Fukkatsu-hen",
@@ -20616,13 +20873,7 @@
     "over-top": {
       "titleEn": "Over Top",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/609e5a40c7917e692ba08c5c41acde10.png",
-      "releaseYear": 1996,
-      "links": {
-        "hltb": "6845",
-        "pcgamingwiki": "Over_Top",
-        "igdb": "over-top",
-        "wikipedia": "Over_Top"
-      }
+      "releaseYear": 1996
     },
     "overcast-walden-and-the-werewolf": {
       "titleEn": "Overcast - Walden and the Werewolf",
@@ -20714,7 +20965,12 @@
       "titleEn": "P.T.",
       "titleZh": "寂静岭PT",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/377533335b14e2767f4cd93a75573062.png",
-      "releaseYear": 2014
+      "releaseYear": 2014,
+      "links": {
+        "hltb": "20582",
+        "igdb": "pt",
+        "wikipedia": "P.T._(video_game)"
+      }
     },
     "p5x": {
       "titleEn": "P5X",
@@ -21164,13 +21420,7 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/3fb438b2c01f329e1c80e28f54b7d728.png",
       "releaseYear": 2024,
       "titleEn": "Persona 5: The Phantom X",
-      "titleZh": "女神异闻录：夜幕魅影",
-      "links": {
-        "hltb": "130122",
-        "pcgamingwiki": "Persona_5:_The_Phantom_X",
-        "igdb": "persona5-the-phantom-x--1",
-        "wikipedia": "Persona_5:_The_Phantom_X"
-      }
+      "titleZh": "女神异闻录：夜幕魅影"
     },
     "pester": {
       "titleEn": "Pester",
@@ -21235,31 +21485,25 @@
       "titleEn": "Phantasy Star II",
       "titleZh": "梦幻之星2",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1a572981681bbe89a6506dd43ad80ec7.png",
-      "releaseYear": 1989,
-      "links": {
-        "hltb": "6999",
-        "pcgamingwiki": "Phantasy_Star_II",
-        "igdb": "phantasy-star-ii",
-        "wikipedia": "Phantasy_Star_II"
-      }
+      "releaseYear": 1989
     },
     "phantasy-star-iv": {
       "titleEn": "Phantasy Star IV",
       "titleZh": "梦幻模拟战4",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/886f0410a970bbf54f78aad64045072b.png",
-      "releaseYear": 1987,
-      "links": {
-        "hltb": "7001",
-        "pcgamingwiki": "Phantasy_Star_IV:_The_End_of_the_Millennium",
-        "igdb": "phantasy-star-iv-the-end-of-the-millennium",
-        "wikipedia": "Phantasy_Star_IV"
-      }
+      "releaseYear": 1987
     },
     "phantasy-star-online-2": {
       "titleEn": "Phantasy Star Online 2",
       "titleZh": "梦幻之星Online 2",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/65d9c8aa8382e68bd920056202a13c38.png",
-      "releaseYear": 2001
+      "releaseYear": 2001,
+      "links": {
+        "hltb": "30582",
+        "pcgamingwiki": "Phantasy_Star_Online_2",
+        "igdb": "phantasy-star-online-2",
+        "wikipedia": "Phantasy_Star_Online_2"
+      }
     },
     "phantasy-star-v": {
       "titleEn": "Phantasy Star V",
@@ -21305,6 +21549,14 @@
       "links": {
         "hltb": "155558",
         "igdb": "phigros"
+      }
+    },
+    "phoenix-point": {
+      "links": {
+        "hltb": "53702",
+        "pcgamingwiki": "Phoenix_Point",
+        "igdb": "phoenix-point",
+        "wikipedia": "Phoenix_Point"
       }
     },
     "phoenix-wright-ace-attorney-trilogy": {
@@ -21597,7 +21849,13 @@
       "titleEn": "Plants vs. Zombies",
       "titleZh": "植物大战僵尸",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/499375ecff4b15f61e7e9819e4a4439a.png",
-      "releaseYear": 2009
+      "releaseYear": 2009,
+      "links": {
+        "hltb": "7106",
+        "pcgamingwiki": "Plants_vs._Zombies",
+        "igdb": "plants-vs-zombies",
+        "wikipedia": "Plants_vs._Zombies_(video_game)"
+      }
     },
     "plants-vs-zombies-battle-for-neighborville": {
       "links": {
@@ -21616,6 +21874,13 @@
       "releaseYear": 2016,
       "titleEn": "Plants vs. Zombies Garden Warfare 2",
       "titleZh": "植物大战僵尸：花园战争2"
+    },
+    "plants-vs-zombies-replanted": {
+      "links": {
+        "pcgamingwiki": "Plants_vs._Zombies:_Replanted",
+        "igdb": "plants-vs-zombies-replanted",
+        "wikipedia": "Plants_vs._Zombies:_Replanted"
+      }
     },
     "plateup": {
       "titleEn": "PlateUp!",
@@ -21744,11 +22009,7 @@
     },
     "pokemon-snap": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1661b79578c9a10b72cc4403977801bf.png",
-      "releaseYear": 1999,
-      "links": {
-        "igdb": "pokemon-snap",
-        "wikipedia": "Pokémon_Snap"
-      }
+      "releaseYear": 1999
     },
     "pokemon-sword": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/7acceae20211015bbb1825f59a593858.png",
@@ -22111,7 +22372,12 @@
     "pro-evolution-soccer-2008": {
       "titleEn": "Pro Evolution Soccer 2008",
       "titleZh": "实况足球 2008",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/b1a2dbf3926f8d893e2dcd477ea3c77e.png"
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/b1a2dbf3926f8d893e2dcd477ea3c77e.png",
+      "links": {
+        "pcgamingwiki": "Pro_Evolution_Soccer_2008",
+        "igdb": "pro-evolution-soccer-2008",
+        "wikipedia": "Pro_Evolution_Soccer_2008"
+      }
     },
     "pro-evolution-soccer-2009": {
       "titleEn": "Pro Evolution Soccer 2009",
@@ -22459,13 +22725,7 @@
       "titleEn": "Puzzle Bobble 2",
       "titleZh": "超级泡泡龙2",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/5af7ff379c08038e5f163c4d465dfce2.png",
-      "releaseYear": 1996,
-      "links": {
-        "hltb": "1417",
-        "pcgamingwiki": "Puzzle_Bobble_2_(2019)",
-        "igdb": "aca-neo-geo-puzzle-bobble-2",
-        "wikipedia": "Puzzle_Bobble_2"
-      }
+      "releaseYear": 1996
     },
     "puzzle-galaxies": {
       "titleEn": "Puzzle Galaxies",
@@ -22595,6 +22855,14 @@
         "pcgamingwiki": "Quantum_Break",
         "igdb": "quantum-break",
         "wikipedia": "Quantum_Break"
+      }
+    },
+    "quarantine-zone-the-last-check": {
+      "links": {
+        "hltb": "172920",
+        "pcgamingwiki": "Quarantine_Zone:_The_Last_Check",
+        "igdb": "quarantine-zone-the-last-check",
+        "wikipedia": "Quarantine_Zone:_The_Last_Check"
       }
     },
     "quick-brain-trainer": {
@@ -22737,13 +23005,7 @@
       "titleEn": "Ragnarok Online",
       "titleZh": "仙境传说 光之圣女 诸神的黄昏",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/02dbe63e90559b649c48baa38732acad.png",
-      "releaseYear": 2013,
-      "links": {
-        "hltb": "17640",
-        "pcgamingwiki": "Ragnarok_Online",
-        "igdb": "ragnarok-online",
-        "wikipedia": "Ragnarok_Online"
-      }
+      "releaseYear": 2013
     },
     "railway-empire": {
       "titleEn": "Railway Empire",
@@ -22804,9 +23066,20 @@
         "igdb": "rampage-ragdoll"
       }
     },
+    "rare-replay": {
+      "links": {
+        "igdb": "rare-replay",
+        "wikipedia": "Rare_Replay"
+      }
+    },
     "ratchet-and-clank": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/da5a21d5b7479ac98965612f25b95a76.png",
-      "releaseYear": 2002
+      "releaseYear": 2002,
+      "links": {
+        "hltb": "35859",
+        "igdb": "ratchet-and-clank",
+        "wikipedia": "Ratchet_&_Clank_(2016_video_game)"
+      }
     },
     "ratchet-clank": {
       "titleEn": "Ratchet & Clank",
@@ -23134,12 +23407,7 @@
       }
     },
     "rekt-high-octane-stunts": {
-      "titleEn": "REKT! High Octane Stunts",
-      "links": {
-        "hltb": "72799",
-        "pcgamingwiki": "REKT!",
-        "igdb": "rekt"
-      }
+      "titleEn": "REKT! High Octane Stunts"
     },
     "relicta": {
       "titleEn": "Relicta",
@@ -23377,6 +23645,14 @@
       "titleEn": "Resident Evil Revelations 2",
       "titleZh": "生化危机：爆发2"
     },
+    "resident-evil-village": {
+      "links": {
+        "hltb": "80038",
+        "pcgamingwiki": "Resident_Evil_Village",
+        "igdb": "resident-evil-village",
+        "wikipedia": "Resident_Evil_Village"
+      }
+    },
     "residual": {
       "titleEn": "Residual",
       "steamAppId": 1290780,
@@ -23391,10 +23667,22 @@
     "resistance-retribution": {
       "titleEn": "Resistance: Retribution",
       "titleZh": "抵抗：惩罚",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/234d0316105d4489f99395360a1623bb.png"
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/234d0316105d4489f99395360a1623bb.png",
+      "links": {
+        "igdb": "resistance-retribution",
+        "wikipedia": "Resistance:_Retribution"
+      }
     },
     "resolutiion-demo": {
       "titleEn": "Resolutiion Demo"
+    },
+    "resonance-a-plague-tale-legacy": {
+      "links": {
+        "hltb": "169336",
+        "pcgamingwiki": "Resonance:_A_Plague_Tale_Legacy",
+        "igdb": "resonance-a-plague-tale-legacy",
+        "wikipedia": "Resonance:_A_Plague_Tale_Legacy"
+      }
     },
     "retention": {
       "titleEn": "Retention",
@@ -23404,6 +23692,14 @@
         "hltb": "20767",
         "pcgamingwiki": "Retention",
         "igdb": "retention"
+      }
+    },
+    "return-to-castle-wolfenstein": {
+      "links": {
+        "hltb": "7764",
+        "pcgamingwiki": "Return_to_Castle_Wolfenstein",
+        "igdb": "return-to-castle-wolfenstein",
+        "wikipedia": "Return_to_Castle_Wolfenstein"
       }
     },
     "revenge-on-gold-diggers": {
@@ -23594,11 +23890,7 @@
         "wikipedia": "Red_Orchestra_2:_Heroes_of_Stalingrad"
       }
     },
-    "risk-urban-assault": {
-      "links": {
-        "igdb": "risk-urban-assault"
-      }
-    },
+    "risk-urban-assault": {},
     "ritual-crown-of-horns": {
       "titleEn": "Ritual: Crown of Horns",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1d9e27ce8f26f69172904fb61e39d560.png",
@@ -23689,13 +23981,7 @@
     "robo-army": {
       "titleEn": "Robo Army",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/5580fe3a6ef5b937c2dccbbb47311afe.jpg",
-      "releaseYear": 1991,
-      "links": {
-        "hltb": "7881",
-        "pcgamingwiki": "Robo_Army",
-        "igdb": "robo-army",
-        "wikipedia": "Robo_Army"
-      }
+      "releaseYear": 1991
     },
     "robobeat": {
       "titleEn": "ROBOBEAT",
@@ -23765,11 +24051,7 @@
     "rocket-league-sideswipe": {
       "titleEn": "Rocket League Sideswipe",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c1e7d1ad2fe2ac38435905920d057ee9.png",
-      "releaseYear": 2021,
-      "links": {
-        "igdb": "rocket-league-sideswipe",
-        "wikipedia": "Rocket_League_Sideswipe"
-      }
+      "releaseYear": 2021
     },
     "rogue-company": {
       "titleEn": "Rogue Company",
@@ -23811,10 +24093,7 @@
     },
     "rogue-quest": {
       "titleEn": "Rogue Quest",
-      "titleZh": "放浪冒险谭",
-      "links": {
-        "igdb": "rogue-quest"
-      }
+      "titleZh": "放浪冒险谭"
     },
     "rogue-waters": {
       "titleEn": "Rogue Waters",
@@ -23899,13 +24178,7 @@
       "titleEn": "Romance of the Three Kingdoms IX",
       "titleZh": "三国志9",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/2922c2691db5f64d22d1a5c364891f60.jpg",
-      "releaseYear": 2003,
-      "links": {
-        "hltb": "7971",
-        "pcgamingwiki": "Romance_of_the_Three_Kingdoms_IX",
-        "igdb": "romance-of-the-three-kingdoms-ix-with-power-up-kit",
-        "wikipedia": "Romance_of_the_Three_Kingdoms_IX"
-      }
+      "releaseYear": 2003
     },
     "romance-of-the-three-kingdoms-komeden": {
       "titleEn": "Romance of the Three Kingdoms: Komeden",
@@ -23955,13 +24228,7 @@
       "titleEn": "Romance of the Three Kingdoms VIII",
       "titleZh": "三国志8",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/b246d276ceddf51e9ec3445c501ac81c.png",
-      "releaseYear": 2001,
-      "links": {
-        "hltb": "7974",
-        "pcgamingwiki": "Romance_of_the_Three_Kingdoms_VIII",
-        "igdb": "romance-of-the-three-kingdoms-viii-with-power-up-kit",
-        "wikipedia": "Romance_of_the_Three_Kingdoms_VIII"
-      }
+      "releaseYear": 2001
     },
     "romance-of-the-three-kingdoms-war-chronicle": {
       "titleEn": "Romance of the Three Kingdoms: War Chronicle",
@@ -24125,6 +24392,14 @@
         "wikipedia": "Rusty_Lake_Hotel"
       }
     },
+    "rv-there-yet": {
+      "links": {
+        "hltb": "176100",
+        "pcgamingwiki": "RV_There_Yet?",
+        "igdb": "rv-there-yet--1",
+        "wikipedia": "RV_There_Yet?"
+      }
+    },
     "ryse-son-of-rome": {
       "titleEn": "Ryse: Son of Rome",
       "titleZh": "罗马之子",
@@ -24258,11 +24533,7 @@
     "saint-seiya-the-hades": {
       "titleEn": "Saint Seiya: The Hades",
       "titleZh": "圣斗士星矢战记",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/d7bc31d6751e1d87ca2c1eff4bd23ede.png",
-      "links": {
-        "igdb": "saint-seiya-the-hades",
-        "wikipedia": "Saint_Seiya:_The_Hades"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/d7bc31d6751e1d87ca2c1eff4bd23ede.png"
     },
     "saints-row": {
       "titleEn": "Saints Row",
@@ -24554,20 +24825,13 @@
       "titleEn": "Samurai Warriors 2: Xtreme Legends",
       "titleZh": "无双大蛇：魔王再临",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c47f358df58308b3712fd2a8501cf0ea.png",
-      "releaseYear": 2008,
-      "links": {
-        "hltb": "32038"
-      }
+      "releaseYear": 2008
     },
     "samurai-warriors-chronicles": {
       "titleEn": "Samurai Warriors: Chronicles",
       "titleZh": "无双大蛇",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/37811a775905c1906bf9d61e826f3bcd.png",
-      "releaseYear": 2011,
-      "links": {
-        "igdb": "samurai-warriors-chronicles",
-        "wikipedia": "Samurai_Warriors:_Chronicles"
-      }
+      "releaseYear": 2011
     },
     "sanctum-2": {
       "titleEn": "Sanctum 2",
@@ -24674,7 +24938,12 @@
     "scavengers": {
       "titleEn": "Scavengers",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/8a7f020cc7714e12cbeb847e6c44d6f6.png",
-      "releaseYear": 2021
+      "releaseYear": 2021,
+      "links": {
+        "hltb": "68382",
+        "pcgamingwiki": "Scavengers",
+        "igdb": "scavengers"
+      }
     },
     "school-years": {
       "titleEn": "School Years",
@@ -24759,10 +25028,7 @@
       "titleEn": "SD Gundam G Generation World",
       "titleZh": "SD高达G世纪 世界",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/36f069486dd09461f662dafcd60d7c3d.png",
-      "releaseYear": 2003,
-      "links": {
-        "igdb": "sd-gundam-g-generation-world"
-      }
+      "releaseYear": 2003
     },
     "sea-of-solitude": {
       "links": {
@@ -24927,7 +25193,13 @@
       "titleEn": "Sengoku",
       "titleZh": "战国风云",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/001f35b87b35111bcaf1087426d2884e.png",
-      "releaseYear": 2011
+      "releaseYear": 2011,
+      "links": {
+        "hltb": "18245",
+        "pcgamingwiki": "Sengoku",
+        "igdb": "sengoku--1",
+        "wikipedia": "Sengoku_(2011_video_game)"
+      }
     },
     "sengoku-2": {
       "titleEn": "Sengoku 2",
@@ -25160,11 +25432,7 @@
     "shanghai": {
       "titleEn": "Shanghai",
       "titleZh": "上海",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/edf3f3bdac5470d6ea6e95e2cff40b83.png",
-      "links": {
-        "igdb": "shanghai",
-        "wikipedia": "Shanghai_(video_game)"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/edf3f3bdac5470d6ea6e95e2cff40b83.png"
     },
     "shantae-and-the-pirates-curse": {
       "titleEn": "Shantae and the Pirate's Curse",
@@ -25312,6 +25580,13 @@
       "titleEn": "Shinseiki Evangelion: Battle-A",
       "titleZh": "真魔装机神"
     },
+    "ship-of-fools": {
+      "links": {
+        "hltb": "117032",
+        "igdb": "ship-of-fools",
+        "wikipedia": "Ship_of_Fools_(video_game)"
+      }
+    },
     "ship-of-light": {
       "titleEn": "Shining Arc",
       "titleZh": "光明之舟"
@@ -25323,10 +25598,7 @@
     },
     "shogi": {
       "titleEn": "Shogi",
-      "titleZh": "将棋",
-      "links": {
-        "igdb": "shogi--3"
-      }
+      "titleZh": "将棋"
     },
     "shogun-showdown": {
       "titleEn": "Shogun Showdown",
@@ -25542,7 +25814,12 @@
       "titleEn": "Silent Hill",
       "titleZh": "寂静岭",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1aed88b7fdc56b77d7971de724e7c6d0.png",
-      "releaseYear": 1999
+      "releaseYear": 1999,
+      "links": {
+        "hltb": "8522",
+        "igdb": "silent-hill",
+        "wikipedia": "Silent_Hill_(video_game)"
+      }
     },
     "silent-hill-4-the-room": {
       "titleEn": "Silent Hill 4: The Room",
@@ -25579,12 +25856,27 @@
     "silver-box-classics": {
       "titleEn": "Silver Box Classics"
     },
+    "simcity": {
+      "links": {
+        "pcgamingwiki": "SimCity_(2013)",
+        "igdb": "simcity--1",
+        "wikipedia": "SimCity_(2013_video_game)"
+      }
+    },
     "simcity-2000": {
       "links": {
         "hltb": "8557",
         "pcgamingwiki": "SimCity_2000",
         "igdb": "simcity-2000",
         "wikipedia": "SimCity_2000"
+      }
+    },
+    "simcity-4": {
+      "links": {
+        "hltb": "8560",
+        "pcgamingwiki": "SimCity_4",
+        "igdb": "simcity-4",
+        "wikipedia": "SimCity_4"
       }
     },
     "simple-2000-series-vol-1-mahjong": {
@@ -26111,12 +26403,7 @@
     "soccer-brawl": {
       "titleEn": "Soccer Brawl",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/225b1b44521b281e37382e6882282b7a.png",
-      "releaseYear": 1992,
-      "links": {
-        "pcgamingwiki": "Soccer_Brawl",
-        "igdb": "soccer-brawl",
-        "wikipedia": "Soccer_Brawl"
-      }
+      "releaseYear": 1992
     },
     "solar-verdict": {
       "titleEn": "Sol Divide",
@@ -26208,12 +26495,7 @@
         "wikipedia": "Sonic_Mania"
       }
     },
-    "sonic-mania-plus": {
-      "links": {
-        "igdb": "sonic-mania-plus",
-        "wikipedia": "Sonic_Mania_Plus"
-      }
-    },
+    "sonic-mania-plus": {},
     "sons-of-the-forest": {
       "titleEn": "Sons Of The Forest",
       "titleZh": "森林之子",
@@ -26324,6 +26606,22 @@
         "pcgamingwiki": "South_of_the_Circle",
         "igdb": "south-of-the-circle",
         "wikipedia": "South_of_the_Circle"
+      }
+    },
+    "south-park-the-fractured-but-whole": {
+      "links": {
+        "hltb": "26801",
+        "pcgamingwiki": "South_Park:_The_Fractured_But_Whole",
+        "igdb": "south-park-the-fractured-but-whole",
+        "wikipedia": "South_Park:_The_Fractured_but_Whole"
+      }
+    },
+    "south-park-the-stick-of-truth": {
+      "links": {
+        "hltb": "8833",
+        "pcgamingwiki": "South_Park:_The_Stick_of_Truth",
+        "igdb": "south-park-the-stick-of-truth",
+        "wikipedia": "South_Park:_The_Stick_of_Truth"
       }
     },
     "space-beret": {
@@ -26723,6 +27021,12 @@
         "wikipedia": "Squirrel_with_a_Gun"
       }
     },
+    "ssx": {
+      "links": {
+        "igdb": "ssx--1",
+        "wikipedia": "SSX_(2012_video_game)"
+      }
+    },
     "stacking": {
       "titleEn": "Stacking",
       "links": {
@@ -27052,6 +27356,14 @@
         "wikipedia": "Stardew_Valley"
       }
     },
+    "starfield": {
+      "links": {
+        "hltb": "57445",
+        "pcgamingwiki": "Starfield",
+        "igdb": "starfield",
+        "wikipedia": "Starfield_(video_game)"
+      }
+    },
     "stargunner": {
       "titleEn": "Stargunner",
       "steamAppId": 358390,
@@ -27295,13 +27607,7 @@
       "titleEn": "Steins;Gate 0",
       "titleZh": "命运石之门 比翼恋理的爱人",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/bef40f55e8ec1e2d878b9c8157c4277b.png",
-      "releaseYear": 2018,
-      "links": {
-        "hltb": "39477",
-        "pcgamingwiki": "Steins;Gate_0",
-        "igdb": "steins-gate-0",
-        "wikipedia": "Steins;Gate_0"
-      }
+      "releaseYear": 2018
     },
     "stellar-blade": {
       "titleEn": "Stellar Blade",
@@ -27427,12 +27733,7 @@
     "story-of-seasons-harvest-moon-save-the-homeland": {
       "titleEn": "Harvest Moon: Save the Homeland",
       "titleZh": "牧场物语 中秋满月",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/2da6727156e73ca86550197210d0a134.jpg",
-      "links": {
-        "hltb": "4341",
-        "igdb": "harvest-moon-save-the-homeland",
-        "wikipedia": "Harvest_Moon:_Save_the_Homeland"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2da6727156e73ca86550197210d0a134.jpg"
     },
     "story-of-the-great-knight": {
       "titleEn": "Story of the Great Knight",
@@ -27548,12 +27849,7 @@
     "strikeforce-kitty": {
       "titleEn": "StrikeForce Kitty",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/7694742201c79b35ad82292e402ddcfa.png",
-      "releaseYear": 2018,
-      "links": {
-        "hltb": "66627",
-        "pcgamingwiki": "StrikeForce_Kitty",
-        "igdb": "strike-force-kitty"
-      }
+      "releaseYear": 2018
     },
     "stubbs-the-zombie-in-rebel-without-a-pulse": {
       "titleEn": "Stubbs the Zombie in Rebel Without a Pulse",
@@ -27716,10 +28012,7 @@
       "titleEn": "Summon Night 4",
       "titleZh": "召唤之夜4",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/01a914162d1f5786c189351922552468.png",
-      "releaseYear": 2006,
-      "links": {
-        "igdb": "summon-night-4"
-      }
+      "releaseYear": 2006
     },
     "summon-night-5": {
       "titleEn": "Summon Night 5",
@@ -27947,6 +28240,13 @@
         "wikipedia": "Super_Mario_Party_Jamboree"
       }
     },
+    "super-mario-run": {
+      "links": {
+        "hltb": "42171",
+        "igdb": "super-mario-run",
+        "wikipedia": "Super_Mario_Run"
+      }
+    },
     "super-meat-boy": {
       "titleEn": "Super Meat Boy",
       "titleZh": "超级肉肉男孩",
@@ -27958,6 +28258,14 @@
         "pcgamingwiki": "Super_Meat_Boy",
         "igdb": "super-meat-boy",
         "wikipedia": "Super_Meat_Boy"
+      }
+    },
+    "super-meat-boy-3d": {
+      "links": {
+        "hltb": "169406",
+        "pcgamingwiki": "Super_Meat_Boy_3D",
+        "igdb": "super-meat-boy-3d",
+        "wikipedia": "Super_Meat_Boy_3D"
       }
     },
     "super-meat-boy-forever": {
@@ -28081,11 +28389,7 @@
       "titleEn": "Super Robot Wars MX",
       "titleZh": "超级机器人大战MX",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/bf2f798c54074149185c6215b51ff544.png",
-      "releaseYear": 2021,
-      "links": {
-        "igdb": "super-robot-taisen-mx-portable",
-        "wikipedia": "Super_Robot_Wars_MX"
-      }
+      "releaseYear": 2021
     },
     "super-robot-wars-t": {
       "titleEn": "Super Robot Wars T",
@@ -28131,12 +28435,7 @@
     "super-sidekicks": {
       "titleEn": "Super Sidekicks",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/58f4531796f24cca00edf7b4b953feeb.png",
-      "releaseYear": 1992,
-      "links": {
-        "pcgamingwiki": "Super_Sidekicks",
-        "igdb": "super-sidekicks",
-        "wikipedia": "Super_Sidekicks_(video_game)"
-      }
+      "releaseYear": 1992
     },
     "super-smash-bros": {
       "titleEn": "Super Smash Bros.",
@@ -28153,7 +28452,11 @@
       "titleEn": "Super Smash Bros. for Wii U",
       "titleZh": "任天堂明星大乱斗 特别版",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/5b2133764ba9ee4e211cf50a7e3c86f5.png",
-      "releaseYear": 2014
+      "releaseYear": 2014,
+      "links": {
+        "hltb": "19486",
+        "wikipedia": "Super_Smash_Bros._for_Wii_U"
+      }
     },
     "super-smash-bros-ultimate": {
       "titleEn": "Super Smash Bros. Ultimate",
@@ -28195,11 +28498,7 @@
     "super-stardust": {
       "titleEn": "Super Stardust",
       "titleZh": "超级星尘",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/daa8ef22c482ac9fd9cc9ed6ff1ea623.jpg",
-      "links": {
-        "igdb": "super-stardust",
-        "wikipedia": "Super_Stardust"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/daa8ef22c482ac9fd9cc9ed6ff1ea623.jpg"
     },
     "superbrothers-sword-and-sworcery-ep": {
       "titleEn": "Superbrothers: Sword & Sworcery EP",
@@ -28613,11 +28912,7 @@
     "tales-of-legendia": {
       "titleEn": "Tales of Legendia",
       "titleZh": "幻想传说",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/c3cae332add85ca7a367122214373bdd.png",
-      "links": {
-        "igdb": "tales-of-legendia",
-        "wikipedia": "Tales_of_Legendia"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/c3cae332add85ca7a367122214373bdd.png"
     },
     "tales-of-legendia-x-kigae-no-meikyuu": {
       "titleEn": "Tales of Legendia X: Kigae no Meikyuu",
@@ -28826,12 +29121,7 @@
     "teenagent": {
       "titleEn": "Teenagent",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/6207e48bc2612a0b21c093b4a46a3be8.png",
-      "releaseYear": 1994,
-      "links": {
-        "pcgamingwiki": "Teenagent",
-        "igdb": "teenagent",
-        "wikipedia": "Teenagent"
-      }
+      "releaseYear": 1994
     },
     "teleglitch-die-more": {
       "titleEn": "Teleglitch: Die More",
@@ -29054,6 +29344,14 @@
         "igdb": "the-adventures-of-tree"
       }
     },
+    "the-alters": {
+      "links": {
+        "hltb": "109255",
+        "pcgamingwiki": "The_Alters",
+        "igdb": "the-alters",
+        "wikipedia": "The_Alters"
+      }
+    },
     "the-alto-collection": {
       "titleEn": "The Alto Collection",
       "steamAppId": 2837600,
@@ -29263,6 +29561,14 @@
         "wikipedia": "The_Crew_2"
       }
     },
+    "the-crew-motorfest": {
+      "links": {
+        "hltb": "130044",
+        "pcgamingwiki": "The_Crew_Motorfest",
+        "igdb": "the-crew-motorfest",
+        "wikipedia": "The_Crew_Motorfest"
+      }
+    },
     "the-crows-eye": {
       "titleEn": "The Crow's Eye",
       "steamAppId": 449510,
@@ -29470,7 +29776,13 @@
     },
     "the-elder-scrolls-iii-morrowind": {
       "titleEn": "The Elder Scrolls III: Morrowind",
-      "titleZh": "上古卷轴III：晨风"
+      "titleZh": "上古卷轴III：晨风",
+      "links": {
+        "hltb": "9850",
+        "pcgamingwiki": "The_Elder_Scrolls_III:_Morrowind",
+        "igdb": "the-elder-scrolls-iii-morrowind",
+        "wikipedia": "The_Elder_Scrolls_III:_Morrowind"
+      }
     },
     "the-elder-scrolls-iv-oblivion": {
       "titleEn": "The Elder Scrolls IV: Oblivion",
@@ -29487,6 +29799,14 @@
       "titleZh": "上古卷轴IV：湮灭",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/8d56de900266850835b86c847bc87a4d.png",
       "releaseYear": 2009
+    },
+    "the-elder-scrolls-iv-oblivion-remastered": {
+      "links": {
+        "hltb": "166969",
+        "pcgamingwiki": "The_Elder_Scrolls_IV:_Oblivion_Remastered",
+        "igdb": "the-elder-scrolls-iv-oblivion-remastered",
+        "wikipedia": "The_Elder_Scrolls_IV:_Oblivion_Remastered"
+      }
     },
     "the-elder-scrolls-online": {
       "titleEn": "The Elder Scrolls Online",
@@ -29762,8 +30082,19 @@
         "igdb": "the-gods-chain"
       }
     },
+    "the-grinch-2-saving-christmas": {
+      "links": {
+        "pcgamingwiki": "The_Grinch_2:_Saving_Christmas"
+      }
+    },
     "the-gunk": {
-      "titleEn": "The Gunk"
+      "titleEn": "The Gunk",
+      "links": {
+        "hltb": "81125",
+        "pcgamingwiki": "The_Gunk",
+        "igdb": "the-gunk",
+        "wikipedia": "The_Gunk"
+      }
     },
     "the-house-of-the-dead-remake": {
       "steamAppId": 1694600,
@@ -29795,11 +30126,7 @@
     },
     "the-idolmaster-shiny-colors": {
       "titleEn": "The Idolmaster Shiny Colors",
-      "titleZh": "偶像大师 闪耀色彩",
-      "links": {
-        "igdb": "the-idolmaster-shiny-colors",
-        "wikipedia": "The_Idolmaster_Shiny_Colors"
-      }
+      "titleZh": "偶像大师 闪耀色彩"
     },
     "the-invisible-hand": {
       "titleEn": "The Invisible Hand",
@@ -29850,13 +30177,7 @@
       "titleEn": "The King of Fighters 2000",
       "titleZh": "拳皇2000",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/b127128365ffd2f97a8bc9fadeae562e.png",
-      "releaseYear": 2000,
-      "links": {
-        "hltb": "9976",
-        "pcgamingwiki": "ACA_NeoGeo_The_King_of_Fighters_2000",
-        "igdb": "the-king-of-fighters-2000",
-        "wikipedia": "The_King_of_Fighters_2000"
-      }
+      "releaseYear": 2000
     },
     "the-king-of-fighters-2002": {
       "titleEn": "The King of Fighters 2002",
@@ -29872,12 +30193,7 @@
     "the-king-of-fighters-2003": {
       "titleEn": "The King of Fighters 2003",
       "titleZh": "拳皇2003",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/cc9d530ca176d623b8b13eac79759824.jpg",
-      "links": {
-        "pcgamingwiki": "The_King_of_Fighters_2003",
-        "igdb": "the-king-of-fighters-2003",
-        "wikipedia": "The_King_of_Fighters_2003"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/cc9d530ca176d623b8b13eac79759824.jpg"
     },
     "the-last-blade": {
       "titleEn": "The Last Blade",
@@ -29932,7 +30248,12 @@
       "titleEn": "The Last of Us",
       "titleZh": "最后生还者",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/849d7b8124e44421cf640466299db4dc.png",
-      "releaseYear": 2013
+      "releaseYear": 2013,
+      "links": {
+        "hltb": "9997",
+        "igdb": "the-last-of-us",
+        "wikipedia": "The_Last_of_Us_(video_game)"
+      }
     },
     "the-last-of-us-part-i": {
       "titleEn": "The Last of Us Part I",
@@ -30016,13 +30337,7 @@
       "titleEn": "The Legend of Heroes: Trails in the Sky",
       "titleZh": "传颂之物：致逝者的摇篮",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/89ba5a9ed3d76c448fed83a18275b451.png",
-      "releaseYear": 2014,
-      "links": {
-        "hltb": "10011",
-        "pcgamingwiki": "The_Legend_of_Heroes:_Trails_in_the_Sky",
-        "igdb": "the-legend-of-heroes-trails-in-the-sky",
-        "wikipedia": "The_Legend_of_Heroes:_Trails_in_the_Sky"
-      }
+      "releaseYear": 2014
     },
     "the-legend-of-heroes-trails-in-the-sky-fc": {
       "titleEn": "The Legend of Heroes: Trails in the Sky FC",
@@ -30058,13 +30373,7 @@
       "titleEn": "The Legend of Heroes: Trails of Cold Steel",
       "titleZh": "英雄传说：碧之轨迹",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a03da9e4fb637ae5d0c4981d7859d5b6.png",
-      "releaseYear": 2017,
-      "links": {
-        "hltb": "14320",
-        "pcgamingwiki": "The_Legend_of_Heroes:_Trails_of_Cold_Steel",
-        "igdb": "the-legend-of-heroes-trails-of-cold-steel",
-        "wikipedia": "The_Legend_of_Heroes:_Trails_of_Cold_Steel"
-      }
+      "releaseYear": 2017
     },
     "the-legend-of-heroes-trails-of-cold-steel-iii-demo": {
       "titleEn": "The Legend of Heroes: Trails of Cold Steel III Demo",
@@ -30176,7 +30485,13 @@
     },
     "the-long-dark": {
       "titleEn": "The Long Dark",
-      "titleZh": "冰汽时代"
+      "titleZh": "冰汽时代",
+      "links": {
+        "hltb": "21471",
+        "pcgamingwiki": "The_Long_Dark",
+        "igdb": "the-long-dark",
+        "wikipedia": "The_Long_Dark"
+      }
     },
     "the-long-reach-demo": {
       "titleEn": "The Long Reach - DEMO",
@@ -30224,7 +30539,12 @@
       "titleEn": "The Lord of the Rings: The Third Age",
       "titleZh": "指环王：第三纪元",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/c199f5a8fe4b9eb64460caa7903b3eac.png",
-      "releaseYear": 2004
+      "releaseYear": 2004,
+      "links": {
+        "hltb": "10068",
+        "igdb": "the-lord-of-the-rings-the-third-age",
+        "wikipedia": "The_Lord_of_the_Rings:_The_Third_Age"
+      }
     },
     "the-lord-of-the-rings-the-two-towers": {
       "titleEn": "The Lord of the Rings: The Two Towers",
@@ -30278,7 +30598,13 @@
       "titleEn": "The Matrix: Path of Neo",
       "titleZh": "黑客帝国 尼奥之路",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/7e2940423847a59a413f6ac358080ecb.png",
-      "releaseYear": 2005
+      "releaseYear": 2005,
+      "links": {
+        "hltb": "10090",
+        "pcgamingwiki": "The_Matrix:_Path_of_Neo",
+        "igdb": "the-matrix-path-of-neo",
+        "wikipedia": "The_Matrix:_Path_of_Neo"
+      }
     },
     "the-melancholy-of-haruhi-suzumiya": {
       "titleEn": "The Melancholy of Haruhi Suzumiya: The Promise",
@@ -30392,6 +30718,14 @@
       "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1240870/b2abb379df9ef51d9ddc0bd646f222429eafc47e/library_capsule_2x.jpg?t=1766001032",
       "headerUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1240870/7a556099e3b1c296ccebb5175f2457065ab0d2b0/header.jpg?t=1766001032"
     },
+    "the-planet-crafter": {
+      "links": {
+        "hltb": "106188",
+        "pcgamingwiki": "The_Planet_Crafter",
+        "igdb": "planet-crafter",
+        "wikipedia": "The_Planet_Crafter"
+      }
+    },
     "the-precinct": {
       "links": {
         "hltb": "129891",
@@ -30462,6 +30796,14 @@
         "pcgamingwiki": "The_Scroll_of_Taiwu",
         "igdb": "the-scroll-of-taiwu",
         "wikipedia": "The_Scroll_of_Taiwu:_Beyond_The_Dome"
+      }
+    },
+    "the-seance-of-blake-manor": {
+      "links": {
+        "hltb": "165387",
+        "pcgamingwiki": "The_Séance_of_Blake_Manor",
+        "igdb": "the-seance-of-blake-manor",
+        "wikipedia": "The_Séance_of_Blake_Manor"
       }
     },
     "the-settlers-new-allies": {
@@ -30591,13 +30933,7 @@
     },
     "the-super-spy": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/8c197f8c8ce6561c3546be93fc12f00d.jpg",
-      "releaseYear": 1990,
-      "links": {
-        "hltb": "10221",
-        "pcgamingwiki": "The_Super_Spy",
-        "igdb": "the-super-spy",
-        "wikipedia": "The_Super_Spy"
-      }
+      "releaseYear": 1990
     },
     "the-surge": {
       "titleEn": "The Surge",
@@ -30694,12 +31030,7 @@
     "the-thrill-of-the-fight-vr-boxing": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/d6065473c9761841e9bb307e98cfa926.png",
       "releaseYear": 2016,
-      "titleEn": "The Thrill of the Fight - VR Boxing",
-      "links": {
-        "hltb": "45425",
-        "pcgamingwiki": "The_Thrill_of_the_Fight",
-        "igdb": "the-thrill-of-the-fight"
-      }
+      "titleEn": "The Thrill of the Fight - VR Boxing"
     },
     "the-tiny-bang-story": {
       "titleEn": "The Tiny Bang Story",
@@ -30785,10 +31116,7 @@
       "titleEn": "The Walking Dead: A New Frontier - Episode 1",
       "titleZh": "行尸走肉",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/b2eeaeb9d1c23e966ac51118eec7b2ef.png",
-      "releaseYear": 2016,
-      "links": {
-        "igdb": "the-walking-dead-a-new-frontier-episode-1-ties-that-bind-part-one"
-      }
+      "releaseYear": 2016
     },
     "the-walking-dead-season-two": {
       "links": {
@@ -30921,11 +31249,7 @@
       "titleEn": "The Wonderful 101",
       "titleZh": "神奇101",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/7308e96ffb8c5f965b54ebe6d99273bb.png",
-      "releaseYear": 2013,
-      "links": {
-        "igdb": "the-wonderful-101",
-        "wikipedia": "The_Wonderful_101"
-      }
+      "releaseYear": 2013
     },
     "the-world-next-door": {
       "titleEn": "The World Next Door",
@@ -31098,12 +31422,7 @@
       "titleEn": "Time Travelers",
       "titleZh": "时间旅行者",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/457faf68b5a0afa24a6a17e98f90d86e.png",
-      "releaseYear": 2012,
-      "links": {
-        "hltb": "15648",
-        "igdb": "time-travelers",
-        "wikipedia": "Time_Travelers_(video_game)"
-      }
+      "releaseYear": 2012
     },
     "tin-can": {
       "titleEn": "Tin Can",
@@ -31246,7 +31565,13 @@
     "toem": {
       "titleEn": "TOEM",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/da0ba3dfddd3b42653f4496c3213e11a.jpg",
-      "releaseYear": 2021
+      "releaseYear": 2021,
+      "links": {
+        "hltb": "86977",
+        "pcgamingwiki": "TOEM",
+        "igdb": "toem",
+        "wikipedia": "Toem"
+      }
     },
     "together-after-dark": {
       "steamAppId": 2708790,
@@ -31282,6 +31607,14 @@
         "hltb": "35875",
         "igdb": "tokyo-mirage-sessions-number-fe",
         "wikipedia": "Tokyo_Mirage_Sessions_♯FE"
+      }
+    },
+    "tom-clancys-ghost-recon-breakpoint": {
+      "links": {
+        "hltb": "67987",
+        "pcgamingwiki": "Tom_Clancy's_Ghost_Recon_Breakpoint",
+        "igdb": "tom-clancys-ghost-recon-breakpoint",
+        "wikipedia": "Tom_Clancy's_Ghost_Recon_Breakpoint"
       }
     },
     "tom-clancys-ghost-recon-future-soldier": {
@@ -31509,13 +31842,7 @@
     "top-hunter-roddy-and-cathy": {
       "titleEn": "Top Hunter: Roddy & Cathy",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/4209427d16d3491bcb1d83bff11d472f.png",
-      "releaseYear": 1994,
-      "links": {
-        "hltb": "10517",
-        "pcgamingwiki": "Top_Hunter:_Roddy_&_Cathy",
-        "igdb": "top-hunter-roddy-and-cathy--1",
-        "wikipedia": "Top_Hunter:_Roddy_&_Cathy"
-      }
+      "releaseYear": 1994
     },
     "torchlight": {
       "titleEn": "Torchlight",
@@ -31888,12 +32215,7 @@
       "titleEn": "Fortix",
       "titleZh": "困兽骑士",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/cf8419577959c049da19a45e2e3da57f.png",
-      "releaseYear": 2010,
-      "links": {
-        "hltb": "3655",
-        "pcgamingwiki": "Fortix",
-        "igdb": "fortix"
-      }
+      "releaseYear": 2010
     },
     "trash-goblin": {
       "titleEn": "Trash Goblin",
@@ -31947,6 +32269,14 @@
         "pcgamingwiki": "Trepang2",
         "igdb": "trepang2",
         "wikipedia": "Trepang2"
+      }
+    },
+    "trials-fusion": {
+      "links": {
+        "hltb": "27985",
+        "pcgamingwiki": "Trials_Fusion",
+        "igdb": "trials-fusion",
+        "wikipedia": "Trials_Fusion"
       }
     },
     "trials-of-the-blood-dragon": {
@@ -32369,10 +32699,7 @@
       "titleEn": "Umineko no Naku Koro ni",
       "titleZh": "兰岛物语 少女的约定",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/1343f0a646712ec57f364b026d3b186c.png",
-      "releaseYear": 2010,
-      "links": {
-        "hltb": "62461"
-      }
+      "releaseYear": 2010
     },
     "umineko-when-they-cry-episode-1": {
       "titleEn": "Umineko When They Cry Episode 1",
@@ -32468,6 +32795,14 @@
     "underwater-battle": {
       "titleEn": "Underwater Battle",
       "titleZh": "水下大作战"
+    },
+    "undisputed": {
+      "links": {
+        "hltb": "124431",
+        "pcgamingwiki": "Undisputed",
+        "igdb": "undisputed",
+        "wikipedia": "Undisputed_(video_game)"
+      }
     },
     "unforgiving-trials-the-darkest-crusade": {
       "titleEn": "Unforgiving Trials: The Darkest Crusade",
@@ -32645,13 +32980,7 @@
       "titleEn": "Utawarerumono: Mask of Deception",
       "titleZh": "传颂之物 携带版",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/f0241180787a33d19521a09d354af4ac.png",
-      "releaseYear": 2020,
-      "links": {
-        "hltb": "43227",
-        "pcgamingwiki": "Utawarerumono:_Mask_of_Deception",
-        "igdb": "utawarerumono-mask-of-deception",
-        "wikipedia": "Utawarerumono:_Mask_of_Deception"
-      }
+      "releaseYear": 2020
     },
     "v-rising": {
       "titleEn": "V Rising",
@@ -32727,7 +33056,12 @@
       "titleEn": "Valkyrie Profile",
       "titleZh": "北欧女神",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/6f1e903e8fca6d5649f73e37364d7c26.jpg",
-      "releaseYear": 1999
+      "releaseYear": 1999,
+      "links": {
+        "hltb": "10880",
+        "igdb": "valkyrie-profile",
+        "wikipedia": "Valkyrie_Profile_(video_game)"
+      }
     },
     "valkyrie-profile-2-silmeria": {
       "titleEn": "Valkyrie Profile 2: Silmeria",
@@ -32753,11 +33087,27 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/a2c332470622a6186b243fd195f3865d.png",
       "releaseYear": 2021
     },
+    "valor-mortis": {
+      "links": {
+        "hltb": "172954",
+        "pcgamingwiki": "Valor_Mortis",
+        "igdb": "valor-mortis",
+        "wikipedia": "Valor_Mortis"
+      }
+    },
     "valorant": {
       "titleEn": "VALORANT",
       "titleZh": "无畏契约",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/b46469c5851be7facec604ceeef9aaaf.jpg",
       "releaseYear": 2020
+    },
+    "vampire-crawlers-the-turbo-wildcard-from-vampire-survivors": {
+      "links": {
+        "hltb": "177567",
+        "pcgamingwiki": "Vampire_Crawlers:_The_Turbo_Wildcard_from_Vampire_Survivors",
+        "igdb": "vampire-crawlers-the-turbo-wildcard-from-vampire-survivors",
+        "wikipedia": "Vampire_Crawlers"
+      }
     },
     "vampire-party": {
       "titleEn": "Vampire Party",
@@ -33262,6 +33612,14 @@
         "wikipedia": "Warhammer_40,000:_Chaos_Gate"
       }
     },
+    "warhammer-40-000-darktide": {
+      "links": {
+        "hltb": "87232",
+        "pcgamingwiki": "Warhammer_40,000:_Darktide",
+        "igdb": "warhammer-40000-darktide",
+        "wikipedia": "Warhammer_40,000:_Darktide"
+      }
+    },
     "warhammer-40-000-dawn-of-war": {
       "titleEn": "Warhammer 40,000: Dawn of War",
       "titleZh": "战锤40,000：战争黎明",
@@ -33415,6 +33773,13 @@
     "warhammer-skulls-digital-goodies": {
       "titleEn": "Warhammer Skulls Digital Goodies"
     },
+    "warhammer-survivors": {
+      "links": {
+        "pcgamingwiki": "Warhammer_Survivors",
+        "igdb": "warhammer-survivors",
+        "wikipedia": "Warhammer_Survivors"
+      }
+    },
     "warhammer-underworlds-shadespire": {
       "titleEn": "Warhammer Underworlds - Shadespire Edition (Classic)",
       "titleZh": "战锤：暗影裂隙",
@@ -33481,13 +33846,7 @@
         "wikipedia": "Wasteland_3"
       }
     },
-    "wasteland-remastered": {
-      "links": {
-        "hltb": "74755",
-        "pcgamingwiki": "Wasteland_Remastered",
-        "igdb": "wasteland-remastered"
-      }
-    },
+    "wasteland-remastered": {},
     "watch-dogs": {
       "titleEn": "Watch_Dogs",
       "titleZh": "看门狗",
@@ -33603,7 +33962,13 @@
     "weird-west": {
       "titleEn": "Weird West",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/096728d1c5e7f231f21654c736b4c67b.png",
-      "releaseYear": 2021
+      "releaseYear": 2021,
+      "links": {
+        "hltb": "80053",
+        "pcgamingwiki": "Weird_West",
+        "igdb": "weird-west",
+        "wikipedia": "Weird_West_(video_game)"
+      }
     },
     "welcome-to-woolly-village": {
       "titleEn": "Youkoso Hitsuji-Mura Portable",
@@ -33695,7 +34060,13 @@
     },
     "where-winds-meet": {
       "titleEn": "Where Winds Meet",
-      "titleZh": "燕云十六声"
+      "titleZh": "燕云十六声",
+      "links": {
+        "hltb": "112678",
+        "pcgamingwiki": "Where_Winds_Meet",
+        "igdb": "where-winds-meet",
+        "wikipedia": "Where_Winds_Meet"
+      }
     },
     "while-true-learn": {
       "titleEn": "while True: learn()",
@@ -33936,6 +34307,14 @@
         "pcgamingwiki": "Wizard_of_Legend",
         "igdb": "wizard-of-legend",
         "wikipedia": "Wizard_of_Legend"
+      }
+    },
+    "wo-long-fallen-dynasty": {
+      "links": {
+        "hltb": "109264",
+        "pcgamingwiki": "Wo_Long:_Fallen_Dynasty",
+        "igdb": "wo-long-fallen-dynasty",
+        "wikipedia": "Wo_Long:_Fallen_Dynasty"
       }
     },
     "wobbly-life": {
@@ -34180,7 +34559,12 @@
     },
     "wrc-9": {
       "coverUrl": "https://cdn2.steamgriddb.com/grid/061a781d8b7b8ba0671d99f59c01ed84.jpg",
-      "releaseYear": 2015
+      "releaseYear": 2015,
+      "links": {
+        "pcgamingwiki": "WRC_9:_FIA_World_Rally_Championship",
+        "igdb": "wrc-9",
+        "wikipedia": "WRC_9"
+      }
     },
     "wrc-9-fia-world-rally-championship": {
       "titleEn": "WRC 9 FIA World Rally Championship",
@@ -34327,12 +34711,7 @@
     "xenoblade-chronicles": {
       "titleEn": "Xenoblade Chronicles",
       "titleZh": "异度神剑3",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/2bf1128e96b524718d0afd1239610fb1.png",
-      "links": {
-        "hltb": "11401",
-        "igdb": "xenoblade-chronicles",
-        "wikipedia": "Xenoblade_Chronicles_(video_game)"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/2bf1128e96b524718d0afd1239610fb1.png"
     },
     "xenoblade-chronicles-definitive-edition": {
       "titleEn": "Xenoblade Chronicles Definitive Edition",
@@ -34397,13 +34776,7 @@
       "coverUrl": "https://cdn2.steamgriddb.com/grid/03435e70b2d275b16191f12f3b41df2f.png",
       "releaseYear": 2015,
       "titleEn": "Yakuza 0",
-      "titleZh": "人中之龙0",
-      "links": {
-        "hltb": "43056",
-        "pcgamingwiki": "Yakuza_0",
-        "igdb": "yakuza-0",
-        "wikipedia": "Yakuza_0"
-      }
+      "titleZh": "人中之龙0"
     },
     "yakuza-3-remastered": {
       "titleEn": "Yakuza 3 Remastered",
@@ -34549,11 +34922,7 @@
     "yosuga-no-sora": {
       "titleEn": "Yosuga no Sora",
       "titleZh": "夜空的向日葵之里",
-      "coverUrl": "https://cdn2.steamgriddb.com/grid/87c6bae2f2f71207d65ce92be8d79a53.jpg",
-      "links": {
-        "igdb": "yosuga-no-sora--1",
-        "wikipedia": "Yosuga_no_Sora"
-      }
+      "coverUrl": "https://cdn2.steamgriddb.com/grid/87c6bae2f2f71207d65ce92be8d79a53.jpg"
     },
     "you-will-die-here-tonight": {
       "titleEn": "You Will Die Here Tonight",
@@ -34619,13 +34988,25 @@
       "titleEn": "Ys: The Oath in Felghana",
       "titleZh": "伊苏 菲尔迦纳的誓约",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/32b7ac6ce18b5658b2b92f7848d5fcb7.png",
-      "releaseYear": 2012
+      "releaseYear": 2012,
+      "links": {
+        "hltb": "11474",
+        "pcgamingwiki": "Ys:_The_Oath_in_Felghana",
+        "igdb": "ys-the-oath-in-felghana",
+        "wikipedia": "Ys:_The_Oath_in_Felghana"
+      }
     },
     "ys-vi-the-ark-of-napishtim": {
       "titleEn": "Ys VI: The Ark of Napishtim",
       "titleZh": "伊苏6 那比斯汀的方舟",
       "coverUrl": "https://cdn2.steamgriddb.com/grid/5c97618e1d50c89270b28807328afc7c.png",
-      "releaseYear": 2015
+      "releaseYear": 2015,
+      "links": {
+        "hltb": "11473",
+        "pcgamingwiki": "Ys_VI:_The_Ark_of_Napishtim",
+        "igdb": "ys-vi-the-ark-of-napishtim",
+        "wikipedia": "Ys_VI:_The_Ark_of_Napishtim"
+      }
     },
     "ys-vii-heaven-and-earth-nexus": {
       "titleEn": "Ys VII: Heaven and Earth Nexus",

@@ -1,7 +1,7 @@
 import { join } from 'node:path'
 
 import { buildCatalog } from '../lib/catalog'
-import type { GameLinks, MetadataCacheFile } from '../types'
+import type { CatalogGame, GameLinks, MetadataCacheFile, Platform } from '../types'
 
 export interface SparqlBinding {
   [name: string]: { value: string } | undefined
@@ -16,6 +16,43 @@ const ID_CLAUSES = `
   OPTIONAL { ?item wdt:P6337 ?pcgw }
   OPTIONAL { ?item wdt:P5794 ?igdb }
   OPTIONAL { ?page schema:about ?item; schema:isPartOf <https://en.wikipedia.org/> }`
+
+const WINDOWS = ['Microsoft Windows']
+const WIKIDATA_PLATFORMS: Record<Platform, string[]> = {
+  steam: WINDOWS,
+  epic: WINDOWS,
+  gog: WINDOWS,
+  ea: WINDOWS,
+  ubisoft: WINDOWS,
+  'amazon-games': WINDOWS,
+  'amazon-luna': [...WINDOWS, 'Amazon Luna'],
+  xbox: [...WINDOWS, 'Xbox', 'Xbox 360', 'Xbox One', 'Xbox Series X and Series S'],
+  playstation: ['PlayStation 3', 'PlayStation 4', 'PlayStation 5'],
+  'nintendo-switch': ['Nintendo Switch', 'Nintendo Switch 2'],
+  psp: ['PlayStation Portable'],
+  ps1: ['PlayStation'],
+  ps2: ['PlayStation 2'],
+  ps3: ['PlayStation 3'],
+  ps4: ['PlayStation 4'],
+  ps5: ['PlayStation 5'],
+  n64: ['Nintendo 64'],
+  wii: ['Wii'],
+  'wii-u': ['Wii U'],
+  'meta-quest': ['Meta Horizon OS', 'Oculus Quest', 'Meta Quest 2', 'Meta Quest 3', 'Oculus Rift'],
+  ios: ['iOS', 'iPadOS'],
+  other: [...WINDOWS, 'macOS'],
+}
+
+export function onOwnedPlatform(rows: SparqlBinding[], games: CatalogGame[]): SparqlBinding[] {
+  const expected = new Map<string, Set<string>>()
+  for (const g of games) {
+    const key = g.titleEn ?? g.title
+    const names = expected.get(key) ?? new Set()
+    for (const p of g.platforms) for (const name of WIKIDATA_PLATFORMS[p]) names.add(name)
+    expected.set(key, names)
+  }
+  return rows.filter((r) => expected.get(r.key?.value ?? '')?.has(r.platform?.value ?? ''))
+}
 
 async function runSparql(query: string): Promise<SparqlBinding[]> {
   const res = await fetch(ENDPOINT, {
@@ -61,11 +98,12 @@ export function collectLinks(bindings: SparqlBinding[]): Map<string, GameLinks> 
 async function lookup(
   keys: string[],
   toQuery: (values: string[]) => string,
+  keep: (rows: SparqlBinding[]) => SparqlBinding[] = (rows) => rows,
 ): Promise<Map<string, GameLinks>> {
   const out = new Map<string, GameLinks>()
   for (let i = 0; i < keys.length; i += CHUNK_SIZE) {
     const bindings = await runSparql(toQuery(keys.slice(i, i + CHUNK_SIZE)))
-    for (const [key, links] of collectLinks(bindings)) out.set(key, links)
+    for (const [key, links] of collectLinks(keep(bindings))) out.set(key, links)
   }
   return out
 }
@@ -82,11 +120,14 @@ export async function syncLinks(dataDir: string): Promise<void> {
       VALUES ?key { ${ids.map((id) => JSON.stringify(id)).join(' ')} }
       ?item wdt:P1733 ?key . ${ID_CLAUSES} }`,
   )
+  const withoutAppId = pending.filter((g) => !g.steamAppId)
   const byTitle = await lookup(
-    [...new Set(pending.flatMap((g) => (g.steamAppId ? [] : [g.titleEn ?? g.title])))],
-    (titles) => `SELECT ?key ?item ?hltb ?pcgw ?igdb ?page WHERE {
-      VALUES ?label { ${titles.map((t) => `${JSON.stringify(t)}@en`).join(' ')} }
-      ?item rdfs:label ?label; wdt:P31 wd:Q7889 . BIND(STR(?label) AS ?key) ${ID_CLAUSES} }`,
+    [...new Set(withoutAppId.map((g) => g.titleEn ?? g.title))],
+    (titles) => `SELECT ?key ?item ?platform ?hltb ?pcgw ?igdb ?page WHERE {
+      VALUES ?label { ${titles.map((t) => `${JSON.stringify(t)}@en ${JSON.stringify(t)}@mul`).join(' ')} }
+      ?item rdfs:label ?label; wdt:P31 wd:Q7889; wdt:P400/rdfs:label ?on .
+      FILTER(LANG(?on) IN ("en", "mul")) BIND(STR(?on) AS ?platform) BIND(STR(?label) AS ?key) ${ID_CLAUSES} }`,
+    (rows) => onOwnedPlatform(rows, withoutAppId),
   )
 
   let added = 0
