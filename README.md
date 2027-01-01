@@ -63,17 +63,17 @@ mise run gate
 
 ## Use It for Your Own Library
 
-Everything about the author's library is in `data/`; the code and workflows have no personal settings.
-
-1. Fork the repository, clone your fork, and delete the author's library: `git rm -r data && git commit -m "chore(data): start my own library" && git push`.
-2. In the fork's settings, set **Pages > Source** to **GitHub Actions**. On the **Actions** tab, enable workflows, then enable **Sync Sources**, which GitHub turns off in forks.
+1. Press **Use this template > Create a new repository**. Make it public, unless your GitHub plan has Pages for private repositories.
+2. In the new repository's settings, set **Pages > Source** to **GitHub Actions**.
 3. Open [playlog.yaml](playlog.yaml) and put a `#` in front of each platform or feature you do not want.
 4. Add the secrets named next to the lines you kept. The [connector matrix](docs/connectors/README.md#connector-matrix) says how to get them. A line without its secrets is skipped.
 5. Add these repository variables if they apply:
    - `YOUTUBE_CHANNEL_ID`: your channel ID (`UC...`). Needed with `YOUTUBE_API_KEY`, not with `YOUTUBE_OAUTH_JSON`.
    - `STEAM_FAMILY_ACCOUNT`: the account label for Steam Family games. Use a label from `STEAM_ACCOUNT_MAP_JSON`; the default is `Steam-Main`.
-6. If you keep `unknown-games`, enable **Issues** in the fork and create a `ready-for-human` label.
-7. Run **Sync Sources**. It commits your data and publishes the site.
+6. If you keep `unknown-games`, create a `ready-for-human` label.
+7. On the **Actions** tab, run **Sync Sources**. The first run removes the author's library, then it commits your data and publishes the site. After that it runs every day.
+
+A fork works too, but there you first have to enable the workflows on the **Actions** tab, and **Issues** in the settings.
 
 ### Turn Something Off
 
@@ -89,7 +89,7 @@ Epic stops syncing and its games leave the site. Its file stays in `data/sources
 
 Add `src/sources/<name>.ts`, a `- <name>` line in `playlog.yaml`, and its secrets to the `env` list in [sync.yml](.github/workflows/sync.yml). The file exports the secrets it needs and a `sync` function that writes `data/sources/<name>.json`; [meta-quest.ts](src/sources/meta-quest.ts) is a short example. A new storefront also needs an entry in `Platform` in [src/types.ts](src/types.ts), where the type checker then points to the missing labels.
 
-Put your own statuses, ratings, and title rules in `data/curated/games.yaml`, `aliases.yaml`, and `diary.yaml`. All three are optional; their fields are defined in [src/types.ts](src/types.ts).
+After the first sync, put your own statuses, ratings, and title rules in `data/curated/games.yaml`, `aliases.yaml`, and `diary.yaml`. All three are optional; their fields are defined in [src/types.ts](src/types.ts).
 
 ## CLI Commands
 
