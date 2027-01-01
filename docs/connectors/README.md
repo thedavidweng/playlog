@@ -24,7 +24,7 @@ Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](.
 | Linux support | `ci` | ProtonDB summaries (weekly per game) + Steam `IStoreBrowseService` Deck rating | `data/metadata/games-meta.json` (`linux`) | None (public API) | None |
 | Completion times | `ci` | IGDB `game_time_to_beats` (3+ submissions) | `data/metadata/games-meta.json` (`timeToBeat`) | `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET` (skipped when unset) | Static |
 | Apple Game Center & Switch playtime | `local-cli` | Exophase public JSON API (`uvx --with curl_cffi`) | `data/sources/ios.json` (+ enriches `nintendo-switch.json`) | `EXOPHASE_PLAYER_ID` (in `bws` only; Cloudflare blocks Azure CI IPs) | Static public ID |
-| EA App | `local-browser` | EA Juno GraphQL (`ownedGameProducts` + `recentGames`) | `data/sources/ea.json` | `EA_AUTH_COOKIES_JSON` (optional) or local browser session | Browser session |
+| EA App | `ci` | EA Juno GraphQL (`ownedGameProducts` + `recentGames`) | `data/sources/ea.json` | `EA_AUTH_COOKIES_JSON` | Auto-rotated & written back (60 days) |
 | Meta Quest / Rift (optional) | `local-browser` | Oculus GraphQL (`graph.oculus.com/graphql`) | `data/sources/meta-quest.json` | `META_OCULUS_TOKEN` (optional) | Browser session |
 | Dumped console archives | `local-cli` | Local archive import (`psp`, `ps1`–`ps5`, `n64`, `wii`, `wii-u`, `ios`) | `data/sources/local-archive.json` | None | On-demand |
 
@@ -47,7 +47,7 @@ to cross-check claim records against synced delivery-store snapshots and spot mi
 Follow `thedavidweng/home` (`docs/agents/environment.md`):
 
 1. Store runtime secrets in Bitwarden Secrets Manager (`bws`) and GitHub Actions Repository Secrets.
-2. For automatic OAuth refresh token write-back in CI, provide `PLAYLOG_GH_SECRETS_TOKEN` (a repo-scoped Fine-Grained PAT with `Secrets: Read and write` on this repo only) or a dedicated `bws` machine account with write scope on the target project.
+2. For automatic OAuth refresh token write-back in CI, provide `PLAYLOG_GH_SECRETS_TOKEN` (a repo-scoped Fine-Grained PAT with `Secrets: Read and write` on this repo only) or a dedicated `bws` machine account with write scope on the target project. Secrets kept only in Actions (EA, Ubisoft) need `PLAYLOG_GH_SECRETS_TOKEN`; without it their renewed logins are lost.
 3. Keep human website passwords strictly in the Bitwarden vault (`bw`). Automation never reads `bw`.
 
 ## One-Time Token Bootstrap Commands
@@ -69,6 +69,8 @@ Follow `thedavidweng/home` (`docs/agents/environment.md`):
   Sign in at `playstation.com`, open `https://ca.account.sony.com/api/v1/ssocookie`, and save `{"npsso":"<64-char-token>"}` as `PSN_AUTH_JSON` (first sync exchanges it for a refresh token).
 - **Nintendo Switch** (`NINTENDO_ACCOUNTS_JSON`):
   Run the Nintendo Account OAuth PKCE flow (`client_id=5c38e31cd085304b`, scope `openid user user.mii user.email user.links[].id`) per regional account to obtain a 2-year non-rotating `session_token`, and store `{"Switch-<REGION>": {"sessionToken": "..."}}`.
+- **EA App** (`EA_AUTH_COOKIES_JSON`):
+  Sign in at `ea.com` with **Remember me** checked, read the `remid`, `sid` and `_nx_mpcid` (device ID) cookies of `accounts.ea.com`, and store `{"remid":"...","sid":"...","_nx_mpcid":"..."}` as the Actions secret only. `ego-browser` needs `ego://flags/#allow-ego-node-cdp-cookie-reads` enabled for this. EA replaces `remid` when it is used without a live `sid`, and the old one stops working, so never use the stored value outside CI.
 - **Ubisoft Connect** (`UBISOFT_AUTH_JSON`):
   Sign in with **Remember me** in `ego-browser`, then read `localStorage` on `connect.ubisoft.com/login?appId=<UBISOFT_APP_ID>`: `rememberMeTicket` from `PRODrememberMe`, and `ticket`, `sessionId`, `userId` from `PRODloginData`. Store them as the `UBISOFT_AUTH_JSON` Actions secret only. A remember-me ticket lasts 14 days and works once; each sync swaps it for a new one, so a second copy elsewhere would break CI.
 - **YouTube OAuth** (`YOUTUBE_OAUTH_JSON`):
@@ -81,4 +83,4 @@ Follow `thedavidweng/home` (`docs/agents/environment.md`):
 - [Steam (API + Family Sharing + Public Profile)](steam.md)
 - [Xbox (OpenXBL + Public Profile)](xbox.md)
 - [YouTube @ChannelGWD](youtube.md)
-- [Local CLI & Browser Connectors (Exophase / EA / Archives)](local-browser.md)
+- [Local CLI & Browser Connectors (Exophase / Archives)](local-browser.md)

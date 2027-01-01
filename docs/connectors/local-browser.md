@@ -21,19 +21,16 @@ One-time Exophase Apple Game Center setup:
 2. Post a score in **Crossy Road** (or **Apple Knight**), read your **Global** leaderboard rank (without commas), and enter `<GameCenterNickname>,<GlobalRank>` under `exophase.com/account/` -> **Service Details -> Apple** -> **Save Changes**.
 3. Copy the numeric `window.playerProfileId` from your Exophase profile page into `bws` as `PLAYLOG_EXOPHASE_PLAYER_ID`.
 
-Refresh locally:
+There is no schedule for this. Run it from a home network when iOS play dates, achievements or the primary Switch profile need an update:
 
 ```sh
-EXOPHASE_PLAYER_ID="<player-id>" bun run cli sync exophase
+git pull --ff-only
+EXOPHASE_PLAYER_ID="$(bws secret list | jq -r '.[] | select(.key == "PLAYLOG_EXOPHASE_PLAYER_ID").value')" bun run cli sync exophase
 mise run validate-data
+git add data && git commit -m "chore(data): sync iOS and Switch play history" && git push
 ```
 
-## EA App (`local-browser`)
-
-`src/cli/sync-ea.ts` queries EA Juno GraphQL (`service-aggregation-layer.juno.ea.com/graphql`) for `ownedGameProducts` and `recentGames` playtime into `data/sources/ea.json`.
-
-- If `EA_AUTH_COOKIES_JSON` is exported, run `bun run cli sync ea` directly.
-- Otherwise sign in at `ea.com` in `ego-browser`, query Juno GraphQL from the active browser session, and import or write `data/sources/ea.json`.
+`bws` needs `BWS_ACCESS_TOKEN` in the environment. The push publishes the site.
 
 ## Generic Manual / Archive Importer (`local-cli` / `local-browser`)
 
