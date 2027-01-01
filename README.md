@@ -31,7 +31,7 @@ Instead of maintaining a flat Notion table where platform IDs, playtime, and scr
 | Amazon Luna | Amazon Luna Standard Catalog API | Zero-auth active cloud catalog sync with official vertical covers |
 | Nintendo Switch | Nintendo OAuth (`session_token`) + Savanna Virtual Game Cards + `znej` Play Activity | Multi-region digital library and playtime sync in CI |
 | Ubisoft Connect | Ubisoft Services GraphQL (`AllGames`) | Owned library and playtime sync with automatic session rotation |
-| EA App | EA Juno GraphQL (`ownedGameProducts` + `recentGames`) | Owned library and playtime sync (local browser session or cookie JSON) |
+| EA App | EA Juno GraphQL (`ownedGameProducts` + `recentGames`) | Owned library and playtime sync |
 | Apple Game Center & Switch playtime | [Exophase](https://www.exophase.com/) public JSON API (`uvx --with curl_cffi`) | Local-CLI sync for iOS / Apple Arcade games and achievements (Apple does not track cumulative playtime) plus primary Switch playtime enrichment |
 | Meta Quest / Rift | Oculus GraphQL (`graph.oculus.com/graphql`) | Optional owned VR library sync |
 | RetroAchievements | [RetroAchievements Web API](https://retroachievements.org/) | Retro mastery and completion sync |

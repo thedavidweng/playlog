@@ -19,9 +19,9 @@ Tracking owned games across 10+ storefronts and console platforms (Steam, Epic, 
 3. **Unified TypeScript + Bun + Vite toolchain**:
    - One runtime handles sync CLIs, schema and PII validation, tests, and the static GitHub Pages frontend, delegating to mature upstream CLIs (`legendary-gl`, `nile`, `curl_cffi`) via `mise` and `uvx` only where upstream owns the protocol.
 4. **Three explicit sync modes** (`docs/connectors/README.md`):
-   - `ci` (scheduled GitHub Actions): Steam (owned + Family Sharing), Xbox (OpenXBL + Game Pass), PlayStation (PSN), Epic, GOG, Amazon Games, Amazon Luna, Nintendo Switch (OAuth Virtual Game Cards + Play Activity), Ubisoft, RetroAchievements, YouTube `@ChannelGWD`, and cover/title metadata.
+   - `ci` (scheduled GitHub Actions): Steam (owned + Family Sharing), Xbox (OpenXBL + Game Pass), PlayStation (PSN), Epic, GOG, Amazon Games, Amazon Luna, Nintendo Switch (OAuth Virtual Game Cards + Play Activity), Ubisoft, EA App, RetroAchievements, YouTube `@ChannelGWD`, and cover/title metadata.
    - `local-cli` (on-demand local CLI): Exophase public JSON sync for Apple Game Center (`ios.json`) and primary Switch playtime enrichment (Cloudflare blocks Azure datacenter CI IPs), plus local console dump archives (`local-archive.json`).
-   - `local-browser` (interactive browser session via `ego-browser` + Bitwarden vault): EA App (`sync-ea.ts`) and any fallback manual import.
+   - `local-browser` (interactive browser session via `ego-browser` + Bitwarden vault): Meta Quest and any fallback manual import.
 5. **Least-privilege secrets via `bws`**:
    - Runtime machine secrets stay in Bitwarden Secrets Manager (`bws`) and GitHub Actions Repository Secrets. Human website passwords stay exclusively in the Bitwarden vault (`bw`).
 6. **Enforced public privacy gate**:
