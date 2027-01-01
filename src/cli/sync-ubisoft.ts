@@ -2,6 +2,7 @@ import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
 import { persistBwsSecret } from '../lib/bws'
+import { runPool } from '../lib/pool'
 import { cleanTitle, normalizeKey } from '../lib/slug'
 import type { SourceCopy, SourceSnapshot } from '../types'
 
@@ -45,6 +46,24 @@ interface UbisoftAllGamesResponse {
       }
     }
   }
+}
+
+export interface UbisoftStat {
+  statName?: string
+  unit?: string
+  value?: string
+}
+
+// Every game names its stats differently. These are whole-game totals, or the solo/co-op/PvP
+// and per-title parts that only add up to one; activity timers such as skiing are left out.
+const PLAYTIME_STAT =
+  /^(playtime(absolute)?|(absolute|total)playtime|(p?total)?timeplayed(total)?|timeingame|totaldancetime|timeplayed\.contextid\.game|timeplayed\.gameplayed\..+|(solo|coop|pvp)(global)?playtime)$/i
+
+export function playtimeFromStats(stats: UbisoftStat[]): number {
+  const seconds = stats
+    .filter((s) => s.unit === 'Seconds' && PLAYTIME_STAT.test(s.statName ?? ''))
+    .reduce((sum, s) => sum + Number(s.value ?? 0), 0)
+  return Math.round(seconds / 60)
 }
 
 async function refreshUbisoftSession(auth: UbisoftAuthState): Promise<UbisoftAuthState> {
@@ -186,6 +205,28 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
     byNorm.set(norm, copy)
   }
 
+  await runPool([...byNorm.values()], 4, async (copy) => {
+    const res = await fetch(
+      `https://public-ubiservices.ubi.com/v1/profiles/${auth.userId}/statscard?spaceId=${copy.externalId}`,
+      {
+        headers: {
+          Authorization: `Ubi_v1 t=${auth.ticket}`,
+          'Ubi-AppId': UBISOFT_APP_ID,
+          'Ubi-SessionId': String(auth.sessionId),
+          'Ubi-RequestedPlatformType': 'uplay',
+          'Ubi-LocaleCode': 'en-GB',
+          'User-Agent': UBISOFT_UA,
+        },
+      },
+    )
+    // 412 is how Ubisoft says a game keeps no stats for this player.
+    if (res.status === 412) return
+    if (!res.ok) throw new Error(`Ubisoft stats failed: HTTP ${res.status}`)
+    const { Statscards } = (await res.json()) as { Statscards?: UbisoftStat[] }
+    const minutes = playtimeFromStats(Statscards ?? [])
+    if (minutes > 0) copy.playtimeMinutes = minutes
+  })
+
   const items = [...byNorm.values()].sort((a, b) => a.title.localeCompare(b.title))
   const snapshot: SourceSnapshot = {
     source: 'ubisoft',
@@ -195,5 +236,7 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
   }
   await mkdir(join(dataDir, 'sources'), { recursive: true })
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
-  console.log(`synced ubisoft: ${items.length} owned games`)
+  console.log(
+    `synced ubisoft: ${items.length} owned games, ${items.filter((i) => i.playtimeMinutes).length} with playtime`,
+  )
 }

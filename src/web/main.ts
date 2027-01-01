@@ -220,7 +220,7 @@ function onClick(e: MouseEvent): void {
     localStorage.setItem(LAYOUT_KEY, layout)
     updateLibrary()
   } else if ('clear' in button.dataset) {
-    setLibrary({ platform: 'all', holding: 'mine', account: 'all' })
+    setLibrary({ platform: 'all', holding: 'mine', account: 'all', linux: 'all' })
   } else if ('more' in button.dataset) {
     limit += PAGE_SIZE
     updateLibrary()

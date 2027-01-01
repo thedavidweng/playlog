@@ -9,6 +9,7 @@ interface LegendaryGame {
   app_name?: string
   app_title?: string
   cover_url?: string | null
+  playtime_seconds?: number
 }
 
 // legendary-gl 0.21+ hits launcher.store.epicgames.com/graphql once per app for achievements
@@ -47,18 +48,24 @@ def pick_cover(g):
                 return img["url"]
     return None
 
+res = core.egs.session.get(
+    "https://library-service.live.use1a.on.epicgames.com/library/api/public/playtime/account/"
+    + core.lgd.userdata["account_id"] + "/all", timeout=60.0)
+res.raise_for_status()
+playtime = {p["artifactId"]: p["totalTime"] for p in res.json()}
+
 seen = set()
 out = []
 for g in games:
     if g.app_name in seen or is_non_game_asset(g):
         continue
     seen.add(g.app_name)
-    out.append({"app_name": g.app_name, "app_title": g.app_title, "cover_url": pick_cover(g)})
+    out.append({"app_name": g.app_name, "app_title": g.app_title, "cover_url": pick_cover(g), "playtime_seconds": playtime.get(g.app_name, 0)})
 for g in core.get_non_asset_library_items(skip_ue=True)[0]:
     if g.app_name in seen or is_non_game_asset(g):
         continue
     seen.add(g.app_name)
-    out.append({"app_name": g.app_name, "app_title": g.app_title, "cover_url": pick_cover(g)})
+    out.append({"app_name": g.app_name, "app_title": g.app_title, "cover_url": pick_cover(g), "playtime_seconds": playtime.get(g.app_name, 0)})
 print(json.dumps(out))
 `
 
@@ -122,7 +129,8 @@ export async function syncEpic(dataDir: string): Promise<void> {
         }
         if (game.app_name) copy.externalId = game.app_name
         if (game.cover_url?.startsWith('https://')) copy.coverUrl = game.cover_url
-        if (prev?.playtimeMinutes) copy.playtimeMinutes = prev.playtimeMinutes
+        const minutes = Math.round((game.playtime_seconds ?? 0) / 60)
+        if (minutes > 0) copy.playtimeMinutes = minutes
         if (prev?.lastPlayedAt) copy.lastPlayedAt = prev.lastPlayedAt
         if (prev?.acquiredAt) copy.acquiredAt = prev.acquiredAt
         if (prev?.price) copy.price = prev.price
@@ -159,6 +167,6 @@ export async function syncEpic(dataDir: string): Promise<void> {
   await mkdir(join(dataDir, 'sources'), { recursive: true })
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
   console.log(
-    `synced epic: ${syncedItems.length} games across ${syncedAccounts.size} account(s) (total ${merged.length})`,
+    `synced epic: ${syncedItems.length} games across ${syncedAccounts.size} account(s), ${syncedItems.filter((i) => i.playtimeMinutes).length} with playtime (total ${merged.length})`,
   )
 }

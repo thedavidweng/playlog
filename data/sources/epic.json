@@ -1,6 +1,6 @@
 {
   "source": "epic",
-  "syncedAt": "2027-01-01T00:47:48.528Z",
+  "syncedAt": "2027-01-01T01:25:40.329Z",
   "syncMode": "ci",
   "items": [
     {
@@ -169,7 +169,8 @@
       "account": "Davy Weng",
       "ownership": "free_claim",
       "externalId": "Ginger",
-      "coverUrl": "https://cdn1.epicgames.com/item/77f2b98e2cef40c8a7437518bf420e47/EN_CDProjektRED_Cyberpunk2077NG_S2_1200x1600_1200x1600-b1847981214ac013383111fc457eb9c5"
+      "coverUrl": "https://cdn1.epicgames.com/item/77f2b98e2cef40c8a7437518bf420e47/EN_CDProjektRED_Cyberpunk2077NG_S2_1200x1600_1200x1600-b1847981214ac013383111fc457eb9c5",
+      "playtimeMinutes": 279
     },
     {
       "title": "DAEMON X MACHINA",
@@ -1444,7 +1445,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Dodo",
-      "coverUrl": "https://cdn1.epicgames.com/f4a7772a4da24870a3ea6dfb8aeac662/item/BL2_Tall-860x1148-5fac54ddb8789d5c4bf354100058ca67.jpg"
+      "coverUrl": "https://cdn1.epicgames.com/f4a7772a4da24870a3ea6dfb8aeac662/item/BL2_Tall-860x1148-5fac54ddb8789d5c4bf354100058ca67.jpg",
+      "playtimeMinutes": 893
     },
     {
       "title": "Borderlands 3",
@@ -1460,7 +1462,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Turkey",
-      "coverUrl": "https://cdn1.epicgames.com/6110c92696a54f108c8e9002713ea5f9/item/EGS_BorderlandsThePreSequel_Tall-860x1148-f2cb4bbd853d7c73918bb26c99d1baae.jpg"
+      "coverUrl": "https://cdn1.epicgames.com/6110c92696a54f108c8e9002713ea5f9/item/EGS_BorderlandsThePreSequel_Tall-860x1148-f2cb4bbd853d7c73918bb26c99d1baae.jpg",
+      "playtimeMinutes": 48
     },
     {
       "title": "Botanicula",
@@ -1684,7 +1687,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Salt",
-      "coverUrl": "https://cdn1.epicgames.com/item/b671fbc7be424e888c9346a9a6d3d9db/CodeRedemption_Celeste-340x440-873dacb76be8c59d659757b4b5284a611_1200x1600-9e39079f1ce19738e65d349a8bc98650"
+      "coverUrl": "https://cdn1.epicgames.com/item/b671fbc7be424e888c9346a9a6d3d9db/CodeRedemption_Celeste-340x440-873dacb76be8c59d659757b4b5284a611_1200x1600-9e39079f1ce19738e65d349a8bc98650",
+      "playtimeMinutes": 38
     },
     {
       "title": "Cemetery - VOL.1 - Gravestones Format Audience",
@@ -2119,7 +2123,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Boga",
-      "coverUrl": "https://cdn1.epicgames.com/f4a904fcef2447439c35c4e6457f3027/item/DeathStranding_Tall-1280x1440-5a96ed93665756b28f6d70e65266e64c.jpg"
+      "coverUrl": "https://cdn1.epicgames.com/f4a904fcef2447439c35c4e6457f3027/item/DeathStranding_Tall-1280x1440-5a96ed93665756b28f6d70e65266e64c.jpg",
+      "playtimeMinutes": 6
     },
     {
       "title": "Death's Door",
@@ -2219,7 +2224,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "6f73f8ed06a74026a84af9c66c4f345f",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/5e13bf477ca8474e9bd01ae88d6710e7/delta-force-1rtdm.jpg"
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/5e13bf477ca8474e9bd01ae88d6710e7/delta-force-1rtdm.jpg",
+      "playtimeMinutes": 29
     },
     {
       "title": "DEMON'S TILT",
@@ -2514,7 +2520,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Garlic",
-      "coverUrl": "https://cdn1.epicgames.com/item/be13f6c4fb11427fbf3313ce93b97cc0/EnterTheGungeon_S2_1200x1600_1200x1600-4d79aae1e860c191c706e4e8bfdef244"
+      "coverUrl": "https://cdn1.epicgames.com/item/be13f6c4fb11427fbf3313ce93b97cc0/EnterTheGungeon_S2_1200x1600_1200x1600-4d79aae1e860c191c706e4e8bfdef244",
+      "playtimeMinutes": 91
     },
     {
       "title": "Epistory - Typing Chronicles",
@@ -2714,7 +2721,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Bluebird",
-      "coverUrl": "https://cdn1.epicgames.com/41f47fd0d3e248bc938a5815d6d64daa/item/EGS_POLYTRON_FEZ_S2_STORE_PORTRAIT-1280x1440-a442a5ef672e1904ffa98346d33a5ad9.jpg"
+      "coverUrl": "https://cdn1.epicgames.com/41f47fd0d3e248bc938a5815d6d64daa/item/EGS_POLYTRON_FEZ_S2_STORE_PORTRAIT-1280x1440-a442a5ef672e1904ffa98346d33a5ad9.jpg",
+      "playtimeMinutes": 79
     },
     {
       "title": "Figment 2: Creed Valley",
@@ -2914,7 +2922,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Fortnite",
-      "coverUrl": "https://cdn1.epicgames.com/item/fn/FNBR_0308_Winterfest_2026_FN_EGS_Launcher_Blade_1200x1600_1200x1600-37257818dc264cc880529fa9009afe4a"
+      "coverUrl": "https://cdn1.epicgames.com/item/fn/FNBR_0308_Winterfest_2026_FN_EGS_Launcher_Blade_1200x1600_1200x1600-37257818dc264cc880529fa9009afe4a",
+      "playtimeMinutes": 219
     },
     {
       "title": "Frostpunk",
@@ -3129,7 +3138,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "9d2d0eb64d5c44529cece33fe2a46482",
-      "coverUrl": "https://cdn1.epicgames.com/0584d2013f0149a791e7b9bad0eec102/item/GTAV_EGS_Artwork_1200x1600_Portrait Store Banner-1200x1600-382243057711adf80322ed2aeea42191.jpg"
+      "coverUrl": "https://cdn1.epicgames.com/0584d2013f0149a791e7b9bad0eec102/item/GTAV_EGS_Artwork_1200x1600_Portrait Store Banner-1200x1600-382243057711adf80322ed2aeea42191.jpg",
+      "playtimeMinutes": 4755
     },
     {
       "title": "Gravewood High - Alpha 2 Free Demo",
@@ -3301,7 +3311,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Eider",
-      "coverUrl": "https://cdn1.epicgames.com/item/ed55aa5edc5941de92fd7f64de415793/EGS_HITMANWorldofAssassination_IOInteractiveAS_Bundles_S2_1200x1600-6a434b9870464f5f872101080370b261"
+      "coverUrl": "https://cdn1.epicgames.com/item/ed55aa5edc5941de92fd7f64de415793/EGS_HITMANWorldofAssassination_IOInteractiveAS_Bundles_S2_1200x1600-6a434b9870464f5f872101080370b261",
+      "playtimeMinutes": 54
     },
     {
       "title": "HITMAN",
@@ -3460,7 +3471,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "40cb42e38c0b4a14a1bb133eb3291572",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/a53f91e55c6840018cb5de0b204f1ad9/idle-champions-of-the-forgotten-realms-1wy9e.png"
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/a53f91e55c6840018cb5de0b204f1ad9/idle-champions-of-the-forgotten-realms-1wy9e.png",
+      "playtimeMinutes": 33
     },
     {
       "title": "Immortals Fenyx Rising™ - Demo",
@@ -4476,7 +4488,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "Sage",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/4b3ecffc16b14b5aa968abe906ba457d/overcooked-1ssn0.png"
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/4b3ecffc16b14b5aa968abe906ba457d/overcooked-1ssn0.png",
+      "playtimeMinutes": 122
     },
     {
       "title": "Overcooked! 2",
@@ -4804,7 +4817,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "b4a0d2d15acb4db894a599b810297543",
-      "coverUrl": "https://cdn1.epicgames.com/663e521f2a444199be58152fd93fa66e/offer/EGS_RemnantFromtheAshes_GunfireGames_S2-1200x1600-394c6f196cf496047862762b3cc0c2a9.jpg"
+      "coverUrl": "https://cdn1.epicgames.com/663e521f2a444199be58152fd93fa66e/offer/EGS_RemnantFromtheAshes_GunfireGames_S2-1200x1600-394c6f196cf496047862762b3cc0c2a9.jpg",
+      "playtimeMinutes": 1656
     },
     {
       "title": "Republic of Jungle",
@@ -5403,7 +5417,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "MtMassive",
-      "coverUrl": "https://cdn1.epicgames.com/b156c3365a5b4cb9a01a5e1108b4e3f4/item/EGS_STARWARSBattlefrontIICelebrationEdition_DICE_S2-1200x1600-11d040719a8457bbf36cabbe89b200db.jpg"
+      "coverUrl": "https://cdn1.epicgames.com/b156c3365a5b4cb9a01a5e1108b4e3f4/item/EGS_STARWARSBattlefrontIICelebrationEdition_DICE_S2-1200x1600-11d040719a8457bbf36cabbe89b200db.jpg",
+      "playtimeMinutes": 306
     },
     {
       "title": "STASIS : BONE TOTEM",
@@ -6537,7 +6552,8 @@
       "account": "MarcusPierce",
       "ownership": "free_claim",
       "externalId": "398965b67f314d31b0683b8ea11c93a4",
-      "coverUrl": "https://cdn1.epicgames.com/spt-assets/9cd9aa0477474023a6cdf18823e481c6/warframe-uw7x3.jpg"
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/9cd9aa0477474023a6cdf18823e481c6/warframe-uw7x3.jpg",
+      "playtimeMinutes": 722
     },
     {
       "title": "Wargame: Red Dragon",

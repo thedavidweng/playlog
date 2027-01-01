@@ -1,6 +1,7 @@
 import { mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
+import { runPool } from '../lib/pool'
 import { normalizeKey } from '../lib/slug'
 import type { SourceCopy, SourceSnapshot } from '../types'
 
@@ -18,6 +19,23 @@ interface OpenXblResponse {
   content?: {
     titles?: OpenXblTitle[]
   }
+}
+
+interface XboxTitleStats {
+  content?: {
+    statlistscollection?: Array<{ stats?: Array<{ name?: string; value?: string }> }>
+  }
+}
+
+async function fetchMinutesPlayed(
+  titleId: string,
+  headers: Record<string, string>,
+): Promise<number> {
+  const res = await fetch(`https://api.xbl.io/v2/achievements/stats/${titleId}`, { headers })
+  if (!res.ok) throw new Error(`OpenXBL title stats failed: ${res.status}`)
+  const data = (await res.json()) as XboxTitleStats
+  const stats = data.content?.statlistscollection?.flatMap((l) => l.stats ?? []) ?? []
+  return Number(stats.find((s) => s.name === 'MinutesPlayed')?.value ?? 0)
 }
 
 export async function syncXbox(dataDir: string): Promise<void> {
@@ -63,6 +81,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
     byNorm.set(normalizeKey(item.title), { ...item, ...(gamertag ? { account: gamertag } : {}) })
   }
 
+  const played: Array<{ copy: SourceCopy; titleId: string }> = []
   let updated = 0
   for (const title of titles) {
     if (!title.name || (title.type && title.type !== 'Game')) continue
@@ -70,13 +89,22 @@ export async function syncXbox(dataDir: string): Promise<void> {
     const norm = normalizeKey(title.name)
     const prev = byNorm.get(norm)
     if (prev) {
-      if (title.titleId) prev.externalId = title.titleId
+      if (title.titleId) {
+        prev.externalId = title.titleId
+        played.push({ copy: prev, titleId: title.titleId })
+      }
       if (lastPlayedAt && (!prev.lastPlayedAt || lastPlayedAt > prev.lastPlayedAt)) {
         prev.lastPlayedAt = lastPlayedAt
       }
       updated += 1
     }
   }
+
+  // OpenXBL allows 150 requests an hour, so only library titles that were launched are queried.
+  await runPool(played, 4, async ({ copy, titleId }) => {
+    const minutes = await fetchMinutesPlayed(titleId, xblHeaders)
+    if (minutes > (copy.playtimeMinutes ?? 0)) copy.playtimeMinutes = minutes
+  })
 
   const items = [...byNorm.values()].sort((a, b) =>
     `${a.account}:${a.title}:${a.externalId ?? ''}`.localeCompare(
@@ -93,5 +121,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
 
   await mkdir(join(dataDir, 'sources'), { recursive: true })
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
-  console.log(`synced xbox: ${items.length} total (${updated} titles updated from OpenXBL)`)
+  console.log(
+    `synced xbox: ${items.length} total (${updated} titles updated from OpenXBL, ${items.filter((i) => i.playtimeMinutes).length} with playtime)`,
+  )
 }
