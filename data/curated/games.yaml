@@ -79,6 +79,8 @@ games:
         platform: meta-quest
         account: Meta Quest
         ownership: owned
+    tags:
+      - endless
   pistol-whip:
     manualCopies:
       - title: "Pistol Whip"
@@ -109,12 +111,16 @@ games:
         platform: meta-quest
         account: Meta Quest
         ownership: owned
+    tags:
+      - endless
   ghosts-of-tabor:
     manualCopies:
       - title: "Ghosts of Tabor"
         platform: meta-quest
         account: Meta Quest
         ownership: owned
+    tags:
+      - endless
   job-simulator:
     manualCopies:
       - title: "Job Simulator"
@@ -127,12 +133,16 @@ games:
         platform: meta-quest
         account: Meta Quest
         ownership: free_claim
+    tags:
+      - endless
   gorilla-tag-and-population-one:
     manualCopies:
       - title: "Gorilla Tag & Population One"
         platform: meta-quest
         account: Meta Quest
         ownership: free_claim
+    tags:
+      - endless
   human-fall-flat-vr:
     manualCopies:
       - title: "Human: Fall Flat VR"
@@ -169,21 +179,272 @@ games:
         platform: meta-quest
         account: Meta Quest
         ownership: free_claim
+    tags:
+      - endless
   combat-master-mobile:
     manualCopies:
       - title: "Combat Master Mobile"
         platform: ios
         account: iOS
         ownership: free_claim
+    tags:
+      - endless
   game-for-peace:
     manualCopies:
       - title: "Game for Peace"
         platform: ios
         account: iOS
         ownership: free_claim
+    tags:
+      - endless
   high-energy-heroes:
     manualCopies:
       - title: "High Energy Heroes"
         platform: ios
         account: iOS
         ownership: free_claim
+    tags:
+      - endless
+  cpucores-maximize-your-fps:
+    tags:
+      - utility
+  controller-companion:
+    tags:
+      - utility
+  wallpaper-engine:
+    tags:
+      - utility
+  driver-booster-5-for-steam:
+    tags:
+      - utility
+  driver-booster-for-steam:
+    tags:
+      - utility
+  morphvox-pro-4-voice-changer:
+    tags:
+      - utility
+  rpg-maker-mv:
+    tags:
+      - utility
+  yynote:
+    tags:
+      - utility
+  spotify:
+    tags:
+      - utility
+  youtube:
+    tags:
+      - utility
+  twitch:
+    tags:
+      - utility
+  vtube-studio:
+    tags:
+      - utility
+  counter-strike-2:
+    tags:
+      - endless
+  counter-strike:
+    tags:
+      - endless
+  warframe:
+    tags:
+      - endless
+  unturned:
+    tags:
+      - endless
+  garrys-mod:
+    tags:
+      - endless
+  vrchat:
+    tags:
+      - endless
+  apex-legends:
+    tags:
+      - endless
+  delta-force:
+    tags:
+      - endless
+  battlebit-remastered:
+    tags:
+      - endless
+  combat-master:
+    tags:
+      - endless
+  rocket-league:
+    tags:
+      - endless
+  fall-guys:
+    tags:
+      - endless
+  fortnite:
+    tags:
+      - endless
+  marvel-rivals:
+    tags:
+      - endless
+  the-finals:
+    tags:
+      - endless
+  deadlock:
+    tags:
+      - endless
+  helldivers-2:
+    tags:
+      - endless
+  destiny:
+    tags:
+      - endless
+  destiny-2:
+    tags:
+      - endless
+  for-honor:
+    tags:
+      - endless
+  xdefiant:
+    tags:
+      - endless
+  arc-raiders:
+    tags:
+      - endless
+  arc-raiders-playtest:
+    tags:
+      - endless
+  brawl-stars:
+    tags:
+      - endless
+  call-of-duty:
+    tags:
+      - endless
+  call-of-duty-mobile:
+    tags:
+      - endless
+  zenless-zone-zero:
+    tags:
+      - endless
+  genshin-impact:
+    tags:
+      - endless
+  world-of-warships:
+    tags:
+      - endless
+  tom-clancys-rainbow-six-siege:
+    tags:
+      - endless
+  lego-fortnite-odyssey:
+    tags:
+      - endless
+  party-animals:
+    tags:
+      - endless
+  ninjala:
+    tags:
+      - endless
+  evolve-stage-2:
+    tags:
+      - endless
+  dying-light-bad-blood:
+    tags:
+      - endless
+  animal-crossing-new-horizons:
+    tags:
+      - endless
+  animal-crossing-pocket-camp:
+    tags:
+      - endless
+  american-truck-simulator:
+    tags:
+      - endless
+  euro-truck-simulator-2:
+    tags:
+      - endless
+  crossy-road:
+    tags:
+      - endless
+  jetpack-joyride:
+    tags:
+      - endless
+  subway-surfers:
+    tags:
+      - endless
+  subway-surfers-tag:
+    tags:
+      - endless
+  flappy-bird:
+    tags:
+      - endless
+  just-dance:
+    tags:
+      - endless
+  just-dance-now:
+    tags:
+      - endless
+  draw-and-guess:
+    tags:
+      - endless
+  among-us:
+    tags:
+      - endless
+  heaven-island-vr-mmo:
+    tags:
+      - endless
+  heaven-forest-vr-mmo:
+    tags:
+      - endless
+  call-of-duty-modern-warfare-2-2009-multiplayer:
+    tags:
+      - endless
+  call-of-duty-modern-warfare-3-2011-multiplayer:
+    tags:
+      - endless
+  day-of-defeat:
+    tags:
+      - endless
+  sven-co-op:
+    tags:
+      - endless
+  insurgency:
+    tags:
+      - endless
+  rising-storm-red-orchestra-2-multiplayer:
+    tags:
+      - endless
+  killing-floor:
+    tags:
+      - endless
+  payday-2:
+    tags:
+      - endless
+  muse-dash:
+    tags:
+      - endless
+  phigros:
+    tags:
+      - endless
+  nba-2k23-arcade:
+    tags:
+      - endless
+  minecraft:
+    tags:
+      - endless
+  dont-starve-together:
+    tags:
+      - endless
+  hearts-of-iron-iv:
+    tags:
+      - endless
+  sid-meiers-civilization-v:
+    tags:
+      - endless
+  crusader-kings-ii:
+    tags:
+      - endless
+  mini-metro:
+    tags:
+      - endless
+  skate:
+    tags:
+      - endless
+  nintendo-switch-sports:
+    tags:
+      - endless
