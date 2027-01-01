@@ -29,3 +29,4 @@ bun run cli unmatched
 2. Playlist names (stripping `— Clips` / `— Edited`) and video titles (stripping `Pt. N`, `YYYY-MM-DD`, `Demo`, `DMZ`, `Campaign`, `Co-op`) match existing catalog titles automatically.
 3. Remaining gameplay videos create `recorded_only` entries so games played via console discs, VR, or mobile still appear in the dashboard.
 4. Run `bun run cli unmatched` after syncing to audit any new titles that need an alias rule.
+5. After each CI sync, `bun run cli report-unknown-games` looks up every `recorded_only` game on IGDB by exact name and opens one issue for each name it does not find. Games listed in `data/curated/games.yaml` are skipped, and a closed issue is not opened again. Add `--dry-run` to print the issues instead. A wrong name that happens to match another game on IGDB is not caught.

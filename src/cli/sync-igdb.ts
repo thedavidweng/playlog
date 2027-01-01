@@ -1,5 +1,6 @@
 import { join } from 'node:path'
 
+import { connectIgdb } from '../lib/igdb'
 import type { MetadataCacheFile, TimeToBeat } from '../types'
 
 interface IgdbTimeToBeat {
@@ -28,34 +29,7 @@ export function toTimeToBeat(row: IgdbTimeToBeat): TimeToBeat | undefined {
 }
 
 export async function syncIgdb(dataDir: string): Promise<void> {
-  const clientId = process.env.TWITCH_CLIENT_ID
-  const clientSecret = process.env.TWITCH_CLIENT_SECRET
-  if (!clientId || !clientSecret) {
-    throw new Error('TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET are required')
-  }
-  const tokenRes = await fetch('https://id.twitch.tv/oauth2/token', {
-    method: 'POST',
-    body: new URLSearchParams({
-      client_id: clientId,
-      client_secret: clientSecret,
-      grant_type: 'client_credentials',
-    }),
-  })
-  if (!tokenRes.ok) throw new Error(`Twitch token request failed: HTTP ${tokenRes.status}`)
-  const { access_token: token } = (await tokenRes.json()) as { access_token: string }
-
-  async function query<T>(endpoint: string, body: string): Promise<T[]> {
-    const headers = { 'Client-ID': String(clientId), Authorization: `Bearer ${token}` }
-    const res = await fetch(`https://api.igdb.com/v4/${endpoint}`, {
-      method: 'POST',
-      headers,
-      body,
-    })
-    if (!res.ok) throw new Error(`IGDB ${endpoint} failed: HTTP ${res.status}`)
-    await Bun.sleep(300)
-    return (await res.json()) as T[]
-  }
-
+  const query = await connectIgdb()
   const cachePath = join(dataDir, 'metadata/games-meta.json')
   const cache = (await Bun.file(cachePath).json()) as MetadataCacheFile
   const slugs = [
