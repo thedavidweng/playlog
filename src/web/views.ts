@@ -2,10 +2,12 @@ import type {
   Catalog,
   CatalogActivityItem,
   CatalogGame,
+  LinuxSupport,
   Ownership,
   Platform,
   SourceCopy,
 } from '../types'
+import { DECK_MARKS, LINUX, PROTONDB } from './brands'
 import {
   escapeHtml as esc,
   formatDay,
@@ -23,6 +25,7 @@ import {
   OWNERSHIP_LABELS,
   PLATFORM_LABELS,
   PROTON_LABELS,
+  PROTON_TIERS,
   secondaryGameTitle,
   STAGE_LABELS,
   SYNC_MODE_LABELS,
@@ -674,6 +677,26 @@ function copyRow(c: SourceCopy, game: CatalogGame, ctx: ViewContext, copy: Copy)
   </li>`
 }
 
+function badge(tone: string, icon: string, name: string, status: string): string {
+  return `<span class="badge ${tone}">${icon}<span>${esc(name)}</span><strong>${esc(status)}</strong></span>`
+}
+
+function linuxSection({ native, proton, reports, deck }: LinuxSupport, lang: Lang): string {
+  const copy = UI_COPY[lang]
+  const rows = [
+    native ? badge('native', LINUX, 'Linux', copy.linuxNative) : '',
+    proton && proton !== 'native'
+      ? `${badge(proton, PROTONDB, 'ProtonDB', PROTON_TIERS[lang][proton])}<span class="muted num">${esc(copy.linuxProton(PROTON_LABELS[lang][proton], reports ?? 0))}</span>`
+      : '',
+    deck ? badge(`deck ${deck}`, DECK_MARKS[deck], 'Steam Deck', DECK_LABELS[lang][deck]) : '',
+  ].filter(Boolean)
+  return `<section><h3>Linux</h3>${
+    rows.length > 0
+      ? `<ul class="badges">${rows.map((r) => `<li>${r}</li>`).join('')}</ul>`
+      : `<p>${esc(copy.linuxUnknown)}</p>`
+  }</section>`
+}
+
 export function renderGame(game: CatalogGame, ctx: ViewContext): string {
   const { lang, now } = ctx
   const copy = UI_COPY[lang]
@@ -706,16 +729,6 @@ export function renderGame(game: CatalogGame, ctx: ViewContext): string {
     copies.length > 0
       ? `<section><h3>${esc(title)}</h3><ul class="copies">${copies.map((c) => copyRow(c, game, ctx, copy)).join('')}</ul></section>`
       : ''
-  const { linux } = game
-  const linuxFacts = linux
-    ? [
-        linux.native ? copy.linuxNative : '',
-        linux.proton && linux.proton !== 'native'
-          ? copy.linuxProton(PROTON_LABELS[lang][linux.proton], linux.reports ?? 0)
-          : '',
-        linux.deck ? copy.linuxDeck(DECK_LABELS[lang][linux.deck]) : '',
-      ].filter(Boolean)
-    : []
   const facts = [
     STAGE_LABELS[lang][stageOf(game, now)],
     game.releaseYear ? String(game.releaseYear) : '',
@@ -744,11 +757,7 @@ export function renderGame(game: CatalogGame, ctx: ViewContext): string {
           .map((l) => external(l.url, esc(l.isSearch ? copy.searchOn(l.name) : l.name), 'btn'))
           .join('')}</div>
       </section>
-      ${
-        linux
-          ? `<section><h3>Linux</h3><ul>${(linuxFacts.length > 0 ? linuxFacts : [copy.linuxUnknown]).map((f) => `<li class="num">${esc(f)}</li>`).join('')}</ul></section>`
-          : ''
-      }
+      ${game.linux ? linuxSection(game.linux, lang) : ''}
       ${copyList(copy.owned, owned)}
       ${copyList(copy.available, available)}
       ${game.copies.length === 0 ? `<p class="muted">${esc(copy.notOwned)}</p>` : ''}

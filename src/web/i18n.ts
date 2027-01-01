@@ -170,6 +170,25 @@ export const PROTON_LABELS: Record<Lang, Record<ProtonTier, string>> = {
   },
 }
 
+export const PROTON_TIERS: Record<Lang, Record<ProtonTier, string>> = {
+  en: {
+    native: 'Native',
+    platinum: 'Platinum',
+    gold: 'Gold',
+    silver: 'Silver',
+    bronze: 'Bronze',
+    borked: 'Borked',
+  },
+  zh: {
+    native: '原生',
+    platinum: '白金',
+    gold: '金牌',
+    silver: '银牌',
+    bronze: '铜牌',
+    borked: 'Borked',
+  },
+}
+
 export const DECK_LABELS: Record<Lang, Record<DeckStatus, string>> = {
   en: { verified: 'Verified', playable: 'Playable', unsupported: 'Unsupported' },
   zh: { verified: '已验证', playable: '可玩', unsupported: '不支持' },
@@ -249,8 +268,7 @@ export const UI_COPY = {
     runsOnLinux: 'Runs on Linux',
     linuxNative: 'Native version',
     linuxProton: (tier: string, reports: number) =>
-      `${tier} (ProtonDB, ${reports === 1 ? '1 report' : `${n(reports)} reports`})`,
-    linuxDeck: (status: string) => `Steam Deck: ${status}`,
+      `${tier}, ${reports === 1 ? '1 report' : `${n(reports)} reports`}`,
     linuxUnknown: 'No reports yet',
     sortAria: 'Sort by',
     anyPlatform: 'All platforms',
@@ -357,8 +375,7 @@ export const UI_COPY = {
     anySystem: '不限系统',
     runsOnLinux: 'Linux 能玩',
     linuxNative: '有原生版本',
-    linuxProton: (tier: string, reports: number) => `${tier}（ProtonDB，${n(reports)} 份报告）`,
-    linuxDeck: (status: string) => `Steam Deck：${status}`,
+    linuxProton: (tier: string, reports: number) => `${tier}，${n(reports)} 份报告`,
     linuxUnknown: '还没有报告',
     sortAria: '排序',
     anyPlatform: '全部平台',

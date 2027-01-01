@@ -103,7 +103,8 @@ async function sync(dataDir: string): Promise<void> {
     ])
     for (const game of owned) {
       const externalId = String(game.appid)
-      const prev = byKey.get(`${account}:${externalId}`)
+      const before = byKey.get(`${account}:${externalId}`)
+      const prev = before?.ownership === 'family_shared' ? undefined : before
       byKey.set(`${account}:${externalId}`, {
         title: game.name ?? prev?.title ?? `Steam App ${externalId}`,
         platform: 'steam',
