@@ -2,7 +2,7 @@
   "channelHandle": "@channelgwd",
   "channelId": "UCWbqCQfRhgs9BGisiivpLsw",
   "channelTitle": "Gaming with David",
-  "syncedAt": "2027-01-01T06:07:12.197Z",
+  "syncedAt": "2027-01-01T06:39:14.922Z",
   "playlists": [
     {
       "id": "PLwkg67EXj_JFEMD33lmroTr8aSc5fTYFX",
@@ -1382,6 +1382,16 @@
   ],
   "videos": [
     {
+      "id": "fXYY3mxxw44",
+      "title": "Castle Crashers Campaign Pt. 3 2026-12-31",
+      "url": "https://www.youtube.com/watch?v=fXYY3mxxw44",
+      "kind": "video",
+      "privacyStatus": "public",
+      "recordedDate": "2026-12-31",
+      "publishedAt": "2027-01-01",
+      "playlistIds": []
+    },
+    {
       "id": "4a3ZPkNdBBU",
       "title": "【MP】【虐杀原形2】电影向最高难度全剧情攻略解说-第五期(长影计划+黑网行动：怪兽)",
       "url": "https://www.youtube.com/watch?v=4a3ZPkNdBBU",
@@ -2492,16 +2502,16 @@
       ]
     },
     {
-      "id": "nB1gMvNaYoA",
-      "title": "Red Dead Redemption Remastered Pt. 2 2026-07-20",
-      "url": "https://www.youtube.com/watch?v=nB1gMvNaYoA",
-      "kind": "video",
+      "id": "pUilrFo_mbQ",
+      "title": "Kirby's Dream Buffet 2026-07-20",
+      "url": "https://www.youtube.com/watch?v=pUilrFo_mbQ",
+      "kind": "stream",
       "privacyStatus": "public",
-      "durationSec": 9511,
+      "durationSec": 1897,
       "recordedDate": "2026-07-20",
       "publishedAt": "2026-07-21",
       "playlistIds": [
-        "PLXkW1lueV_Uo"
+        "PLc0AWGZrdZ8I"
       ]
     },
     {
@@ -4284,6 +4294,19 @@
       "kind": "video",
       "privacyStatus": "public",
       "durationSec": 13615,
+      "recordedDate": "2025-01-12",
+      "publishedAt": "2025-01-13",
+      "playlistIds": [
+        "PLwkg67EXj_JH9tVQ4mHNj0g2ByXZ4EUZW"
+      ]
+    },
+    {
+      "id": "oj_wBanOexE",
+      "title": "Halo 3 Campaign Pt. 1 2025-01-12",
+      "url": "https://www.youtube.com/watch?v=oj_wBanOexE",
+      "kind": "video",
+      "privacyStatus": "public",
+      "durationSec": 4924,
       "recordedDate": "2025-01-12",
       "publishedAt": "2025-01-13",
       "playlistIds": [
@@ -6415,19 +6438,6 @@
       "publishedAt": "2023-12-28",
       "playlistIds": [
         "PLwkg67EXj_JEJ6ACAHMNnXd5tqGZl5Q15"
-      ]
-    },
-    {
-      "id": "oz3KeqFiSMM",
-      "title": "Hi-Fi RUSH Ep. 2 2023-12-27",
-      "url": "https://www.youtube.com/watch?v=oz3KeqFiSMM",
-      "kind": "video",
-      "privacyStatus": "public",
-      "durationSec": 4867,
-      "recordedDate": "2023-12-27",
-      "publishedAt": "2023-12-28",
-      "playlistIds": [
-        "PLwkg67EXj_JHBVCr0hf0o2oiNJWaEsTYn"
       ]
     },
     {
