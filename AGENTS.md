@@ -1,6 +1,6 @@
 # playlog
 
-File-first personal game library, playtime tracker, and [@ChannelGWD](https://www.youtube.com/@ChannelGWD) recording archive published as a static site on GitHub Pages.
+File-first personal game library, playtime tracker, and YouTube recording archive published as a static site on GitHub Pages.
 
 - Standards baseline: `thedavidweng/home` (`docs/standards.md`, `docs/design.md`).
 - Domain vocabulary: [GLOSSARY.md](GLOSSARY.md).
@@ -12,8 +12,9 @@ File-first personal game library, playtime tracker, and [@ChannelGWD](https://ww
 
 1. Never hand-edit `data/sources/*.json`. Connectors overwrite them deterministically.
 2. Put human/agent edits only in `data/curated/` (`games.yaml`, `aliases.yaml`, `diary.yaml`).
-3. Public privacy boundary: readable account names and purchase prices are allowed; emails, order IDs, family-sharing friends' handles, and local paths are blocked by `mise run validate-data`.
-4. Secrets belong only in Bitwarden Secrets Manager (`bws`); human logins stay in the Bitwarden vault (`bw`) for interactive browser sync via `ego-browser`.
+3. Keep names of games, channels, accounts, and repositories out of `src/` and `.github/` so forks work unchanged: title rules go in `data/curated/`, settings in repository variables or secrets.
+4. Public privacy boundary: readable account names and purchase prices are allowed; emails, order IDs, family-sharing friends' handles, and local paths are blocked by `mise run validate-data`.
+5. Secrets belong only in Bitwarden Secrets Manager (`bws`); human logins stay in the Bitwarden vault (`bw`) for interactive browser sync via `ego-browser`.
 
 ## Commands
 
@@ -21,5 +22,5 @@ File-first personal game library, playtime tracker, and [@ChannelGWD](https://ww
 mise run gate           # lint, format, data/PII validation, tests, build, workflow lint, conventions
 mise run validate-data  # schema + PII check on data/
 bun run build:data      # compile public/data/catalog.json from data/
-bun run cli unmatched   # list @ChannelGWD videos not mapped to a game
+bun run cli unmatched   # list videos not mapped to a game
 ```

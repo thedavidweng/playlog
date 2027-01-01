@@ -49,14 +49,6 @@ const STATUS_MAP: Record<string, PlayStatus> = {
   想买: 'wishlist',
 }
 
-const ACCOUNT_MAP: Record<string, string> = {
-  'Steam-CN': 'Steam-CN',
-  'Steam-US': 'Steam-US',
-  'Steam-AR': 'Steam-AR',
-  'Steam-TR': 'Steam-TR',
-  TheMarcusPierce: 'TheMarcusPierce',
-}
-
 function readText(items?: NotionRichText[]): string {
   return (items ?? [])
     .map((item) => item.plain_text ?? '')
@@ -65,7 +57,6 @@ function readText(items?: NotionRichText[]): string {
 }
 
 function normalizeAccount(raw: string, platform: Platform): string {
-  if (ACCOUNT_MAP[raw]) return ACCOUNT_MAP[raw]
   if (raw.includes('@')) {
     const region = /\(([A-Z]{2})\)/.exec(raw)?.[1]
     if (region) return `${platform}-${region}`

@@ -124,7 +124,7 @@ export async function validateDataDir(dataDir: string): Promise<ValidationResult
       errors.push(`${rel}: parse error: ${String(err)}`)
       continue
     }
-    if (rel.startsWith('sources/youtube-')) {
+    if (rel === 'sources/youtube.json') {
       validateYouTubeFile(rel, parsed, errors)
     } else if (rel.startsWith('sources/') && rel.endsWith('.json')) {
       validateSourceFile(rel, parsed, errors)

@@ -103,6 +103,10 @@ async function main(): Promise<void> {
       return
     }
     case 'report-unknown-games':
+      if (!process.env.TWITCH_CLIENT_ID || !process.env.TWITCH_CLIENT_SECRET) {
+        console.log('skipping unknown game report (TWITCH_CLIENT_ID or TWITCH_CLIENT_SECRET unset)')
+        return
+      }
       await reportUnknownGames(DATA_DIR, allArgs.includes('--dry-run'))
       return
     case 'unmatched': {

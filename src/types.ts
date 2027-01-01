@@ -95,7 +95,7 @@ export interface YouTubeVideo {
 }
 
 export interface YouTubeSnapshot {
-  channelHandle: string
+  channelHandle?: string
   channelId: string
   channelTitle: string
   syncedAt: string
@@ -280,8 +280,8 @@ export interface CatalogSummary {
 
 export interface Catalog {
   generatedAt: string
-  channel: {
-    handle: string
+  channel?: {
+    handle?: string
     id: string
     title: string
     url: string

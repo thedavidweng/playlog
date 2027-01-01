@@ -33,7 +33,7 @@ export async function syncSteamFamily(dataDir: string): Promise<void> {
   if (!refreshToken) {
     throw new Error('STEAM_FAMILY_REFRESH_TOKEN is required')
   }
-  const account = process.env.STEAM_FAMILY_ACCOUNT || 'Steam-CN'
+  const account = process.env.STEAM_FAMILY_ACCOUNT || 'Steam-Main'
 
   const session = new LoginSession(EAuthTokenPlatformType.MobileApp)
   session.refreshToken = refreshToken

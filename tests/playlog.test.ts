@@ -37,14 +37,14 @@ describe('slug and title parsing', () => {
     expect(toSlug("Marvel's Guardians of the Galaxy")).toBe('marvels-guardians-of-the-galaxy')
   })
 
-  test('extracts game candidate and date from ChannelGWD video titles', () => {
+  test('extracts game candidate and date from video titles', () => {
     expect(extractDateFromTitle('Donkey Kong Bananza Pt. 7 2026-11-19')).toBe('2026-11-19')
     expect(extractGameCandidateFromVideoTitle('Donkey Kong Bananza Pt. 7 2026-11-19')).toBe(
       'Donkey Kong Bananza',
     )
-    expect(
-      extractGameCandidateFromVideoTitle('Call of Duty: Modern Warfare 4 DMZ 2026-12-21'),
-    ).toBe('Call of Duty: Modern Warfare 4')
+    expect(extractGameCandidateFromVideoTitle('Call of Duty: Warzone 2024-05-16')).toBe(
+      'Call of Duty: Warzone',
+    )
   })
 
   test('parses Steam public profile recent_game HTML', () => {
@@ -138,11 +138,11 @@ describe('catalog assembly and validation', () => {
         }),
       )
       await Bun.write(
-        join(dir, 'sources/youtube-gwd.json'),
+        join(dir, 'sources/youtube.json'),
         JSON.stringify({
-          channelHandle: '@ChannelGWD',
-          channelId: 'UCWbqCQfRhgs9BGisiivpLsw',
-          channelTitle: 'Gaming with David',
+          channelHandle: '@example',
+          channelId: 'UC0000000000000000000000',
+          channelTitle: 'Example Channel',
           syncedAt: '2026-12-31T00:00:00Z',
           playlists: [
             {
@@ -178,6 +178,19 @@ describe('catalog assembly and validation', () => {
       expect(catalog.games[0].steamAppId).toBe(1145360)
     } finally {
       await rm(dir, { recursive: true, force: true })
+    }
+  })
+
+  test('builds an empty catalog when a fork has no data yet', async () => {
+    const parent = await mkdtemp(join(tmpdir(), 'playlog-empty-'))
+    try {
+      const dir = join(parent, 'data')
+      expect((await validateDataDir(dir)).errors).toEqual([])
+      const { catalog } = await buildCatalog(dir)
+      expect(catalog.games).toEqual([])
+      expect(catalog.channel).toBeUndefined()
+    } finally {
+      await rm(parent, { recursive: true, force: true })
     }
   })
 
@@ -222,11 +235,11 @@ describe('catalog assembly and validation', () => {
         }),
       )
       await Bun.write(
-        join(dir, 'sources/youtube-gwd.json'),
+        join(dir, 'sources/youtube.json'),
         JSON.stringify({
-          channelHandle: '@ChannelGWD',
-          channelId: 'UCWbqCQfRhgs9BGisiivpLsw',
-          channelTitle: 'Gaming with David',
+          channelHandle: '@example',
+          channelId: 'UC0000000000000000000000',
+          channelTitle: 'Example Channel',
           syncedAt: '2026-12-31T00:00:00Z',
           playlists: [],
           videos: [
