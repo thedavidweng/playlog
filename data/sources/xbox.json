@@ -1,6 +1,6 @@
 {
   "source": "xbox",
-  "syncedAt": "2027-01-01T02:06:09.751Z",
+  "syncedAt": "2027-01-01T02:22:42.714Z",
   "syncMode": "ci",
   "items": [
     {
@@ -76,7 +76,7 @@
       "platform": "xbox",
       "account": "MP6421",
       "ownership": "owned",
-      "externalId": "1820448821",
+      "externalId": "222473492",
       "lastPlayedAt": "2025-10-01",
       "playtimeMinutes": 0
     },
@@ -124,7 +124,7 @@
       "platform": "xbox",
       "account": "MP6421",
       "ownership": "owned",
-      "externalId": "1820250788",
+      "externalId": "267695549",
       "lastPlayedAt": "2026-08-13",
       "playtimeMinutes": 778
     },
@@ -285,7 +285,7 @@
       "platform": "xbox",
       "account": "MP6421",
       "ownership": "owned",
-      "externalId": "2119274508",
+      "externalId": "833960563",
       "lastPlayedAt": "2025-10-13",
       "playtimeMinutes": 341
     },
@@ -312,7 +312,7 @@
       "platform": "xbox",
       "account": "MP6421",
       "ownership": "owned",
-      "externalId": "1815869144",
+      "externalId": "2099828114",
       "lastPlayedAt": "2023-12-29",
       "playtimeMinutes": 90
     },
