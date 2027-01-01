@@ -32,6 +32,17 @@ jobs:
 
       - run: bun install --frozen-lockfile --production
 
+      - name: Remove the original library from a new copy
+        run: |
+          is_copy=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.fork or .template_repository != null')
+          if [ "$is_copy" = true ] && [ ! -f data/.own-library ]; then
+            rm -rf data
+            mkdir data
+            touch data/.own-library
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+
       # A source without its secrets is skipped. To turn one off, edit playlog.yaml, not this list.
       - name: Sync
         id: sync
