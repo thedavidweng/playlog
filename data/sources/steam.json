@@ -1,6 +1,6 @@
 {
   "source": "steam",
-  "syncedAt": "2027-01-01T02:22:41.788Z",
+  "syncedAt": "2027-01-01T04:17:56.148Z",
   "syncMode": "ci",
   "items": [
     {
@@ -1672,7 +1672,7 @@
       "account": "Steam-CN",
       "ownership": "family_shared",
       "externalId": "204360",
-      "playtimeMinutes": 4271,
+      "playtimeMinutes": 4386,
       "lastPlayedAt": "2027-01-01",
       "acquiredAt": "2020-03-30"
     },
