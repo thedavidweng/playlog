@@ -5,7 +5,7 @@ hk = "2"
 zizmor = "1"
 
 [hooks]
-postinstall = "hk install --mise"
+postinstall = '[ -n "$CI" ] || hk install --mise'
 
 [tasks.check]
 run = "bun run check"
