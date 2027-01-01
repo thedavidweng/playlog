@@ -32,19 +32,12 @@ jobs:
 
       - run: bun install --frozen-lockfile --production
 
-      # Only acts in a new copy of this repository, and never on the daily schedule.
-      - name: Start your own library in a new copy
-        run: bun run cli start
-        env:
-          GH_TOKEN: ${{ github.token }}
-
       # A source without its secrets is skipped. To turn one off, edit playlog.yaml, not this list.
       - name: Sync
         id: sync
         continue-on-error: true
         run: bun run cli sync all
         env:
-          GH_TOKEN: ${{ github.token }}
           # Lets a source save its renewed login
           PLAYLOG_GH_SECRETS_TOKEN: ${{ secrets.PLAYLOG_GH_SECRETS_TOKEN }}
           # Steam
