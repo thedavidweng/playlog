@@ -48,6 +48,24 @@ interface UbisoftAllGamesResponse {
   }
 }
 
+export interface UbisoftStat {
+  statName?: string
+  unit?: string
+  value?: string
+}
+
+// Every game names its stats differently. These are whole-game totals, or the solo/co-op/PvP
+// and per-title parts that only add up to one; activity timers such as skiing are left out.
+const PLAYTIME_STAT =
+  /^(playtime(absolute)?|(absolute|total)playtime|(p?total)?timeplayed(total)?|timeingame|totaldancetime|timeplayed\.contextid\.game|timeplayed\.gameplayed\..+|(solo|coop|pvp)(global)?playtime)$/i
+
+export function playtimeFromStats(stats: UbisoftStat[]): number {
+  const seconds = stats
+    .filter((s) => s.unit === 'Seconds' && PLAYTIME_STAT.test(s.statName ?? ''))
+    .reduce((sum, s) => sum + Number(s.value ?? 0), 0)
+  return Math.round(seconds / 60)
+}
+
 async function refreshUbisoftSession(auth: UbisoftAuthState): Promise<UbisoftAuthState> {
   const baseHeaders = {
     'Content-Type': 'application/json',
@@ -187,7 +205,6 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
     byNorm.set(norm, copy)
   }
 
-  const statNames = new Set<string>()
   await runPool([...byNorm.values()], 4, async (copy) => {
     const res = await fetch(
       `https://public-ubiservices.ubi.com/v1/profiles/${auth.userId}/statscard?spaceId=${copy.externalId}`,
@@ -202,24 +219,13 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
         },
       },
     )
-    if (!res.ok) {
-      const err = (await res.json().catch(() => ({}))) as {
-        errorCode?: number
-        errorContext?: string
-      }
-      statNames.add(`HTTP ${res.status} ${err.errorCode} ${err.errorContext}`)
-      return
-    }
-    const card = (await res.json()) as {
-      Statscards?: Array<{ statName?: string; displayName?: string; unit?: string }>
-    }
-    for (const s of card.Statscards ?? []) {
-      if (/time|hour/i.test(`${s.statName} ${s.displayName}`)) {
-        statNames.add(`${s.statName}|${s.displayName}|${s.unit}`)
-      }
-    }
+    // 412 is how Ubisoft says a game keeps no stats for this player.
+    if (res.status === 412) return
+    if (!res.ok) throw new Error(`Ubisoft stats failed: HTTP ${res.status}`)
+    const { Statscards } = (await res.json()) as { Statscards?: UbisoftStat[] }
+    const minutes = playtimeFromStats(Statscards ?? [])
+    if (minutes > 0) copy.playtimeMinutes = minutes
   })
-  console.log('ubisoft time stats:', [...statNames].join('; '))
 
   const items = [...byNorm.values()].sort((a, b) => a.title.localeCompare(b.title))
   const snapshot: SourceSnapshot = {
@@ -230,5 +236,7 @@ export async function syncUbisoft(dataDir: string): Promise<void> {
   }
   await mkdir(join(dataDir, 'sources'), { recursive: true })
   await Bun.write(outPath, `${JSON.stringify(snapshot, null, 2)}\n`)
-  console.log(`synced ubisoft: ${items.length} owned games`)
+  console.log(
+    `synced ubisoft: ${items.length} owned games, ${items.filter((i) => i.playtimeMinutes).length} with playtime`,
+  )
 }

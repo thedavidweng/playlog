@@ -10,6 +10,7 @@ import { toLinuxSupport } from '../src/cli/sync-linux'
 import { mapRaAwardToStatus } from '../src/cli/sync-retroachievements'
 import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
+import { playtimeFromStats } from '../src/cli/sync-ubisoft'
 import { parseIsoDurationSeconds } from '../src/lib/bws'
 import { buildCatalog } from '../src/lib/catalog'
 import { scanTextForPii, scrubNote } from '../src/lib/pii'
@@ -476,6 +477,19 @@ describe('database connectors', () => {
     })
     const rows = [row('Commodore 64'), row('PlayStation Portable')]
     expect(onOwnedPlatform(rows, [game])).toEqual([row('PlayStation Portable')])
+  })
+
+  test('reads Ubisoft totals without counting activity timers', () => {
+    const stat = (statName: string, value: string) => ({ statName, value, unit: 'Seconds' })
+    expect(playtimeFromStats([stat('TotalTimePlayed', '4573.1'), stat('TTPSki', '167')])).toBe(76)
+    expect(playtimeFromStats([stat('TimePlayedTotal', '600'), stat('TimePlayedPVP', '300')])).toBe(
+      10,
+    )
+    expect(playtimeFromStats([stat('CoopPlaytime', '600'), stat('SoloPlaytime', '300')])).toBe(15)
+    expect(
+      playtimeFromStats([stat('PTotalTimePlayed', '600'), stat('PPvETimePlayed', '540')]),
+    ).toBe(10)
+    expect(playtimeFromStats([stat('Playtime', '')])).toBe(0)
   })
 
   test('combines Steam and ProtonDB data', () => {
