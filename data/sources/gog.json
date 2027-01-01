@@ -1,6 +1,6 @@
 {
   "source": "gog",
-  "syncedAt": "2027-01-01T00:47:04.678Z",
+  "syncedAt": "2027-01-01T01:18:36.174Z",
   "syncMode": "ci",
   "items": [
     {
@@ -1247,7 +1247,8 @@
       "platform": "gog",
       "account": "thedavidweng",
       "ownership": "owned",
-      "externalId": "1957528513"
+      "externalId": "1957528513",
+      "playtimeMinutes": 18
     },
     {
       "title": "Gloomwood Demo",
