@@ -4,15 +4,24 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      snapshot_sha:
+        description: Commit pushed by Sync Sources (leave empty for a manual deploy)
+        type: string
+        required: false
 
 permissions: {}
 
 concurrency:
-  group: pages-${{ github.ref }}
+  # A dispatch whose branch has already advanced must not evict a pending main deploy.
+  group: pages-${{ inputs.snapshot_sha != '' && inputs.snapshot_sha != github.sha && github.run_id || github.ref }}
   cancel-in-progress: false
 
 jobs:
   build:
+    if: inputs.snapshot_sha == '' || inputs.snapshot_sha == github.sha
+    outputs:
+      superseded: ${{ steps.revision.outputs.superseded }}
     name: Build site
     runs-on: ubuntu-slim
     timeout-minutes: 15
@@ -44,7 +53,19 @@ jobs:
         with:
           path: dist
 
+      - name: Check the snapshot is still current
+        id: revision
+        if: inputs.snapshot_sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tip=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/${GITHUB_REF#refs/}" --jq .object.sha)
+          if [ "$tip" != "$GITHUB_SHA" ]; then
+            echo "superseded=true" >> "$GITHUB_OUTPUT"
+          fi
+
   deploy:
+    if: needs.build.outputs.superseded != 'true'
     name: Deploy to GitHub Pages
     needs: build
     runs-on: ubuntu-slim
