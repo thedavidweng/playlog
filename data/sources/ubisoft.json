@@ -1,6 +1,6 @@
 {
   "source": "ubisoft",
-  "syncedAt": "2027-01-01T08:17:52.317Z",
+  "syncedAt": "2027-01-01T08:42:21.653Z",
   "syncMode": "ci",
   "items": [
     {
@@ -11,19 +11,19 @@
       "externalId": "50f97655-c930-40fd-82c7-fb33fd024fec"
     },
     {
-      "title": "Assassin's Creed III",
-      "platform": "ubisoft",
-      "account": "TheMarcusPierce",
-      "ownership": "owned",
-      "externalId": "4a1562a4-c4d2-4bc5-a85e-f3db588b0072"
-    },
-    {
       "title": "Assassin's Creed III Remastered",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
       "externalId": "cef8b16c-9250-45e8-8867-09f8b6f13489",
       "playtimeMinutes": 537
+    },
+    {
+      "title": "Assassin's Creed III",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "4a1562a4-c4d2-4bc5-a85e-f3db588b0072"
     },
     {
       "title": "Assassin's Creed IV Black Flag",
@@ -124,19 +124,19 @@
       "playtimeMinutes": 1681
     },
     {
+      "title": "Just Dance 2022",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "041c03fa-1735-4ea7-b5fc-c16546d092ca"
+    },
+    {
       "title": "Just Dance",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
       "externalId": "1da01a17-3bc7-4b5d-aedd-70a0915089b0",
       "playtimeMinutes": 452
-    },
-    {
-      "title": "Just Dance 2022",
-      "platform": "ubisoft",
-      "account": "TheMarcusPierce",
-      "ownership": "owned",
-      "externalId": "041c03fa-1735-4ea7-b5fc-c16546d092ca"
     },
     {
       "title": "Rainbow Six Extraction",
@@ -199,19 +199,19 @@
       "externalId": "560554cc-10a7-462e-b87f-8aa3515cc344"
     },
     {
-      "title": "WATCH_DOGS",
-      "platform": "ubisoft",
-      "account": "TheMarcusPierce",
-      "ownership": "owned",
-      "externalId": "c8237ba1-f3a7-4a93-acb6-a23044c4f0cf"
-    },
-    {
       "title": "WATCH_DOGS 2",
       "platform": "ubisoft",
       "account": "TheMarcusPierce",
       "ownership": "owned",
       "externalId": "8c8d9b22-498c-45e6-80da-7cd22787c9b3",
       "playtimeMinutes": 5444
+    },
+    {
+      "title": "WATCH_DOGS",
+      "platform": "ubisoft",
+      "account": "TheMarcusPierce",
+      "ownership": "owned",
+      "externalId": "c8237ba1-f3a7-4a93-acb6-a23044c4f0cf"
     },
     {
       "title": "XDefiant",
