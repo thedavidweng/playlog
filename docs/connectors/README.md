@@ -47,7 +47,7 @@ to cross-check claim records against synced delivery-store snapshots and spot mi
 Follow `thedavidweng/home` (`docs/agents/environment.md`):
 
 1. Store runtime secrets in Bitwarden Secrets Manager (`bws`) and GitHub Actions Repository Secrets.
-2. For automatic OAuth refresh token write-back in CI, provide `PLAYLOG_GH_SECRETS_TOKEN` (a repo-scoped Fine-Grained PAT with `Secrets: Read and write` on this repo only) or a dedicated `bws` machine account with write scope on the target project.
+2. For automatic OAuth refresh token write-back in CI, provide `PLAYLOG_GH_SECRETS_TOKEN` (a repo-scoped Fine-Grained PAT with `Secrets: Read and write` on this repo only) or a dedicated `bws` machine account with write scope on the target project. Secrets kept only in Actions (EA, Ubisoft) need `PLAYLOG_GH_SECRETS_TOKEN`; without it their renewed logins are lost.
 3. Keep human website passwords strictly in the Bitwarden vault (`bw`). Automation never reads `bw`.
 
 ## One-Time Token Bootstrap Commands
