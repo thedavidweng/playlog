@@ -11,6 +11,7 @@ import { migrateNotionExport } from './migrate-notion'
 import { syncAmazon } from './sync-amazon'
 import { syncEa } from './sync-ea'
 import { syncEpic } from './sync-epic'
+import { syncExophase } from './sync-exophase'
 import { syncGamePass } from './sync-gamepass'
 import { authGog, syncGog } from './sync-gog'
 import { syncLuna } from './sync-luna'
@@ -154,6 +155,7 @@ async function main(): Promise<void> {
         ubisoft: () => syncUbisoft(DATA_DIR),
         meta: () => syncMeta(DATA_DIR),
         switch: () => syncSwitch(DATA_DIR),
+        exophase: () => syncExophase(DATA_DIR),
         retroachievements: () => syncRetroAchievements(DATA_DIR),
         youtube: () => syncYouTube(DATA_DIR, getFlag(rest, '--from-raw')),
         metadata: () => syncMetadata(DATA_DIR, Number(getFlag(rest, '--limit') ?? 60)),
@@ -233,6 +235,12 @@ async function main(): Promise<void> {
             Boolean(process.env.NINTENDO_ACCOUNTS_JSON),
             'NINTENDO_ACCOUNTS_JSON unset',
             () => syncSwitch(DATA_DIR),
+          ),
+          await runOptionalSync(
+            'exophase',
+            Boolean(process.env.EXOPHASE_PLAYER_ID),
+            'EXOPHASE_PLAYER_ID unset',
+            () => syncExophase(DATA_DIR),
           ),
           await runOptionalSync(
             'retroachievements',
