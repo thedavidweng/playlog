@@ -40,7 +40,8 @@ import {
 } from './stage'
 
 export type Tab = 'playing' | 'library' | 'recordings' | 'sources'
-export type SortKey = 'recent' | 'playtime' | 'shortest' | 'recordings' | 'title'
+export const SORT_KEYS = ['recent', 'playtime', 'shortest', 'recordings', 'title'] as const
+export type SortKey = (typeof SORT_KEYS)[number]
 
 export interface LibraryState {
   query: string
@@ -304,8 +305,7 @@ export function renderPlaying(ctx: ViewContext): string {
   const platforms = (Object.keys(PLATFORM_LABELS[lang]) as Platform[])
     .map((p) => ({
       id: p,
-      count: catalog.games.filter((g) => matchesFilter(g, { ...DEFAULT_LIBRARY, platform: p }))
-        .length,
+      count: games.filter((g) => matchesFilter(g, { ...DEFAULT_LIBRARY, platform: p })).length,
     }))
     .filter((p) => p.count > 0)
     .sort((a, b) => b.count - a.count)

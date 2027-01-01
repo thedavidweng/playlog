@@ -27,7 +27,7 @@ const STAGE_BY_STATUS: Record<Exclude<PlayStatus, 'backlog'>, Stage> = {
 }
 
 export function parseDay(day: string): Date {
-  const [y, m, d] = day.split('-').map(Number)
+  const [y, m, d] = day.slice(0, 10).split('-').map(Number)
   return new Date(y ?? 0, (m ?? 1) - 1, d ?? 1)
 }
 
