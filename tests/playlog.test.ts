@@ -8,6 +8,7 @@ import { keepPlayed } from '../src/cli/sync-gamepass'
 import { toTimeToBeat } from '../src/cli/sync-igdb'
 import { collectLinks, onOwnedPlatform } from '../src/cli/sync-links'
 import { toLinuxSupport } from '../src/cli/sync-linux'
+import { datePlays } from '../src/cli/sync-luna'
 import { mapRaAwardToStatus } from '../src/cli/sync-retroachievements'
 import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
@@ -528,6 +529,20 @@ describe('database connectors', () => {
       copy('Hi-Fi RUSH', 300),
       { ...copy('Mixtape', 90), note: 'No longer on Game Pass' },
     ])
+  })
+
+  test('works out the year of Luna plays from their newest-first order', () => {
+    const plays = ['Dec 03', 'Jan 18', 'Jan 18', 'Nov 03'].map((day, i) => ({
+      title: `G${i}`,
+      day,
+    }))
+    expect([...datePlays(plays, new Date('2027-01-01T12:00:00Z')).values()]).toEqual([
+      '2026-12-03',
+      '2026-01-18',
+      '2026-01-18',
+      '2025-11-03',
+    ])
+    expect(() => datePlays([{ title: 'G', day: 'Soon' }], new Date())).toThrow('Soon')
   })
 
   test('reads Ubisoft totals without counting activity timers', () => {
