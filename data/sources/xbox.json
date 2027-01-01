@@ -1,6 +1,6 @@
 {
   "source": "xbox",
-  "syncedAt": "2027-01-01T01:17:36.094Z",
+  "syncedAt": "2027-01-01T01:25:14.275Z",
   "syncMode": "ci",
   "items": [
     {
@@ -15,7 +15,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "1840884885",
-      "lastPlayedAt": "2025-11-10"
+      "lastPlayedAt": "2025-11-10",
+      "playtimeMinutes": 110
     },
     {
       "title": "Call of Duty®: Black Ops Cold War - Xbox Series X|S",
@@ -23,7 +24,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "1790482525",
-      "lastPlayedAt": "2026-01-01"
+      "lastPlayedAt": "2026-01-01",
+      "playtimeMinutes": 666
     },
     {
       "title": "Call of Duty®: Black Ops Cold War",
@@ -51,7 +53,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "lastPlayedAt": "2026-12-21",
-      "externalId": "2001700854"
+      "externalId": "2001700854",
+      "playtimeMinutes": 9688
     },
     {
       "title": "Costume Quest",
@@ -81,7 +84,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "1854680102",
-      "lastPlayedAt": "2026-01-01"
+      "lastPlayedAt": "2026-01-01",
+      "playtimeMinutes": 453
     },
     {
       "title": "Disney Speedstorm",
@@ -119,7 +123,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "1820250788",
-      "lastPlayedAt": "2026-08-13"
+      "lastPlayedAt": "2026-08-13",
+      "playtimeMinutes": 778
     },
     {
       "title": "Genshin Impact",
@@ -135,7 +140,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "2043073184",
-      "lastPlayedAt": "2024-05-27"
+      "lastPlayedAt": "2024-05-27",
+      "playtimeMinutes": 2211
     },
     {
       "title": "HITMAN 3",
@@ -155,7 +161,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "2054716369",
-      "lastPlayedAt": "2025-08-31"
+      "lastPlayedAt": "2025-08-31",
+      "playtimeMinutes": 1184
     },
     {
       "title": "Killer Instinct",
@@ -181,7 +188,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "lastPlayedAt": "2026-09-30",
-      "externalId": "1794906646"
+      "externalId": "1794906646",
+      "playtimeMinutes": 96
     },
     {
       "title": "Metaball",
@@ -227,7 +235,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "591405932",
-      "lastPlayedAt": "2025-10-13"
+      "lastPlayedAt": "2025-10-13",
+      "playtimeMinutes": 1569
     },
     {
       "title": "Red Dead Redemption",
@@ -235,7 +244,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "1414793259",
-      "lastPlayedAt": "2026-07-29"
+      "lastPlayedAt": "2026-07-29",
+      "playtimeMinutes": 3379
     },
     {
       "title": "Red Faction Guerrilla Re-Mars-tered",
@@ -273,7 +283,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "2119274508",
-      "lastPlayedAt": "2025-10-13"
+      "lastPlayedAt": "2025-10-13",
+      "playtimeMinutes": 341
     },
     {
       "title": "Stumble Guys",
@@ -299,7 +310,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "1815869144",
-      "lastPlayedAt": "2023-12-29"
+      "lastPlayedAt": "2023-12-29",
+      "playtimeMinutes": 90
     },
     {
       "title": "The First Descendant",
@@ -399,7 +411,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "lastPlayedAt": "2026-12-13",
-      "externalId": "1696147865"
+      "externalId": "1696147865",
+      "playtimeMinutes": 509
     }
   ]
 }
