@@ -1,6 +1,6 @@
 {
   "source": "amazon-luna",
-  "syncedAt": "2027-01-01T02:23:25.161Z",
+  "syncedAt": "2027-01-01T04:16:06.085Z",
   "syncMode": "ci",
   "items": [
     {
@@ -61,7 +61,8 @@
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.b3eab288-9d8d-4c8a-a1fa-475722cb4ceb",
       "storeUrl": "https://luna.amazon.com/game/angry-birds-flock-party/B0FLBQL3RQ",
-      "coverUrl": "https://m.media-amazon.com/images/I/81fhp-5KkhL._PIGameNightGameLogo,BottomRight,0,0_.png"
+      "coverUrl": "https://m.media-amazon.com/images/I/81fhp-5KkhL._PIGameNightGameLogo,BottomRight,0,0_.png",
+      "lastPlayedAt": "2025-11-03"
     },
     {
       "title": "Arcade Paradise",
@@ -231,7 +232,8 @@
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.d374f28f-05a4-4ee7-b265-beb9fd517bc4",
       "storeUrl": "https://luna.amazon.com/game/courtroom-chaos-starring-snoop-dogg/B0FR8SP73R",
-      "coverUrl": "https://m.media-amazon.com/images/I/91PR3aRYG0L._PIGameNightGameLogo,BottomRight,0,0_.png"
+      "coverUrl": "https://m.media-amazon.com/images/I/91PR3aRYG0L._PIGameNightGameLogo,BottomRight,0,0_.png",
+      "lastPlayedAt": "2025-11-03"
     },
     {
       "title": "Cranium Planet",
@@ -271,7 +273,8 @@
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.3c0d99f8-7be7-44dd-9642-cd93c6b14c54",
       "storeUrl": "https://luna.amazon.com/game/dispatch/B0H6GQJMBN",
-      "coverUrl": "https://m.media-amazon.com/images/I/81zinZVoMVL.png"
+      "coverUrl": "https://m.media-amazon.com/images/I/81zinZVoMVL.png",
+      "lastPlayedAt": "2026-12-03"
     },
     {
       "title": "Dog Man: Bark in Action",
@@ -291,7 +294,8 @@
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.5338176c-b4fa-4b7d-a92c-c4c7b029da17",
       "storeUrl": "https://luna.amazon.com/game/draw--guess/B0CW7B4R8P",
-      "coverUrl": "https://m.media-amazon.com/images/I/91QFSFgvDlL._PIGameNightGameLogo,BottomRight,0,0_.png"
+      "coverUrl": "https://m.media-amazon.com/images/I/91QFSFgvDlL._PIGameNightGameLogo,BottomRight,0,0_.png",
+      "lastPlayedAt": "2025-11-03"
     },
     {
       "title": "Dunk Dunk",
@@ -351,7 +355,8 @@
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.090330b3-1fe1-49a8-99e7-8b24f5f55227",
       "storeUrl": "https://luna.amazon.com/game/fortnite",
-      "coverUrl": "https://m.media-amazon.com/images/I/91eAQBXXgiL.png"
+      "coverUrl": "https://m.media-amazon.com/images/I/91eAQBXXgiL.png",
+      "lastPlayedAt": "2025-09-23"
     },
     {
       "title": "Fortnite Battle Royale",
@@ -591,7 +596,8 @@
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.luna.product.bbb1f75c-d8b4-4165-ade3-38c091805769",
       "storeUrl": "https://luna.amazon.com/game/mixtape/B0HPMC5MJX",
-      "coverUrl": "https://m.media-amazon.com/images/I/91xr3LEUJQL.png"
+      "coverUrl": "https://m.media-amazon.com/images/I/91xr3LEUJQL.png",
+      "lastPlayedAt": "2026-12-02"
     },
     {
       "title": "MOUSE: P.I. For Hire",
@@ -821,7 +827,8 @@
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.e05f6eea-f052-4621-9063-798bb4f354de",
       "storeUrl": "https://luna.amazon.com/game/tricky-towers/B0GD8Y2KP4",
-      "coverUrl": "https://m.media-amazon.com/images/I/81qrCbTvKdL._PIGameNightGameLogo,BottomRight,0,0_.png"
+      "coverUrl": "https://m.media-amazon.com/images/I/81qrCbTvKdL._PIGameNightGameLogo,BottomRight,0,0_.png",
+      "lastPlayedAt": "2026-01-18"
     },
     {
       "title": "Tumblestone",
@@ -841,7 +848,8 @@
       "note": "Included with Amazon Prime (Luna Standard)",
       "externalId": "amzn1.adg.product.89bd113b-184c-4aae-b012-5b17d74cd1a1",
       "storeUrl": "https://luna.amazon.com/game/ultimate-chicken-horse/B0FQP8NM5T",
-      "coverUrl": "https://m.media-amazon.com/images/I/81anT+MsPwL._PIGameNightGameLogo,BottomRight,0,0_.png"
+      "coverUrl": "https://m.media-amazon.com/images/I/81anT+MsPwL._PIGameNightGameLogo,BottomRight,0,0_.png",
+      "lastPlayedAt": "2026-01-18"
     },
     {
       "title": "Warhammer 40,000: Space Marine 2",
