@@ -743,7 +743,7 @@ main .month + .month {
 }
 
 .footer {
-  padding-bottom: calc(24px + var(--tabbar) + env(safe-area-inset-bottom));
+  padding-bottom: calc(40px + var(--tabbar) + env(safe-area-inset-bottom));
 }
 
 .footer-inner {
@@ -972,14 +972,17 @@ main .month + .month {
     margin-top: 40px;
   }
 
+  /* Floats clear of the edge: Safari clips an edge-to-edge bar while its toolbar collapses, which
+     shows a strip of the page under the bar. */
   .nav {
     position: fixed;
-    inset: auto 0 0;
+    inset: auto 16px calc(12px + env(safe-area-inset-bottom));
     z-index: 3;
     gap: 0;
-    padding-bottom: env(safe-area-inset-bottom);
-    border-top: 1px solid var(--line);
-    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--raised);
+    box-shadow: 0 2px 10px rgb(0 0 0 / 0.14);
   }
 
   .nav a {
