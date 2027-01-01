@@ -199,6 +199,7 @@ export interface CatalogRecording {
   recordedPlatform?: Platform
   durationSec?: number
   date?: string
+  isUploadDate: boolean
   playlistTitles: string[]
 }
 
@@ -236,11 +237,11 @@ export interface CatalogGame {
   recordings: CatalogRecording[]
   playlists: CatalogPlaylist[]
   recordingDurationSec: number
-  lastRecordedAt?: string
 }
 
 export interface CatalogActivityItem {
   date: string
+  isUploadDate?: boolean
   kind: 'recording' | DiaryEventKind
   slug?: string
   gameTitle: string

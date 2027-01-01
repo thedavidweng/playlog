@@ -352,6 +352,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       }
 
       const date = video.recordedDate ?? video.publishedAt?.slice(0, 10)
+      const isUploadDate = !video.recordedDate
       if (targetSlug === null) {
         continue
       }
@@ -389,6 +390,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
           recordedPlatform,
           durationSec: video.durationSec,
           date,
+          isUploadDate,
           playlistTitles: plTitles,
         })
         for (const pid of video.playlistIds) {
@@ -409,6 +411,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
         if (date) {
           activity.push({
             date,
+            isUploadDate,
             kind: 'recording',
             slug: targetAcc.slug,
             gameTitle: targetAcc.title,
@@ -429,6 +432,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
         if (date) {
           activity.push({
             date,
+            isUploadDate,
             kind: 'recording',
             gameTitle: candidate || video.title,
             title: video.title,
@@ -521,7 +525,6 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       (b.date ?? '').localeCompare(a.date ?? ''),
     )
     const recordingDurationSec = recordings.reduce((s, r) => s + (r.durationSec ?? 0), 0)
-    const lastRecordedAt = recordings[0]?.date
 
     const status: PlayStatus = curatedEntry?.status ?? statusHint ?? 'backlog'
     if (status === 'playing') playingCount += 1
@@ -556,7 +559,8 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       tags: curatedEntry?.tags ?? [],
       completedAt: curatedEntry?.completedAt,
       playtimeMinutes,
-      lastPlayedAt: maxDate(lastPlayedAt, lastRecordedAt),
+      // Platform data only: a video date says when something was filmed or uploaded, not last played.
+      lastPlayedAt,
       acquiredAt,
       steamAppId,
       coverUrl,
@@ -569,7 +573,6 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       recordings,
       playlists: Array.from(acc.playlists.values()).sort((a, b) => b.videoCount - a.videoCount),
       recordingDurationSec,
-      lastRecordedAt,
     })
   }
 
