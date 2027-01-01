@@ -65,6 +65,7 @@ export interface SourceCopy {
   price?: string
   statusHint?: PlayStatus
   note?: string
+  bundleTitle?: string
 }
 
 export interface SourceSnapshot {
@@ -147,6 +148,19 @@ export interface DiaryFile {
   entries: DiaryEntry[]
 }
 
+export interface GameLinks {
+  hltb?: string
+  pcgamingwiki?: string
+  igdb?: string
+  wikipedia?: string
+}
+
+export interface TimeToBeat {
+  main?: number
+  extra?: number
+  complete?: number
+}
+
 export interface GameMetadata {
   titleEn?: string
   titleZh?: string
@@ -156,6 +170,8 @@ export interface GameMetadata {
   releaseYear?: number
   genres?: string[]
   developer?: string
+  links?: GameLinks
+  timeToBeat?: TimeToBeat
 }
 
 export interface MetadataCacheFile {
@@ -202,6 +218,8 @@ export interface CatalogGame {
   coverUrl?: string
   headerUrl?: string
   releaseYear?: number
+  links?: GameLinks
+  timeToBeat?: TimeToBeat
   genres: string[]
   recordings: CatalogRecording[]
   playlists: CatalogPlaylist[]

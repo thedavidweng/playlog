@@ -4,6 +4,8 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
 import { renderGamesCsv } from '../src/cli/export-csv'
+import { toTimeToBeat } from '../src/cli/sync-igdb'
+import { collectLinks, onOwnedPlatform } from '../src/cli/sync-links'
 import { mapRaAwardToStatus } from '../src/cli/sync-retroachievements'
 import { parseSteamPublicRecentHtml } from '../src/cli/sync-steam'
 import { generateSteamGuardCode } from '../src/cli/sync-steam-family'
@@ -17,7 +19,10 @@ import {
   toSlug,
 } from '../src/lib/slug'
 import { validateDataDir } from '../src/lib/validate'
+import type { CatalogGame } from '../src/types'
 import { displayActivityGameTitle, displayGameTitle, secondaryGameTitle } from '../src/web/i18n'
+import { databaseLinks } from '../src/web/links'
+import { matchesFilter, progressOf, searchRank, stageOf } from '../src/web/stage'
 
 describe('slug and title parsing', () => {
   test('strips edition suffixes and normalizes slugs', () => {
@@ -189,6 +194,7 @@ describe('catalog assembly and validation', () => {
               platform: 'nintendo-switch',
               account: 'Switch-BR',
               ownership: 'owned',
+              playtimeMinutes: 120,
             },
           ],
         }),
@@ -237,6 +243,7 @@ describe('catalog assembly and validation', () => {
       expect(rogue).toBeDefined()
       expect(rogue?.platforms).toEqual(['nintendo-switch', 'xbox'])
       expect(rogue?.copies).toHaveLength(2)
+      expect(catalog.summary.totalPlaytimeMinutes).toBe(120)
       expect(rogue?.recordings[0]?.recordedPlatform).toBe('nintendo-switch')
     } finally {
       await rm(dir, { recursive: true, force: true })
@@ -357,5 +364,105 @@ describe('CSV backup exports', () => {
     } finally {
       await rm(dir, { recursive: true, force: true })
     }
+  })
+})
+
+function makeGame(over: Partial<CatalogGame>): CatalogGame {
+  return {
+    slug: 'game',
+    title: 'Game',
+    platforms: [],
+    copies: [],
+    primaryOwnership: 'owned',
+    status: 'backlog',
+    tags: [],
+    playtimeMinutes: 0,
+    genres: [],
+    recordings: [],
+    playlists: [],
+    recordingDurationSec: 0,
+    ...over,
+  }
+}
+
+describe('library browsing', () => {
+  const now = new Date(2027, 0, 1)
+
+  test('infers progress from activity unless a status was set by hand', () => {
+    expect(stageOf(makeGame({ lastPlayedAt: '2026-12-02' }), now)).toBe('playing')
+    expect(stageOf(makeGame({ lastPlayedAt: '2026-12-01' }), now)).toBe('unfinished')
+    expect(stageOf(makeGame({ lastPlayedAt: '2026-12-31T12:00:00Z' }), now)).toBe('playing')
+    expect(stageOf(makeGame({}), now)).toBe('unplayed')
+    expect(stageOf(makeGame({ lastPlayedAt: '2026-12-31', status: 'completed' }), now)).toBe(
+      'completed',
+    )
+    expect(stageOf(makeGame({ playtimeMinutes: 90, tags: ['endless'] }), now)).toBe('endless')
+  })
+
+  test('reports time left only for games with an ending', () => {
+    const game = makeGame({ playtimeMinutes: 300, timeToBeat: { main: 600 } })
+    expect(progressOf(game)).toEqual({ mainMinutes: 600, remainingMinutes: 300, ratio: 0.5 })
+    expect(progressOf({ ...game, tags: ['endless'] })).toBeUndefined()
+  })
+
+  test('searches by Chinese title, initials and across subscriptions', () => {
+    const game = makeGame({
+      title: 'Grand Theft Auto V',
+      titleZh: '侠盗猎车手5',
+      platforms: ['xbox'],
+      copies: [
+        {
+          title: 'Grand Theft Auto V',
+          platform: 'xbox',
+          account: 'Xbox Game Pass',
+          ownership: 'subscription',
+        },
+      ],
+    })
+    expect(searchRank(game, 'gta')).toBeGreaterThan(0)
+    expect(searchRank(game, '猎车手')).toBeGreaterThan(0)
+    expect(searchRank(game, 'halo')).toBe(0)
+    const filter = { holding: 'mine', platform: 'all', account: 'all', query: '' } as const
+    expect(matchesFilter(game, filter)).toBe(false)
+    expect(matchesFilter(game, { ...filter, query: 'gta' })).toBe(true)
+  })
+
+  test('links to exact database entries and falls back to search', () => {
+    const exact = databaseLinks(makeGame({ steamAppId: 115320, links: { hltb: '7366' } }))
+    expect(exact.map((l) => l.url)).toContain('https://howlongtobeat.com/game/7366')
+    expect(exact.map((l) => l.url)).toContain('https://steamdb.info/app/115320/')
+    expect(databaseLinks(makeGame({}))[0]?.isSearch).toBe(true)
+  })
+})
+
+describe('database connectors', () => {
+  test('drops titles that match more than one Wikidata item', () => {
+    const row = (key: string, item: string, hltb: string) => ({
+      key: { value: key },
+      item: { value: item },
+      hltb: { value: hltb },
+    })
+    const links = collectLinks([
+      row('Hades', 'Q1', '1'),
+      row('God of War', 'Q2', '2'),
+      row('God of War', 'Q3', '3'),
+    ])
+    expect([...links]).toEqual([['Hades', { hltb: '1' }]])
+  })
+
+  test('ignores a same-title game from a platform that is not owned', () => {
+    const game = makeGame({ title: 'Amnesia', platforms: ['psp'] })
+    const row = (platform: string) => ({
+      key: { value: 'Amnesia' },
+      item: { value: platform },
+      platform: { value: platform },
+    })
+    const rows = [row('Commodore 64'), row('PlayStation Portable')]
+    expect(onOwnedPlatform(rows, [game])).toEqual([row('PlayStation Portable')])
+  })
+
+  test('converts IGDB seconds to minutes', () => {
+    expect(toTimeToBeat({ game_id: 1, hastily: 36_000 })?.main).toBe(600)
+    expect(toTimeToBeat({ game_id: 1 })).toBeUndefined()
   })
 })

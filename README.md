@@ -37,6 +37,8 @@ Instead of maintaining a flat Notion table where platform IDs, playtime, and scr
 | RetroAchievements | [RetroAchievements Web API](https://retroachievements.org/) | Retro mastery and completion sync |
 | YouTube `@ChannelGWD` | YouTube Data API v3 + [`eat-pray-ai/yutu`](https://github.com/eat-pray-ai/yutu) | Full public and unlisted video and playlist indexing |
 | Non-Steam cover art | [SteamGridDB API v2](https://www.steamgriddb.com/) + [Libretro Thumbnails](https://thumbnails.libretro.com/) | Vertical covers and console box art across `psp`, `ps1`–`ps5`, `n64`, `wii`, `wii-u`, `meta-quest`, and `ios` |
+| Database links | [Wikidata Query Service](https://query.wikidata.org/) | Exact HowLongToBeat, PCGamingWiki, IGDB, and Wikipedia entries per game |
+| Completion times | [IGDB API](https://api-docs.igdb.com/) (`game_time_to_beats`) | Main story, extras, and completionist averages (HowLongToBeat forbids automated collection, so it is linked, not copied) |
 | Secrets & token rotation | [Bitwarden Secrets Manager (`bws`)](https://bitwarden.com/products/secrets-manager/) | Runtime secret injection and OAuth refresh token write-back |
 
 ## Privacy Boundary
@@ -67,6 +69,8 @@ bun run cli sync gamepass     # refresh active Xbox Game Pass catalog & store li
 bun run cli sync luna         # refresh active Amazon Luna Standard cloud catalog
 bun run cli sync exophase     # local-cli sync for Apple Game Center (ios.json) & Switch playtime
 bun run cli sync youtube      # sync public + unlisted @ChannelGWD videos and playlists
+bun run cli sync links        # look up database entries for games without links
+bun run cli sync igdb         # refresh completion times (needs TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET)
 bun run cli audit-claims      # reconcile Prime/Luna claims against delivery stores
 bun run cli export-csv --format backloggd --scope core
 bun run cli unmatched         # list @ChannelGWD videos not mapped to a game

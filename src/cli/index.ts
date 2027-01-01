@@ -14,6 +14,8 @@ import { syncEpic } from './sync-epic'
 import { syncExophase } from './sync-exophase'
 import { syncGamePass } from './sync-gamepass'
 import { authGog, syncGog } from './sync-gog'
+import { syncIgdb } from './sync-igdb'
+import { syncLinks } from './sync-links'
 import { syncLuna } from './sync-luna'
 import { syncMeta } from './sync-meta'
 import { syncMetadata } from './sync-metadata'
@@ -159,6 +161,8 @@ async function main(): Promise<void> {
         retroachievements: () => syncRetroAchievements(DATA_DIR),
         youtube: () => syncYouTube(DATA_DIR, getFlag(rest, '--from-raw')),
         metadata: () => syncMetadata(DATA_DIR, Number(getFlag(rest, '--limit') ?? 60)),
+        links: () => syncLinks(DATA_DIR),
+        igdb: () => syncIgdb(DATA_DIR),
       }
 
       if (sub && targets[sub]) {
@@ -263,6 +267,13 @@ async function main(): Promise<void> {
           await runOptionalSync('metadata', true, '', () =>
             syncMetadata(DATA_DIR, Number(getFlag(rest, '--limit') ?? 30)),
           ),
+          await runOptionalSync('links', true, '', () => syncLinks(DATA_DIR)),
+          await runOptionalSync(
+            'igdb',
+            Boolean(process.env.TWITCH_CLIENT_ID && process.env.TWITCH_CLIENT_SECRET),
+            'TWITCH_CLIENT_ID or TWITCH_CLIENT_SECRET unset',
+            () => syncIgdb(DATA_DIR),
+          ),
         ]
         if (results.some((ok) => !ok)) {
           process.exitCode = 1
@@ -313,7 +324,7 @@ async function main(): Promise<void> {
     }
     default: {
       console.error(
-        'Commands: build | validate | unmatched [--json] | auth <steam-family|gog> | sync <all|steam|steam-family|xbox|psn|epic|gog|amazon|switch|youtube|metadata> | import <source> <file> | migrate-notion <file>',
+        'Commands: build | validate | unmatched [--json] | auth <steam-family|gog> | sync <all|steam|steam-family|xbox|psn|epic|gog|amazon|switch|youtube|metadata|links|igdb> | import <source> <file> | migrate-notion <file>',
       )
       process.exit(1)
     }
