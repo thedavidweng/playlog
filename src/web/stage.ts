@@ -40,10 +40,21 @@ export function isStarted(game: CatalogGame): boolean {
   return game.playtimeMinutes > 0 || game.recordings.length > 0 || Boolean(game.lastPlayedAt)
 }
 
+/** Latest day the game was filmed. Upload dates say nothing about when it was played. */
+export function lastRecordedDay(game: CatalogGame): string | undefined {
+  return game.recordings
+    .flatMap((r) => (r.date && !r.isUploadDate ? [r.date] : []))
+    .sort()
+    .at(-1)
+}
+
 export function stageOf(game: CatalogGame, now: Date): Stage {
   if (game.tags.includes('utility')) return 'utility'
   if (game.status !== 'backlog') return STAGE_BY_STATUS[game.status]
-  if (game.lastPlayedAt && daysAgo(game.lastPlayedAt, now) <= RECENT_DAYS) return 'playing'
+  const isRecent = [game.lastPlayedAt, lastRecordedDay(game)].some(
+    (day) => day && daysAgo(day, now) <= RECENT_DAYS,
+  )
+  if (isRecent) return 'playing'
   if (!isStarted(game)) return 'unplayed'
   return game.tags.includes('endless') ? 'endless' : 'unfinished'
 }
