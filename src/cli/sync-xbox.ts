@@ -96,7 +96,7 @@ export async function syncXbox(dataDir: string): Promise<void> {
   for (const title of titles) {
     if (!title.name || (title.type && title.type !== 'Game')) continue
     // Win32 is Game Bar noticing a copy from another PC store: no minutes, and not an Xbox session.
-    if (title.devices?.every((d) => d === 'Win32')) continue
+    if (title.devices?.join() === 'Win32') continue
     const lastPlayedAt = title.titleHistory?.lastTimePlayed?.slice(0, 10) ?? ''
     const norm = normalizeKey(title.name)
     const owned = byNorm.get(norm)
