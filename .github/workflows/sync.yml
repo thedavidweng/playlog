@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-slim
     timeout-minutes: 15
     permissions:
+      actions: write
       contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -107,6 +108,12 @@ jobs:
             sleep "$attempt"
           done
           exit 1
+
+      # A push made with GITHUB_TOKEN does not start the Pages workflow.
+      - name: Publish the site
+        run: gh workflow run pages.yml --ref "$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Fail if any connector reported an error
         if: steps.sync.outputs.sync_exit != '' && steps.sync.outputs.sync_exit != '0'
