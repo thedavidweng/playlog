@@ -711,12 +711,12 @@ test('a game this account also owns is not borrowed', () => {
 test('a copied library is deleted once, only in a copy, and only when allowed', async () => {
   const dir = await mkdtemp(join(tmpdir(), 'playlog-own-'))
   const file = join(dir, 'sources/steam.json')
-  const copied = async () => true
+  const copied = () => Promise.resolve(true)
   try {
     await Bun.write(file, '{}')
     await startOwnLibrary(
       dir,
-      async () => false,
+      () => Promise.resolve(false),
       () => true,
     )
     expect(existsSync(file)).toBe(true)
