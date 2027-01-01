@@ -64,17 +64,15 @@ mise run gate
 ## Use It for Your Own Library
 
 1. Press **Use this template > Create a new repository**. Make it public, unless your GitHub plan has Pages for private repositories.
-2. In the new repository's settings, set **Pages > Source** to **GitHub Actions**.
-3. Open [playlog.yaml](playlog.yaml) and put a `#` in front of each platform or feature you do not want.
-4. Add the secrets named next to the lines you kept. The [connector matrix](docs/connectors/README.md#connector-matrix) says how to get them. A line without its secrets is skipped.
-5. Add these repository variables if they apply:
+2. Delete the `data` folder, which holds the author's library: open it on GitHub, then choose **Delete directory** from the **...** menu.
+3. In the new repository's settings, set **Pages > Source** to **GitHub Actions**.
+4. Open [playlog.yaml](playlog.yaml) and put a `#` in front of each platform or feature you do not want.
+5. Add the secrets named next to the lines you kept. The [connector matrix](docs/connectors/README.md#connector-matrix) says how to get them. A line without its secrets is skipped.
+6. Add these repository variables if they apply:
    - `YOUTUBE_CHANNEL_ID`: your channel ID (`UC...`). Needed with `YOUTUBE_API_KEY`, not with `YOUTUBE_OAUTH_JSON`.
    - `STEAM_FAMILY_ACCOUNT`: the account label for Steam Family games. Use a label from `STEAM_ACCOUNT_MAP_JSON`; the default is `Steam-Main`.
-6. If you keep `unknown-games`, create a `ready-for-human` label.
-7. On the **Actions** tab, run **Sync Sources**. It commits your data and publishes the site. After that it runs every day.
-
-> [!WARNING]
-> Your copy starts with the author's library. The first **Sync Sources** you run by hand deletes everything in `data/`, including changes you made there, and shows a warning with the command to get it back. Until then the daily run stops without changing anything. On your own computer, `bun run cli sync` asks before it deletes.
+7. If you keep `unknown-games`, create a `ready-for-human` label.
+8. On the **Actions** tab, run **Sync Sources**. It commits your data and publishes the site. After that it runs every day.
 
 A fork works too, but there you first have to enable the workflows on the **Actions** tab, and **Issues** in the settings.
 

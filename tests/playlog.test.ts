@@ -1,5 +1,4 @@
 import { describe, expect, test } from 'bun:test'
-import { existsSync } from 'node:fs'
 import { mkdir, mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -15,7 +14,6 @@ import {
   runAll,
   type Source,
 } from '../src/lib/config'
-import { startOwnLibrary } from '../src/lib/own-library'
 import { scanTextForPii, scrubNote } from '../src/lib/pii'
 import {
   extractDateFromTitle,
@@ -706,28 +704,4 @@ test('a game this account also owns is not borrowed', () => {
     { appid: 3, owner_steamids: ['me'] },
   ]
   expect(borrowedApps(apps, 'me').map((a) => a.appid)).toEqual([2])
-})
-
-test('a copied library is deleted once, only in a copy, and only when allowed', async () => {
-  const dir = await mkdtemp(join(tmpdir(), 'playlog-own-'))
-  const file = join(dir, 'sources/steam.json')
-  const copied = () => Promise.resolve(true)
-  try {
-    await Bun.write(file, '{}')
-    await startOwnLibrary(
-      dir,
-      () => Promise.resolve(false),
-      () => true,
-    )
-    expect(existsSync(file)).toBe(true)
-    await expect(startOwnLibrary(dir, copied, () => false)).rejects.toThrow('Nothing was deleted')
-    expect(existsSync(file)).toBe(true)
-    await startOwnLibrary(dir, copied, () => true)
-    expect(existsSync(file)).toBe(false)
-    await Bun.write(file, '{}')
-    await startOwnLibrary(dir, copied, () => true)
-    expect(existsSync(file)).toBe(true)
-  } finally {
-    await rm(dir, { recursive: true, force: true })
-  }
 })

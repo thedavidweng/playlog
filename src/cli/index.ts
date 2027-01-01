@@ -13,7 +13,6 @@ import {
   type Section,
   type Source,
 } from '../lib/config'
-import { startOwnLibrary } from '../lib/own-library'
 import { writeJson } from '../lib/snapshot'
 import { validateDataDir } from '../lib/validate'
 import type { Ownership, SyncMode } from '../types'
@@ -23,7 +22,6 @@ const DATA_DIR = join(process.cwd(), 'data')
 const OUT_DIR = join(process.cwd(), 'public/data')
 
 const USAGE = `Usage: bun run cli <command>
-  start                              in a copy of this repository: delete the library it came with
   sync all | <name>...               names are in playlog.yaml
   auth <name> [args]                 get a login for a source (steam-family, gog)
   build                              write the site data to public/data
@@ -112,10 +110,7 @@ async function main(): Promise<void> {
     return i === -1 ? undefined : args[i + 1]
   }
   switch (command) {
-    case 'start':
-      return startOwnLibrary(DATA_DIR)
     case 'sync':
-      await startOwnLibrary(DATA_DIR)
       return sync(args)
     case 'build':
       return build()
@@ -134,7 +129,6 @@ async function main(): Promise<void> {
     case 'import': {
       const [source, file] = args
       if (!source || !file) throw new Error(USAGE)
-      await startOwnLibrary(DATA_DIR)
       return importSource(
         source,
         file,
