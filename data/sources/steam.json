@@ -1,6 +1,6 @@
 {
   "source": "steam",
-  "syncedAt": "2027-01-01T08:51:18.247Z",
+  "syncedAt": "2027-01-01T09:25:13.098Z",
   "syncMode": "ci",
   "items": [
     {
@@ -951,17 +951,15 @@
       "title": "ARK: Survival Evolved",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "346110",
-      "acquiredAt": "2022-06-15"
+      "ownership": "owned",
+      "externalId": "346110"
     },
     {
       "title": "ARK: Survival Of The Fittest",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "407530",
-      "acquiredAt": "2022-06-15"
+      "ownership": "owned",
+      "externalId": "407530"
     },
     {
       "title": "Arma: Cold War Assault Mac/Linux",
@@ -1547,21 +1545,19 @@
       "title": "Call of Duty: Modern Warfare 2 (2009)",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "10180",
       "playtimeMinutes": 1035,
-      "lastPlayedAt": "2025-10-14",
-      "acquiredAt": "2010-03-17"
+      "lastPlayedAt": "2025-10-14"
     },
     {
       "title": "Call of Duty: Modern Warfare 2 (2009) - Multiplayer",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "10190",
       "playtimeMinutes": 1064,
-      "lastPlayedAt": "2025-10-14",
-      "acquiredAt": "2010-03-17"
+      "lastPlayedAt": "2025-10-14"
     },
     {
       "title": "Call of Duty®",
@@ -1621,9 +1617,8 @@
       "title": "Call of Juarez Gunslinger",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "204450",
-      "acquiredAt": "2021-12-14"
+      "ownership": "owned",
+      "externalId": "204450"
     },
     {
       "title": "Canyon Capers",
@@ -1662,19 +1657,17 @@
       "title": "Car Mechanic Simulator 2018",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "645630",
-      "acquiredAt": "2026-05-25"
+      "ownership": "owned",
+      "externalId": "645630"
     },
     {
       "title": "Castle Crashers",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "204360",
       "playtimeMinutes": 4386,
-      "lastPlayedAt": "2027-01-01",
-      "acquiredAt": "2020-03-30"
+      "lastPlayedAt": "2027-01-01"
     },
     {
       "title": "Cataegis : The White Wind",
@@ -1951,11 +1944,10 @@
       "title": "Counter-Strike: Source",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "240",
       "playtimeMinutes": 1,
-      "lastPlayedAt": "2018-06-15",
-      "acquiredAt": "2009-01-13"
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Cowboy Escape",
@@ -2169,11 +2161,10 @@
       "title": "DAVE THE DIVER",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "1868140",
       "playtimeMinutes": 438,
-      "lastPlayedAt": "2025-10-17",
-      "acquiredAt": "2026-02-15"
+      "lastPlayedAt": "2025-10-17"
     },
     {
       "title": "Day of Defeat",
@@ -2188,11 +2179,10 @@
       "title": "Day of Defeat: Source",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "300",
       "playtimeMinutes": 118,
-      "lastPlayedAt": "2018-06-15",
-      "acquiredAt": "2009-01-13"
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Days Gone",
@@ -2515,11 +2505,10 @@
       "title": "Disco Elysium",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "632470",
       "playtimeMinutes": 1,
-      "lastPlayedAt": "2024-08-14",
-      "acquiredAt": "2022-10-24"
+      "lastPlayedAt": "2024-08-14"
     },
     {
       "title": "Divide by Sheep",
@@ -2573,21 +2562,19 @@
       "title": "Don't Starve",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "219740",
       "playtimeMinutes": 21,
-      "lastPlayedAt": "2018-06-15",
-      "acquiredAt": "2020-10-22"
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Don't Starve Together",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "322330",
       "playtimeMinutes": 273,
-      "lastPlayedAt": "2026-02-06",
-      "acquiredAt": "2025-08-07"
+      "lastPlayedAt": "2026-02-06"
     },
     {
       "title": "DOOM",
@@ -2729,11 +2716,10 @@
       "title": "Dying Light",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "239140",
       "playtimeMinutes": 3719,
-      "lastPlayedAt": "2024-07-25",
-      "acquiredAt": "2023-03-22"
+      "lastPlayedAt": "2024-07-25"
     },
     {
       "title": "Dying Light 2: Reloaded Edition",
@@ -3030,9 +3016,8 @@
       "title": "Fallout 4",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "377160",
-      "acquiredAt": "2020-08-22"
+      "ownership": "owned",
+      "externalId": "377160"
     },
     {
       "title": "Fallout Shelter",
@@ -3170,9 +3155,8 @@
       "title": "For Honor - Public Test",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "654310",
-      "acquiredAt": "2023-12-02"
+      "ownership": "owned",
+      "externalId": "654310"
     },
     {
       "title": "Formless Adventure",
@@ -3556,11 +3540,10 @@
       "title": "Half-Life",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "70",
       "playtimeMinutes": 418,
-      "lastPlayedAt": "2026-05-30",
-      "acquiredAt": "2023-11-18"
+      "lastPlayedAt": "2026-05-30"
     },
     {
       "title": "Half-Life 2",
@@ -3575,11 +3558,10 @@
       "title": "Half-Life 2: Deathmatch",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "320",
       "playtimeMinutes": 4,
-      "lastPlayedAt": "2017-04-15",
-      "acquiredAt": "2009-01-13"
+      "lastPlayedAt": "2017-04-15"
     },
     {
       "title": "Half-Life 2: Update",
@@ -3635,11 +3617,10 @@
       "title": "Halo: The Master Chief Collection",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "976730",
       "playtimeMinutes": 10504,
-      "lastPlayedAt": "2023-05-07",
-      "acquiredAt": "2021-12-24"
+      "lastPlayedAt": "2023-05-07"
     },
     {
       "title": "Hammerting",
@@ -4008,11 +3989,10 @@
       "title": "Human Fall Flat",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "477160",
       "playtimeMinutes": 704,
-      "lastPlayedAt": "2026-07-11",
-      "acquiredAt": "2022-07-28"
+      "lastPlayedAt": "2026-07-11"
     },
     {
       "title": "Hunt: Showdown 1896 (Test Server)",
@@ -4513,11 +4493,10 @@
       "title": "Left 4 Dead 2",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "550",
       "playtimeMinutes": 340,
-      "lastPlayedAt": "2023-03-05",
-      "acquiredAt": "2023-03-22"
+      "lastPlayedAt": "2023-03-05"
     },
     {
       "title": "Legend of Mortal",
@@ -4901,11 +4880,10 @@
       "title": "METAL GEAR SOLID V: THE PHANTOM PAIN",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "287700",
       "playtimeMinutes": 8288,
-      "lastPlayedAt": "2023-03-14",
-      "acquiredAt": "2022-06-27"
+      "lastPlayedAt": "2023-03-14"
     },
     {
       "title": "Metro 2033",
@@ -4958,9 +4936,8 @@
       "title": "Middle-earth™: Shadow of War™",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "356190",
-      "acquiredAt": "2024-02-27"
+      "ownership": "owned",
+      "externalId": "356190"
     },
     {
       "title": "Mind Over Magic",
@@ -5175,11 +5152,10 @@
       "title": "Muse Dash",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "774171",
       "playtimeMinutes": 124,
-      "lastPlayedAt": "2024-11-03",
-      "acquiredAt": "2023-06-29"
+      "lastPlayedAt": "2024-11-03"
     },
     {
       "title": "Museum of Other Realities",
@@ -5263,11 +5239,10 @@
       "title": "NEKOPARA Vol. 0",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "385800",
       "playtimeMinutes": 3037,
-      "lastPlayedAt": "2023-03-14",
-      "acquiredAt": "2022-08-04"
+      "lastPlayedAt": "2023-03-14"
     },
     {
       "title": "NEKOPARA Vol. 1",
@@ -5579,21 +5554,19 @@
       "title": "Outlast",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "238320",
       "playtimeMinutes": 532,
-      "lastPlayedAt": "2021-03-20",
-      "acquiredAt": "2021-12-27"
+      "lastPlayedAt": "2021-03-20"
     },
     {
       "title": "Outlast 2",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "414700",
       "playtimeMinutes": 176,
-      "lastPlayedAt": "2021-06-29",
-      "acquiredAt": "2021-12-27"
+      "lastPlayedAt": "2021-06-29"
     },
     {
       "title": "Outrage",
@@ -5693,11 +5666,10 @@
       "title": "PAYDAY 2",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "218620",
       "playtimeMinutes": 339,
-      "lastPlayedAt": "2018-06-15",
-      "acquiredAt": "2023-04-08"
+      "lastPlayedAt": "2018-06-15"
     },
     {
       "title": "Peaky Blinders: Mastermind",
@@ -5928,21 +5900,19 @@
       "title": "Portal",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "400",
       "playtimeMinutes": 891,
-      "lastPlayedAt": "2022-07-13",
-      "acquiredAt": "2010-10-20"
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Portal 2",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "620",
       "playtimeMinutes": 975,
-      "lastPlayedAt": "2022-07-13",
-      "acquiredAt": "2018-07-05"
+      "lastPlayedAt": "2022-07-13"
     },
     {
       "title": "Portal 2 Sixense Perceptual Pack",
@@ -6073,19 +6043,10 @@
       "title": "PUBG: BATTLEGROUNDS",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "578080",
       "playtimeMinutes": 41,
-      "lastPlayedAt": "2022-04-15",
-      "acquiredAt": "2017-08-29"
-    },
-    {
-      "title": "PUBG: Test Server",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "622590",
-      "acquiredAt": "2017-08-29"
+      "lastPlayedAt": "2022-04-15"
     },
     {
       "title": "PulseCharge",
@@ -7263,11 +7224,10 @@
       "title": "Stick Fight: The Game",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "674940",
       "playtimeMinutes": 673,
-      "lastPlayedAt": "2022-10-06",
-      "acquiredAt": "2022-07-28"
+      "lastPlayedAt": "2022-10-06"
     },
     {
       "title": "Stickman Destruction 2",
@@ -7645,11 +7605,10 @@
       "title": "The Elder Scrolls V: Skyrim Special Edition",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "489830",
       "playtimeMinutes": 2381,
-      "lastPlayedAt": "2023-07-07",
-      "acquiredAt": "2022-01-28"
+      "lastPlayedAt": "2023-07-07"
     },
     {
       "title": "The Emptiness Deluxe Edition",
@@ -7662,11 +7621,10 @@
       "title": "The Evil Within",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "268050",
       "playtimeMinutes": 349,
-      "lastPlayedAt": "2021-02-16",
-      "acquiredAt": "2022-02-01"
+      "lastPlayedAt": "2021-02-16"
     },
     {
       "title": "The Evil Within 2",
@@ -7713,11 +7671,10 @@
       "title": "The Forest",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "242760",
       "playtimeMinutes": 838,
-      "lastPlayedAt": "2021-04-04",
-      "acquiredAt": "2022-12-31"
+      "lastPlayedAt": "2021-04-04"
     },
     {
       "title": "The God's Chain",
@@ -8039,22 +7996,13 @@
       "lastPlayedAt": "2017-08-26"
     },
     {
-      "title": "Tom Clancy's Rainbow Six Siege - Test Server",
-      "platform": "steam",
-      "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "623990",
-      "acquiredAt": "2022-03-08"
-    },
-    {
       "title": "Tomb Raider",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "203160",
       "playtimeMinutes": 1,
-      "lastPlayedAt": "2018-02-09",
-      "acquiredAt": "2024-10-10"
+      "lastPlayedAt": "2018-02-09"
     },
     {
       "title": "Total Extreme Wrestling 2010",
@@ -8209,9 +8157,8 @@
       "title": "Ultimate Epic Battle Simulator",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
-      "externalId": "616560",
-      "acquiredAt": "2021-01-31"
+      "ownership": "owned",
+      "externalId": "616560"
     },
     {
       "title": "Ultimate Zombie Defense",
@@ -8275,11 +8222,10 @@
       "title": "Unturned",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "304930",
       "playtimeMinutes": 4059,
-      "lastPlayedAt": "2024-08-05",
-      "acquiredAt": "2017-04-15"
+      "lastPlayedAt": "2024-08-05"
     },
     {
       "title": "Uriel's Chasm",
@@ -8530,11 +8476,10 @@
       "title": "Warhammer: Vermintide 2",
       "platform": "steam",
       "account": "Steam-CN",
-      "ownership": "family_shared",
+      "ownership": "owned",
       "externalId": "552500",
       "playtimeMinutes": 1,
-      "lastPlayedAt": "2019-03-09",
-      "acquiredAt": "2022-11-05"
+      "lastPlayedAt": "2019-03-09"
     },
     {
       "title": "Watch_Dogs",

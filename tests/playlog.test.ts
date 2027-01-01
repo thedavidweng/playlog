@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test'
+import { existsSync } from 'node:fs'
 import { mkdir, mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -14,6 +15,7 @@ import {
   runAll,
   type Source,
 } from '../src/lib/config'
+import { startOwnLibrary } from '../src/lib/own-library'
 import { scanTextForPii, scrubNote } from '../src/lib/pii'
 import {
   extractDateFromTitle,
@@ -30,6 +32,7 @@ import { toLinuxSupport } from '../src/metadata/linux'
 import { datePlays } from '../src/sources/amazon-luna'
 import { mapRaAwardToStatus } from '../src/sources/retroachievements'
 import { parseSteamPublicRecentHtml } from '../src/sources/steam'
+import { borrowedApps } from '../src/sources/steam-family'
 import { playtimeFromStats } from '../src/sources/ubisoft'
 import { keepPlayed } from '../src/sources/xbox-gamepass'
 import type { CatalogGame, Platform } from '../src/types'
@@ -691,6 +694,39 @@ test('a snapshot lists a game before its sequels and editions', async () => {
       { ...copy, title: 'Hades', externalId: '1' },
     ])
     expect((await readItems(dir, 'steam')).map((i) => i.title)).toEqual(['Hades', 'Hades II'])
+  } finally {
+    await rm(dir, { recursive: true, force: true })
+  }
+})
+
+test('a game this account also owns is not borrowed', () => {
+  const apps = [
+    { appid: 1, owner_steamids: ['me', 'sibling'] },
+    { appid: 2, owner_steamids: ['sibling'] },
+    { appid: 3, owner_steamids: ['me'] },
+  ]
+  expect(borrowedApps(apps, 'me').map((a) => a.appid)).toEqual([2])
+})
+
+test('a copied library is deleted once, only in a copy, and only when allowed', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'playlog-own-'))
+  const file = join(dir, 'sources/steam.json')
+  const copied = () => Promise.resolve(true)
+  try {
+    await Bun.write(file, '{}')
+    await startOwnLibrary(
+      dir,
+      () => Promise.resolve(false),
+      () => true,
+    )
+    expect(existsSync(file)).toBe(true)
+    await expect(startOwnLibrary(dir, copied, () => false)).rejects.toThrow('Nothing was deleted')
+    expect(existsSync(file)).toBe(true)
+    await startOwnLibrary(dir, copied, () => true)
+    expect(existsSync(file)).toBe(false)
+    await Bun.write(file, '{}')
+    await startOwnLibrary(dir, copied, () => true)
+    expect(existsSync(file)).toBe(true)
   } finally {
     await rm(dir, { recursive: true, force: true })
   }

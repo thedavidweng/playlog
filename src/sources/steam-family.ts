@@ -6,7 +6,7 @@ import { readItems, writeItems } from '../lib/snapshot'
 import { isoDay } from '../lib/time'
 import type { SourceCopy } from '../types'
 
-interface SharedApp {
+export interface SharedApp {
   appid: number
   name?: string
   owner_steamids?: string[]
@@ -20,6 +20,11 @@ async function callFamilyApi<T>(method: string, params: Record<string, string>):
   )
   if (!res.ok) throw new Error(`Steam ${method} failed: HTTP ${res.status}`)
   return ((await res.json()) as { response: T }).response
+}
+
+/** Steam names this account as an owner only when the request has include_own. */
+export function borrowedApps(apps: SharedApp[], ownSteamId: string): SharedApp[] {
+  return apps.filter((app) => !app.exclude_reason && !app.owner_steamids?.includes(ownSteamId))
 }
 
 async function sync(dataDir: string): Promise<void> {
@@ -45,7 +50,7 @@ async function sync(dataDir: string): Promise<void> {
   const { apps = [] } = await callFamilyApi<{ apps?: SharedApp[] }>('GetSharedLibraryApps', {
     access_token,
     family_groupid,
-    include_own: 'false',
+    include_own: 'true',
     include_excluded: 'false',
     include_free: 'false',
     include_non_games: 'false',
@@ -55,8 +60,10 @@ async function sync(dataDir: string): Promise<void> {
   const before = new Map(
     existing.filter((i) => i.ownership === 'family_shared').map((i) => [i.externalId, i]),
   )
-  const shared = apps
-    .filter((app) => !app.exclude_reason && !app.owner_steamids?.includes(ownSteamId))
+  const own = existing.filter((i) => i.ownership !== 'family_shared' || i.account !== account)
+  const ownIds = new Set(own.filter((i) => i.account === account).map((i) => i.externalId))
+  const shared = borrowedApps(apps, ownSteamId)
+    .filter((app) => !ownIds.has(String(app.appid)))
     .map((app): SourceCopy => {
       const externalId = String(app.appid)
       const prev = before.get(externalId)
@@ -72,7 +79,6 @@ async function sync(dataDir: string): Promise<void> {
       }
     })
 
-  const own = existing.filter((i) => i.ownership !== 'family_shared' || i.account !== account)
   await writeItems(dataDir, 'steam', [...own, ...shared])
   console.log(`synced steam-family: ${shared.length} shared games`)
 }

@@ -9,6 +9,17 @@
   --selected: light-dark(#151917, #edf1ef);
   --selected-ink: light-dark(#ffffff, #111312);
   --scrim: light-dark(rgb(10 14 12 / 45%), rgb(0 0 0 / 62%));
+  --badge: #23262e;
+  --badge-ink: #ffffff;
+  --medal-ink: #111312;
+  --platinum: #b4c7dc;
+  --gold: #cfb53b;
+  --silver: #a6a6a6;
+  --bronze: #cd7f32;
+  --borked: #ff0000;
+  --deck-verified: #59bf40;
+  --deck-playable: #ffc82c;
+  --deck-unsupported: #dcdedf;
   --fs-s: 13px;
   --fs-m: 16px;
   --fs-l: 20px;
@@ -859,6 +870,71 @@ main .month + .month {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   gap: 8px;
+}
+
+.badges,
+.badges li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+}
+
+.badges {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.badge {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  padding: 4px 10px 4px 8px;
+  border-radius: 6px;
+  background: var(--badge);
+  color: var(--badge-ink);
+}
+
+.badge svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+
+.badge:is(.platinum, .gold, .silver, .bronze, .borked) {
+  color: var(--medal-ink);
+}
+
+.badge.platinum {
+  background: var(--platinum);
+}
+
+.badge.gold {
+  background: var(--gold);
+}
+
+.badge.silver {
+  background: var(--silver);
+}
+
+.badge.bronze {
+  background: var(--bronze);
+}
+
+.badge.borked {
+  background: var(--borked);
+}
+
+.badge.verified svg {
+  color: var(--deck-verified);
+}
+
+.badge.playable svg {
+  color: var(--deck-playable);
+}
+
+.badge.unsupported svg {
+  color: var(--deck-unsupported);
 }
 
 .copy {
