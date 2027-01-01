@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:38:20.355Z",
+  "updatedAt": "2027-01-01T17:36:11.356Z",
   "games": {
     "007-first-light": {
       "titleEn": "007 First Light",
@@ -23837,6 +23837,13 @@
         "hltb": "68313",
         "igdb": "mario-tennis-aces",
         "wikipedia": "Mario_Tennis_Aces"
+      }
+    },
+    "mark-of-the-deep": {
+      "links": {
+        "hltb": "160360",
+        "pcgamingwiki": "Mark_of_the_Deep",
+        "igdb": "mark-of-the-deep"
       }
     },
     "mark-of-the-ninja": {

@@ -1,6 +1,6 @@
 {
   "source": "epic",
-  "syncedAt": "2027-01-01T09:38:05.883Z",
+  "syncedAt": "2027-01-01T17:35:56.743Z",
   "syncMode": "ci",
   "items": [
     {
@@ -4029,6 +4029,14 @@
       "ownership": "free_claim",
       "externalId": "Turtle",
       "coverUrl": "https://cdn1.epicgames.com/item/turtle/Maneater_EGS_1200x1600_1200x1600-64753fed67a14f055ee4e7150fe34daf"
+    },
+    {
+      "title": "Mark of the Deep",
+      "platform": "epic",
+      "account": "MarcusPierce",
+      "ownership": "free_claim",
+      "externalId": "358a7b916fea405bbb9b119a88b03bb6",
+      "coverUrl": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-15ok9.png"
     },
     {
       "title": "Marvel Rivals",
