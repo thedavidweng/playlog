@@ -4,9 +4,6 @@ import { join } from 'node:path'
 import { extractDateFromTitle } from '../lib/slug'
 import type { YouTubePlaylist, YouTubeSnapshot, YouTubeVideo } from '../types'
 
-const DEFAULT_CHANNEL_ID = 'UCWbqCQfRhgs9BGisiivpLsw'
-const DEFAULT_CHANNEL_HANDLE = '@ChannelGWD'
-const DEFAULT_CHANNEL_TITLE = 'Gaming with David'
 const OWNERSHIP_VERIFICATION_RE = /^this feed \(feedId:\d+\) belongs to me/i
 
 interface YouTubeOAuthConfig {
@@ -101,7 +98,7 @@ async function loadOAuthConfig(): Promise<YouTubeOAuthConfig | null> {
 async function syncViaApi(options: {
   apiKey?: string
   accessToken?: string
-  channelId: string
+  channelId?: string
 }): Promise<YouTubeSnapshot> {
   const headers = options.accessToken
     ? { Authorization: `Bearer ${options.accessToken}` }
@@ -120,13 +117,15 @@ async function syncViaApi(options: {
     headers,
   )
   const channelItem = ch.items?.[0]
-  const resolvedChannelId = channelItem?.id ?? options.channelId
+  const channelId = channelItem?.id
   const uploadsId = channelItem?.contentDetails?.relatedPlaylists?.uploads
-  if (!uploadsId) throw new Error(`Uploads playlist not found for channel ${resolvedChannelId}`)
+  if (!channelId || !uploadsId) {
+    throw new Error(`YouTube channel not found: ${options.channelId ?? 'signed-in account'}`)
+  }
 
   const playlists: YouTubePlaylist[] = []
   let plToken = ''
-  const plScope = options.accessToken ? 'mine=true' : `channelId=${resolvedChannelId}`
+  const plScope = options.accessToken ? 'mine=true' : `channelId=${channelId}`
   do {
     const url =
       `https://www.googleapis.com/youtube/v3/playlists?part=snippet,status&${plScope}&maxResults=50${authQuery}` +
@@ -235,9 +234,9 @@ async function syncViaApi(options: {
   playlists.sort((a, b) => a.title.localeCompare(b.title))
 
   return {
-    channelHandle: channelItem?.snippet?.customUrl ?? DEFAULT_CHANNEL_HANDLE,
-    channelId: resolvedChannelId,
-    channelTitle: channelItem?.snippet?.title ?? DEFAULT_CHANNEL_TITLE,
+    channelHandle: channelItem.snippet?.customUrl,
+    channelId,
+    channelTitle: channelItem.snippet?.title ?? '',
     syncedAt: new Date().toISOString(),
     playlists,
     videos,
@@ -245,6 +244,7 @@ async function syncViaApi(options: {
 }
 
 export function normalizeRawYtDlp(raw: RawYtDlpDump): YouTubeSnapshot {
+  if (!raw.channelId) throw new Error('The yt-dlp dump must include channelId')
   const playlists: YouTubePlaylist[] = (raw.playlists ?? [])
     .map((pl) => ({
       id: pl.id,
@@ -297,9 +297,9 @@ export function normalizeRawYtDlp(raw: RawYtDlpDump): YouTubeSnapshot {
   )
 
   return {
-    channelHandle: raw.channelHandle ?? DEFAULT_CHANNEL_HANDLE,
-    channelId: raw.channelId ?? DEFAULT_CHANNEL_ID,
-    channelTitle: raw.channelTitle ?? DEFAULT_CHANNEL_TITLE,
+    channelHandle: raw.channelHandle,
+    channelId: raw.channelId,
+    channelTitle: raw.channelTitle ?? '',
     syncedAt: new Date().toISOString(),
     playlists,
     videos,
@@ -312,11 +312,10 @@ export async function syncYouTube(dataDir: string, fromRawPath?: string): Promis
     const raw = (await Bun.file(fromRawPath).json()) as RawYtDlpDump
     snapshot = normalizeRawYtDlp(raw)
   } else {
-    const channelId = process.env.YOUTUBE_CHANNEL_ID || DEFAULT_CHANNEL_ID
     const oauthCfg = await loadOAuthConfig()
     if (oauthCfg) {
       const accessToken = await exchangeOAuthToken(oauthCfg)
-      snapshot = await syncViaApi({ accessToken, channelId })
+      snapshot = await syncViaApi({ accessToken })
     } else {
       const apiKey = process.env.YOUTUBE_API_KEY
       if (!apiKey) {
@@ -324,15 +323,17 @@ export async function syncYouTube(dataDir: string, fromRawPath?: string): Promis
           'YOUTUBE_OAUTH_JSON or YOUTUBE_API_KEY is required for YouTube sync (or pass --from-raw)',
         )
       }
+      const channelId = process.env.YOUTUBE_CHANNEL_ID
+      if (!channelId) throw new Error('YOUTUBE_CHANNEL_ID is required with YOUTUBE_API_KEY')
       snapshot = await syncViaApi({ apiKey, channelId })
     }
   }
 
   const sourcesDir = join(dataDir, 'sources')
   await mkdir(sourcesDir, { recursive: true })
-  await Bun.write(join(sourcesDir, 'youtube-gwd.json'), `${JSON.stringify(snapshot, null, 2)}\n`)
+  await Bun.write(join(sourcesDir, 'youtube.json'), `${JSON.stringify(snapshot, null, 2)}\n`)
   const unlistedCount = snapshot.videos.filter((v) => v.privacyStatus === 'unlisted').length
   console.log(
-    `synced youtube-gwd: ${snapshot.videos.length} videos/streams (${unlistedCount} unlisted), ${snapshot.playlists.length} playlists`,
+    `synced youtube: ${snapshot.videos.length} videos/streams (${unlistedCount} unlisted), ${snapshot.playlists.length} playlists`,
   )
 }

@@ -1,6 +1,6 @@
 import { join } from 'node:path'
 
-import { buildCatalog } from '../lib/catalog'
+import { buildCatalog, readOptionalYaml } from '../lib/catalog'
 import { connectIgdb } from '../lib/igdb'
 import { normalizeKey } from '../lib/slug'
 import type { CatalogGame, CuratedGamesFile } from '../types'
@@ -39,9 +39,9 @@ async function gh(args: string[]): Promise<string> {
 /** Opens one issue per game that exists only through videos and that IGDB does not know. */
 export async function reportUnknownGames(dataDir: string, dryRun: boolean): Promise<void> {
   const { catalog } = await buildCatalog(dataDir)
-  const curated = Bun.YAML.parse(
-    await Bun.file(join(dataDir, 'curated/games.yaml')).text(),
-  ) as CuratedGamesFile
+  const curated = await readOptionalYaml<CuratedGamesFile>(join(dataDir, 'curated/games.yaml'), {
+    games: {},
+  })
   const fromVideos = catalog.games.filter(
     (g) => g.primaryOwnership === 'recorded_only' && !curated.games?.[g.slug],
   )

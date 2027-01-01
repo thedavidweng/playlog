@@ -37,6 +37,7 @@ jobs:
           PLAYLOG_GH_SECRETS_TOKEN: ${{ secrets.PLAYLOG_GH_SECRETS_TOKEN }}
           STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
           STEAM_ACCOUNT_MAP_JSON: ${{ secrets.STEAM_ACCOUNT_MAP_JSON }}
+          STEAM_FAMILY_ACCOUNT: ${{ vars.STEAM_FAMILY_ACCOUNT }}
           STEAM_FAMILY_REFRESH_TOKEN: ${{ secrets.STEAM_FAMILY_REFRESH_TOKEN }}
           OPENXBL_API_KEY: ${{ secrets.OPENXBL_API_KEY }}
           PSN_AUTH_JSON: ${{ secrets.PSN_AUTH_JSON }}
@@ -50,6 +51,7 @@ jobs:
           RETROACHIEVEMENTS_API_KEY: ${{ secrets.RETROACHIEVEMENTS_API_KEY }}
           RETROACHIEVEMENTS_USERNAME: ${{ secrets.RETROACHIEVEMENTS_USERNAME }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID }}
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
           STEAMGRIDDB_API_KEY: ${{ secrets.STEAMGRIDDB_API_KEY }}
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
@@ -76,13 +78,13 @@ jobs:
 
       - name: Commit updated snapshots
         run: |
-          if git diff --quiet -- data/; then
+          git add data/
+          if git diff --cached --quiet; then
             echo "No data changes."
             exit 0
           fi
-          git config user.name "thedavidweng"
-          git config user.email "thedavidweng@users.noreply.github.com"
-          git add data/
+          git config user.name "$GITHUB_REPOSITORY_OWNER"
+          git config user.email "$GITHUB_REPOSITORY_OWNER@users.noreply.github.com"
           git commit -m "chore(data): sync game library snapshots"
           for attempt in 1 2 3 4 5; do
             if git push; then

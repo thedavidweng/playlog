@@ -51,7 +51,7 @@ export function steamHeaderUrl(appId: number): string {
   return `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${appId}/header.jpg`
 }
 
-async function readOptionalYaml<T>(path: string, fallback: T): Promise<T> {
+export async function readOptionalYaml<T>(path: string, fallback: T): Promise<T> {
   const file = Bun.file(path)
   if (!(await file.exists())) return fallback
   const text = await file.text()
@@ -156,7 +156,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
     if ('channelId' in raw) {
       youtube = raw
       sourceSummaries.push({
-        source: 'youtube-gwd',
+        source: 'youtube',
         syncedAt: raw.syncedAt,
         syncMode: 'ci',
         itemCount: raw.videos.length,
@@ -606,12 +606,14 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
 
   const catalog: Catalog = {
     generatedAt: new Date().toISOString(),
-    channel: {
-      handle: youtube?.channelHandle ?? '@ChannelGWD',
-      id: youtube?.channelId ?? 'UCWbqCQfRhgs9BGisiivpLsw',
-      title: youtube?.channelTitle ?? 'Gaming with David',
-      url: `https://www.youtube.com/${youtube?.channelHandle ?? '@ChannelGWD'}`,
-    },
+    channel: youtube
+      ? {
+          handle: youtube.channelHandle,
+          id: youtube.channelId,
+          title: youtube.channelTitle,
+          url: `https://www.youtube.com/channel/${youtube.channelId}`,
+        }
+      : undefined,
     summary: {
       uniqueGames: games.length,
       totalCopies: allCopies.length,

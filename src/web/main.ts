@@ -17,6 +17,7 @@ import {
   type ViewContext,
 } from './views'
 
+const REPO_URL: string | undefined = import.meta.env.VITE_REPO_URL
 const PAGE_SIZE = 120
 const LAYOUT_KEY = 'playlog-layout'
 const THEME_KEY = 'playlog-theme'
@@ -85,6 +86,7 @@ function renderChrome(): void {
       ['recordings', copy.navRecordings],
     ] as const
   )
+    .filter(([id]) => id !== 'recordings' || !catalog || catalog.channel)
     .map(
       ([id, label]) =>
         `<a href="#${id}" ${tab === id ? 'aria-current="page"' : ''}>${ICONS[id]}<span>${label}</span></a>`,
@@ -97,7 +99,7 @@ function renderChrome(): void {
   byId('footer').innerHTML = `
     <span>${catalog ? copy.footerMeta(catalog.generatedAt.slice(0, 10)) : ''}</span>
     <a class="text-link" href="#sources">${copy.footerData}</a>
-    <a class="text-link" href="https://github.com/thedavidweng/playlog" target="_blank" rel="noopener">${copy.footerRepo}</a>`
+    ${REPO_URL ? `<a class="text-link" href="${REPO_URL}" target="_blank" rel="noopener">${copy.footerRepo}</a>` : ''}`
 }
 
 function updateLibrary(): void {

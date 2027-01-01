@@ -43,6 +43,7 @@ titleMerges:
   咚奇剛 蕉力全開: Donkey Kong Bananza
   斯普拉遁 2: Splatoon 2
   斯普拉遁 3: Splatoon 3
+  "Splatoon 3: Splatfest World Premiere": Splatoon 3
   薩爾達傳說 曠野之息: "The Legend of Zelda: Breath of the Wild"
   薩爾達傳說 王國之淚: "The Legend of Zelda: Tears of the Kingdom"
   瑪利歐賽車世界: Mario Kart World
@@ -87,6 +88,9 @@ videoPrefixToGame:
   "How to dump your NS2 cartridge": null
   "How to Install Zenless Zone Zero": zenless-zone-zero
   "Call of Duty: Modern Warfare 4 Beta": call-of-duty-modern-warfare-4
+  "Call of Duty: Modern Warfare 4 DMZ": call-of-duty-modern-warfare-4
+  "Call of Duty: Warzone": call-of-duty-warzone
+  "Call of Duty: Black Ops 6 Zombies": call-of-duty-black-ops-6
   "Call of Duty: Black Ops 7": call-of-duty-black-ops-7
 videoIdToGame:
   4d7h6zdQLsg: far-cry-4

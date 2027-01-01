@@ -316,6 +316,12 @@ games:
   call-of-duty:
     tags:
       - endless
+  call-of-duty-modern-warfare-4:
+    title: "Call of Duty: Modern Warfare 4"
+  call-of-duty-warzone:
+    title: "Call of Duty: Warzone"
+    tags:
+      - endless
   call-of-duty-mobile:
     tags:
       - endless

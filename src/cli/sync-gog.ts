@@ -180,7 +180,7 @@ export async function authGog(code?: string): Promise<void> {
   if (persisted) {
     console.log('Saved GOG_REFRESH_TOKEN via configured secret store(s).')
   } else {
-    console.log('Save this value into BWS project Games as GOG_REFRESH_TOKEN:')
+    console.log('Save this value as GOG_REFRESH_TOKEN (BWS + GitHub Secrets):')
     console.log(tokens.refresh_token)
   }
 }

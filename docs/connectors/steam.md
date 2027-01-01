@@ -26,6 +26,9 @@ Steam's public Web API does not expose Steam Family shared libraries, so `src/cl
 Required `bws` / GitHub Actions key:
 - `STEAM_FAMILY_REFRESH_TOKEN`
 
+Optional repository variable:
+- `STEAM_FAMILY_ACCOUNT`: the label for shared copies, matching one in `STEAM_ACCOUNT_MAP_JSON` (default `Steam-Main`)
+
 One-time local bootstrap (uses local Steam Guard TOTP when a Bitwarden item ID is supplied):
 
 ```sh

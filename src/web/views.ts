@@ -83,7 +83,7 @@ const SOURCE_LABELS: Record<string, string> = {
   'local-archive': 'Console archive',
   retroachievements: 'RetroAchievements',
   'xbox-gamepass': 'Xbox Game Pass',
-  'youtube-gwd': 'YouTube',
+  youtube: 'YouTube',
 }
 
 const MAIN_STAGES: Stage[] = ['playing', 'unfinished', 'unplayed', 'completed']
@@ -349,21 +349,29 @@ export function renderPlaying(ctx: ViewContext): string {
         .map((g) => poster(g, { ...ctx, library: DEFAULT_LIBRARY }))
         .join('')}</ul>
     </section>
-    <section>
+    ${
+      catalog.channel
+        ? `<section>
       ${sectionHead(copy.latestRecordings, moreLink('#recordings', copy.seeAll))}
       <ul class="shelf shelf-video">${videos.map((v) => videoCard(v, ctx)).join('')}</ul>
-    </section>
+    </section>`
+        : ''
+    }
     <div class="columns">
       <section>
         ${sectionHead(copy.mostPlayed, moreLink('#library?sort=playtime', copy.seeAll))}
         ${ranking(mostPlayed, ctx, (g) => formatHours(g.playtimeMinutes, lang))}
         <p class="muted num">${esc(copy.totalPlaytime(formatHours(catalog.summary.totalPlaytimeMinutes, lang)))}</p>
       </section>
-      <section>
+      ${
+        catalog.channel
+          ? `<section>
         ${sectionHead(copy.mostRecorded, moreLink('#library?sort=recordings', copy.seeAll))}
         ${ranking(mostRecorded, ctx, (g) => copy.recordingsCount(g.recordings.length))}
         <p class="muted num">${esc(copy.totalPlaytime(formatHours(catalog.summary.totalRecordingDurationSec / 60, lang)))}</p>
-      </section>
+      </section>`
+          : ''
+      }
     </div>
     <section>
       ${sectionHead(copy.platforms)}
@@ -518,7 +526,7 @@ export function renderRecordingsShell(ctx: ViewContext): string {
   return `
     <div class="page-head">
       <h1>${esc(copy.navRecordings)}</h1>
-      ${external(ctx.catalog.channel.url, esc(copy.channel), 'text-link')}
+      ${ctx.catalog.channel ? external(ctx.catalog.channel.url, esc(copy.channel), 'text-link') : ''}
     </div>
     <label class="search">${ICONS.search}<input id="recording-search" type="search" enterkeyhint="search" autocomplete="off" placeholder="${esc(copy.recordingSearchPlaceholder)}" aria-label="${esc(copy.recordingSearchAria)}" value="${esc(ctx.recordingQuery)}" /></label>
     <div id="recordings-body"></div>`

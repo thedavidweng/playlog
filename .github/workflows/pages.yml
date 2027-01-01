@@ -34,7 +34,7 @@ jobs:
 
       - name: Build static dashboard
         env:
-          BASE_PATH: /playlog/
+          VITE_REPO_URL: ${{ github.server_url }}/${{ github.repository }}
         run: bun run build
 
       - name: Upload artifact
