@@ -20,6 +20,8 @@ Most platforms run unattended in GitHub Actions (`ubuntu-slim`) via [sync.yml](.
 | RetroAchievements | `ci` | Official RetroAchievements Web API | `data/sources/retro.json` | `RETROACHIEVEMENTS_API_KEY`, `RETROACHIEVEMENTS_USERNAME` | Static |
 | YouTube `@ChannelGWD` | `ci` | YouTube Data API v3 (OAuth / `yutu`) | `data/sources/youtube-gwd.json` | `YOUTUBE_OAUTH_JSON` (or `YOUTUBE_API_KEY`) | Long-lived OAuth refresh token |
 | Cover & title metadata | `ci` | Steam `IStoreBrowseService` + SteamGridDB v2 + Libretro Thumbnails | `data/metadata/games-meta.json` | `STEAMGRIDDB_API_KEY` (optional) | Static |
+| Database links | `ci` | Wikidata Query Service | `data/metadata/games-meta.json` (`links`) | None (public API) | None |
+| Completion times | `ci` | IGDB `game_time_to_beats` | `data/metadata/games-meta.json` (`timeToBeat`) | `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET` (skipped when unset) | Static |
 | Apple Game Center & Switch playtime | `local-cli` | Exophase public JSON API (`uvx --with curl_cffi`) | `data/sources/ios.json` (+ enriches `nintendo-switch.json`) | `EXOPHASE_PLAYER_ID` (in `bws` only; Cloudflare blocks Azure CI IPs) | Static public ID |
 | EA App | `local-browser` | EA Juno GraphQL (`ownedGameProducts` + `recentGames`) | `data/sources/ea.json` | `EA_AUTH_COOKIES_JSON` (optional) or local browser session | Browser session |
 | Meta Quest / Rift (optional) | `local-browser` | Oculus GraphQL (`graph.oculus.com/graphql`) | `data/sources/meta-quest.json` | `META_OCULUS_TOKEN` (optional) | Browser session |

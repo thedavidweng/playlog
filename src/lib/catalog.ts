@@ -242,6 +242,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
             ? copy
             : {
                 ...copy,
+                bundleTitle: copy.title,
                 note: copy.note ? `${copy.note} (via ${copy.title})` : `Via ${copy.title}`,
               },
         )
@@ -450,6 +451,7 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
 
   const games: CatalogGame[] = []
   let totalPlaytimeMinutes = 0
+  const countedCopies = new Set<string>()
   let playingCount = 0
   let completedCount = 0
   let coreGames = 0
@@ -481,7 +483,14 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
     ownershipCounts[primaryOwnership] += 1
 
     const playtimeMinutes = acc.copies.reduce((sum, c) => sum + (c.playtimeMinutes ?? 0), 0)
-    totalPlaytimeMinutes += playtimeMinutes
+    if (!curatedEntry?.tags?.includes('utility')) {
+      for (const c of acc.copies) {
+        const copyKey = `${c.platform}:${c.account}:${c.externalId ?? c.title}`
+        if (countedCopies.has(copyKey)) continue
+        countedCopies.add(copyKey)
+        totalPlaytimeMinutes += c.playtimeMinutes ?? 0
+      }
+    }
 
     let lastPlayedAt: string | undefined
     let acquiredAt: string | undefined
@@ -538,6 +547,8 @@ export async function buildCatalog(dataDir: string): Promise<BuildCatalogResult>
       coverUrl,
       headerUrl,
       releaseYear: meta?.releaseYear,
+      links: meta?.links,
+      timeToBeat: meta?.timeToBeat,
       genres: meta?.genres ?? [],
       recordings,
       playlists: Array.from(acc.playlists.values()).sort((a, b) => b.videoCount - a.videoCount),
