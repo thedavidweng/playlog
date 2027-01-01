@@ -217,21 +217,17 @@ export async function syncEa(dataDir: string): Promise<void> {
   for (let i = 0; i < slugs.length; i += 25) {
     const batch = slugs.slice(i, i + 25)
     const ptQuery = `query{me{recentGames(gameSlugs:${JSON.stringify(batch)}){items{gameSlug totalPlayTimeSeconds lastSessionEndDate}}}}`
-    try {
-      const ptData = await eaGraphql<{ me?: { recentGames?: { items?: EaRecentGame[] } } }>(
-        accessToken,
-        ptQuery,
-      )
-      for (const row of ptData.me?.recentGames?.items ?? []) {
-        if (!row.gameSlug) continue
-        const sec = Number(row.totalPlayTimeSeconds ?? 0)
-        playtimes.set(row.gameSlug, {
-          minutes: Number.isFinite(sec) && sec > 0 ? Math.round(sec / 60) : 0,
-          lastPlayedAt: normalizeIsoDate(row.lastSessionEndDate),
-        })
-      }
-    } catch {
-      // Non-fatal if playtime endpoint temporarily fails for a batch
+    const ptData = await eaGraphql<{ me?: { recentGames?: { items?: EaRecentGame[] } } }>(
+      accessToken,
+      ptQuery,
+    )
+    for (const row of ptData.me?.recentGames?.items ?? []) {
+      if (!row.gameSlug) continue
+      const sec = Number(row.totalPlayTimeSeconds ?? 0)
+      playtimes.set(row.gameSlug, {
+        minutes: Number.isFinite(sec) && sec > 0 ? Math.round(sec / 60) : 0,
+        lastPlayedAt: normalizeIsoDate(row.lastSessionEndDate),
+      })
     }
   }
 
