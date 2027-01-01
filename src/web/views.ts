@@ -276,7 +276,7 @@ function videoCard(item: CatalogActivityItem, ctx: ViewContext): string {
       `<span class="thumb"><img src="${esc(ytThumbUrl(id))}" alt="" loading="lazy" decoding="async" /><span class="duration num">${formatDurationSec(item.durationSec)}</span></span>
       <span class="video-title">${esc(item.title)}</span>`,
     )}
-    <span class="muted num">${esc(formatDay(item.date, ctx.lang, ctx.now))}</span>
+    <span class="muted num">${esc(recordingDay(item, ctx))}</span>
   </li>`
 }
 
@@ -303,7 +303,9 @@ export function renderPlaying(ctx: ViewContext): string {
   const games = catalog.games.filter((g) => !g.tags.includes('utility'))
   const playing = games.filter((g) => stageOf(g, now) === 'playing').sort(byRecent)
   const unfinished = games.filter((g) => stageOf(g, now) === 'unfinished').sort(byRecent)
-  const videos = catalog.activity.filter((a) => a.kind === 'recording' && a.url).slice(0, 4)
+  const videos = catalog.activity
+    .filter((a) => a.kind === 'recording' && a.url && !a.isUploadDate)
+    .slice(0, 4)
   const hasOwnPlaytime = (g: CatalogGame) =>
     g.copies.some((c) => c.playtimeMinutes && !c.bundleTitle)
   const mostPlayed = games
@@ -522,6 +524,12 @@ interface VideoRow {
   game?: { slug?: string; title: string }
 }
 
+function recordingDay(item: { date?: string; isUploadDate?: boolean }, ctx: ViewContext): string {
+  if (!item.date) return ''
+  const day = formatDay(item.date, ctx.lang, ctx.now)
+  return item.isUploadDate ? UI_COPY[ctx.lang].uploadedOn(day) : day
+}
+
 function videoRow(row: VideoRow, lang: Lang, date: string): string {
   const details = [
     date,
@@ -572,7 +580,7 @@ export function renderRecordingsBody(ctx: ViewContext): string {
                 game: { slug: item.slug, title: displayActivityGameTitle(item, lang) },
               },
               lang,
-              formatDay(item.date, lang, ctx.now),
+              recordingDay(item, ctx),
             ),
           )
           .join('')}</ul>
@@ -726,7 +734,7 @@ export function renderGame(game: CatalogGame, ctx: ViewContext): string {
             videoRow(
               { ...r, date: r.date ?? '', platform: r.recordedPlatform },
               lang,
-              r.date ? formatDay(r.date, lang, now) : '',
+              recordingDay(r, ctx),
             ),
           )
           .join('')}</ul>

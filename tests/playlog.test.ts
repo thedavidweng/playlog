@@ -171,6 +171,7 @@ describe('catalog assembly and validation', () => {
       expect(catalog.games[0].copies).toHaveLength(2)
       expect(catalog.games[0].primaryOwnership).toBe('owned')
       expect(catalog.games[0].recordings).toHaveLength(1)
+      expect(catalog.games[0].lastPlayedAt).toBeUndefined()
       expect(catalog.games[0].steamAppId).toBe(1145360)
     } finally {
       await rm(dir, { recursive: true, force: true })
