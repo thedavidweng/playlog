@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
 import { renderGamesCsv } from '../src/cli/export-csv'
+import { keepPlayed } from '../src/cli/sync-gamepass'
 import { toTimeToBeat } from '../src/cli/sync-igdb'
 import { collectLinks, onOwnedPlatform } from '../src/cli/sync-links'
 import { toLinuxSupport } from '../src/cli/sync-linux'
@@ -21,7 +22,7 @@ import {
   toSlug,
 } from '../src/lib/slug'
 import { validateDataDir } from '../src/lib/validate'
-import type { CatalogGame } from '../src/types'
+import type { CatalogGame, Platform } from '../src/types'
 import { displayActivityGameTitle, displayGameTitle, secondaryGameTitle } from '../src/web/i18n'
 import { databaseLinks } from '../src/web/links'
 import { knownTime, matchesFilter, progressOf, searchRank, stageOf } from '../src/web/stage'
@@ -480,17 +481,34 @@ describe('database connectors', () => {
     expect(onOwnedPlatform(rows, [game])).toEqual([row('PlayStation Portable')])
   })
 
-  test('does not add Ubisoft time on top of the same sessions timed by Steam', () => {
-    const copy = (platform: 'steam' | 'ubisoft' | 'xbox', playtimeMinutes: number) => ({
-      title: 'For Honor',
+  test('counts Ubisoft sessions once, and EA PC and Xbox console sessions separately', () => {
+    const copy = (platform: Platform, playtimeMinutes: number) => ({
+      title: 'Titanfall 2',
       platform,
       account: 'A',
       ownership: 'owned' as const,
       playtimeMinutes,
     })
-    const [steam, ubisoft, xbox] = [copy('steam', 1142), copy('ubisoft', 494), copy('xbox', 5)]
-    expect(withoutUbisoftOverlap([steam, ubisoft, xbox])).toEqual([steam, xbox])
-    expect(withoutUbisoftOverlap([ubisoft, xbox])).toEqual([ubisoft, xbox])
+    const [steam, ubisoft] = [copy('steam', 1142), copy('ubisoft', 494)]
+    const [ea, xbox, ps] = [copy('ea', 1581), copy('xbox', 499), copy('playstation', 5)]
+    expect(withoutUbisoftOverlap([steam, ubisoft, ps])).toEqual([steam, ps])
+    expect(withoutUbisoftOverlap([xbox, ubisoft])).toEqual([xbox])
+    expect(withoutUbisoftOverlap([ea, xbox])).toEqual([ea, xbox])
+  })
+
+  test('keeps Game Pass playtime across syncs and after a title leaves', () => {
+    const copy = (title: string, playtimeMinutes?: number) => ({
+      title,
+      platform: 'xbox' as const,
+      account: 'Xbox Game Pass',
+      ownership: 'subscription' as const,
+      ...(playtimeMinutes ? { playtimeMinutes } : {}),
+    })
+    const before = [copy('Hi-Fi RUSH', 300), copy('Mixtape', 90), copy('Never Launched')]
+    expect(keepPlayed([copy('Hi-Fi RUSH')], before)).toEqual([
+      copy('Hi-Fi RUSH', 300),
+      { ...copy('Mixtape', 90), note: 'No longer on Game Pass' },
+    ])
   })
 
   test('reads Ubisoft totals without counting activity timers', () => {

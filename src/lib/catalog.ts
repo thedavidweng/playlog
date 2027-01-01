@@ -105,13 +105,13 @@ function sumPlaytime(copies: SourceCopy[]): number {
   return copies.reduce((sum, c) => sum + (c.playtimeMinutes ?? 0), 0)
 }
 
-// Ubisoft games bought on Steam or Epic still run through Ubisoft Connect, so both sides time the
-// same sessions. Only the larger side counts.
+// Ubisoft times each account's sessions on every store and console, so Steam, Epic and Xbox time is
+// already part of its total. Only the larger side counts. EA App times PC only.
 export function withoutUbisoftOverlap(copies: SourceCopy[]): SourceCopy[] {
   const ubisoft = copies.filter((c) => c.platform === 'ubisoft')
-  const stores = copies.filter((c) => c.platform === 'steam' || c.platform === 'epic')
-  if (sumPlaytime(ubisoft) === 0 || sumPlaytime(stores) === 0) return copies
-  const smaller = sumPlaytime(ubisoft) > sumPlaytime(stores) ? stores : ubisoft
+  const others = copies.filter((c) => ['steam', 'epic', 'xbox'].includes(c.platform))
+  if (sumPlaytime(ubisoft) === 0 || sumPlaytime(others) === 0) return copies
+  const smaller = sumPlaytime(ubisoft) > sumPlaytime(others) ? others : ubisoft
   return copies.filter((c) => !smaller.includes(c))
 }
 

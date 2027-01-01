@@ -1,6 +1,6 @@
 {
   "source": "xbox",
-  "syncedAt": "2027-01-01T01:25:14.275Z",
+  "syncedAt": "2027-01-01T02:06:09.751Z",
   "syncMode": "ci",
   "items": [
     {
@@ -39,7 +39,7 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "2046748982",
-      "lastPlayedAt": "2023-12-19"
+      "playtimeMinutes": 0
     },
     {
       "title": "Call of Duty®: Modern Warfare® III",
@@ -68,7 +68,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "1297287132",
-      "lastPlayedAt": "2025-10-21"
+      "lastPlayedAt": "2025-10-21",
+      "playtimeMinutes": 0
     },
     {
       "title": "Cyberpunk 2077",
@@ -76,7 +77,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "1820448821",
-      "lastPlayedAt": "2025-10-01"
+      "lastPlayedAt": "2025-10-01",
+      "playtimeMinutes": 0
     },
     {
       "title": "Delta Force",
@@ -132,7 +134,7 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "1962957406",
-      "lastPlayedAt": "2023-02-21"
+      "playtimeMinutes": 0
     },
     {
       "title": "Halo Infinite",
@@ -227,7 +229,8 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "728655825",
-      "lastPlayedAt": "2025-06-04"
+      "lastPlayedAt": "2025-06-04",
+      "playtimeMinutes": 0
     },
     {
       "title": "Red Dead Redemption 2",
@@ -355,7 +358,7 @@
       "account": "MP6421",
       "ownership": "owned",
       "externalId": "2119592325",
-      "lastPlayedAt": "2021-06-29"
+      "playtimeMinutes": 0
     },
     {
       "title": "Where Winds Meet",
